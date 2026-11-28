@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "22:33:23",
-  "last_sitewise_test_at": "2026-11-28 22:33:25",
+  "scanned_at": "22:39:18",
+  "last_sitewise_test_at": "2026-11-28 22:39:21",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 7,
+  "matched_count": 9,
   "matched_deals": [
     {
       "post_id": "mydealz_de/2885057",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
       "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -73,7 +73,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.4,
+      "age_hours": 6.5,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -111,7 +111,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.6,
+      "age_hours": 13.7,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
       "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -128,34 +128,34 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (13.6h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (13.7h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
-      "post_id": "dealabs_fr/3468975",
+      "post_id": "dealabs_fr/3468973",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
       "store_name": "AliExpress",
-      "post_url": "https://www.dealabs.com/share-deal/3468975",
-      "timestamp": "2026-11-26T23:02:18+00:00",
-      "title": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad",
-      "head_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad 122.93 €",
-      "raw_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad - AliExpress - 122.93 €",
-      "price_brl": 122.93,
-      "raw_price_brl": 122.93,
+      "post_url": "https://www.dealabs.com/share-deal/3468973",
+      "timestamp": "2026-11-26T23:02:17+00:00",
+      "title": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad",
+      "head_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad 126.27 €",
+      "raw_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad - AliExpress - 126.27 €",
+      "price_brl": 126.27,
+      "raw_price_brl": 126.27,
       "discount_applied": 0.0,
       "coupon_code": "FRBF13",
       "coupon_info": "Code: FRBF13",
-      "buy_url": "https://www.dealabs.com/share-deal/3468975",
+      "buy_url": "https://www.dealabs.com/share-deal/3468973",
       "coupon_url": null,
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.6,
       "matched_kind": "cpu",
-      "matched_slug": "ryzen-5-9600x",
-      "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 258.0,
-      "savings_vs_hb_brl": 135.07,
+      "matched_slug": "ryzen-7-7700",
+      "matched_name": "Ryzen 7 7700",
+      "hb_price_brl": 279.0,
+      "savings_vs_hb_brl": 152.73,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -163,11 +163,50 @@
       },
       "is_conditional_voucher": false,
       "requires_coupon": true,
-      "promo_price_brl": 122.93,
+      "promo_price_brl": 126.27,
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (47.5h) sem confirmação de estoque ativo na AliExpress"
+      "deal_status_reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "dealabs_fr/3471494",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3471494",
+      "timestamp": "2026-11-27T07:37:00+00:00",
+      "title": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5",
+      "head_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 147.44 €",
+      "raw_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 - AliExpress - 147.44 €",
+      "price_brl": 147.44,
+      "raw_price_brl": 147.44,
+      "discount_applied": 0.0,
+      "coupon_code": "FRBF23",
+      "coupon_info": "Code: FRBF23",
+      "buy_url": "https://www.dealabs.com/share-deal/3471494",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 39.0,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-7-7700",
+      "matched_name": "Ryzen 7 7700",
+      "hb_price_brl": 279.0,
+      "savings_vs_hb_brl": 131.56,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM5",
+        "ddr": "DDR5"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 147.44,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (39.0h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3471220",
@@ -189,7 +228,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 43.0,
+      "age_hours": 43.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-gre",
       "matched_name": "RX 9070 GRE",
@@ -205,7 +244,46 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Amazon BR"
+    },
+    {
+      "post_id": "dealabs_fr/3468975",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3468975",
+      "timestamp": "2026-11-26T23:02:18+00:00",
+      "title": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad",
+      "head_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad 122.93 €",
+      "raw_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad - AliExpress - 122.93 €",
+      "price_brl": 122.93,
+      "raw_price_brl": 122.93,
+      "discount_applied": 0.0,
+      "coupon_code": "FRBF13",
+      "coupon_info": "Code: FRBF13",
+      "buy_url": "https://www.dealabs.com/share-deal/3468975",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 47.6,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-5-9600x",
+      "matched_name": "Ryzen 5 9600X",
+      "hb_price_brl": 164.0,
+      "savings_vs_hb_brl": 41.07,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM5",
+        "ddr": "DDR5"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 122.93,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3472638",
@@ -227,7 +305,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.7,
+      "age_hours": 30.8,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-16gb",
       "matched_name": "RTX 5060 Ti 16GB",
@@ -243,7 +321,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (30.7h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (30.8h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3472710",
@@ -265,7 +343,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -281,7 +359,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (30.0h) sem confirmação de estoque ativo na Caseking"
+      "deal_status_reason": "Oferta antiga (30.1h) sem confirmação de estoque ativo na Caseking"
     }
   ],
   "best_by_slug": {},
@@ -306,7 +384,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.7,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -341,7 +419,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.3,
+      "age_hours": 27.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -376,7 +454,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.5,
+      "age_hours": 32.6,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-256gb",
       "matched_name": "Samsung Galaxy S26 256GB",
@@ -411,7 +489,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.9,
+      "age_hours": 35.0,
       "matched_kind": "smartphone",
       "matched_slug": "apple-iphone-18-pro-512gb",
       "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -446,7 +524,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.7,
+      "age_hours": 35.8,
       "matched_kind": "smartphone",
       "matched_slug": "apple-iphone-18-pro-512gb",
       "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -481,7 +559,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.9,
+      "age_hours": 36.0,
       "matched_kind": "smartphone",
       "matched_slug": "apple-iphone-18-pro-512gb",
       "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -516,7 +594,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.9,
+      "age_hours": 39.0,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -551,7 +629,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.8,
+      "age_hours": 39.9,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-ultra-256gb",
       "matched_name": "Samsung Galaxy S26 Ultra 256GB",
@@ -589,7 +667,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.4,
+      "age_hours": 11.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -638,7 +716,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.3,
+      "age_hours": 13.4,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -687,7 +765,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 20.8,
+      "age_hours": 20.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -736,7 +814,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.9,
+      "age_hours": 22.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -785,7 +863,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.9,
+      "age_hours": 22.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -834,7 +912,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 22.7,
+      "age_hours": 22.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -883,7 +961,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.4,
+      "age_hours": 28.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -932,7 +1010,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.6,
+      "age_hours": 35.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -981,7 +1059,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.7,
+      "age_hours": 36.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -1030,7 +1108,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.9,
+      "age_hours": 38.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1079,7 +1157,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.7,
+      "age_hours": 40.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1128,7 +1206,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.4,
+      "age_hours": 46.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -1230,7 +1308,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
       "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -1273,7 +1351,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.3,
+      "age_hours": 1.4,
       "requires_coupon": false,
       "promo_price_brl": 362.99
     },
@@ -1297,7 +1375,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.4,
+      "age_hours": 6.5,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -1335,7 +1413,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.7,
       "requires_coupon": false,
       "promo_price_brl": 256.7
     },
@@ -1359,7 +1437,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.2,
+      "age_hours": 11.3,
       "requires_coupon": true,
       "promo_price_brl": 583.98
     },
@@ -1383,7 +1461,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.4,
+      "age_hours": 11.5,
       "requires_coupon": false,
       "promo_price_brl": 119.99
     },
@@ -1407,7 +1485,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 12.7,
+      "age_hours": 12.8,
       "requires_coupon": false,
       "promo_price_brl": 279.9
     },
@@ -1431,7 +1509,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.3,
+      "age_hours": 13.4,
       "requires_coupon": false,
       "promo_price_brl": 56.15
     },
@@ -1455,7 +1533,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.6,
+      "age_hours": 13.7,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
       "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -1472,7 +1550,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (13.6h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (13.7h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3473262",
@@ -1494,7 +1572,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 20.8,
+      "age_hours": 20.9,
       "requires_coupon": false,
       "promo_price_brl": 68.54
     },
@@ -1518,7 +1596,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.9,
+      "age_hours": 22.0,
       "requires_coupon": false,
       "promo_price_brl": 32.99
     },
@@ -1542,7 +1620,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.9,
+      "age_hours": 22.0,
       "requires_coupon": false,
       "promo_price_brl": 139.99
     },
@@ -1566,7 +1644,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 22.7,
+      "age_hours": 22.8,
       "requires_coupon": false,
       "promo_price_brl": 89.99
     },
@@ -1590,7 +1668,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 26.6,
       "requires_coupon": false,
       "promo_price_brl": 1123.71
     },
@@ -1614,7 +1692,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.3,
+      "age_hours": 27.4,
       "requires_coupon": false,
       "promo_price_brl": 699.0
     },
@@ -1638,7 +1716,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.4,
+      "age_hours": 28.5,
       "requires_coupon": false,
       "promo_price_brl": 259.99
     },
@@ -1662,7 +1740,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -1678,7 +1756,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (30.0h) sem confirmação de estoque ativo na Caseking"
+      "deal_status_reason": "Oferta antiga (30.1h) sem confirmação de estoque ativo na Caseking"
     },
     {
       "post_id": "dealabs_fr/3472678",
@@ -1700,7 +1778,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.4,
+      "age_hours": 30.5,
       "requires_coupon": true,
       "promo_price_brl": 1000.0
     },
@@ -1724,7 +1802,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.7,
+      "age_hours": 30.8,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-16gb",
       "matched_name": "RTX 5060 Ti 16GB",
@@ -1740,7 +1818,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (30.7h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (30.8h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2884049",
@@ -1762,7 +1840,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.2,
+      "age_hours": 31.3,
       "requires_coupon": false,
       "promo_price_brl": 62.99
     },
@@ -1786,7 +1864,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.9,
+      "age_hours": 32.0,
       "requires_coupon": false,
       "promo_price_brl": 47.08
     },
@@ -1810,7 +1888,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.5,
+      "age_hours": 32.6,
       "requires_coupon": true,
       "promo_price_brl": 729.0
     },
@@ -1834,7 +1912,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.9,
+      "age_hours": 35.0,
       "requires_coupon": false,
       "promo_price_brl": 1364.46
     },
@@ -1858,7 +1936,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.6,
+      "age_hours": 35.7,
       "requires_coupon": true,
       "promo_price_brl": 189.99
     },
@@ -1882,7 +1960,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.7,
+      "age_hours": 35.8,
       "requires_coupon": false,
       "promo_price_brl": 1369.95
     },
@@ -1906,7 +1984,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.9,
+      "age_hours": 36.0,
       "requires_coupon": false,
       "promo_price_brl": 1453.95
     },
@@ -1930,7 +2008,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.7,
+      "age_hours": 36.8,
       "requires_coupon": false,
       "promo_price_brl": 99.99
     },
@@ -1954,7 +2032,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.1,
+      "age_hours": 37.2,
       "requires_coupon": false,
       "promo_price_brl": 279.9
     },
@@ -1978,7 +2056,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.9,
+      "age_hours": 38.0,
       "requires_coupon": true,
       "promo_price_brl": 129.99
     },
@@ -2002,7 +2080,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.2,
+      "age_hours": 38.3,
       "requires_coupon": true,
       "promo_price_brl": 631.81
     },
@@ -2026,9 +2104,48 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.7,
+      "age_hours": 38.8,
       "requires_coupon": true,
       "promo_price_brl": 15.46
+    },
+    {
+      "post_id": "dealabs_fr/3471494",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3471494",
+      "timestamp": "2026-11-27T07:37:00+00:00",
+      "title": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5",
+      "head_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 147.44 €",
+      "raw_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 - AliExpress - 147.44 €",
+      "price_brl": 147.44,
+      "raw_price_brl": 147.44,
+      "discount_applied": 0.0,
+      "coupon_code": "FRBF23",
+      "coupon_info": "Code: FRBF23",
+      "buy_url": "https://www.dealabs.com/share-deal/3471494",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 39.0,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-7-7700",
+      "matched_name": "Ryzen 7 7700",
+      "hb_price_brl": 279.0,
+      "savings_vs_hb_brl": 131.56,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM5",
+        "ddr": "DDR5"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 147.44,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (39.0h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3471507",
@@ -2050,7 +2167,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.9,
+      "age_hours": 39.0,
       "requires_coupon": false,
       "promo_price_brl": 1099.0
     },
@@ -2074,7 +2191,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.1,
+      "age_hours": 39.2,
       "requires_coupon": false,
       "promo_price_brl": 15.16
     },
@@ -2098,7 +2215,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.7,
+      "age_hours": 39.8,
       "requires_coupon": false,
       "promo_price_brl": 21.99
     },
@@ -2122,7 +2239,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.8,
+      "age_hours": 39.9,
       "requires_coupon": false,
       "promo_price_brl": 899.0
     },
@@ -2146,7 +2263,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.7,
+      "age_hours": 40.8,
       "requires_coupon": false,
       "promo_price_brl": 74.0
     },
@@ -2170,7 +2287,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 43.0,
+      "age_hours": 43.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-gre",
       "matched_name": "RX 9070 GRE",
@@ -2186,7 +2303,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2883105",
@@ -2208,7 +2325,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.3,
+      "age_hours": 46.4,
       "requires_coupon": true,
       "promo_price_brl": 1528.03
     },
@@ -2232,7 +2349,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.4,
+      "age_hours": 46.5,
       "requires_coupon": false,
       "promo_price_brl": 129.99
     },
@@ -2256,7 +2373,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.3,
+      "age_hours": 47.4,
       "requires_coupon": true,
       "promo_price_brl": 412.37
     },
@@ -2280,12 +2397,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 258.0,
-      "savings_vs_hb_brl": 135.07,
+      "hb_price_brl": 164.0,
+      "savings_vs_hb_brl": 41.07,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -2297,7 +2414,46 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (47.5h) sem confirmação de estoque ativo na AliExpress"
+      "deal_status_reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "dealabs_fr/3468973",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3468973",
+      "timestamp": "2026-11-26T23:02:17+00:00",
+      "title": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad",
+      "head_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad 126.27 €",
+      "raw_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad - AliExpress - 126.27 €",
+      "price_brl": 126.27,
+      "raw_price_brl": 126.27,
+      "discount_applied": 0.0,
+      "coupon_code": "FRBF13",
+      "coupon_info": "Code: FRBF13",
+      "buy_url": "https://www.dealabs.com/share-deal/3468973",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 47.6,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-7-7700",
+      "matched_name": "Ryzen 7 7700",
+      "hb_price_brl": 279.0,
+      "savings_vs_hb_brl": 152.73,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM5",
+        "ddr": "DDR5"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 126.27,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3468766",
@@ -2319,7 +2475,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.6,
       "requires_coupon": true,
       "promo_price_brl": 83.09
     },
@@ -2343,7 +2499,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.6,
+      "age_hours": 47.7,
       "requires_coupon": true,
       "promo_price_brl": 314.88
     }
@@ -3161,75 +3317,75 @@
       },
       "dealabs_fr/3468975": {
         "status": "expired",
-        "reason": "Oferta antiga (47.5h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-12-threads-boost-54ghz-am5-65w-igpu-sans-ventirad-3468975",
-        "tested_ts": 1795905205.270635,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905560.147286,
+        "updated_at": "2026-11-28 22:39:20"
       },
       "https://www.dealabs.com/share-deal/3468975": {
         "status": "expired",
-        "reason": "Oferta antiga (47.5h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-12-threads-boost-54ghz-am5-65w-igpu-sans-ventirad-3468975",
-        "tested_ts": 1795905205.270635,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905560.147286,
+        "updated_at": "2026-11-28 22:39:20"
       },
       "dealabs_fr/3468973": {
         "status": "expired",
-        "reason": "Oferta antiga (47.4h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7700-8-coeurs-16-threads-45ghz-32mo-l3-am5-ddr5-sans-ventirad-3468973",
-        "tested_ts": 1795904882.0445163,
-        "updated_at": "2026-11-28 22:28:02"
+        "tested_ts": 1795905559.7428224,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "https://www.dealabs.com/share-deal/3468973": {
         "status": "expired",
-        "reason": "Oferta antiga (47.4h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7700-8-coeurs-16-threads-45ghz-32mo-l3-am5-ddr5-sans-ventirad-3468973",
-        "tested_ts": 1795904882.0445163,
-        "updated_at": "2026-11-28 22:28:02"
+        "tested_ts": 1795905559.7428224,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "dealabs_fr/3471220": {
         "status": "expired",
-        "reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-powercolor-reaper-amd-radeon-rx-9070-gre-12go-gddr6-3471220",
-        "tested_ts": 1795905205.5580513,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.2848258,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "https://www.dealabs.com/share-deal/3471220": {
         "status": "expired",
-        "reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-powercolor-reaper-amd-radeon-rx-9070-gre-12go-gddr6-3471220",
-        "tested_ts": 1795905205.5580513,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.2848258,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "dealabs_fr/3471188": {
         "status": "expired",
@@ -3485,51 +3641,51 @@
       },
       "dealabs_fr/3472638": {
         "status": "expired",
-        "reason": "Oferta antiga (30.7h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (30.8h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/pny-geforce-rtx-5060-ti-16gb-3472638",
-        "tested_ts": 1795905205.2908247,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.708331,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "https://www.dealabs.com/share-deal/3472638": {
         "status": "expired",
-        "reason": "Oferta antiga (30.7h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (30.8h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/pny-geforce-rtx-5060-ti-16gb-3472638",
-        "tested_ts": 1795905205.2908247,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.708331,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "dealabs_fr/3472710": {
         "status": "expired",
-        "reason": "Oferta antiga (30.0h) sem confirmação de estoque ativo na Caseking",
+        "reason": "Oferta antiga (30.1h) sem confirmação de estoque ativo na Caseking",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Caseking",
         "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5070-python-iii-gddr7-3472710",
-        "tested_ts": 1795905205.2388065,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.6053772,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "https://www.dealabs.com/share-deal/3472710": {
         "status": "expired",
-        "reason": "Oferta antiga (30.0h) sem confirmação de estoque ativo na Caseking",
+        "reason": "Oferta antiga (30.1h) sem confirmação de estoque ativo na Caseking",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Caseking",
         "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5070-python-iii-gddr7-3472710",
-        "tested_ts": 1795905205.2388065,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.6053772,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "chollometro_es/2094219": {
         "status": "untested",
@@ -3581,51 +3737,51 @@
       },
       "mydealz_de/2884606": {
         "status": "expired",
-        "reason": "Oferta antiga (13.6h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (13.7h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-        "tested_ts": 1795905205.281471,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.1680484,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "https://www.mydealz.de/share-deal/2884606": {
         "status": "expired",
-        "reason": "Oferta antiga (13.6h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (13.7h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-        "tested_ts": 1795905205.281471,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.1680484,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "dealabs_fr/3471494": {
         "status": "expired",
-        "reason": "Oferta antiga (38.9h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (39.0h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7700-8-coeurs16-threads-zen-4-40-mo-l3-32-mo-cache-65-w-tdp-boost-53-ghz-am5-ddr5-3471494",
-        "tested_ts": 1795904883.4865816,
-        "updated_at": "2026-11-28 22:28:03"
+        "tested_ts": 1795905561.2657669,
+        "updated_at": "2026-11-28 22:39:21"
       },
       "https://www.dealabs.com/share-deal/3471494": {
         "status": "expired",
-        "reason": "Oferta antiga (38.9h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (39.0h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7700-8-coeurs16-threads-zen-4-40-mo-l3-32-mo-cache-65-w-tdp-boost-53-ghz-am5-ddr5-3471494",
-        "tested_ts": 1795904883.4865816,
-        "updated_at": "2026-11-28 22:28:03"
+        "tested_ts": 1795905561.2657669,
+        "updated_at": "2026-11-28 22:39:21"
       },
       "dealabs_fr/3473727": {
         "status": "out_of_stock",
@@ -3684,8 +3840,8 @@
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-        "tested_ts": 1795905205.2297065,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.9851372,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "https://www.dealabs.com/share-deal/3473854": {
         "status": "untested",
@@ -3696,8 +3852,8 @@
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-        "tested_ts": 1795905205.2297065,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.9851372,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "chollometro_es/2095389": {
         "status": "untested",
@@ -3732,8 +3888,8 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-        "tested_ts": 1795905205.2204432,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.798503,
+        "updated_at": "2026-11-28 22:39:19"
       },
       "https://www.mydealz.de/share-deal/2885057": {
         "status": "untested",
@@ -3744,11 +3900,11 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-        "tested_ts": 1795905205.2204432,
-        "updated_at": "2026-11-28 22:33:25"
+        "tested_ts": 1795905559.798503,
+        "updated_at": "2026-11-28 22:39:19"
       }
     },
-    "updated_at": "2026-11-28 22:33:25",
+    "updated_at": "2026-11-28 22:39:21",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -3780,11 +3936,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1004,
+        "seen_count": 1005,
         "first_seen_ts": 1795691650.0,
         "last_seen_ts": 1795768895.0,
         "sample_info": "Code: 10DES129",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "BPKW48HP830G7": {
         "store_key": null,
@@ -3828,11 +3984,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1473,
+        "seen_count": 1475,
         "first_seen_ts": 1795619188.0,
         "last_seen_ts": 1795734138.0,
         "sample_info": "Code: FRBF13",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "15% ÜBER TRADEIN (LABDOO)": {
         "store_key": null,
@@ -3852,11 +4008,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 612,
+        "seen_count": 613,
         "first_seen_ts": 1795612973.0,
         "last_seen_ts": 1795765020.0,
         "sample_info": "Code: FRBF23",
-        "updated_at": "2026-11-28 22:28:00"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "11FRBF60": {
         "store_key": null,
@@ -3864,11 +4020,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1004,
+        "seen_count": 1005,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795734140.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -3888,11 +4044,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 627,
+        "seen_count": 628,
         "first_seen_ts": 1795547780.0,
         "last_seen_ts": 1795738688.0,
         "sample_info": "Code: BLACKFRIDAY + 12% CB Code",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "PAYPAL25-BW26": {
         "store_key": null,
@@ -3996,11 +4152,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 309,
+        "seen_count": 310,
         "first_seen_ts": 1795734924.0,
         "last_seen_ts": 1795734924.0,
         "sample_info": "Code: FRBF76",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "DEBF60": {
         "store_key": null,
@@ -4044,11 +4200,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 465,
+        "seen_count": 466,
         "first_seen_ts": 1795765939.0,
         "last_seen_ts": 1795765939.0,
         "sample_info": "Code: Automatisch ab 15€ aktiv",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "DEALSBF": {
         "store_key": null,
@@ -4080,11 +4236,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 427,
+        "seen_count": 428,
         "first_seen_ts": 1795777156.0,
         "last_seen_ts": 1795777156.0,
         "sample_info": "Code: DSSN8",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "CYBER26": {
         "store_key": null,
@@ -4104,11 +4260,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 516,
+        "seen_count": 517,
         "first_seen_ts": 1795734135.0,
         "last_seen_ts": 1795734135.0,
         "sample_info": "Code: 11FRBF13",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "11DEBF40 + 20 € PAYPAL-RABATT": {
         "store_key": null,
@@ -4128,11 +4284,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 112,
+        "seen_count": 113,
         "first_seen_ts": 1795791080.0,
         "last_seen_ts": 1795864878.0,
         "sample_info": "Code: BLACKDEAL",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "CG1000": {
         "store_key": null,
@@ -4140,11 +4296,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 365,
+        "seen_count": 366,
         "first_seen_ts": 1795795853.0,
         "last_seen_ts": 1795795853.0,
         "sample_info": "Code: CG1000",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "UNI50PIXEL11": {
         "store_key": "amazon",
@@ -4212,11 +4368,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 77,
+        "seen_count": 78,
         "first_seen_ts": 1795767806.0,
         "last_seen_ts": 1795767806.0,
         "sample_info": "Code: WOW11",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       },
       "BLACK10": {
         "store_key": null,
@@ -4224,11 +4380,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 37,
+        "seen_count": 38,
         "first_seen_ts": 1795788214.0,
         "last_seen_ts": 1795788214.0,
         "sample_info": "Code: BLACK10",
-        "updated_at": "2026-11-28 22:33:23"
+        "updated_at": "2026-11-28 22:39:18"
       }
     }
   }
