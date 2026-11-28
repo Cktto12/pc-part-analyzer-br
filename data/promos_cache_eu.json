@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "12:18:36",
-  "last_sitewise_test_at": "2026-11-28 12:18:39",
+  "scanned_at": "12:23:32",
+  "last_sitewise_test_at": "2026-11-28 12:23:34",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 10,
+  "matched_count": 8,
   "matched_deals": [
     {
       "post_id": "mydealz_de/2884606",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.3,
+      "age_hours": 3.4,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
       "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -48,198 +48,6 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
-    },
-    {
-      "post_id": "dealabs_fr/3468973",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "AliExpress",
-      "post_url": "https://www.dealabs.com/share-deal/3468973",
-      "timestamp": "2026-11-26T23:02:17+00:00",
-      "title": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad",
-      "head_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad 126.27 €",
-      "raw_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad - AliExpress - 126.27 €",
-      "price_brl": 126.27,
-      "raw_price_brl": 126.27,
-      "discount_applied": 0.0,
-      "coupon_code": "FRBF13",
-      "coupon_info": "Code: FRBF13",
-      "buy_url": "https://www.dealabs.com/share-deal/3468973",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 37.3,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-7-7700",
-      "matched_name": "Ryzen 7 7700",
-      "hb_price_brl": 279.0,
-      "savings_vs_hb_brl": 152.73,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM5",
-        "ddr": "DDR5"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 126.27,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (37.3h) sem confirmação de estoque ativo na AliExpress"
-    },
-    {
-      "post_id": "dealabs_fr/3471494",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "AliExpress",
-      "post_url": "https://www.dealabs.com/share-deal/3471494",
-      "timestamp": "2026-11-27T07:37:00+00:00",
-      "title": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5",
-      "head_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 147.44 €",
-      "raw_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 - AliExpress - 147.44 €",
-      "price_brl": 147.44,
-      "raw_price_brl": 147.44,
-      "discount_applied": 0.0,
-      "coupon_code": "FRBF23",
-      "coupon_info": "Code: FRBF23",
-      "buy_url": "https://www.dealabs.com/share-deal/3471494",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 28.7,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-7-7700",
-      "matched_name": "Ryzen 7 7700",
-      "hb_price_brl": 279.0,
-      "savings_vs_hb_brl": 131.56,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM5",
-        "ddr": "DDR5"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 147.44,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (28.7h) sem confirmação de estoque ativo na AliExpress"
-    },
-    {
-      "post_id": "dealabs_fr/3471086",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.dealabs.com/share-deal/3471086",
-      "timestamp": "2026-11-26T23:21:49+00:00",
-      "title": "Carte graphique XFX RX 9060XT Swift Triple Fan OC White 16GB",
-      "head_text": "Carte graphique XFX RX 9060XT Swift Triple Fan OC White 16GB 629.99 €",
-      "raw_text": "Carte graphique XFX RX 9060XT Swift Triple Fan OC White 16GB - Amazon - 629.99 €",
-      "price_brl": 629.99,
-      "raw_price_brl": 629.99,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3471086",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 36.9,
-      "matched_kind": "gpu",
-      "matched_slug": "rx-9060-xt-16gb",
-      "matched_name": "RX 9060 XT 16GB",
-      "hb_price_brl": 737.0,
-      "savings_vs_hb_brl": 107.01,
-      "item_specs": {
-        "brand": "AMD",
-        "vram_gb": 16
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": false,
-      "promo_price_brl": 629.99,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR"
-    },
-    {
-      "post_id": "mydealz_de/2882690",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Alza",
-      "post_url": "https://www.mydealz.de/share-deal/2882690",
-      "timestamp": "2026-11-26T17:35:38+00:00",
-      "title": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop)",
-      "head_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) 667.89 €",
-      "raw_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) - Alza - 667.89 €",
-      "price_brl": 667.89,
-      "raw_price_brl": 749.9,
-      "discount_applied": 82.01,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2882690",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 42.7,
-      "matched_kind": "gpu",
-      "matched_slug": "rx-9070-gre",
-      "matched_name": "RX 9070 GRE",
-      "hb_price_brl": 739.0,
-      "savings_vs_hb_brl": 71.11,
-      "item_specs": {
-        "brand": "AMD",
-        "vram_gb": 12
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 667.89,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (42.7h) sem confirmação de estoque ativo na Alza"
-    },
-    {
-      "post_id": "dealabs_fr/3471220",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.dealabs.com/share-deal/3471220",
-      "timestamp": "2026-11-27T03:33:52+00:00",
-      "title": "Carte Graphique PowerColor Reaper AMD Radeon RX 9070 GRE - 12Go GDDR6 (vendeur tiers)",
-      "head_text": "Carte Graphique PowerColor Reaper AMD Radeon RX 9070 GRE - 12Go GDDR6 (vendeur tiers) 693.86 €",
-      "raw_text": "Carte Graphique PowerColor Reaper AMD Radeon RX 9070 GRE - 12Go GDDR6 (vendeur tiers) - Amazon - 693.86 €",
-      "price_brl": 693.86,
-      "raw_price_brl": 693.86,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3471220",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 32.7,
-      "matched_kind": "gpu",
-      "matched_slug": "rx-9070-gre",
-      "matched_name": "RX 9070 GRE",
-      "hb_price_brl": 739.0,
-      "savings_vs_hb_brl": 45.14,
-      "item_specs": {
-        "brand": "AMD",
-        "vram_gb": 12
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": false,
-      "promo_price_brl": 693.86,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (32.7h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3468975",
@@ -261,12 +69,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.3,
+      "age_hours": 37.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 164.0,
-      "savings_vs_hb_brl": 41.07,
+      "hb_price_brl": 258.0,
+      "savings_vs_hb_brl": 135.07,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -278,7 +86,121 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (37.3h) sem confirmação de estoque ativo na AliExpress"
+      "deal_status_reason": "Oferta antiga (37.4h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "dealabs_fr/3471086",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3471086",
+      "timestamp": "2026-11-26T23:21:49+00:00",
+      "title": "Carte graphique XFX RX 9060XT Swift Triple Fan OC White 16GB",
+      "head_text": "Carte graphique XFX RX 9060XT Swift Triple Fan OC White 16GB 629.99 €",
+      "raw_text": "Carte graphique XFX RX 9060XT Swift Triple Fan OC White 16GB - Amazon - 629.99 €",
+      "price_brl": 629.99,
+      "raw_price_brl": 629.99,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3471086",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 37.0,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9060-xt-16gb",
+      "matched_name": "RX 9060 XT 16GB",
+      "hb_price_brl": 737.0,
+      "savings_vs_hb_brl": 107.01,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 629.99,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR"
+    },
+    {
+      "post_id": "mydealz_de/2882690",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Alza",
+      "post_url": "https://www.mydealz.de/share-deal/2882690",
+      "timestamp": "2026-11-26T17:35:38+00:00",
+      "title": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop)",
+      "head_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) 667.89 €",
+      "raw_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) - Alza - 667.89 €",
+      "price_brl": 667.89,
+      "raw_price_brl": 749.9,
+      "discount_applied": 82.01,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2882690",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 42.8,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070-gre",
+      "matched_name": "RX 9070 GRE",
+      "hb_price_brl": 739.0,
+      "savings_vs_hb_brl": 71.11,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 12
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 667.89,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (42.8h) sem confirmação de estoque ativo na Alza"
+    },
+    {
+      "post_id": "dealabs_fr/3471220",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3471220",
+      "timestamp": "2026-11-27T03:33:52+00:00",
+      "title": "Carte Graphique PowerColor Reaper AMD Radeon RX 9070 GRE - 12Go GDDR6 (vendeur tiers)",
+      "head_text": "Carte Graphique PowerColor Reaper AMD Radeon RX 9070 GRE - 12Go GDDR6 (vendeur tiers) 693.86 €",
+      "raw_text": "Carte Graphique PowerColor Reaper AMD Radeon RX 9070 GRE - 12Go GDDR6 (vendeur tiers) - Amazon - 693.86 €",
+      "price_brl": 693.86,
+      "raw_price_brl": 693.86,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3471220",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 32.8,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070-gre",
+      "matched_name": "RX 9070 GRE",
+      "hb_price_brl": 739.0,
+      "savings_vs_hb_brl": 45.14,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 12
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 693.86,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Oferta antiga (32.8h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3472638",
@@ -300,7 +222,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.4,
+      "age_hours": 20.5,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-16gb",
       "matched_name": "RTX 5060 Ti 16GB",
@@ -316,7 +238,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (20.4h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (20.5h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3472710",
@@ -338,7 +260,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.7,
+      "age_hours": 19.8,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -354,7 +276,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (19.7h) sem confirmação de estoque ativo na Caseking"
+      "deal_status_reason": "Oferta antiga (19.8h) sem confirmação de estoque ativo na Caseking"
     },
     {
       "post_id": "dealabs_fr/3472259",
@@ -376,7 +298,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.6,
+      "age_hours": 23.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -392,7 +314,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (23.6h) sem confirmação de estoque ativo na PcComponentes"
+      "deal_status_reason": "Oferta antiga (23.7h) sem confirmação de estoque ativo na PcComponentes"
     }
   ],
   "best_by_slug": {},
@@ -417,7 +339,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.9,
+      "age_hours": 14.0,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-ultra-256gb",
       "matched_name": "Samsung Galaxy S26 Ultra 256GB",
@@ -452,7 +374,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 17.1,
+      "age_hours": 17.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -522,7 +444,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -557,7 +479,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.7,
+      "age_hours": 24.8,
       "matched_kind": "smartphone",
       "matched_slug": "apple-iphone-18-pro-512gb",
       "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -627,7 +549,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.7,
+      "age_hours": 25.8,
       "matched_kind": "smartphone",
       "matched_slug": "apple-iphone-18-pro-512gb",
       "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -662,7 +584,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.6,
+      "age_hours": 28.7,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -697,7 +619,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.5,
+      "age_hours": 29.6,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-ultra-256gb",
       "matched_name": "Samsung Galaxy S26 Ultra 256GB",
@@ -732,7 +654,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 41.7,
+      "age_hours": 41.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -767,7 +689,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.4,
+      "age_hours": 42.5,
       "matched_kind": "smartphone",
       "matched_slug": "apple-iphone-18-pro-512gb",
       "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -802,7 +724,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.6,
+      "age_hours": 42.7,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-fe-128gb",
       "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -837,7 +759,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.0,
+      "age_hours": 47.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -875,7 +797,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.1,
+      "age_hours": 1.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -924,7 +846,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1022,7 +944,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.6,
+      "age_hours": 11.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1071,7 +993,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.6,
+      "age_hours": 11.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -1120,7 +1042,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 12.5,
+      "age_hours": 12.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1169,7 +1091,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.2,
+      "age_hours": 18.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1218,7 +1140,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.3,
+      "age_hours": 25.4,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -1267,7 +1189,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 26.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -1316,7 +1238,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.6,
+      "age_hours": 27.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1414,7 +1336,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.1,
+      "age_hours": 36.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -1463,7 +1385,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.1,
+      "age_hours": 39.2,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -1512,7 +1434,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 41.0,
+      "age_hours": 41.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -1610,7 +1532,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.3,
+      "age_hours": 47.4,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -1712,7 +1634,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.1,
+      "age_hours": 1.2,
       "requires_coupon": false,
       "promo_price_brl": 119.99
     },
@@ -1736,7 +1658,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.4,
+      "age_hours": 2.5,
       "requires_coupon": false,
       "promo_price_brl": 279.9
     },
@@ -1760,7 +1682,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.1,
       "requires_coupon": false,
       "promo_price_brl": 56.15
     },
@@ -1784,7 +1706,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.3,
+      "age_hours": 3.4,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
       "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -1847,7 +1769,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.6,
+      "age_hours": 11.7,
       "requires_coupon": false,
       "promo_price_brl": 32.99
     },
@@ -1871,7 +1793,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.6,
+      "age_hours": 11.7,
       "requires_coupon": false,
       "promo_price_brl": 139.99
     },
@@ -1895,7 +1817,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 12.5,
+      "age_hours": 12.6,
       "requires_coupon": false,
       "promo_price_brl": 89.99
     },
@@ -1919,7 +1841,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.9,
+      "age_hours": 14.0,
       "requires_coupon": false,
       "promo_price_brl": 959.0
     },
@@ -1991,7 +1913,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 17.1,
+      "age_hours": 17.2,
       "requires_coupon": false,
       "promo_price_brl": 699.0
     },
@@ -2015,7 +1937,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.2,
+      "age_hours": 18.3,
       "requires_coupon": false,
       "promo_price_brl": 259.99
     },
@@ -2039,7 +1961,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.7,
+      "age_hours": 19.8,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -2055,7 +1977,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (19.7h) sem confirmação de estoque ativo na Caseking"
+      "deal_status_reason": "Oferta antiga (19.8h) sem confirmação de estoque ativo na Caseking"
     },
     {
       "post_id": "dealabs_fr/3472678",
@@ -2077,7 +1999,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 20.1,
+      "age_hours": 20.2,
       "requires_coupon": true,
       "promo_price_brl": 1000.0
     },
@@ -2125,7 +2047,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.4,
+      "age_hours": 20.5,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-16gb",
       "matched_name": "RTX 5060 Ti 16GB",
@@ -2141,7 +2063,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (20.4h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (20.5h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2884049",
@@ -2163,7 +2085,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 20.9,
+      "age_hours": 21.0,
       "requires_coupon": false,
       "promo_price_brl": 62.99
     },
@@ -2187,7 +2109,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.5,
+      "age_hours": 21.6,
       "requires_coupon": true,
       "promo_price_brl": 616.55
     },
@@ -2211,7 +2133,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.7,
+      "age_hours": 21.8,
       "requires_coupon": false,
       "promo_price_brl": 47.08
     },
@@ -2235,7 +2157,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.1,
       "requires_coupon": false,
       "promo_price_brl": 134.7
     },
@@ -2259,7 +2181,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.6,
+      "age_hours": 23.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -2275,7 +2197,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (23.6h) sem confirmação de estoque ativo na PcComponentes"
+      "deal_status_reason": "Oferta antiga (23.7h) sem confirmação de estoque ativo na PcComponentes"
     },
     {
       "post_id": "mydealz_de/2851941",
@@ -2297,7 +2219,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.7,
+      "age_hours": 24.8,
       "requires_coupon": false,
       "promo_price_brl": 1364.46
     },
@@ -2321,7 +2243,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.8,
+      "age_hours": 24.9,
       "requires_coupon": false,
       "promo_price_brl": 1110.33
     },
@@ -2345,7 +2267,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.3,
+      "age_hours": 25.4,
       "requires_coupon": true,
       "promo_price_brl": 189.99
     },
@@ -2393,7 +2315,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.7,
+      "age_hours": 25.8,
       "requires_coupon": false,
       "promo_price_brl": 1453.95
     },
@@ -2417,7 +2339,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.2,
+      "age_hours": 26.3,
       "requires_coupon": false,
       "promo_price_brl": 189.9
     },
@@ -2441,7 +2363,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 26.6,
       "requires_coupon": false,
       "promo_price_brl": 99.99
     },
@@ -2465,7 +2387,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.8,
+      "age_hours": 26.9,
       "requires_coupon": false,
       "promo_price_brl": 279.9
     },
@@ -2489,7 +2411,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.6,
+      "age_hours": 27.7,
       "requires_coupon": true,
       "promo_price_brl": 129.99
     },
@@ -2513,7 +2435,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.4,
+      "age_hours": 28.5,
       "requires_coupon": true,
       "promo_price_brl": 15.46
     },
@@ -2537,48 +2459,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.6,
+      "age_hours": 28.7,
       "requires_coupon": false,
       "promo_price_brl": 1099.0
-    },
-    {
-      "post_id": "dealabs_fr/3471494",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "AliExpress",
-      "post_url": "https://www.dealabs.com/share-deal/3471494",
-      "timestamp": "2026-11-27T07:37:00+00:00",
-      "title": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5",
-      "head_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 147.44 €",
-      "raw_text": "Processeur AMD Ryzen 7 7700, 8 cœurs/16 threads, Zen 4, 40 Mo L3, 32 Mo cache, 65 W TDP, Boost 5,3 GHz, AM5, DDR5 - AliExpress - 147.44 €",
-      "price_brl": 147.44,
-      "raw_price_brl": 147.44,
-      "discount_applied": 0.0,
-      "coupon_code": "FRBF23",
-      "coupon_info": "Code: FRBF23",
-      "buy_url": "https://www.dealabs.com/share-deal/3471494",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 28.7,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-7-7700",
-      "matched_name": "Ryzen 7 7700",
-      "hb_price_brl": 279.0,
-      "savings_vs_hb_brl": 131.56,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM5",
-        "ddr": "DDR5"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 147.44,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (28.7h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "mydealz_de/2883324",
@@ -2600,7 +2483,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.8,
+      "age_hours": 28.9,
       "requires_coupon": false,
       "promo_price_brl": 15.16
     },
@@ -2624,7 +2507,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.5,
+      "age_hours": 29.6,
       "requires_coupon": false,
       "promo_price_brl": 21.99
     },
@@ -2648,7 +2531,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.5,
+      "age_hours": 29.6,
       "requires_coupon": false,
       "promo_price_brl": 899.0
     },
@@ -2696,7 +2579,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.7,
+      "age_hours": 32.8,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-gre",
       "matched_name": "RX 9070 GRE",
@@ -2712,7 +2595,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (32.7h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (32.8h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2883105",
@@ -2734,7 +2617,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.0,
+      "age_hours": 36.1,
       "requires_coupon": true,
       "promo_price_brl": 1528.03
     },
@@ -2758,7 +2641,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.1,
+      "age_hours": 36.2,
       "requires_coupon": false,
       "promo_price_brl": 129.99
     },
@@ -2782,7 +2665,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.9,
+      "age_hours": 37.0,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -2798,7 +2681,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3471070",
@@ -2844,48 +2727,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.3,
+      "age_hours": 37.4,
       "requires_coupon": true,
       "promo_price_brl": 314.88
-    },
-    {
-      "post_id": "dealabs_fr/3468973",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "AliExpress",
-      "post_url": "https://www.dealabs.com/share-deal/3468973",
-      "timestamp": "2026-11-26T23:02:17+00:00",
-      "title": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad",
-      "head_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad 126.27 €",
-      "raw_text": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad - AliExpress - 126.27 €",
-      "price_brl": 126.27,
-      "raw_price_brl": 126.27,
-      "discount_applied": 0.0,
-      "coupon_code": "FRBF13",
-      "coupon_info": "Code: FRBF13",
-      "buy_url": "https://www.dealabs.com/share-deal/3468973",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 37.3,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-7-7700",
-      "matched_name": "Ryzen 7 7700",
-      "hb_price_brl": 279.0,
-      "savings_vs_hb_brl": 152.73,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM5",
-        "ddr": "DDR5"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 126.27,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (37.3h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3468975",
@@ -2907,12 +2751,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.3,
+      "age_hours": 37.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 164.0,
-      "savings_vs_hb_brl": 41.07,
+      "hb_price_brl": 258.0,
+      "savings_vs_hb_brl": 135.07,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -2924,7 +2768,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (37.3h) sem confirmação de estoque ativo na AliExpress"
+      "deal_status_reason": "Oferta antiga (37.4h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3468766",
@@ -2946,7 +2790,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.3,
+      "age_hours": 37.4,
       "requires_coupon": true,
       "promo_price_brl": 83.09
     },
@@ -2970,7 +2814,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.1,
+      "age_hours": 39.2,
       "requires_coupon": false,
       "promo_price_brl": 34.02
     },
@@ -2994,7 +2838,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.7,
+      "age_hours": 39.8,
       "requires_coupon": false,
       "promo_price_brl": 128.83
     },
@@ -3018,7 +2862,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 41.0,
+      "age_hours": 41.1,
       "requires_coupon": false,
       "promo_price_brl": 34.99
     },
@@ -3066,7 +2910,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 41.7,
+      "age_hours": 41.8,
       "requires_coupon": false,
       "promo_price_brl": 196.7
     },
@@ -3090,7 +2934,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.3,
+      "age_hours": 42.4,
       "requires_coupon": true,
       "promo_price_brl": 105.69
     },
@@ -3114,7 +2958,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.4,
+      "age_hours": 42.5,
       "requires_coupon": false,
       "promo_price_brl": 1402.7
     },
@@ -3138,47 +2982,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.6,
+      "age_hours": 42.7,
       "requires_coupon": true,
       "promo_price_brl": 414.0
-    },
-    {
-      "post_id": "mydealz_de/2882690",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Alza",
-      "post_url": "https://www.mydealz.de/share-deal/2882690",
-      "timestamp": "2026-11-26T17:35:38+00:00",
-      "title": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop)",
-      "head_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) 667.89 €",
-      "raw_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) - Alza - 667.89 €",
-      "price_brl": 667.89,
-      "raw_price_brl": 749.9,
-      "discount_applied": 82.01,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2882690",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 42.7,
-      "matched_kind": "gpu",
-      "matched_slug": "rx-9070-gre",
-      "matched_name": "RX 9070 GRE",
-      "hb_price_brl": 739.0,
-      "savings_vs_hb_brl": 71.11,
-      "item_specs": {
-        "brand": "AMD",
-        "vram_gb": 12
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 667.89,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (42.7h) sem confirmação de estoque ativo na Alza"
     },
     {
       "post_id": "dealabs_fr/3470604",
@@ -3203,6 +3009,44 @@
       "age_hours": 42.7,
       "requires_coupon": false,
       "promo_price_brl": 280.26
+    },
+    {
+      "post_id": "mydealz_de/2882690",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Alza",
+      "post_url": "https://www.mydealz.de/share-deal/2882690",
+      "timestamp": "2026-11-26T17:35:38+00:00",
+      "title": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop)",
+      "head_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) 667.89 €",
+      "raw_text": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop) - Alza - 667.89 €",
+      "price_brl": 667.89,
+      "raw_price_brl": 749.9,
+      "discount_applied": 82.01,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2882690",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 42.8,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070-gre",
+      "matched_name": "RX 9070 GRE",
+      "hb_price_brl": 739.0,
+      "savings_vs_hb_brl": 71.11,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 12
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 667.89,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (42.8h) sem confirmação de estoque ativo na Alza"
     },
     {
       "post_id": "dealabs_fr/3470600",
@@ -3272,9 +3116,57 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 44.9,
+      "age_hours": 45.0,
       "requires_coupon": false,
       "promo_price_brl": 37.98
+    },
+    {
+      "post_id": "mydealz_de/2882494",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon",
+      "post_url": "https://www.mydealz.de/share-deal/2882494",
+      "timestamp": "2026-11-26T14:12:49+00:00",
+      "title": "ASUS Laptop - 17,3 Zoll FHD Display - Intel Core 3 Prozessor 100U, 6 x 4.70 GHz - 16 GB DDR4 RAM - 512 GB SSD - Intel 4K Graphics",
+      "head_text": "ASUS Laptop - 17,3 Zoll FHD Display - Intel Core 3 Prozessor 100U, 6 x 4.70 GHz - 16 GB DDR4 RAM - 512 GB SSD - Intel 4K Graphics 471.75 €",
+      "raw_text": "ASUS Laptop - 17,3 Zoll FHD Display - Intel Core 3 Prozessor 100U, 6 x 4.70 GHz - 16 GB DDR4 RAM - 512 GB SSD - Intel 4K Graphics - Amazon - 471.75 €",
+      "price_brl": 471.75,
+      "raw_price_brl": 499.0,
+      "discount_applied": 27.25,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2882494",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 46.2,
+      "requires_coupon": false,
+      "promo_price_brl": 471.75
+    },
+    {
+      "post_id": "mydealz_de/2839288",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Gomibo.de",
+      "post_url": "https://www.mydealz.de/share-deal/2839288",
+      "timestamp": "2026-11-26T13:17:42+00:00",
+      "title": "Vodafone Netz: Apple iPhone 18 Pro Max mit Allnet/SMS Flat Unlimited 5G 1674€ | mit GigaKombi 1554€",
+      "head_text": "Vodafone Netz: Apple iPhone 18 Pro Max mit Allnet/SMS Flat Unlimited 5G 1674€ | mit GigaKombi 1554€ 1,673.71 €",
+      "raw_text": "Vodafone Netz: Apple iPhone 18 Pro Max mit Allnet/SMS Flat Unlimited 5G 1674€ | mit GigaKombi 1554€ - Gomibo.de - 1,673.71 €",
+      "price_brl": 1673.71,
+      "raw_price_brl": 1673.71,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2839288",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 47.1,
+      "requires_coupon": false,
+      "promo_price_brl": 1673.71
     }
   ],
   "coupon_status": {
@@ -3874,27 +3766,27 @@
       },
       "mydealz_de/2882690": {
         "status": "expired",
-        "reason": "Oferta antiga (42.7h) sem confirmação de estoque ativo na Alza",
+        "reason": "Oferta antiga (42.8h) sem confirmação de estoque ativo na Alza",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Alza",
         "final_url": "https://www.mydealz.de/deals/12gb-xfx-swift-radeon-rx-9070-gre-triple-fan-gaming-edition-192bit-gddr6-hdmi-3x-dp-grafikkarte-versand-in-dhl-paketshop-2882690",
-        "tested_ts": 1795868318.09859,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868614.0925522,
+        "updated_at": "2026-11-28 12:23:34"
       },
       "https://www.mydealz.de/share-deal/2882690": {
         "status": "expired",
-        "reason": "Oferta antiga (42.7h) sem confirmação de estoque ativo na Alza",
+        "reason": "Oferta antiga (42.8h) sem confirmação de estoque ativo na Alza",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Alza",
         "final_url": "https://www.mydealz.de/deals/12gb-xfx-swift-radeon-rx-9070-gre-triple-fan-gaming-edition-192bit-gddr6-hdmi-3x-dp-grafikkarte-versand-in-dhl-paketshop-2882690",
-        "tested_ts": 1795868318.09859,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868614.0925522,
+        "updated_at": "2026-11-28 12:23:34"
       },
       "chollometro_es/2092014": {
         "status": "expired",
@@ -3946,27 +3838,27 @@
       },
       "dealabs_fr/3471086": {
         "status": "expired",
-        "reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/xfx-rx-9060xt-swift-triple-fan-oc-white-16gb-3471086",
-        "tested_ts": 1795868317.6365397,
-        "updated_at": "2026-11-28 12:18:37"
+        "tested_ts": 1795868613.631705,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.dealabs.com/share-deal/3471086": {
         "status": "expired",
-        "reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/xfx-rx-9060xt-swift-triple-fan-oc-white-16gb-3471086",
-        "tested_ts": 1795868317.6365397,
-        "updated_at": "2026-11-28 12:18:37"
+        "tested_ts": 1795868613.631705,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "mydealz_de/2883035": {
         "status": "expired",
@@ -4090,27 +3982,27 @@
       },
       "dealabs_fr/3468975": {
         "status": "expired",
-        "reason": "Oferta antiga (37.3h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (37.4h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-12-threads-boost-54ghz-am5-65w-igpu-sans-ventirad-3468975",
-        "tested_ts": 1795868318.227711,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.312848,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.dealabs.com/share-deal/3468975": {
         "status": "expired",
-        "reason": "Oferta antiga (37.3h) sem confirmação de estoque ativo na AliExpress",
+        "reason": "Oferta antiga (37.4h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-12-threads-boost-54ghz-am5-65w-igpu-sans-ventirad-3468975",
-        "tested_ts": 1795868318.227711,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.312848,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "dealabs_fr/3468973": {
         "status": "expired",
@@ -4138,27 +4030,27 @@
       },
       "dealabs_fr/3471220": {
         "status": "expired",
-        "reason": "Oferta antiga (32.7h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (32.8h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-powercolor-reaper-amd-radeon-rx-9070-gre-12go-gddr6-3471220",
-        "tested_ts": 1795868319.6659737,
-        "updated_at": "2026-11-28 12:18:39"
+        "tested_ts": 1795868613.5674317,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.dealabs.com/share-deal/3471220": {
         "status": "expired",
-        "reason": "Oferta antiga (32.7h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (32.8h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-powercolor-reaper-amd-radeon-rx-9070-gre-12go-gddr6-3471220",
-        "tested_ts": 1795868319.6659737,
-        "updated_at": "2026-11-28 12:18:39"
+        "tested_ts": 1795868613.5674317,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "dealabs_fr/3471188": {
         "status": "expired",
@@ -4354,27 +4246,27 @@
       },
       "dealabs_fr/3472259": {
         "status": "expired",
-        "reason": "Oferta antiga (23.6h) sem confirmação de estoque ativo na PcComponentes",
+        "reason": "Oferta antiga (23.7h) sem confirmação de estoque ativo na PcComponentes",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "PcComponentes",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-pulse-amd-rx-9070-3472259",
-        "tested_ts": 1795868318.229696,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.3214092,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.dealabs.com/share-deal/3472259": {
         "status": "expired",
-        "reason": "Oferta antiga (23.6h) sem confirmação de estoque ativo na PcComponentes",
+        "reason": "Oferta antiga (23.7h) sem confirmação de estoque ativo na PcComponentes",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "PcComponentes",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-pulse-amd-rx-9070-3472259",
-        "tested_ts": 1795868318.229696,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.3214092,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.caseking.de/en/amd-ryzen-7-7800x3d-5.0-ghz-raphael-am5-boxed/HPAM-257.html": {
         "status": "active",
@@ -4414,51 +4306,51 @@
       },
       "dealabs_fr/3472638": {
         "status": "expired",
-        "reason": "Oferta antiga (20.4h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (20.5h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/pny-geforce-rtx-5060-ti-16gb-3472638",
-        "tested_ts": 1795868317.6567206,
-        "updated_at": "2026-11-28 12:18:37"
+        "tested_ts": 1795868613.2889009,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.dealabs.com/share-deal/3472638": {
         "status": "expired",
-        "reason": "Oferta antiga (20.4h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (20.5h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/pny-geforce-rtx-5060-ti-16gb-3472638",
-        "tested_ts": 1795868317.6567206,
-        "updated_at": "2026-11-28 12:18:37"
+        "tested_ts": 1795868613.2889009,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "dealabs_fr/3472710": {
         "status": "expired",
-        "reason": "Oferta antiga (19.7h) sem confirmação de estoque ativo na Caseking",
+        "reason": "Oferta antiga (19.8h) sem confirmação de estoque ativo na Caseking",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Caseking",
         "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5070-python-iii-gddr7-3472710",
-        "tested_ts": 1795868318.2256753,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.659125,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.dealabs.com/share-deal/3472710": {
         "status": "expired",
-        "reason": "Oferta antiga (19.7h) sem confirmação de estoque ativo na Caseking",
+        "reason": "Oferta antiga (19.8h) sem confirmação de estoque ativo na Caseking",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Caseking",
         "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5070-python-iii-gddr7-3472710",
-        "tested_ts": 1795868318.2256753,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.659125,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "chollometro_es/2094219": {
         "status": "untested",
@@ -4517,8 +4409,8 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-        "tested_ts": 1795868318.0965257,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.668617,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "https://www.mydealz.de/share-deal/2884606": {
         "status": "untested",
@@ -4529,8 +4421,8 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-        "tested_ts": 1795868318.0965257,
-        "updated_at": "2026-11-28 12:18:38"
+        "tested_ts": 1795868613.668617,
+        "updated_at": "2026-11-28 12:23:33"
       },
       "dealabs_fr/3471494": {
         "status": "expired",
@@ -4557,7 +4449,7 @@
         "updated_at": "2026-11-28 12:18:38"
       }
     },
-    "updated_at": "2026-11-28 12:18:39",
+    "updated_at": "2026-11-28 12:23:34",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -4565,11 +4457,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 563,
+        "seen_count": 564,
         "first_seen_ts": 1795698056.0,
         "last_seen_ts": 1795698056.0,
         "sample_info": "Code: AFBF26",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "BLACKFRIDAY1": {
         "store_key": null,
@@ -4589,11 +4481,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 881,
+        "seen_count": 882,
         "first_seen_ts": 1795691650.0,
         "last_seen_ts": 1795768895.0,
         "sample_info": "Code: 10DES129",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "BPKW48HP830G7": {
         "store_key": null,
@@ -4637,11 +4529,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1241,
+        "seen_count": 1242,
         "first_seen_ts": 1795619188.0,
         "last_seen_ts": 1795734138.0,
         "sample_info": "Code: FRBF13",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "15% ÜBER TRADEIN (LABDOO)": {
         "store_key": null,
@@ -4673,11 +4565,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 881,
+        "seen_count": 882,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795734140.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -4697,11 +4589,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 504,
+        "seen_count": 505,
         "first_seen_ts": 1795547780.0,
         "last_seen_ts": 1795738688.0,
         "sample_info": "Code: BLACKFRIDAY + 12% CB Code",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "PAYPAL25-BW26": {
         "store_key": null,
@@ -4733,11 +4625,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 492,
+        "seen_count": 493,
         "first_seen_ts": 1795710907.0,
         "last_seen_ts": 1795714878.0,
         "sample_info": "Code: 25DES299",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "11DEBF13": {
         "store_key": null,
@@ -4745,11 +4637,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 505,
+        "seen_count": 506,
         "first_seen_ts": 1795716078.0,
         "last_seen_ts": 1795716078.0,
         "sample_info": "Code: 11DEBF13",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "HAPBF10": {
         "store_key": null,
@@ -4805,11 +4697,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 186,
+        "seen_count": 187,
         "first_seen_ts": 1795734924.0,
         "last_seen_ts": 1795734924.0,
         "sample_info": "Code: FRBF76",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "DEBF60": {
         "store_key": null,
@@ -4853,11 +4745,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 342,
+        "seen_count": 343,
         "first_seen_ts": 1795765939.0,
         "last_seen_ts": 1795765939.0,
         "sample_info": "Code: Automatisch ab 15€ aktiv",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "DEALSBF": {
         "store_key": null,
@@ -4889,11 +4781,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 304,
+        "seen_count": 305,
         "first_seen_ts": 1795777156.0,
         "last_seen_ts": 1795777156.0,
         "sample_info": "Code: DSSN8",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "CYBER26": {
         "store_key": null,
@@ -4913,11 +4805,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 393,
+        "seen_count": 394,
         "first_seen_ts": 1795734135.0,
         "last_seen_ts": 1795734135.0,
         "sample_info": "Code: 11FRBF13",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "11DEBF40 + 20 € PAYPAL-RABATT": {
         "store_key": null,
@@ -4949,11 +4841,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 242,
+        "seen_count": 243,
         "first_seen_ts": 1795795853.0,
         "last_seen_ts": 1795795853.0,
         "sample_info": "Code: CG1000",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "UNI50PIXEL11": {
         "store_key": "amazon",
@@ -4973,11 +4865,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 173,
+        "seen_count": 174,
         "first_seen_ts": 1795816617.0,
         "last_seen_ts": 1795816617.0,
         "sample_info": "Code: BLACK22",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       },
       "PAYBACK 10FACH PUNKTE": {
         "store_key": "amazon",
@@ -5009,11 +4901,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 57,
+        "seen_count": 58,
         "first_seen_ts": 1795790765.0,
         "last_seen_ts": 1795790765.0,
         "sample_info": "Code: BF2026 & PAYPALBW",
-        "updated_at": "2026-11-28 12:18:36"
+        "updated_at": "2026-11-28 12:23:32"
       }
     }
   }
