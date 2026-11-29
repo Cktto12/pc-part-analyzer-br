@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "19:19:17",
-  "last_sitewise_test_at": "2026-11-29 19:19:18",
+  "scanned_at": "19:24:34",
+  "last_sitewise_test_at": "2026-11-29 19:24:36",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.6,
+      "age_hours": 1.7,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
       "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -48,44 +48,6 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Estoque/preço na Lenovo não pôde ser confirmado automaticamente"
-    },
-    {
-      "post_id": "mydealz_de/2885321",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "notebooksbilliger",
-      "post_url": "https://www.mydealz.de/share-deal/2885321",
-      "timestamp": "2026-11-29T11:11:15+00:00",
-      "title": "12GB ASUS Prime Radeon RX 9070 GRE EVO OC, 192bit GDDR6, HDMI, 3x DP, PCIe 5.0 x16, Grafikkarte",
-      "head_text": "12GB ASUS Prime Radeon RX 9070 GRE EVO OC, 192bit GDDR6, HDMI, 3x DP, PCIe 5.0 x16, Grafikkarte 699.00 €",
-      "raw_text": "12GB ASUS Prime Radeon RX 9070 GRE EVO OC, 192bit GDDR6, HDMI, 3x DP, PCIe 5.0 x16, Grafikkarte - notebooksbilliger - 699.00 €",
-      "price_brl": 699.0,
-      "raw_price_brl": 814.09,
-      "discount_applied": 115.09,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2885321",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 8.1,
-      "matched_kind": "gpu",
-      "matched_slug": "rx-9070-gre",
-      "matched_name": "RX 9070 GRE",
-      "hb_price_brl": 739.0,
-      "savings_vs_hb_brl": 40.0,
-      "item_specs": {
-        "brand": "AMD",
-        "vram_gb": 12
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 699.0,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (8.1h) sem confirmação de estoque ativo na notebooksbilliger"
     },
     {
       "post_id": "mydealz_de/2884606",
@@ -107,7 +69,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 34.3,
+      "age_hours": 34.4,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
       "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -124,7 +86,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (34.3h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (34.4h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2885105",
@@ -146,7 +108,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.3,
+      "age_hours": 19.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
       "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -167,7 +129,45 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (19.3h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (19.4h) sem confirmação de estoque ativo na Amazon BR"
+    },
+    {
+      "post_id": "mydealz_de/2885321",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "notebooksbilliger",
+      "post_url": "https://www.mydealz.de/share-deal/2885321",
+      "timestamp": "2026-11-29T11:11:15+00:00",
+      "title": "12GB ASUS Prime Radeon RX 9070 GRE EVO OC, 192bit GDDR6, HDMI, 3x DP, PCIe 5.0 x16, Grafikkarte",
+      "head_text": "12GB ASUS Prime Radeon RX 9070 GRE EVO OC, 192bit GDDR6, HDMI, 3x DP, PCIe 5.0 x16, Grafikkarte 699.00 €",
+      "raw_text": "12GB ASUS Prime Radeon RX 9070 GRE EVO OC, 192bit GDDR6, HDMI, 3x DP, PCIe 5.0 x16, Grafikkarte - notebooksbilliger - 699.00 €",
+      "price_brl": 699.0,
+      "raw_price_brl": 814.09,
+      "discount_applied": 115.09,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2885321",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 8.2,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070-gre",
+      "matched_name": "RX 9070 GRE",
+      "hb_price_brl": 739.0,
+      "savings_vs_hb_brl": 40.0,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 12
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 699.0,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (8.2h) sem confirmação de estoque ativo na notebooksbilliger"
     },
     {
       "post_id": "mydealz_de/2885057",
@@ -189,7 +189,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.1,
+      "age_hours": 21.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
       "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -210,7 +210,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (21.1h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (21.2h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3473854",
@@ -232,7 +232,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 27.2,
+      "age_hours": 27.3,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -248,7 +248,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (27.2h) sem confirmação de estoque ativo na Grosbill"
+      "deal_status_reason": "Oferta antiga (27.3h) sem confirmação de estoque ativo na Grosbill"
     }
   ],
   "best_by_slug": {},
@@ -273,7 +273,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.4,
+      "age_hours": 29.5,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -311,7 +311,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.6,
+      "age_hours": 7.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -360,7 +360,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.1,
+      "age_hours": 32.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -409,7 +409,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.6,
+      "age_hours": 42.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -507,7 +507,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 43.5,
+      "age_hours": 43.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -657,7 +657,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.6,
+      "age_hours": 1.7,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
       "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -696,7 +696,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.3,
+      "age_hours": 5.4,
       "requires_coupon": true,
       "promo_price_brl": 539.0
     },
@@ -720,7 +720,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.6,
+      "age_hours": 7.7,
       "requires_coupon": false,
       "promo_price_brl": 47.99
     },
@@ -744,7 +744,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.1,
+      "age_hours": 8.2,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-gre",
       "matched_name": "RX 9070 GRE",
@@ -760,7 +760,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (8.1h) sem confirmação de estoque ativo na notebooksbilliger"
+      "deal_status_reason": "Oferta antiga (8.2h) sem confirmação de estoque ativo na notebooksbilliger"
     },
     {
       "post_id": "mydealz_de/2885258",
@@ -782,7 +782,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 9.4,
+      "age_hours": 9.5,
       "requires_coupon": false,
       "promo_price_brl": 99.9
     },
@@ -806,7 +806,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 9.8,
+      "age_hours": 9.9,
       "requires_coupon": false,
       "promo_price_brl": 14.99
     },
@@ -830,7 +830,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.0,
       "requires_coupon": false,
       "promo_price_brl": 46.8
     },
@@ -854,7 +854,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.0,
       "requires_coupon": false,
       "promo_price_brl": 26.8
     },
@@ -878,7 +878,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.8,
+      "age_hours": 11.9,
       "requires_coupon": true,
       "promo_price_brl": 405.0
     },
@@ -902,7 +902,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 12.4,
+      "age_hours": 12.5,
       "requires_coupon": true,
       "promo_price_brl": 2297.44
     },
@@ -926,7 +926,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.3,
+      "age_hours": 19.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
       "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -947,7 +947,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (19.3h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (19.4h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2885103",
@@ -969,7 +969,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.4,
+      "age_hours": 19.5,
       "requires_coupon": false,
       "promo_price_brl": 84.99
     },
@@ -993,7 +993,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.1,
+      "age_hours": 21.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
       "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -1014,7 +1014,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (21.1h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (21.2h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3473854",
@@ -1036,7 +1036,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 27.2,
+      "age_hours": 27.3,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -1052,7 +1052,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (27.2h) sem confirmação de estoque ativo na Grosbill"
+      "deal_status_reason": "Oferta antiga (27.3h) sem confirmação de estoque ativo na Grosbill"
     },
     {
       "post_id": "mydealz_de/2883917",
@@ -1074,7 +1074,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.4,
+      "age_hours": 29.5,
       "requires_coupon": false,
       "promo_price_brl": 256.7
     },
@@ -1098,7 +1098,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.9,
+      "age_hours": 30.0,
       "requires_coupon": true,
       "promo_price_brl": 63.99
     },
@@ -1122,7 +1122,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.0,
+      "age_hours": 32.1,
       "requires_coupon": true,
       "promo_price_brl": 583.98
     },
@@ -1146,7 +1146,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.1,
+      "age_hours": 32.2,
       "requires_coupon": false,
       "promo_price_brl": 119.99
     },
@@ -1170,7 +1170,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.4,
+      "age_hours": 33.5,
       "requires_coupon": false,
       "promo_price_brl": 279.9
     },
@@ -1194,7 +1194,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 34.3,
+      "age_hours": 34.4,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
       "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -1211,7 +1211,7 @@
       "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (34.3h) sem confirmação de estoque ativo na Amazon BR"
+      "deal_status_reason": "Oferta antiga (34.4h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2884579",
@@ -1233,7 +1233,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.1,
+      "age_hours": 35.2,
       "requires_coupon": false,
       "promo_price_brl": 591.78
     },
@@ -1257,7 +1257,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.6,
+      "age_hours": 42.7,
       "requires_coupon": false,
       "promo_price_brl": 32.99
     },
@@ -1305,7 +1305,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 43.5,
+      "age_hours": 43.6,
       "requires_coupon": false,
       "promo_price_brl": 89.99
     },
@@ -1329,7 +1329,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.3,
+      "age_hours": 47.4,
       "requires_coupon": false,
       "promo_price_brl": 1123.71
     }
@@ -2567,27 +2567,27 @@
       },
       "mydealz_de/2884606": {
         "status": "expired",
-        "reason": "Oferta antiga (34.3h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (34.4h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-        "tested_ts": 1795979958.9390972,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.5477731,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "https://www.mydealz.de/share-deal/2884606": {
         "status": "expired",
-        "reason": "Oferta antiga (34.3h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (34.4h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-        "tested_ts": 1795979958.9390972,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.5477731,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "dealabs_fr/3471494": {
         "status": "expired",
@@ -2663,27 +2663,27 @@
       },
       "dealabs_fr/3473854": {
         "status": "expired",
-        "reason": "Oferta antiga (27.2h) sem confirmação de estoque ativo na Grosbill",
+        "reason": "Oferta antiga (27.3h) sem confirmação de estoque ativo na Grosbill",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-        "tested_ts": 1795979958.8503652,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980276.250471,
+        "updated_at": "2026-11-29 19:24:36"
       },
       "https://www.dealabs.com/share-deal/3473854": {
         "status": "expired",
-        "reason": "Oferta antiga (27.2h) sem confirmação de estoque ativo na Grosbill",
+        "reason": "Oferta antiga (27.3h) sem confirmação de estoque ativo na Grosbill",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-        "tested_ts": 1795979958.8503652,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980276.250471,
+        "updated_at": "2026-11-29 19:24:36"
       },
       "chollometro_es/2095389": {
         "status": "untested",
@@ -2711,75 +2711,75 @@
       },
       "mydealz_de/2885057": {
         "status": "expired",
-        "reason": "Oferta antiga (21.1h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (21.2h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-        "tested_ts": 1795979958.816267,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.8588526,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "https://www.mydealz.de/share-deal/2885057": {
         "status": "expired",
-        "reason": "Oferta antiga (21.1h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (21.2h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-        "tested_ts": 1795979958.816267,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.8588526,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "mydealz_de/2885105": {
         "status": "expired",
-        "reason": "Oferta antiga (19.3h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (19.4h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
-        "tested_ts": 1795979958.8729503,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.1735518,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "https://www.mydealz.de/share-deal/2885105": {
         "status": "expired",
-        "reason": "Oferta antiga (19.3h) sem confirmação de estoque ativo na Amazon BR",
+        "reason": "Oferta antiga (19.4h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
-        "tested_ts": 1795979958.8729503,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.1735518,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "mydealz_de/2885321": {
         "status": "expired",
-        "reason": "Oferta antiga (8.1h) sem confirmação de estoque ativo na notebooksbilliger",
+        "reason": "Oferta antiga (8.2h) sem confirmação de estoque ativo na notebooksbilliger",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "notebooksbilliger",
         "final_url": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-evo-oc-192bit-gddr6-hdmi-3x-dp-pcie-50-x16-grafikkarte-2885321",
-        "tested_ts": 1795979958.5240414,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.717094,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "https://www.mydealz.de/share-deal/2885321": {
         "status": "expired",
-        "reason": "Oferta antiga (8.1h) sem confirmação de estoque ativo na notebooksbilliger",
+        "reason": "Oferta antiga (8.2h) sem confirmação de estoque ativo na notebooksbilliger",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "notebooksbilliger",
         "final_url": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-evo-oc-192bit-gddr6-hdmi-3x-dp-pcie-50-x16-grafikkarte-2885321",
-        "tested_ts": 1795979958.5240414,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.717094,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "mydealz_de/2885524": {
         "status": "untested",
@@ -2790,8 +2790,8 @@
         "coupon_status": "unverified",
         "store_name": "Lenovo",
         "final_url": "https://www.mydealz.de/deals/lenovo-loq-17i-gen-10-173-fhd-ips-165hz-i7-14700hx-24gb-ddr5-512gb-ssd-rtx-5070-115w-ohne-os-legion-rucksack-gb700-2885524",
-        "tested_ts": 1795979958.80256,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.1572545,
+        "updated_at": "2026-11-29 19:24:35"
       },
       "https://www.mydealz.de/share-deal/2885524": {
         "status": "untested",
@@ -2802,11 +2802,11 @@
         "coupon_status": "unverified",
         "store_name": "Lenovo",
         "final_url": "https://www.mydealz.de/deals/lenovo-loq-17i-gen-10-173-fhd-ips-165hz-i7-14700hx-24gb-ddr5-512gb-ssd-rtx-5070-115w-ohne-os-legion-rucksack-gb700-2885524",
-        "tested_ts": 1795979958.80256,
-        "updated_at": "2026-11-29 19:19:18"
+        "tested_ts": 1795980275.1572545,
+        "updated_at": "2026-11-29 19:24:35"
       }
     },
-    "updated_at": "2026-11-29 19:19:18",
+    "updated_at": "2026-11-29 19:24:36",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -2826,11 +2826,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 728,
+        "seen_count": 730,
         "first_seen_ts": 1795695023.0,
         "last_seen_ts": 1795974178.0,
         "sample_info": "Code: BLACKFRIDAY1",
-        "updated_at": "2026-11-29 19:19:17"
+        "updated_at": "2026-11-29 19:24:34"
       },
       "10DES129": {
         "store_key": null,
@@ -3186,11 +3186,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 359,
+        "seen_count": 360,
         "first_seen_ts": 1795791080.0,
         "last_seen_ts": 1795864878.0,
         "sample_info": "Code: BLACKDEAL",
-        "updated_at": "2026-11-29 19:19:17"
+        "updated_at": "2026-11-29 19:24:34"
       },
       "CG1000": {
         "store_key": null,
@@ -3294,11 +3294,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 242,
+        "seen_count": 243,
         "first_seen_ts": 1795872187.0,
         "last_seen_ts": 1795872187.0,
         "sample_info": "Code: Paul20",
-        "updated_at": "2026-11-29 19:19:17"
+        "updated_at": "2026-11-29 19:24:34"
       },
       "NBB150": {
         "store_key": null,
@@ -3306,11 +3306,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 140,
+        "seen_count": 141,
         "first_seen_ts": 1795937337.0,
         "last_seen_ts": 1795937337.0,
         "sample_info": "Code: NBB150",
-        "updated_at": "2026-11-29 19:19:17"
+        "updated_at": "2026-11-29 19:24:34"
       },
       "SPECIAL04": {
         "store_key": null,
@@ -3318,11 +3318,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 63,
+        "seen_count": 64,
         "first_seen_ts": 1795960947.0,
         "last_seen_ts": 1795960947.0,
         "sample_info": "Code: SPECIAL04",
-        "updated_at": "2026-11-29 19:19:17"
+        "updated_at": "2026-11-29 19:24:34"
       },
       "BF26": {
         "store_key": null,
@@ -3330,11 +3330,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 3,
+        "seen_count": 4,
         "first_seen_ts": 1795979048.0,
         "last_seen_ts": 1795979048.0,
         "sample_info": "Code: BF26",
-        "updated_at": "2026-11-29 19:19:17"
+        "updated_at": "2026-11-29 19:24:34"
       }
     }
   }
