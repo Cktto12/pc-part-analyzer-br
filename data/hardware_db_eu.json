@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-11-29 03:08:02",
+  "updated_at": "2026-11-29 03:14:00",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -1361,6 +1361,44 @@
     }
   ],
   "cpus": [
+    {
+      "slug": "ryzen-5-5500",
+      "name": "Ryzen 5 5500",
+      "tdp_w": 65,
+      "benchmark": 5422,
+      "price_brl": 77.89,
+      "regular_price_brl": 77.89,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM4",
+      "ddr": "DDR4",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 77.89,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
+      "offer_title": "AMD Ryzen 5 5500 3,6 GHz (Cezanne) Sockel AM4 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwee4244ee/images/data/product/HPAM/HPAM-234/HPAM-234_033b2ba53b0dbb9cdc844da15cbc4dacc7dc7dcc.jpg?sw=500",
+      "price_stats": {
+        "target_price": 71.66,
+        "min_all_time": 77.89,
+        "min_90d": 77.89,
+        "avg_30d": 77.89,
+        "avg_90d": 77.89,
+        "median_180d": 77.89,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 6.23,
+        "status": "normal"
+      }
+    },
     {
       "slug": "core-i3-14100f",
       "name": "Core i3 14100F",
@@ -3100,6 +3138,68 @@
       }
     },
     {
+      "slug": "core-i5-14600k",
+      "name": "Core i5 14600K",
+      "tdp_w": 125,
+      "benchmark": 10532,
+      "price_brl": 229.0,
+      "regular_price_brl": 229.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/intel-core-i5-14600k-3.5-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-806.html",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 249.63,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 229.0,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 229.0,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 229.0,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 229.0,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/intel-core-i5-14600k-3.5-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-806.html",
+      "offer_title": "Intel Core i5-14600K 3.5 GHz (Raptor Lake Refresh) Socket 1700 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw71a2669a/images/data/product/HPIT/HPIT-806/HPIT-806_a908206bfea6e70377af3567e0e84bde3840c318.jpg?sw=500",
+      "price_stats": {
+        "target_price": 213.84,
+        "min_all_time": 229.0,
+        "min_90d": 229.0,
+        "avg_30d": 232.44,
+        "avg_90d": 232.44,
+        "median_180d": 229.0,
+        "vs_avg_90d_pct": -1.5,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 15.16,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "core-i5-14600kf",
       "name": "Core i5 14600KF",
       "tdp_w": 125,
@@ -3332,68 +3432,6 @@
         "vs_avg_90d_pct": -1.8,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 15.77,
-        "status": "normal"
-      }
-    },
-    {
-      "slug": "core-i5-14600k",
-      "name": "Core i5 14600K",
-      "tdp_w": 125,
-      "benchmark": 10532,
-      "price_brl": 249.63,
-      "regular_price_brl": 249.63,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/intel-core-i5-14600k-3.5-ghz-raptor-lake-refresh-socket-1700-tray/HPIT-813.html",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 249.63,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 229.0,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 229.0,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 229.0,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 249.63,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/intel-core-i5-14600k-3.5-ghz-raptor-lake-refresh-socket-1700-tray/HPIT-813.html",
-      "offer_title": "Intel Core i5-14600K 3.5 GHz (Raptor Lake Refresh) Socket 1700 - tray",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwad0cad76/images/data/product/HPIT/HPIT-813/HPIT-813_9b078d77291f640f28696bad63f7230254d7ef23.jpg?sw=500",
-      "price_stats": {
-        "target_price": 220.17,
-        "min_all_time": 229.0,
-        "min_90d": 229.0,
-        "avg_30d": 239.31,
-        "avg_90d": 239.31,
-        "median_180d": 239.31,
-        "vs_avg_90d_pct": 4.3,
-        "vs_min_90d_pct": 9.0,
-        "vs_target_brl": 29.46,
         "status": "normal"
       }
     },
@@ -4206,6 +4244,68 @@
       }
     },
     {
+      "slug": "core-i7-14700kf",
+      "name": "Core i7 14700KF",
+      "tdp_w": 125,
+      "benchmark": 14487,
+      "price_brl": 324.9,
+      "regular_price_brl": 324.9,
+      "coupon_price_brl": 1799.99,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 356.17,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
+      "offer_title": "Intel Core i7-14700KF 3.4 GHz (Raptor Lake Refresh) Socket 1700 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw80b6fe51/images/data/product/HPIT/HPIT-807/HPIT-807_37f6ca3f782af10064a248da424873f026fd47c9.jpg?sw=500",
+      "price_stats": {
+        "target_price": 303.7,
+        "min_all_time": 324.9,
+        "min_90d": 324.9,
+        "avg_30d": 330.11,
+        "avg_90d": 330.11,
+        "median_180d": 324.9,
+        "vs_avg_90d_pct": -1.6,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 21.2,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "core-i9-12900k",
       "name": "Core i9 12900K",
       "tdp_w": 125,
@@ -4450,68 +4550,6 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 26.72,
-        "status": "normal"
-      }
-    },
-    {
-      "slug": "core-i7-14700kf",
-      "name": "Core i7 14700KF",
-      "tdp_w": 125,
-      "benchmark": 14487,
-      "price_brl": 351.0,
-      "regular_price_brl": 351.0,
-      "coupon_price_brl": 1799.99,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 356.17,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
-      "offer_title": "Intel® Core™ i7-14700KF, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/5/0/Intel__Core__i7_14700KF__Prozessor@@100009805.jpg",
-      "price_stats": {
-        "target_price": 307.7,
-        "min_all_time": 324.9,
-        "min_90d": 324.9,
-        "avg_30d": 334.46,
-        "avg_90d": 334.46,
-        "median_180d": 324.9,
-        "vs_avg_90d_pct": 4.9,
-        "vs_min_90d_pct": 8.0,
-        "vs_target_brl": 43.3,
         "status": "normal"
       }
     },
@@ -14408,42 +14446,6 @@
       ]
     },
     {
-      "slug": "adata-xpg-gammix-d35-ddr4-3200-ram-cl16-xmp-2-0-64-gb-dual-kit-white",
-      "name": "ADATA XPG Gammix D35, DDR4-3200 RAM, CL16, XMP 2.0 - 64 GB Dual Kit, white",
-      "memory_type": "DDR4",
-      "capacity_gb": 64,
-      "speed_mtps": 3200,
-      "tdp_w": 8,
-      "price_brl": 676.6,
-      "regular_price_brl": 676.6,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/adata-xpg-gammix-d35-ddr4-3200-ram-cl16-xmp-2.0-64-gb-dual-kit-white/MEAD-153.html",
-      "href": "https://www.caseking.de/en/adata-xpg-gammix-d35-ddr4-3200-ram-cl16-xmp-2.0-64-gb-dual-kit-white/MEAD-153.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw0f47800a/images/data/product/MEAD/MEAD-153/MEAD-153_ad4161e9d4b42c23b67aa80816aa493d9400c693.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 622.47,
-        "min_all_time": 676.6,
-        "min_90d": 676.6,
-        "avg_30d": 676.6,
-        "avg_90d": 676.6,
-        "median_180d": 676.6,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 54.13,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-29",
-          "price": 676.6,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
       "slug": "patriot-viper-gaming-rgb-elite-5-ultra-ddr5-6400-ram-cl-32-amd-expo-intel-xmp-3-0-2x-16gb-black",
       "name": "Patriot Viper Gaming RGB Elite 5 Ultra DDR5-6400 RAM, CL 32, AMD EXPO, Intel XMP 3.0 - 2x 16GB, black",
       "memory_type": "DDR5",
@@ -14702,6 +14704,42 @@
         {
           "date": "2026-11-29",
           "price": 849.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3-0-48gb-dual-kit-silver",
+      "name": "Patriot Viper Gaming RGB XTREME 5 DDR5-6000 RAM, CL 30, Intel XMP 3.0 - 48GB Dual Kit, silver",
+      "memory_type": "DDR5",
+      "capacity_gb": 48,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 1136.29,
+      "regular_price_brl": 1136.29,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silver/MEPM-115.html",
+      "href": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silver/MEPM-115.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw1faeab39/images/data/product/MEPM/MEPM-115/MEPM-115_08290cb2c97c6072c955080c724844a44e07cd2b.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 1045.39,
+        "min_all_time": 1136.29,
+        "min_90d": 1136.29,
+        "avg_30d": 1136.29,
+        "avg_90d": 1136.29,
+        "median_180d": 1136.29,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 90.9,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 1136.29,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -38318,76 +38356,6 @@
       "coupon_label": null
     },
     {
-      "slug": "atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black",
-      "zoom_product_id": "",
-      "kind": "mouse",
-      "name": "ATK VXE Dragonfly R1 PRO Wireless Gaming Mouse, PAW3950, 30,000 DPI, 4,000Hz – Black",
-      "brand": "ATK",
-      "is_wireless": true,
-      "is_gamer": false,
-      "price_brl": 44.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black/GAMO-1501.html",
-      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwefbbdda2/images/data/product/GAMO/GAMO-1501/GAMO-1501_f01d5911276f6eb44e76754ddb8fb99cff822df9.jpg?sw=500",
-      "perf_score": 97,
-      "build_score": 68,
-      "feature_score": 72,
-      "overall_score": 83,
-      "cb_score": 77,
-      "specs": {
-        "sensor_tier": "Flagship (HERO 2 / PAW3950)",
-        "dpi_max": 0,
-        "weight_g": 90,
-        "polling_hz": 125,
-        "buttons": 3,
-        "connection": "Sem fio 2.4GHz / BT",
-        "summary": "Flagship (HERO 2 / PAW3950) • 90g • 125Hz • Sem fio"
-      },
-      "price_stats": {
-        "target_price": 40.41,
-        "min_all_time": 44.9,
-        "min_90d": 44.9,
-        "avg_30d": 44.9,
-        "avg_90d": 44.9,
-        "median_180d": 44.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 4.49,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-26",
-          "price": 44.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 44.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 44.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 44.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "regular_price_brl": 44.9,
-      "href": "https://www.caseking.de/en/atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black/GAMO-1501.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwefbbdda2/images/data/product/GAMO/GAMO-1501/GAMO-1501_f01d5911276f6eb44e76754ddb8fb99cff822df9.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null
-    },
-    {
       "slug": "atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-white",
       "zoom_product_id": "",
       "kind": "mouse",
@@ -38454,6 +38422,76 @@
       "regular_price_brl": 44.9,
       "href": "https://www.caseking.de/en/atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-white/GAMO-1502.html",
       "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw913bb50a/images/data/product/GAMO/GAMO-1502/GAMO-1502_87a6d85048c404c71ad0c56619db64fff0405946.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null
+    },
+    {
+      "slug": "atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black",
+      "zoom_product_id": "",
+      "kind": "mouse",
+      "name": "ATK VXE Dragonfly R1 PRO Wireless Gaming Mouse, PAW3950, 30,000 DPI, 4,000Hz – Black",
+      "brand": "ATK",
+      "is_wireless": true,
+      "is_gamer": false,
+      "price_brl": 44.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black/GAMO-1501.html",
+      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwefbbdda2/images/data/product/GAMO/GAMO-1501/GAMO-1501_f01d5911276f6eb44e76754ddb8fb99cff822df9.jpg?sw=500",
+      "perf_score": 97,
+      "build_score": 68,
+      "feature_score": 72,
+      "overall_score": 83,
+      "cb_score": 77,
+      "specs": {
+        "sensor_tier": "Flagship (HERO 2 / PAW3950)",
+        "dpi_max": 0,
+        "weight_g": 90,
+        "polling_hz": 125,
+        "buttons": 3,
+        "connection": "Sem fio 2.4GHz / BT",
+        "summary": "Flagship (HERO 2 / PAW3950) • 90g • 125Hz • Sem fio"
+      },
+      "price_stats": {
+        "target_price": 40.41,
+        "min_all_time": 44.9,
+        "min_90d": 44.9,
+        "avg_30d": 44.9,
+        "avg_90d": 44.9,
+        "median_180d": 44.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 4.49,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-26",
+          "price": 44.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 44.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 44.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 44.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "regular_price_brl": 44.9,
+      "href": "https://www.caseking.de/en/atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black/GAMO-1501.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwefbbdda2/images/data/product/GAMO/GAMO-1501/GAMO-1501_f01d5911276f6eb44e76754ddb8fb99cff822df9.jpg?sw=500",
       "coupon": null,
       "coupon_label": null
     },
@@ -46773,8 +46811,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "03:08:06",
-    "last_sitewise_test_at": "2026-11-29 03:08:07",
+    "scanned_at": "03:14:02",
+    "last_sitewise_test_at": "2026-11-29 03:14:04",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -46802,7 +46840,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.2,
+        "age_hours": 3.3,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
         "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -46845,7 +46883,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.9,
+        "age_hours": 5.0,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
         "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -46888,7 +46926,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.2,
+        "age_hours": 18.3,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
         "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -46905,7 +46943,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (18.3h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "dealabs_fr/3471494",
@@ -46927,7 +46965,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7700",
         "matched_name": "Ryzen 7 7700",
@@ -46944,7 +46982,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (43.5h) sem confirmação de estoque ativo na AliExpress"
+        "deal_status_reason": "Oferta antiga (43.6h) sem confirmação de estoque ativo na AliExpress"
       },
       {
         "post_id": "dealabs_fr/3471220",
@@ -46966,7 +47004,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.6,
+        "age_hours": 47.7,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-gre",
         "matched_name": "RX 9070 GRE",
@@ -46982,7 +47020,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (47.7h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "dealabs_fr/3472638",
@@ -47004,7 +47042,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.2,
+        "age_hours": 35.3,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-16gb",
         "matched_name": "RTX 5060 Ti 16GB",
@@ -47020,7 +47058,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "dealabs_fr/3472710",
@@ -47042,7 +47080,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.6,
+        "age_hours": 34.7,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -47058,7 +47096,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (34.6h) sem confirmação de estoque ativo na Caseking"
+        "deal_status_reason": "Oferta antiga (34.7h) sem confirmação de estoque ativo na Caseking"
       },
       {
         "post_id": "dealabs_fr/3473854",
@@ -47080,7 +47118,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.0,
+        "age_hours": 11.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060",
         "matched_name": "RTX 5060",
@@ -47096,7 +47134,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na Grosbill"
+        "deal_status_reason": "Oferta antiga (11.1h) sem confirmação de estoque ativo na Grosbill"
       }
     ],
     "best_by_slug": {},
@@ -47121,7 +47159,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.2,
+        "age_hours": 13.3,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47156,7 +47194,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.9,
+        "age_hours": 32.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47191,7 +47229,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 37.1,
+        "age_hours": 37.2,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s26-256gb",
         "matched_name": "Samsung Galaxy S26 256GB",
@@ -47226,7 +47264,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.5,
+        "age_hours": 39.6,
         "matched_kind": "smartphone",
         "matched_slug": "apple-iphone-18-pro-512gb",
         "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -47261,7 +47299,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 40.3,
+        "age_hours": 40.4,
         "matched_kind": "smartphone",
         "matched_slug": "apple-iphone-18-pro-512gb",
         "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -47296,7 +47334,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 40.5,
+        "age_hours": 40.6,
         "matched_kind": "smartphone",
         "matched_slug": "apple-iphone-18-pro-512gb",
         "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -47331,7 +47369,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.4,
+        "age_hours": 43.5,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-fold8-256gb",
         "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -47366,7 +47404,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.4,
+        "age_hours": 44.5,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s26-ultra-256gb",
         "matched_name": "Samsung Galaxy S26 Ultra 256GB",
@@ -47453,7 +47491,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.4,
+        "age_hours": 25.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47502,7 +47540,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.4,
+        "age_hours": 26.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47551,7 +47589,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.5,
+        "age_hours": 26.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -47600,7 +47638,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.3,
+        "age_hours": 27.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47649,7 +47687,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 33.0,
+        "age_hours": 33.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47698,7 +47736,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 40.1,
+        "age_hours": 40.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -47747,7 +47785,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 41.3,
+        "age_hours": 41.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -47796,7 +47834,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 42.4,
+        "age_hours": 42.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47845,7 +47883,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.3,
+        "age_hours": 45.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47947,7 +47985,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.2,
+        "age_hours": 3.3,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
         "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -47990,7 +48028,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.2,
+        "age_hours": 3.3,
         "requires_coupon": false,
         "promo_price_brl": 84.99
       },
@@ -48014,7 +48052,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.9,
+        "age_hours": 5.0,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
         "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -48057,7 +48095,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.0,
+        "age_hours": 11.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060",
         "matched_name": "RTX 5060",
@@ -48073,7 +48111,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na Grosbill"
+        "deal_status_reason": "Oferta antiga (11.1h) sem confirmação de estoque ativo na Grosbill"
       },
       {
         "post_id": "mydealz_de/2883917",
@@ -48095,7 +48133,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.2,
+        "age_hours": 13.3,
         "requires_coupon": false,
         "promo_price_brl": 256.7
       },
@@ -48119,7 +48157,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.7,
+        "age_hours": 13.8,
         "requires_coupon": true,
         "promo_price_brl": 63.99
       },
@@ -48143,7 +48181,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.8,
+        "age_hours": 15.9,
         "requires_coupon": true,
         "promo_price_brl": 583.98
       },
@@ -48191,7 +48229,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.2,
+        "age_hours": 17.3,
         "requires_coupon": false,
         "promo_price_brl": 279.9
       },
@@ -48215,7 +48253,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.2,
+        "age_hours": 18.3,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-ideapad-slim-3-16iph11-83us003xge-notebook",
         "matched_name": "Lenovo IdeaPad Slim 3 16IPH11 (83US003XGE), Notebook",
@@ -48232,7 +48270,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (18.3h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "dealabs_fr/3473262",
@@ -48254,7 +48292,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.4,
+        "age_hours": 25.5,
         "requires_coupon": false,
         "promo_price_brl": 68.54
       },
@@ -48278,7 +48316,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.4,
+        "age_hours": 26.5,
         "requires_coupon": false,
         "promo_price_brl": 32.99
       },
@@ -48302,7 +48340,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.5,
+        "age_hours": 26.6,
         "requires_coupon": false,
         "promo_price_brl": 139.99
       },
@@ -48326,7 +48364,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.3,
+        "age_hours": 27.4,
         "requires_coupon": false,
         "promo_price_brl": 89.99
       },
@@ -48350,7 +48388,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.1,
+        "age_hours": 31.2,
         "requires_coupon": false,
         "promo_price_brl": 1123.71
       },
@@ -48374,7 +48412,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.9,
+        "age_hours": 32.0,
         "requires_coupon": false,
         "promo_price_brl": 699.0
       },
@@ -48398,7 +48436,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 33.0,
+        "age_hours": 33.1,
         "requires_coupon": false,
         "promo_price_brl": 259.99
       },
@@ -48422,7 +48460,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.6,
+        "age_hours": 34.7,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -48438,7 +48476,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (34.6h) sem confirmação de estoque ativo na Caseking"
+        "deal_status_reason": "Oferta antiga (34.7h) sem confirmação de estoque ativo na Caseking"
       },
       {
         "post_id": "dealabs_fr/3472678",
@@ -48460,7 +48498,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.0,
+        "age_hours": 35.1,
         "requires_coupon": true,
         "promo_price_brl": 1000.0
       },
@@ -48484,7 +48522,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.2,
+        "age_hours": 35.3,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-16gb",
         "matched_name": "RTX 5060 Ti 16GB",
@@ -48500,7 +48538,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "mydealz_de/2884049",
@@ -48522,7 +48560,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.8,
+        "age_hours": 35.9,
         "requires_coupon": false,
         "promo_price_brl": 62.99
       },
@@ -48546,7 +48584,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 36.5,
+        "age_hours": 36.6,
         "requires_coupon": false,
         "promo_price_brl": 47.08
       },
@@ -48570,7 +48608,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 37.1,
+        "age_hours": 37.2,
         "requires_coupon": true,
         "promo_price_brl": 729.0
       },
@@ -48594,7 +48632,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.5,
+        "age_hours": 39.6,
         "requires_coupon": false,
         "promo_price_brl": 1364.46
       },
@@ -48618,7 +48656,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 40.1,
+        "age_hours": 40.2,
         "requires_coupon": true,
         "promo_price_brl": 189.99
       },
@@ -48642,7 +48680,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 40.3,
+        "age_hours": 40.4,
         "requires_coupon": false,
         "promo_price_brl": 1369.95
       },
@@ -48666,7 +48704,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 40.5,
+        "age_hours": 40.6,
         "requires_coupon": false,
         "promo_price_brl": 1453.95
       },
@@ -48690,7 +48728,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 41.3,
+        "age_hours": 41.4,
         "requires_coupon": false,
         "promo_price_brl": 99.99
       },
@@ -48714,7 +48752,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 41.7,
+        "age_hours": 41.8,
         "requires_coupon": false,
         "promo_price_brl": 279.9
       },
@@ -48738,7 +48776,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 42.4,
+        "age_hours": 42.5,
         "requires_coupon": true,
         "promo_price_brl": 129.99
       },
@@ -48762,7 +48800,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.3,
+        "age_hours": 43.4,
         "requires_coupon": true,
         "promo_price_brl": 15.46
       },
@@ -48786,7 +48824,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.4,
+        "age_hours": 43.5,
         "requires_coupon": false,
         "promo_price_brl": 1099.0
       },
@@ -48810,7 +48848,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7700",
         "matched_name": "Ryzen 7 7700",
@@ -48827,7 +48865,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (43.5h) sem confirmação de estoque ativo na AliExpress"
+        "deal_status_reason": "Oferta antiga (43.6h) sem confirmação de estoque ativo na AliExpress"
       },
       {
         "post_id": "mydealz_de/2883324",
@@ -48849,7 +48887,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.7,
+        "age_hours": 43.8,
         "requires_coupon": false,
         "promo_price_brl": 15.16
       },
@@ -48873,7 +48911,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.3,
+        "age_hours": 44.4,
         "requires_coupon": false,
         "promo_price_brl": 21.99
       },
@@ -48897,7 +48935,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.4,
+        "age_hours": 44.5,
         "requires_coupon": false,
         "promo_price_brl": 899.0
       },
@@ -48921,7 +48959,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.3,
+        "age_hours": 45.4,
         "requires_coupon": false,
         "promo_price_brl": 74.0
       },
@@ -48945,7 +48983,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.6,
+        "age_hours": 47.7,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-gre",
         "matched_name": "RX 9070 GRE",
@@ -48961,7 +48999,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (47.7h) sem confirmação de estoque ativo na Amazon BR"
       }
     ],
     "coupon_status": {
@@ -49825,27 +49863,27 @@
         },
         "dealabs_fr/3471220": {
           "status": "expired",
-          "reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (47.7h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-powercolor-reaper-amd-radeon-rx-9070-gre-12go-gddr6-3471220",
-          "tested_ts": 1795921687.5015552,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.6954474,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.dealabs.com/share-deal/3471220": {
           "status": "expired",
-          "reason": "Oferta antiga (47.6h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (47.7h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-powercolor-reaper-amd-radeon-rx-9070-gre-12go-gddr6-3471220",
-          "tested_ts": 1795921687.5015552,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.6954474,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "dealabs_fr/3471188": {
           "status": "expired",
@@ -50101,51 +50139,51 @@
         },
         "dealabs_fr/3472638": {
           "status": "expired",
-          "reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/pny-geforce-rtx-5060-ti-16gb-3472638",
-          "tested_ts": 1795921687.5732574,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4025526,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.dealabs.com/share-deal/3472638": {
           "status": "expired",
-          "reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/pny-geforce-rtx-5060-ti-16gb-3472638",
-          "tested_ts": 1795921687.5732574,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4025526,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "dealabs_fr/3472710": {
           "status": "expired",
-          "reason": "Oferta antiga (34.6h) sem confirmação de estoque ativo na Caseking",
+          "reason": "Oferta antiga (34.7h) sem confirmação de estoque ativo na Caseking",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Caseking",
           "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5070-python-iii-gddr7-3472710",
-          "tested_ts": 1795921687.7827055,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.3679526,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.dealabs.com/share-deal/3472710": {
           "status": "expired",
-          "reason": "Oferta antiga (34.6h) sem confirmação de estoque ativo na Caseking",
+          "reason": "Oferta antiga (34.7h) sem confirmação de estoque ativo na Caseking",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Caseking",
           "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5070-python-iii-gddr7-3472710",
-          "tested_ts": 1795921687.7827055,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.3679526,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "chollometro_es/2094219": {
           "status": "untested",
@@ -50197,51 +50235,51 @@
         },
         "mydealz_de/2884606": {
           "status": "expired",
-          "reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (18.3h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-          "tested_ts": 1795921687.1726816,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4454942,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.mydealz.de/share-deal/2884606": {
           "status": "expired",
-          "reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (18.3h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/lenovo-ideapad-slim-3-solides-alltagspaket-mit-deutlichem-netzteil-hinweis-2884606",
-          "tested_ts": 1795921687.1726816,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4454942,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "dealabs_fr/3471494": {
           "status": "expired",
-          "reason": "Oferta antiga (43.5h) sem confirmação de estoque ativo na AliExpress",
+          "reason": "Oferta antiga (43.6h) sem confirmação de estoque ativo na AliExpress",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7700-8-coeurs16-threads-zen-4-40-mo-l3-32-mo-cache-65-w-tdp-boost-53-ghz-am5-ddr5-3471494",
-          "tested_ts": 1795921687.4862025,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.7937896,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.dealabs.com/share-deal/3471494": {
           "status": "expired",
-          "reason": "Oferta antiga (43.5h) sem confirmação de estoque ativo na AliExpress",
+          "reason": "Oferta antiga (43.6h) sem confirmação de estoque ativo na AliExpress",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7700-8-coeurs16-threads-zen-4-40-mo-l3-32-mo-cache-65-w-tdp-boost-53-ghz-am5-ddr5-3471494",
-          "tested_ts": 1795921687.4862025,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.7937896,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "dealabs_fr/3473727": {
           "status": "out_of_stock",
@@ -50293,27 +50331,27 @@
         },
         "dealabs_fr/3473854": {
           "status": "expired",
-          "reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na Grosbill",
+          "reason": "Oferta antiga (11.1h) sem confirmação de estoque ativo na Grosbill",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Grosbill",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-          "tested_ts": 1795921687.4791348,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4704628,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.dealabs.com/share-deal/3473854": {
           "status": "expired",
-          "reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na Grosbill",
+          "reason": "Oferta antiga (11.1h) sem confirmação de estoque ativo na Grosbill",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Grosbill",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-          "tested_ts": 1795921687.4791348,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4704628,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "chollometro_es/2095389": {
           "status": "untested",
@@ -50348,8 +50386,8 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-          "tested_ts": 1795921687.5660377,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.3978534,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.mydealz.de/share-deal/2885057": {
           "status": "untested",
@@ -50360,8 +50398,8 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-          "tested_ts": 1795921687.5660377,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.3978534,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "mydealz_de/2885105": {
           "status": "untested",
@@ -50372,8 +50410,8 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
-          "tested_ts": 1795921687.0979116,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4003022,
+          "updated_at": "2026-11-29 03:14:04"
         },
         "https://www.mydealz.de/share-deal/2885105": {
           "status": "untested",
@@ -50384,11 +50422,11 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
-          "tested_ts": 1795921687.0979116,
-          "updated_at": "2026-11-29 03:08:07"
+          "tested_ts": 1795922044.4003022,
+          "updated_at": "2026-11-29 03:14:04"
         }
       },
-      "updated_at": "2026-11-29 03:08:07",
+      "updated_at": "2026-11-29 03:14:04",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -50420,11 +50458,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1059,
+          "seen_count": 1060,
           "first_seen_ts": 1795691650.0,
           "last_seen_ts": 1795768895.0,
           "sample_info": "Code: 10DES129",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         },
         "BPKW48HP830G7": {
           "store_key": null,
@@ -50492,11 +50530,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 658,
+          "seen_count": 659,
           "first_seen_ts": 1795612973.0,
           "last_seen_ts": 1795765020.0,
           "sample_info": "Code: FRBF23",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         },
         "11FRBF60": {
           "store_key": null,
@@ -50684,11 +50722,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 520,
+          "seen_count": 521,
           "first_seen_ts": 1795765939.0,
           "last_seen_ts": 1795765939.0,
           "sample_info": "Code: Automatisch ab 15€ aktiv",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         },
         "DEALSBF": {
           "store_key": null,
@@ -50720,11 +50758,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 482,
+          "seen_count": 483,
           "first_seen_ts": 1795777156.0,
           "last_seen_ts": 1795777156.0,
           "sample_info": "Code: DSSN8",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         },
         "CYBER26": {
           "store_key": null,
@@ -50768,11 +50806,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 167,
+          "seen_count": 168,
           "first_seen_ts": 1795791080.0,
           "last_seen_ts": 1795864878.0,
           "sample_info": "Code: BLACKDEAL",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         },
         "CG1000": {
           "store_key": null,
@@ -50780,11 +50818,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 420,
+          "seen_count": 421,
           "first_seen_ts": 1795795853.0,
           "last_seen_ts": 1795795853.0,
           "sample_info": "Code: CG1000",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         },
         "UNI50PIXEL11": {
           "store_key": "amazon",
@@ -50864,11 +50902,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 92,
+          "seen_count": 93,
           "first_seen_ts": 1795788214.0,
           "last_seen_ts": 1795788214.0,
           "sample_info": "Code: BLACK10",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         },
         "PAUL20": {
           "store_key": null,
@@ -50876,11 +50914,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 50,
+          "seen_count": 51,
           "first_seen_ts": 1795872187.0,
           "last_seen_ts": 1795872187.0,
           "sample_info": "Code: Paul20",
-          "updated_at": "2026-11-29 03:08:06"
+          "updated_at": "2026-11-29 03:14:02"
         }
       }
     }
