@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-11-30 11:09:14",
+  "updated_at": "2026-11-30 11:14:22",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -2035,6 +2035,44 @@
       }
     },
     {
+      "slug": "ryzen-5-5600xt",
+      "name": "Ryzen 5 5600XT",
+      "tdp_w": 65,
+      "benchmark": 5605,
+      "price_brl": 149.9,
+      "regular_price_brl": 149.9,
+      "coupon_price_brl": 953.99,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM4",
+      "ddr": "DDR4",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/AMD/Ryzen-5-5600XT-Prozessor/html/product/100093986",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 149.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/AMD/Ryzen-5-5600XT-Prozessor/html/product/100093986",
+      "offer_title": "AMD Ryzen™ 5 5600XT, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/6/8/AMD_Ryzen__5_5600XT__Prozessor@@100093986.jpg",
+      "price_stats": {
+        "target_price": 137.91,
+        "min_all_time": 149.9,
+        "min_90d": 149.9,
+        "avg_30d": 149.9,
+        "avg_90d": 149.9,
+        "median_180d": 149.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 11.99,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "core-i5-14400f",
       "name": "Core i5 14400F",
       "tdp_w": 65,
@@ -2771,44 +2809,6 @@
       }
     },
     {
-      "slug": "core-ultra-5-245k",
-      "name": "Core Ultra 5 245K",
-      "tdp_w": 125,
-      "benchmark": 12456,
-      "price_brl": 189.9,
-      "regular_price_brl": 189.9,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1851",
-      "ddr": "DDR5",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Intel/Core-Ultra-5-245K-Prozessor/html/product/100077072",
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 189.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/Intel/Core-Ultra-5-245K-Prozessor/html/product/100077072",
-      "offer_title": "Intel® Core™ Ultra 5 245K, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/2/7/Intel__Core__Ultra_5_245K__Prozessor@@100077072.jpg",
-      "price_stats": {
-        "target_price": 174.71,
-        "min_all_time": 189.9,
-        "min_90d": 189.9,
-        "avg_30d": 189.9,
-        "avg_90d": 189.9,
-        "median_180d": 189.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 15.19,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "ryzen-7-5800x",
       "name": "Ryzen 7 5800X",
       "tdp_w": 105,
@@ -2923,6 +2923,44 @@
         "vs_avg_90d_pct": -3.7,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 8.63,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-ultra-5-245k",
+      "name": "Core Ultra 5 245K",
+      "tdp_w": 125,
+      "benchmark": 12456,
+      "price_brl": 193.9,
+      "regular_price_brl": 193.9,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1851",
+      "ddr": "DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-Ultra-5-245K-Prozessor/html/product/100077072",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 189.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-Ultra-5-245K-Prozessor/html/product/100077072",
+      "offer_title": "Intel® Core™ Ultra 5 245K, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/2/7/Intel__Core__Ultra_5_245K__Prozessor@@100077072.jpg",
+      "price_stats": {
+        "target_price": 174.71,
+        "min_all_time": 189.9,
+        "min_90d": 189.9,
+        "avg_30d": 191.9,
+        "avg_90d": 191.9,
+        "median_180d": 191.9,
+        "vs_avg_90d_pct": 1.0,
+        "vs_min_90d_pct": 2.1,
+        "vs_target_brl": 19.19,
         "status": "normal"
       }
     },
@@ -3203,15 +3241,15 @@
       "name": "Core Ultra 5 250K Plus",
       "tdp_w": 125,
       "benchmark": 14715,
-      "price_brl": 229.34,
-      "regular_price_brl": 229.34,
+      "price_brl": 221.9,
+      "regular_price_brl": 221.9,
       "coupon_price_brl": 1259.99,
       "coupon": null,
       "coupon_label": null,
       "socket": "LGA1851",
       "ddr": "DDR5",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/intel-core-ultra-5-250k-plus-cpu-18-cores-5.3-ghz-socket-1851-arrow-lake-boxed/HPIT-854.html",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-Ultra-5-250K-Plus-Prozessor/html/product/100183791",
       "history": [
         {
           "date": "2026-11-25",
@@ -3250,19 +3288,19 @@
           "eu_live": true
         }
       ],
-      "href": "https://www.caseking.de/en/intel-core-ultra-5-250k-plus-cpu-18-cores-5.3-ghz-socket-1851-arrow-lake-boxed/HPIT-854.html",
-      "offer_title": "Intel Core Ultra 5 250K Plus CPU, 18 Cores, 5.3 GHz, Socket 1851 (Arrow Lake) - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwdbb373c7/images/data/product/HPIT/HPIT-854/HPIT-854_c2c747fd97dee883480ee9e2d1a5a34000ac0bda.png?sw=500",
+      "href": "https://www.alternate.de/Intel/Core-Ultra-5-250K-Plus-Prozessor/html/product/100183791",
+      "offer_title": "Intel® Core™ Ultra 5 250K Plus, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/1/9/Intel__Core__Ultra_5_250K_Plus__Prozessor@@100183791.jpg",
       "price_stats": {
-        "target_price": 205.12,
+        "target_price": 204.15,
         "min_all_time": 221.9,
         "min_90d": 221.9,
-        "avg_30d": 222.96,
-        "avg_90d": 222.96,
+        "avg_30d": 221.9,
+        "avg_90d": 221.9,
         "median_180d": 221.9,
-        "vs_avg_90d_pct": 2.9,
-        "vs_min_90d_pct": 3.4,
-        "vs_target_brl": 24.22,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 17.75,
         "status": "normal"
       }
     },
@@ -3592,6 +3630,44 @@
         "vs_min_90d_pct": 9.0,
         "vs_target_brl": 33.53,
         "status": "rising"
+      }
+    },
+    {
+      "slug": "ryzen-7-8700g",
+      "name": "Ryzen 7 8700G",
+      "tdp_w": 65,
+      "benchmark": 7978,
+      "price_brl": 259.0,
+      "regular_price_brl": 259.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM5",
+      "ddr": "DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/AMD/Ryzen-7-8700G-Prozessor/html/product/100146908",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 259.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/AMD/Ryzen-7-8700G-Prozessor/html/product/100146908",
+      "offer_title": "AMD Ryzen™ 7 8700G, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/8/0/AMD_Ryzen__7_8700G__Prozessor@@100146908.jpg",
+      "price_stats": {
+        "target_price": 238.28,
+        "min_all_time": 259.0,
+        "min_90d": 259.0,
+        "avg_30d": 259.0,
+        "avg_90d": 259.0,
+        "median_180d": 259.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 20.72,
+        "status": "normal"
       }
     },
     {
@@ -6311,42 +6387,6 @@
       ]
     },
     {
-      "slug": "asrock-b650m-hdv-m-2-amd-b650-motherboard-socket-am5-ddr5",
-      "name": "ASRock B650M-HDV/M.2, AMD B650 motherboard - Socket AM5, DDR5",
-      "brand": "ASRock",
-      "socket": "AM5",
-      "memory_type": "DDR5",
-      "tdp_w": 40,
-      "price_brl": 94.71,
-      "regular_price_brl": 94.71,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/asrock-b650m-hdv-m.2-amd-b650-motherboard-socket-am5-ddr5/MBAR-433.html",
-      "href": "https://www.caseking.de/en/asrock-b650m-hdv-m.2-amd-b650-motherboard-socket-am5-ddr5/MBAR-433.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw7e127e47/images/data/product/MBAR/MBAR-433/MBAR-433_e8d82a1b8a47b38aa31262edfacc8be9d1a02643.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 87.13,
-        "min_all_time": 94.71,
-        "min_90d": 94.71,
-        "avg_30d": 94.71,
-        "avg_90d": 94.71,
-        "median_180d": 94.71,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 7.58,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 94.71,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
       "slug": "msi-b550m-pro-vdh-amd-b550-motherboard-socket-am4",
       "name": "MSI B550M Pro-VDH, AMD B550 motherboard - Socket AM4",
       "brand": "MSI",
@@ -7439,6 +7479,42 @@
       ]
     },
     {
+      "slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
+      "name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
+      "brand": "ASUS",
+      "socket": "AM4",
+      "memory_type": "DDR4",
+      "tdp_w": 40,
+      "price_brl": 144.9,
+      "regular_price_brl": 144.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4/MBAS-623.html",
+      "href": "https://www.caseking.de/en/asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4/MBAS-623.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw76202dec/images/data/product/MBAS/MBAS-623/MBAS-623_d9c966b59c7eed9ccc22008b2ae7ab520e3fbb66.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 133.31,
+        "min_all_time": 144.9,
+        "min_90d": 144.9,
+        "avg_30d": 144.9,
+        "avg_90d": 144.9,
+        "median_180d": 144.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 11.59,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 144.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "asus-tuf-gaming-b550-plus",
       "name": "ASUS TUF GAMING B550-PLUS",
       "brand": "ASUS",
@@ -7721,42 +7797,6 @@
         {
           "date": "2026-11-30",
           "price": 149.97,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "asus-prime-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
-      "name": "ASUS Prime B650-Plus WiFi motherboard, Socket AM5, AMD B650, ATX, DDR5",
-      "brand": "ASUS",
-      "socket": "AM5",
-      "memory_type": "DDR5",
-      "tdp_w": 40,
-      "price_brl": 151.06,
-      "regular_price_brl": 151.06,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/asus-prime-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5/MBAS-833.html",
-      "href": "https://www.caseking.de/en/asus-prime-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5/MBAS-833.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw3bb9b2c2/images/data/product/MBAS/MBAS-833/MBAS-833_692c977352184560d64bc3e7a05e1fb02e48a676.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 138.98,
-        "min_all_time": 151.06,
-        "min_90d": 151.06,
-        "avg_30d": 151.06,
-        "avg_90d": 151.06,
-        "median_180d": 151.06,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 12.08,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 151.06,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -8741,6 +8781,42 @@
         {
           "date": "2026-11-30",
           "price": 180.1,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "asrock-x870-pro-rs-motherboard-socket-am5-amd-x870-atx-ddr5",
+      "name": "ASRock X870 Pro RS motherboard, Socket AM5, AMD X870, ATX, DDR5",
+      "brand": "ASRock",
+      "socket": "AM5",
+      "memory_type": "DDR5",
+      "tdp_w": 40,
+      "price_brl": 180.49,
+      "regular_price_brl": 180.49,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/asrock-x870-pro-rs-motherboard-socket-am5-amd-x870-atx-ddr5/MBAR-485.html",
+      "href": "https://www.caseking.de/en/asrock-x870-pro-rs-motherboard-socket-am5-amd-x870-atx-ddr5/MBAR-485.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwed41bad4/images/data/product/MBAR/MBAR-485/MBAR-485_1786378b54d964f04983532a1a4a58b321de035b.png?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 166.05,
+        "min_all_time": 180.49,
+        "min_90d": 180.49,
+        "avg_30d": 180.49,
+        "avg_90d": 180.49,
+        "median_180d": 180.49,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 14.44,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 180.49,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -11935,72 +12011,6 @@
       ]
     },
     {
-      "slug": "g-skill-dimm-32-gb-ddr4-3600-2x-16-gb-dual-kit",
-      "name": "G.Skill DIMM 32 GB DDR4-3600 (2x 16 GB) Dual-Kit",
-      "memory_type": "DDR4",
-      "capacity_gb": 32,
-      "speed_mtps": 3600,
-      "tdp_w": 8,
-      "price_brl": 247.9,
-      "regular_price_brl": 247.9,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/G-Skill/DIMM-32-GB-DDR4-3600-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/1584087",
-      "href": "https://www.alternate.de/G-Skill/DIMM-32-GB-DDR4-3600-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/1584087",
-      "image": "https://www.alternate.de/p/200x200/i/G_Skill_DIMM_32_GB_DDR4_3600__2x_16_GB__Dual_Kit__Arbeitsspeicher@@ifiggz3o.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 228.07,
-        "min_all_time": 247.9,
-        "min_90d": 247.9,
-        "avg_30d": 247.9,
-        "avg_90d": 247.9,
-        "median_180d": 247.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 19.83,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 247.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 247.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 247.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 247.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 247.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 247.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
       "slug": "g-skill-dimm-32-gb-ddr4-3200-2x-16-gb-dual-kit",
       "name": "G.Skill DIMM 32 GB DDR4-3200 (2x 16 GB) Dual-Kit",
       "memory_type": "DDR4",
@@ -12193,6 +12203,72 @@
         {
           "date": "2026-11-30",
           "price": 261.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "g-skill-dimm-32-gb-ddr4-3600-2x-16-gb-dual-kit",
+      "name": "G.Skill DIMM 32 GB DDR4-3600 (2x 16 GB) Dual-Kit",
+      "memory_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mtps": 3600,
+      "tdp_w": 8,
+      "price_brl": 273.0,
+      "regular_price_brl": 273.0,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/G-Skill/DIMM-32-GB-DDR4-3600-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/1584096",
+      "href": "https://www.alternate.de/G-Skill/DIMM-32-GB-DDR4-3600-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/1584096",
+      "image": "https://www.alternate.de/p/200x200/i/G_Skill_DIMM_32_GB_DDR4_3600__2x_16_GB__Dual_Kit__Arbeitsspeicher@@ifiggz3p.jpg",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 231.37,
+        "min_all_time": 247.9,
+        "min_90d": 247.9,
+        "avg_30d": 251.49,
+        "avg_90d": 251.49,
+        "median_180d": 247.9,
+        "vs_avg_90d_pct": 8.6,
+        "vs_min_90d_pct": 10.1,
+        "vs_target_brl": 41.63,
+        "status": "rising"
+      },
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 247.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 247.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 247.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 247.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 247.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 247.9,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -23181,6 +23257,115 @@
       ]
     },
     {
+      "slug": "lenovo-ideapad-slim-3-83vs0024ge-notebook",
+      "zoom_product_id": "",
+      "name": "Lenovo IdeaPad Slim 3 (83VS0024GE), Notebook",
+      "brand": "Lenovo",
+      "line": "Lenovo",
+      "category": "ultrabook",
+      "href": "https://www.alternate.de/Lenovo/IdeaPad-Slim-3-83VS0024GE-Notebook/html/product/100202930",
+      "offer_url": "https://www.alternate.de/Lenovo/IdeaPad-Slim-3-83VS0024GE-Notebook/html/product/100202930",
+      "offer_title": "Lenovo IdeaPad Slim 3 (83VS0024GE), Notebook",
+      "image": "https://www.alternate.de/p/200x200/0/3/Lenovo_IdeaPad_Slim_3__83VS0024GE___Notebook@@100202930.jpg",
+      "store_name": "Alternate DE",
+      "price_brl": 999.0,
+      "regular_price_brl": 999.0,
+      "installment_price_brl": 999.0,
+      "installments": 1,
+      "coupon": null,
+      "coupon_label": null,
+      "cpu_name": "Processador Mobile",
+      "cpu_cores": 8,
+      "cpu_threads": 12,
+      "cpu_boost_ghz": 4.4,
+      "cpu_cache_mb": 12,
+      "cpu_tdp_w": 28,
+      "cpu_single_score": 75,
+      "cpu_multi_score": 9000,
+      "cpu_arch": "Mobile SoC",
+      "has_npu": false,
+      "gpu_name": "Intel Iris Xe / AMD Radeon Graphics (Integrada)",
+      "gpu_vram_gb": 2,
+      "gpu_tgp_w": 15,
+      "gpu_bw_gbs": 68,
+      "gpu_fp16_tflops": 2.2,
+      "gpu_brand": "Intel",
+      "gpu_arch": "Integrated iGPU",
+      "gpu_is_dedicated": false,
+      "is_apple_unified": false,
+      "ram_gb": 16,
+      "ram_type": "DDR4",
+      "ram_max_gb": 16,
+      "ram_soldered": true,
+      "ram_slots": 0,
+      "storage_gb": 512,
+      "storage_type": "SSD NVMe Gen3",
+      "extra_m2_slots": 1,
+      "screen_inches": 15.6,
+      "screen_res": "1920x1080",
+      "screen_hz": 60,
+      "panel_type": "IPS / WVA",
+      "srgb_pct": 63,
+      "brightness_nits": 250,
+      "weight_kg": 1.62,
+      "thickness_mm": 18.0,
+      "width_mm": 358.0,
+      "depth_mm": 245.0,
+      "battery_wh": 56,
+      "battery_hours_light": 4.1,
+      "battery_hours_heavy": 1.6,
+      "charger_w": 65,
+      "usb_c_pd": true,
+      "ports": [
+        "HDMI",
+        "USB-C",
+        "USB-A 3.2",
+        "Áudio"
+      ],
+      "usb_count": 3,
+      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
+      "keyboard_layout": "QWERTZ (DE)",
+      "keyboard_backlit": true,
+      "keyboard_numpad": true,
+      "os": "Windows 11",
+      "gaming_score": 351,
+      "workstation_render_score": 5192,
+      "workstation_editing_score": 10080,
+      "workstation_compile_score": 11615,
+      "workstation_score": 8585,
+      "llm_8b_tok_s": 4.2,
+      "llm_14b_tok_s": 2.2,
+      "llm_32b_tok_s": 0.0,
+      "local_inf_score": 261,
+      "ai_score": 215,
+      "software_score": 3735,
+      "display_score": 45,
+      "portability_score": 82,
+      "battery_score": 38,
+      "connectivity_score": 98,
+      "upgradeability_score": 45,
+      "price_stats": {
+        "target_price": 919.08,
+        "min_all_time": 999.0,
+        "min_90d": 999.0,
+        "avg_30d": 999.0,
+        "avg_90d": 999.0,
+        "median_180d": 999.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 79.92,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 999.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "hp-probook-4-g2ir-14-e8cc0es-notebook",
       "zoom_product_id": "",
       "name": "HP ProBook 4 G2iR 14 (E8CC0ES), Notebook",
@@ -23317,8 +23502,8 @@
       "slug": "asus-expertbook-b3-b3405cca-ly0067x-notebook",
       "zoom_product_id": "",
       "name": "ASUS ExpertBook B3 (B3405CCA-LY0067X), Notebook",
-      "brand": "Asus",
-      "line": "Asus",
+      "brand": "Lenovo",
+      "line": "Lenovo",
       "category": "ultrabook",
       "href": "https://www.alternate.de/ASUS/ExpertBook-B3-B3405CCA-LY0067X-Notebook/html/product/100133778",
       "offer_url": "https://www.alternate.de/ASUS/ExpertBook-B3-B3405CCA-LY0067X-Notebook/html/product/100133778",
@@ -23361,9 +23546,9 @@
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 60,
-      "panel_type": "IPS / WVA",
-      "srgb_pct": 63,
-      "brightness_nits": 250,
+      "panel_type": "IPS 100% sRGB",
+      "srgb_pct": 100,
+      "brightness_nits": 350,
       "weight_kg": 1.62,
       "thickness_mm": 18.0,
       "width_mm": 358.0,
@@ -23384,7 +23569,7 @@
       "keyboard_layout": "QWERTZ (DE)",
       "keyboard_backlit": true,
       "keyboard_numpad": true,
-      "os": "Windows 11",
+      "os": "Linux",
       "gaming_score": 871,
       "workstation_render_score": 9284,
       "workstation_editing_score": 13008,
@@ -23396,7 +23581,7 @@
       "local_inf_score": 944,
       "ai_score": 845,
       "software_score": 6643,
-      "display_score": 45,
+      "display_score": 54,
       "portability_score": 82,
       "battery_score": 38,
       "connectivity_score": 98,
@@ -24746,115 +24931,6 @@
         {
           "date": "2026-11-30",
           "price": 1286.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "asus-tuf-gaming-a18-fa808um-s8060w-gaming-notebook",
-      "zoom_product_id": "",
-      "name": "ASUS TUF Gaming A18 (FA808UM-S8060W), Gaming-Notebook",
-      "brand": "Asus",
-      "line": "Asus",
-      "category": "gaming_pro",
-      "href": "https://www.alternate.de/ASUS/TUF-Gaming-A18-FA808UM-S8060W-Gaming-Notebook/html/product/100210857",
-      "offer_url": "https://www.alternate.de/ASUS/TUF-Gaming-A18-FA808UM-S8060W-Gaming-Notebook/html/product/100210857",
-      "offer_title": "ASUS TUF Gaming A18 (FA808UM-S8060W), Gaming-Notebook",
-      "image": "https://www.alternate.de/p/200x200/7/5/ASUS_TUF_Gaming_A18__FA808UM_S8060W___Gaming_Notebook@@100210857.jpg",
-      "store_name": "Alternate DE",
-      "price_brl": 1299.0,
-      "regular_price_brl": 1499.0,
-      "installment_price_brl": 1299.0,
-      "installments": 1,
-      "coupon": null,
-      "coupon_label": null,
-      "cpu_name": "Processador Mobile",
-      "cpu_cores": 8,
-      "cpu_threads": 16,
-      "cpu_boost_ghz": 4.7,
-      "cpu_cache_mb": 16,
-      "cpu_tdp_w": 35,
-      "cpu_single_score": 81,
-      "cpu_multi_score": 12500,
-      "cpu_arch": "AMD Ryzen 7 Mobile",
-      "has_npu": false,
-      "gpu_name": "NVIDIA GeForce RTX 5060 (8GB • 100W TGP)",
-      "gpu_vram_gb": 8,
-      "gpu_tgp_w": 100,
-      "gpu_bw_gbs": 384,
-      "gpu_fp16_tflops": 32.0,
-      "gpu_brand": "NVIDIA",
-      "gpu_arch": "Blackwell Mobile",
-      "gpu_is_dedicated": true,
-      "is_apple_unified": false,
-      "ram_gb": 16,
-      "ram_type": "DDR5",
-      "ram_max_gb": 64,
-      "ram_soldered": false,
-      "ram_slots": 2,
-      "storage_gb": 1024,
-      "storage_type": "SSD NVMe Gen4",
-      "extra_m2_slots": 1,
-      "screen_inches": 15.6,
-      "screen_res": "1920x1080",
-      "screen_hz": 144,
-      "panel_type": "IPS / WVA",
-      "srgb_pct": 63,
-      "brightness_nits": 250,
-      "weight_kg": 2.25,
-      "thickness_mm": 23.5,
-      "width_mm": 358.0,
-      "depth_mm": 245.0,
-      "battery_wh": 68,
-      "battery_hours_light": 5.0,
-      "battery_hours_heavy": 1.0,
-      "charger_w": 170,
-      "usb_c_pd": true,
-      "ports": [
-        "HDMI",
-        "USB-C",
-        "USB-A 3.2",
-        "Áudio"
-      ],
-      "usb_count": 3,
-      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
-      "keyboard_layout": "QWERTZ (DE)",
-      "keyboard_backlit": true,
-      "keyboard_numpad": true,
-      "os": "Windows 11",
-      "gaming_score": 3165,
-      "workstation_render_score": 14555,
-      "workstation_editing_score": 13522,
-      "workstation_compile_score": 14405,
-      "workstation_score": 14200,
-      "llm_8b_tok_s": 55.4,
-      "llm_14b_tok_s": 16.7,
-      "llm_32b_tok_s": 0.0,
-      "local_inf_score": 3088,
-      "ai_score": 2813,
-      "software_score": 13451,
-      "display_score": 62,
-      "portability_score": 56,
-      "battery_score": 46,
-      "connectivity_score": 98,
-      "upgradeability_score": 100,
-      "price_stats": {
-        "target_price": 1195.08,
-        "min_all_time": 1299.0,
-        "min_90d": 1299.0,
-        "avg_30d": 1299.0,
-        "avg_90d": 1299.0,
-        "median_180d": 1299.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 103.92,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 1299.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -28735,115 +28811,6 @@
       ]
     },
     {
-      "slug": "lenovo-thinkpad-t16-intel-g5-21wt0033ge-notebook",
-      "zoom_product_id": "",
-      "name": "Lenovo ThinkPad T16 Intel G5 (21WT0033GE), Notebook",
-      "brand": "Lenovo",
-      "line": "Lenovo",
-      "category": "ultrabook",
-      "href": "https://www.alternate.de/Lenovo/ThinkPad-T16-Intel-G5-21WT0033GE-Notebook/html/product/100200935",
-      "offer_url": "https://www.alternate.de/Lenovo/ThinkPad-T16-Intel-G5-21WT0033GE-Notebook/html/product/100200935",
-      "offer_title": "Lenovo ThinkPad T16 Intel G5 (21WT0033GE), Notebook",
-      "image": "https://www.alternate.de/p/200x200/5/3/Lenovo_ThinkPad_T16_Intel_G5__21WT0033GE___Notebook@@100200935.jpg",
-      "store_name": "Alternate DE",
-      "price_brl": 1961.0,
-      "regular_price_brl": 1961.0,
-      "installment_price_brl": 1961.0,
-      "installments": 1,
-      "coupon": null,
-      "coupon_label": null,
-      "cpu_name": "Intel Core Ultra 5 325",
-      "cpu_cores": 8,
-      "cpu_threads": 12,
-      "cpu_boost_ghz": 4.6,
-      "cpu_cache_mb": 12,
-      "cpu_tdp_w": 28,
-      "cpu_single_score": 78,
-      "cpu_multi_score": 10000,
-      "cpu_arch": "Intel Core 5/i5 Mobile",
-      "has_npu": true,
-      "gpu_name": "Intel Arc / Radeon 780M (Integrada)",
-      "gpu_vram_gb": 5,
-      "gpu_tgp_w": 28,
-      "gpu_bw_gbs": 96,
-      "gpu_fp16_tflops": 8.4,
-      "gpu_brand": "Intel",
-      "gpu_arch": "Integrated Arc/RDNA3",
-      "gpu_is_dedicated": false,
-      "is_apple_unified": false,
-      "ram_gb": 16,
-      "ram_type": "DDR5",
-      "ram_max_gb": 64,
-      "ram_soldered": false,
-      "ram_slots": 2,
-      "storage_gb": 512,
-      "storage_type": "SSD NVMe Gen4",
-      "extra_m2_slots": 0,
-      "screen_inches": 15.6,
-      "screen_res": "1920x1080",
-      "screen_hz": 60,
-      "panel_type": "IPS 100% sRGB",
-      "srgb_pct": 100,
-      "brightness_nits": 350,
-      "weight_kg": 1.62,
-      "thickness_mm": 18.0,
-      "width_mm": 358.0,
-      "depth_mm": 245.0,
-      "battery_wh": 56,
-      "battery_hours_light": 4.1,
-      "battery_hours_heavy": 1.6,
-      "charger_w": 65,
-      "usb_c_pd": true,
-      "ports": [
-        "HDMI",
-        "USB-C",
-        "USB-A 3.2",
-        "Áudio"
-      ],
-      "usb_count": 3,
-      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
-      "keyboard_layout": "QWERTZ (DE)",
-      "keyboard_backlit": true,
-      "keyboard_numpad": true,
-      "os": "Linux",
-      "gaming_score": 847,
-      "workstation_render_score": 6424,
-      "workstation_editing_score": 10616,
-      "workstation_compile_score": 12470,
-      "workstation_score": 9495,
-      "llm_8b_tok_s": 4.6,
-      "llm_14b_tok_s": 2.2,
-      "llm_32b_tok_s": 0.0,
-      "local_inf_score": 858,
-      "ai_score": 786,
-      "software_score": 4690,
-      "display_score": 54,
-      "portability_score": 82,
-      "battery_score": 38,
-      "connectivity_score": 98,
-      "upgradeability_score": 80,
-      "price_stats": {
-        "target_price": 1804.12,
-        "min_all_time": 1961.0,
-        "min_90d": 1961.0,
-        "avg_30d": 1961.0,
-        "avg_90d": 1961.0,
-        "median_180d": 1961.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 156.88,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 1961.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
       "slug": "gigabyte-gaming-a16-pro-dxhg4decc4sh-gaming-notebook",
       "zoom_product_id": "",
       "name": "GIGABYTE GAMING A16 PRO DXHG4DECC4SH, Gaming-Notebook",
@@ -29059,145 +29026,6 @@
         "status": "normal"
       },
       "history": [
-        {
-          "date": "2026-11-26",
-          "price": 1999.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 1999.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 1999.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 1999.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 1999.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "lenovo-legion-5-15irx10-83ly00vuge-gaming-notebook",
-      "zoom_product_id": "",
-      "name": "Lenovo Legion 5 15IRX10 (83LY00VUGE), Gaming-Notebook",
-      "brand": "Lenovo",
-      "line": "Lenovo",
-      "category": "gaming_pro",
-      "href": "https://www.alternate.de/Lenovo/Legion-5-15IRX10-83LY00VUGE-Gaming-Notebook/html/product/100202944",
-      "offer_url": "https://www.alternate.de/Lenovo/Legion-5-15IRX10-83LY00VUGE-Gaming-Notebook/html/product/100202944",
-      "offer_title": "Lenovo Legion 5 15IRX10 (83LY00VUGE), Gaming-Notebook",
-      "image": "https://www.alternate.de/p/200x200/4/4/Lenovo_Legion_5_15IRX10__83LY00VUGE___Gaming_Notebook@@100202944.jpg",
-      "store_name": "Alternate DE",
-      "price_brl": 1999.0,
-      "regular_price_brl": 1999.0,
-      "installment_price_brl": 1999.0,
-      "installments": 1,
-      "coupon": null,
-      "coupon_label": null,
-      "cpu_name": "Intel Core i7-13650HX",
-      "cpu_cores": 14,
-      "cpu_threads": 20,
-      "cpu_boost_ghz": 4.9,
-      "cpu_cache_mb": 24,
-      "cpu_tdp_w": 55,
-      "cpu_single_score": 87,
-      "cpu_multi_score": 16900,
-      "cpu_arch": "Raptor Lake-HX",
-      "has_npu": false,
-      "gpu_name": "NVIDIA GeForce RTX 5070 (8GB • 132W TGP)",
-      "gpu_vram_gb": 8,
-      "gpu_tgp_w": 132,
-      "gpu_bw_gbs": 448,
-      "gpu_fp16_tflops": 39.7,
-      "gpu_brand": "NVIDIA",
-      "gpu_arch": "Blackwell Mobile",
-      "gpu_is_dedicated": true,
-      "is_apple_unified": false,
-      "ram_gb": 16,
-      "ram_type": "DDR5",
-      "ram_max_gb": 64,
-      "ram_soldered": false,
-      "ram_slots": 2,
-      "storage_gb": 1024,
-      "storage_type": "SSD NVMe Gen4",
-      "extra_m2_slots": 1,
-      "screen_inches": 15.6,
-      "screen_res": "1920x1080",
-      "screen_hz": 144,
-      "panel_type": "IPS 100% sRGB",
-      "srgb_pct": 100,
-      "brightness_nits": 350,
-      "weight_kg": 2.25,
-      "thickness_mm": 23.5,
-      "width_mm": 358.0,
-      "depth_mm": 245.0,
-      "battery_wh": 84,
-      "battery_hours_light": 6.2,
-      "battery_hours_heavy": 1.0,
-      "charger_w": 240,
-      "usb_c_pd": true,
-      "ports": [
-        "HDMI",
-        "USB-C",
-        "USB-A 3.2",
-        "Áudio"
-      ],
-      "usb_count": 3,
-      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
-      "keyboard_layout": "QWERTZ (DE)",
-      "keyboard_backlit": true,
-      "keyboard_numpad": true,
-      "os": "Windows 11",
-      "gaming_score": 3872,
-      "workstation_render_score": 18823,
-      "workstation_editing_score": 15506,
-      "workstation_compile_score": 17843,
-      "workstation_score": 17534,
-      "llm_8b_tok_s": 65.7,
-      "llm_14b_tok_s": 19.8,
-      "llm_32b_tok_s": 0.0,
-      "local_inf_score": 3565,
-      "ai_score": 3225,
-      "software_score": 17216,
-      "display_score": 71,
-      "portability_score": 56,
-      "battery_score": 57,
-      "connectivity_score": 98,
-      "upgradeability_score": 100,
-      "price_stats": {
-        "target_price": 1839.08,
-        "min_all_time": 1999.0,
-        "min_90d": 1999.0,
-        "avg_30d": 1999.0,
-        "avg_90d": 1999.0,
-        "median_180d": 1999.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 159.92,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 1999.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
         {
           "date": "2026-11-26",
           "price": 1999.0,
@@ -29944,6 +29772,224 @@
         {
           "date": "2026-11-30",
           "price": 2158.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "asus-rog-strix-g16-g614pr-rv164w-gaming-notebook",
+      "zoom_product_id": "",
+      "name": "ASUS ROG Strix G16 (G614PR-RV164W), Gaming-Notebook",
+      "brand": "Asus",
+      "line": "Asus",
+      "category": "gaming_pro",
+      "href": "https://www.alternate.de/ASUS/ROG-Strix-G16-G614PR-RV164W-Gaming-Notebook/html/product/100210829",
+      "offer_url": "https://www.alternate.de/ASUS/ROG-Strix-G16-G614PR-RV164W-Gaming-Notebook/html/product/100210829",
+      "offer_title": "ASUS ROG Strix G16 (G614PR-RV164W), Gaming-Notebook",
+      "image": "https://www.alternate.de/p/200x200/9/2/ASUS_ROG_Strix_G16__G614PR_RV164W___Gaming_Notebook@@100210829.jpg",
+      "store_name": "Alternate DE",
+      "price_brl": 2199.0,
+      "regular_price_brl": 2399.0,
+      "installment_price_brl": 2199.0,
+      "installments": 1,
+      "coupon": null,
+      "coupon_label": null,
+      "cpu_name": "AMD Ryzen 9 8940HX",
+      "cpu_cores": 8,
+      "cpu_threads": 12,
+      "cpu_boost_ghz": 4.4,
+      "cpu_cache_mb": 12,
+      "cpu_tdp_w": 28,
+      "cpu_single_score": 75,
+      "cpu_multi_score": 9000,
+      "cpu_arch": "Mobile SoC",
+      "has_npu": false,
+      "gpu_name": "NVIDIA GeForce RTX 5070 Ti (12GB • 161W TGP)",
+      "gpu_vram_gb": 12,
+      "gpu_tgp_w": 161,
+      "gpu_bw_gbs": 672,
+      "gpu_fp16_tflops": 52.2,
+      "gpu_brand": "NVIDIA",
+      "gpu_arch": "Blackwell Mobile",
+      "gpu_is_dedicated": true,
+      "is_apple_unified": false,
+      "ram_gb": 16,
+      "ram_type": "DDR5",
+      "ram_max_gb": 64,
+      "ram_soldered": false,
+      "ram_slots": 2,
+      "storage_gb": 512,
+      "storage_type": "SSD NVMe Gen4",
+      "extra_m2_slots": 1,
+      "screen_inches": 15.6,
+      "screen_res": "1920x1080",
+      "screen_hz": 144,
+      "panel_type": "IPS 100% sRGB",
+      "srgb_pct": 100,
+      "brightness_nits": 350,
+      "weight_kg": 2.25,
+      "thickness_mm": 23.5,
+      "width_mm": 358.0,
+      "depth_mm": 245.0,
+      "battery_wh": 68,
+      "battery_hours_light": 5.0,
+      "battery_hours_heavy": 1.0,
+      "charger_w": 170,
+      "usb_c_pd": false,
+      "ports": [
+        "HDMI",
+        "USB-C",
+        "USB-A 3.2",
+        "Áudio"
+      ],
+      "usb_count": 3,
+      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
+      "keyboard_layout": "QWERTZ (DE)",
+      "keyboard_backlit": true,
+      "keyboard_numpad": true,
+      "os": "Windows 11",
+      "gaming_score": 4840,
+      "workstation_render_score": 17478,
+      "workstation_editing_score": 11880,
+      "workstation_compile_score": 11615,
+      "workstation_score": 14040,
+      "llm_8b_tok_s": 100.1,
+      "llm_14b_tok_s": 58.9,
+      "llm_32b_tok_s": 6.9,
+      "local_inf_score": 7387,
+      "ai_score": 6370,
+      "software_score": 13241,
+      "display_score": 71,
+      "portability_score": 56,
+      "battery_score": 46,
+      "connectivity_score": 98,
+      "upgradeability_score": 95,
+      "price_stats": {
+        "target_price": 2023.08,
+        "min_all_time": 2199.0,
+        "min_90d": 2199.0,
+        "avg_30d": 2199.0,
+        "avg_90d": 2199.0,
+        "median_180d": 2199.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 175.92,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 2199.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "gigabyte-aero-x16-2wha3dec65ap-gaming-notebook",
+      "zoom_product_id": "",
+      "name": "GIGABYTE AERO X16 2WHA3DEC65AP, Gaming-Notebook",
+      "brand": "Gigabyte",
+      "line": "Gigabyte",
+      "category": "gaming_pro",
+      "href": "https://www.alternate.de/GIGABYTE/AERO-X16-2WHA3DEC65AP-Gaming-Notebook/html/product/100132506",
+      "offer_url": "https://www.alternate.de/GIGABYTE/AERO-X16-2WHA3DEC65AP-Gaming-Notebook/html/product/100132506",
+      "offer_title": "GIGABYTE AERO X16 2WHA3DEC65AP, Gaming-Notebook",
+      "image": "https://www.alternate.de/p/200x200/6/0/GIGABYTE_AERO_X16_2WHA3DEC65AP__Gaming_Notebook@@100132506.jpg",
+      "store_name": "Alternate DE",
+      "price_brl": 2199.0,
+      "regular_price_brl": 2499.0,
+      "installment_price_brl": 2199.0,
+      "installments": 1,
+      "coupon": null,
+      "coupon_label": null,
+      "cpu_name": "Processador Mobile",
+      "cpu_cores": 8,
+      "cpu_threads": 12,
+      "cpu_boost_ghz": 4.4,
+      "cpu_cache_mb": 12,
+      "cpu_tdp_w": 28,
+      "cpu_single_score": 75,
+      "cpu_multi_score": 9000,
+      "cpu_arch": "Mobile SoC",
+      "has_npu": false,
+      "gpu_name": "NVIDIA GeForce RTX 5070 (8GB • 104W TGP)",
+      "gpu_vram_gb": 8,
+      "gpu_tgp_w": 104,
+      "gpu_bw_gbs": 448,
+      "gpu_fp16_tflops": 36.9,
+      "gpu_brand": "NVIDIA",
+      "gpu_arch": "Blackwell Mobile",
+      "gpu_is_dedicated": true,
+      "is_apple_unified": false,
+      "ram_gb": 32,
+      "ram_type": "DDR5",
+      "ram_max_gb": 64,
+      "ram_soldered": false,
+      "ram_slots": 2,
+      "storage_gb": 2048,
+      "storage_type": "SSD NVMe Gen4",
+      "extra_m2_slots": 1,
+      "screen_inches": 15.6,
+      "screen_res": "1920x1080",
+      "screen_hz": 144,
+      "panel_type": "IPS / WVA",
+      "srgb_pct": 63,
+      "brightness_nits": 250,
+      "weight_kg": 2.25,
+      "thickness_mm": 23.5,
+      "width_mm": 358.0,
+      "depth_mm": 245.0,
+      "battery_wh": 68,
+      "battery_hours_light": 5.0,
+      "battery_hours_heavy": 1.0,
+      "charger_w": 170,
+      "usb_c_pd": false,
+      "ports": [
+        "HDMI",
+        "USB-C",
+        "USB-A 3.2",
+        "Áudio"
+      ],
+      "usb_count": 3,
+      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
+      "keyboard_layout": "QWERTZ (DE)",
+      "keyboard_backlit": true,
+      "keyboard_numpad": true,
+      "os": "Windows 11",
+      "gaming_score": 3456,
+      "workstation_render_score": 13806,
+      "workstation_editing_score": 13240,
+      "workstation_compile_score": 13375,
+      "workstation_score": 13507,
+      "llm_8b_tok_s": 65.7,
+      "llm_14b_tok_s": 19.8,
+      "llm_32b_tok_s": 0.0,
+      "local_inf_score": 3516,
+      "ai_score": 3192,
+      "software_score": 11183,
+      "display_score": 62,
+      "portability_score": 56,
+      "battery_score": 46,
+      "connectivity_score": 98,
+      "upgradeability_score": 100,
+      "price_stats": {
+        "target_price": 2023.08,
+        "min_all_time": 2199.0,
+        "min_90d": 2199.0,
+        "avg_30d": 2199.0,
+        "avg_90d": 2199.0,
+        "median_180d": 2199.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 175.92,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 2199.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -34517,13 +34563,13 @@
       "line": "",
       "category": "midrange",
       "os": "Android",
-      "price_brl": 304.0,
-      "regular_price_brl": 429.0,
+      "price_brl": 307.0,
+      "regular_price_brl": 307.0,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Samsung/Galaxy-A37-5G-128GB-Handy/html/product/100197812",
-      "image_url": "https://www.alternate.de/p/200x200/2/1/Samsung_Galaxy_A37_5G_128GB__Handy@@100197812.jpg",
+      "offer_url": "https://www.alternate.de/Samsung/Galaxy-A37-5G-128GB-Handy/html/product/100198763",
+      "image_url": "https://www.alternate.de/p/200x200/3/6/Samsung_Galaxy_A37_5G_128GB__Handy@@100198763.jpg",
       "num_parcels": 1,
-      "total_parceled_brl": 304.0,
+      "total_parceled_brl": 307.0,
       "soc_name": "Exynos 1480",
       "soc_arch": "Xclipse 530 4nm",
       "soc_nm": 4,
@@ -34567,15 +34613,15 @@
       "connectivity_score": 86,
       "longevity_score": 73,
       "price_stats": {
-        "target_price": 279.68,
+        "target_price": 280.14,
         "min_all_time": 304.0,
         "min_90d": 304.0,
-        "avg_30d": 304.0,
-        "avg_90d": 304.0,
+        "avg_30d": 304.5,
+        "avg_90d": 304.5,
         "median_180d": 304.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 24.32,
+        "vs_avg_90d_pct": 0.8,
+        "vs_min_90d_pct": 1.0,
+        "vs_target_brl": 26.86,
         "status": "normal"
       },
       "history": [
@@ -34610,8 +34656,8 @@
           "eu_live": true
         }
       ],
-      "href": "https://www.alternate.de/Samsung/Galaxy-A37-5G-128GB-Handy/html/product/100197812",
-      "image": "https://www.alternate.de/p/200x200/2/1/Samsung_Galaxy_A37_5G_128GB__Handy@@100197812.jpg",
+      "href": "https://www.alternate.de/Samsung/Galaxy-A37-5G-128GB-Handy/html/product/100198763",
+      "image": "https://www.alternate.de/p/200x200/3/6/Samsung_Galaxy_A37_5G_128GB__Handy@@100198763.jpg",
       "coupon": null,
       "coupon_label": null
     },
@@ -38614,58 +38660,6 @@
       "coupon_label": null
     },
     {
-      "slug": "glorious-series-2-pro-wireless-gaming-mouse-black",
-      "zoom_product_id": "",
-      "kind": "mouse",
-      "name": "Glorious Series 2 PRO Wireless Gaming Mouse - black",
-      "brand": "Glorious",
-      "is_wireless": true,
-      "is_gamer": false,
-      "price_brl": 19.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/glorious-series-2-pro-wireless-gaming-mouse-black/GAMO-1250.html",
-      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw42f64434/images/data/product/GAMO/GAMO-1250/GAMO-1250_d23da8234dcc9281c1edd0319f0ec19fcacfe8df.jpg?sw=500",
-      "perf_score": 48,
-      "build_score": 68,
-      "feature_score": 61,
-      "overall_score": 57,
-      "cb_score": 72,
-      "specs": {
-        "sensor_tier": "Óptico Escritório",
-        "dpi_max": 3200,
-        "weight_g": 90,
-        "polling_hz": 125,
-        "buttons": 3,
-        "connection": "Sem fio 2.4GHz / BT",
-        "summary": "Óptico Escritório • 90g • 125Hz • Sem fio"
-      },
-      "price_stats": {
-        "target_price": 17.91,
-        "min_all_time": 19.9,
-        "min_90d": 19.9,
-        "avg_30d": 19.9,
-        "avg_90d": 19.9,
-        "median_180d": 19.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 1.99,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 19.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "regular_price_brl": 19.9,
-      "href": "https://www.caseking.de/en/glorious-series-2-pro-wireless-gaming-mouse-black/GAMO-1250.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw42f64434/images/data/product/GAMO/GAMO-1250/GAMO-1250_d23da8234dcc9281c1edd0319f0ec19fcacfe8df.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null
-    },
-    {
       "slug": "cherry-xtrfy-m68-wireless",
       "zoom_product_id": "",
       "kind": "mouse",
@@ -40308,6 +40302,58 @@
       "regular_price_brl": 47.0,
       "href": "https://www.caseking.de/en/endgame-gear-xm2w-4k-v2-gaming-mouse-4-000hz-white-frost/GAMO-1303.html",
       "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw776456fd/images/data/product/GAMO/GAMO-1303/GAMO-1303_97565f914b3b802e887b65efaf1a92d84c4a6151.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null
+    },
+    {
+      "slug": "corsair-m65-rgb-ultra-optical-gaming-mouse-black",
+      "zoom_product_id": "",
+      "kind": "mouse",
+      "name": "Corsair M65 RGB Ultra Optical Gaming Mouse - Black",
+      "brand": "Corsair",
+      "is_wireless": false,
+      "is_gamer": false,
+      "price_brl": 49.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/corsair-m65-rgb-ultra-optical-gaming-mouse-black/GAMO-1128.html",
+      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwc3619ecc/images/data/product/GAMO/GAMO-1128/GAMO-1128_b2d5a25ea55f103f5480377800d5983ec1ca32f1.jpg?sw=500",
+      "perf_score": 48,
+      "build_score": 74,
+      "feature_score": 46,
+      "overall_score": 55,
+      "cb_score": 49,
+      "specs": {
+        "sensor_tier": "Óptico Escritório",
+        "dpi_max": 3200,
+        "weight_g": 90,
+        "polling_hz": 125,
+        "buttons": 3,
+        "connection": "Com fio USB",
+        "summary": "Óptico Escritório • 90g • 125Hz • Com fio"
+      },
+      "price_stats": {
+        "target_price": 44.91,
+        "min_all_time": 49.9,
+        "min_90d": 49.9,
+        "avg_30d": 49.9,
+        "avg_90d": 49.9,
+        "median_180d": 49.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 4.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 49.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "regular_price_brl": 49.9,
+      "href": "https://www.caseking.de/en/corsair-m65-rgb-ultra-optical-gaming-mouse-black/GAMO-1128.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwc3619ecc/images/data/product/GAMO/GAMO-1128/GAMO-1128_b2d5a25ea55f103f5480377800d5983ec1ca32f1.jpg?sw=500",
       "coupon": null,
       "coupon_label": null
     },
@@ -49139,8 +49185,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "11:09:16",
-    "last_sitewise_test_at": "2026-11-30 11:09:19",
+    "scanned_at": "11:14:26",
+    "last_sitewise_test_at": "2026-11-30 11:14:28",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -49168,7 +49214,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.2,
+        "age_hours": 0.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -49211,7 +49257,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -49254,7 +49300,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.4,
+        "age_hours": 17.5,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
         "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -49271,7 +49317,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (17.4h) sem confirmação de estoque ativo na Lenovo"
+        "deal_status_reason": "Oferta antiga (17.5h) sem confirmação de estoque ativo na Lenovo"
       },
       {
         "post_id": "mydealz_de/2885704",
@@ -49293,7 +49339,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.9,
+        "age_hours": 12.0,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -49309,7 +49355,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (11.9h) sem confirmação de estoque ativo na ASUS"
+        "deal_status_reason": "Oferta antiga (12.0h) sem confirmação de estoque ativo na ASUS"
       },
       {
         "post_id": "dealabs_fr/3474914",
@@ -49331,7 +49377,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.7,
+        "age_hours": 10.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -49348,7 +49394,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (10.7h) sem confirmação de estoque ativo na AliExpress"
+        "deal_status_reason": "Oferta antiga (10.8h) sem confirmação de estoque ativo na AliExpress"
       },
       {
         "post_id": "dealabs_fr/3474909",
@@ -49409,7 +49455,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.9,
+        "age_hours": 11.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -49426,7 +49472,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (10.9h) sem confirmação de estoque ativo na AliExpress"
+        "deal_status_reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na AliExpress"
       },
       {
         "post_id": "mydealz_de/2885105",
@@ -49448,7 +49494,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.2,
+        "age_hours": 35.3,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
         "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -49469,7 +49515,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "mydealz_de/2885057",
@@ -49491,12 +49537,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.9,
+        "age_hours": 37.0,
         "matched_kind": "mobo",
-        "matched_slug": "asus-prime-b550m-a-wi-fi-ii-amd-b550-motherboard-socket-am4",
-        "matched_name": "ASUS Prime B550M-A Wi-Fi II, AMD B550 Motherboard - Socket AM4",
-        "hb_price_brl": 124.9,
-        "savings_vs_hb_brl": 17.91,
+        "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
+        "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
+        "hb_price_brl": 144.9,
+        "savings_vs_hb_brl": 37.91,
         "item_specs": {
           "brand": "ASUS",
           "socket": "AM4",
@@ -49512,7 +49558,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "dealabs_fr/3473854",
@@ -49534,7 +49580,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.0,
+        "age_hours": 43.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060",
         "matched_name": "RTX 5060",
@@ -49550,7 +49596,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Grosbill"
+        "deal_status_reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Grosbill"
       }
     ],
     "best_by_slug": {},
@@ -49575,7 +49621,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -49610,7 +49656,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.5,
+        "age_hours": 20.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -49645,7 +49691,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 42.9,
+        "age_hours": 43.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -49680,7 +49726,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.2,
+        "age_hours": 45.3,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -49705,9 +49751,9 @@
         "store_name": "Boulanger",
         "post_url": "https://www.dealabs.com/share-deal/3475282",
         "timestamp": "2026-11-30T11:09:04+00:00",
-        "title": "Airfryer DREAME Tasti vert",
-        "head_text": "Airfryer DREAME Tasti vert 74.99 €",
-        "raw_text": "Airfryer DREAME Tasti vert - Boulanger - 74.99 €",
+        "title": "Airfryer Dreame Tasti vert",
+        "head_text": "Airfryer Dreame Tasti vert 74.99 €",
+        "raw_text": "Airfryer Dreame Tasti vert - Boulanger - 74.99 €",
         "price_brl": 74.99,
         "raw_price_brl": 99.0,
         "discount_applied": 24.01,
@@ -49767,7 +49813,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.2,
+        "age_hours": 3.3,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -49816,7 +49862,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.8,
+        "age_hours": 4.9,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -49865,7 +49911,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.7,
+        "age_hours": 7.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -49914,7 +49960,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.4,
+        "age_hours": 23.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -49942,55 +49988,6 @@
         "savings_vs_hb_brl": 0.0,
         "requires_coupon": false,
         "promo_price_brl": 47.99
-      },
-      {
-        "post_id": "mydealz_de/2884706",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Cosori Deutschland",
-        "post_url": "https://www.mydealz.de/share-deal/2884706",
-        "timestamp": "2026-11-28T11:11:04+00:00",
-        "title": "COSORI Turbo Tower 10,8-Liter Heißluftfritteuse Standard Airfryer",
-        "head_text": "COSORI Turbo Tower 10,8-Liter Heißluftfritteuse Standard Airfryer 119.99 €",
-        "raw_text": "COSORI Turbo Tower 10,8-Liter Heißluftfritteuse Standard Airfryer - Cosori Deutschland - 119.99 €",
-        "price_brl": 119.99,
-        "raw_price_brl": 145.98,
-        "discount_applied": 25.99,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2884706",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 48.0,
-        "misc_category": "air_fryer",
-        "misc_specs": {
-          "brand": "Air Fryer",
-          "liters": 0.0,
-          "is_oven": false,
-          "is_digital": false,
-          "watts": 1500,
-          "price_per_liter": 0.0,
-          "summary": "Air Fryer • Cesto • Mecânica • 1500W"
-        },
-        "matched_kind": "air_fryer",
-        "brand": "Air Fryer",
-        "item_specs": {
-          "brand": "Air Fryer",
-          "liters": 0.0,
-          "is_oven": false,
-          "is_digital": false,
-          "watts": 1500,
-          "price_per_liter": 0.0,
-          "summary": "Air Fryer • Cesto • Mecânica • 1500W"
-        },
-        "matched_slug": "ariete-heissluftfritteuse-und-mini-ofen-3in1-vintage-blue",
-        "matched_name": "Ariete Heißluftfritteuse und Mini-Ofen 3in1 Vintage Blue",
-        "hb_price_brl": 119.0,
-        "savings_vs_hb_brl": -0.99,
-        "requires_coupon": false,
-        "promo_price_brl": 119.99
       }
     ],
     "misc_channels": [
@@ -50046,6 +50043,30 @@
     ],
     "recent_feed": [
       {
+        "post_id": "dealabs_fr/3475282",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Boulanger",
+        "post_url": "https://www.dealabs.com/share-deal/3475282",
+        "timestamp": "2026-11-30T11:09:04+00:00",
+        "title": "Airfryer Dreame Tasti vert",
+        "head_text": "Airfryer Dreame Tasti vert 74.99 €",
+        "raw_text": "Airfryer Dreame Tasti vert - Boulanger - 74.99 €",
+        "price_brl": 74.99,
+        "raw_price_brl": 99.0,
+        "discount_applied": 24.01,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3475282",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "requires_coupon": false,
+        "promo_price_brl": 74.99
+      },
+      {
         "post_id": "mydealz_de/2886007",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -50065,7 +50086,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -50089,30 +50110,6 @@
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
       },
       {
-        "post_id": "dealabs_fr/3475282",
-        "channel_id": "dealabs_fr",
-        "channel_name": "Dealabs FR",
-        "store_name": "Boulanger",
-        "post_url": "https://www.dealabs.com/share-deal/3475282",
-        "timestamp": "2026-11-30T11:09:04+00:00",
-        "title": "Airfryer DREAME Tasti vert",
-        "head_text": "Airfryer DREAME Tasti vert 74.99 €",
-        "raw_text": "Airfryer DREAME Tasti vert - Boulanger - 74.99 €",
-        "price_brl": 74.99,
-        "raw_price_brl": 99.0,
-        "discount_applied": 24.01,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.dealabs.com/share-deal/3475282",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 0.1,
-        "requires_coupon": false,
-        "promo_price_brl": 74.99
-      },
-      {
         "post_id": "mydealz_de/2886005",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -50132,7 +50129,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.2,
+        "age_hours": 0.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -50180,30 +50177,6 @@
         "promo_price_brl": 472.47
       },
       {
-        "post_id": "dealabs_fr/3475037",
-        "channel_id": "dealabs_fr",
-        "channel_name": "Dealabs FR",
-        "store_name": "SharkNinja",
-        "post_url": "https://www.dealabs.com/share-deal/3475037",
-        "timestamp": "2026-11-30T07:57:42+00:00",
-        "title": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc",
-        "head_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc 114.39 €",
-        "raw_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc - SharkNinja - 114.39 €",
-        "price_brl": 114.39,
-        "raw_price_brl": 114.39,
-        "discount_applied": 0.0,
-        "coupon_code": "DEALSBF",
-        "coupon_info": "Code: DEALSBF",
-        "buy_url": "https://www.dealabs.com/share-deal/3475037",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 3.2,
-        "requires_coupon": true,
-        "promo_price_brl": 114.39
-      },
-      {
         "post_id": "mydealz_de/2885843",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -50226,6 +50199,30 @@
         "age_hours": 3.3,
         "requires_coupon": false,
         "promo_price_brl": 379.0
+      },
+      {
+        "post_id": "dealabs_fr/3475037",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "SharkNinja",
+        "post_url": "https://www.dealabs.com/share-deal/3475037",
+        "timestamp": "2026-11-30T07:57:42+00:00",
+        "title": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc",
+        "head_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc 114.39 €",
+        "raw_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc - SharkNinja - 114.39 €",
+        "price_brl": 114.39,
+        "raw_price_brl": 114.39,
+        "discount_applied": 0.0,
+        "coupon_code": "DEALSBF",
+        "coupon_info": "Code: DEALSBF",
+        "buy_url": "https://www.dealabs.com/share-deal/3475037",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 3.3,
+        "requires_coupon": true,
+        "promo_price_brl": 114.39
       },
       {
         "post_id": "mydealz_de/2885829",
@@ -50271,7 +50268,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.3,
+        "age_hours": 4.4,
         "requires_coupon": true,
         "promo_price_brl": 855.95
       },
@@ -50295,7 +50292,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.8,
+        "age_hours": 4.9,
         "requires_coupon": true,
         "promo_price_brl": 110.49
       },
@@ -50319,7 +50316,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.7,
+        "age_hours": 7.8,
         "requires_coupon": false,
         "promo_price_brl": 254.0
       },
@@ -50343,7 +50340,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.7,
+        "age_hours": 10.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -50360,7 +50357,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (10.7h) sem confirmação de estoque ativo na AliExpress"
+        "deal_status_reason": "Oferta antiga (10.8h) sem confirmação de estoque ativo na AliExpress"
       },
       {
         "post_id": "dealabs_fr/3474912",
@@ -50382,7 +50379,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.9,
+        "age_hours": 11.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -50399,7 +50396,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (10.9h) sem confirmação de estoque ativo na AliExpress"
+        "deal_status_reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na AliExpress"
       },
       {
         "post_id": "dealabs_fr/3474909",
@@ -50460,7 +50457,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.9,
+        "age_hours": 12.0,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -50476,7 +50473,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (11.9h) sem confirmação de estoque ativo na ASUS"
+        "deal_status_reason": "Oferta antiga (12.0h) sem confirmação de estoque ativo na ASUS"
       },
       {
         "post_id": "mydealz_de/2885602",
@@ -50498,7 +50495,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.3,
+        "age_hours": 15.4,
         "requires_coupon": false,
         "promo_price_brl": 86.51
       },
@@ -50522,7 +50519,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.5,
+        "age_hours": 15.6,
         "requires_coupon": true,
         "promo_price_brl": 646.95
       },
@@ -50546,7 +50543,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.1,
+        "age_hours": 16.2,
         "requires_coupon": true,
         "promo_price_brl": 1610.0
       },
@@ -50570,7 +50567,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.3,
+        "age_hours": 16.4,
         "requires_coupon": false,
         "promo_price_brl": 669.0
       },
@@ -50594,7 +50591,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.2,
         "requires_coupon": false,
         "promo_price_brl": 1099.0
       },
@@ -50618,7 +50615,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.4,
+        "age_hours": 17.5,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
         "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -50635,7 +50632,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (17.4h) sem confirmação de estoque ativo na Lenovo"
+        "deal_status_reason": "Oferta antiga (17.5h) sem confirmação de estoque ativo na Lenovo"
       },
       {
         "post_id": "dealabs_fr/3474596",
@@ -50657,7 +50654,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.5,
+        "age_hours": 20.6,
         "requires_coupon": false,
         "promo_price_brl": 499.0
       },
@@ -50681,7 +50678,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.1,
+        "age_hours": 21.2,
         "requires_coupon": true,
         "promo_price_brl": 539.0
       },
@@ -50705,7 +50702,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.4,
+        "age_hours": 23.5,
         "requires_coupon": false,
         "promo_price_brl": 47.99
       },
@@ -50729,33 +50726,9 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.3,
+        "age_hours": 25.4,
         "requires_coupon": false,
         "promo_price_brl": 99.9
-      },
-      {
-        "post_id": "mydealz_de/2885240",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "your next IT",
-        "post_url": "https://www.mydealz.de/share-deal/2885240",
-        "timestamp": "2026-11-29T09:24:36+00:00",
-        "title": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT]",
-        "head_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] 46.80 €",
-        "raw_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] - your next IT - 46.80 €",
-        "price_brl": 46.8,
-        "raw_price_brl": 46.8,
-        "discount_applied": 0.0,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2885240",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 25.7,
-        "requires_coupon": false,
-        "promo_price_brl": 46.8
       },
       {
         "post_id": "mydealz_de/2885243",
@@ -50780,6 +50753,30 @@
         "age_hours": 25.7,
         "requires_coupon": false,
         "promo_price_brl": 14.99
+      },
+      {
+        "post_id": "mydealz_de/2885240",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "your next IT",
+        "post_url": "https://www.mydealz.de/share-deal/2885240",
+        "timestamp": "2026-11-29T09:24:36+00:00",
+        "title": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT]",
+        "head_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] 46.80 €",
+        "raw_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] - your next IT - 46.80 €",
+        "price_brl": 46.8,
+        "raw_price_brl": 46.8,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2885240",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 25.8,
+        "requires_coupon": false,
+        "promo_price_brl": 46.8
       },
       {
         "post_id": "mydealz_de/2885239",
@@ -50825,7 +50822,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.7,
+        "age_hours": 27.8,
         "requires_coupon": true,
         "promo_price_brl": 405.0
       },
@@ -50849,7 +50846,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 28.2,
+        "age_hours": 28.3,
         "requires_coupon": true,
         "promo_price_brl": 2297.44
       },
@@ -50873,7 +50870,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.2,
+        "age_hours": 35.3,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
         "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -50894,7 +50891,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "mydealz_de/2885103",
@@ -50916,7 +50913,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.2,
+        "age_hours": 35.3,
         "requires_coupon": false,
         "promo_price_brl": 84.99
       },
@@ -50940,12 +50937,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.9,
+        "age_hours": 37.0,
         "matched_kind": "mobo",
-        "matched_slug": "asus-prime-b550m-a-wi-fi-ii-amd-b550-motherboard-socket-am4",
-        "matched_name": "ASUS Prime B550M-A Wi-Fi II, AMD B550 Motherboard - Socket AM4",
-        "hb_price_brl": 124.9,
-        "savings_vs_hb_brl": 17.91,
+        "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
+        "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
+        "hb_price_brl": 144.9,
+        "savings_vs_hb_brl": 37.91,
         "item_specs": {
           "brand": "ASUS",
           "socket": "AM4",
@@ -50961,7 +50958,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "unverified",
-        "deal_status_reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR"
+        "deal_status_reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "dealabs_fr/3473863",
@@ -50983,7 +50980,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 42.9,
+        "age_hours": 43.0,
         "requires_coupon": true,
         "promo_price_brl": 749.9
       },
@@ -51007,7 +51004,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.0,
+        "age_hours": 43.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060",
         "matched_name": "RTX 5060",
@@ -51023,7 +51020,7 @@
         "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Grosbill"
+        "deal_status_reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Grosbill"
       },
       {
         "post_id": "mydealz_de/2883917",
@@ -51045,7 +51042,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.2,
+        "age_hours": 45.3,
         "requires_coupon": false,
         "promo_price_brl": 256.7
       },
@@ -51069,7 +51066,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.8,
+        "age_hours": 45.9,
         "requires_coupon": true,
         "promo_price_brl": 63.99
       },
@@ -51093,33 +51090,9 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.8,
+        "age_hours": 47.9,
         "requires_coupon": true,
         "promo_price_brl": 583.98
-      },
-      {
-        "post_id": "mydealz_de/2884706",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Cosori Deutschland",
-        "post_url": "https://www.mydealz.de/share-deal/2884706",
-        "timestamp": "2026-11-28T11:11:04+00:00",
-        "title": "COSORI Turbo Tower 10,8-Liter Heißluftfritteuse Standard Airfryer",
-        "head_text": "COSORI Turbo Tower 10,8-Liter Heißluftfritteuse Standard Airfryer 119.99 €",
-        "raw_text": "COSORI Turbo Tower 10,8-Liter Heißluftfritteuse Standard Airfryer - Cosori Deutschland - 119.99 €",
-        "price_brl": 119.99,
-        "raw_price_brl": 145.98,
-        "discount_applied": 25.99,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2884706",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 48.0,
-        "requires_coupon": false,
-        "promo_price_brl": 119.99
       }
     ],
     "coupon_status": {
@@ -52451,27 +52424,27 @@
         },
         "dealabs_fr/3473854": {
           "status": "expired",
-          "reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Grosbill",
+          "reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Grosbill",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Grosbill",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-          "tested_ts": 1796036959.060986,
-          "updated_at": "2026-11-30 11:09:19"
+          "tested_ts": 1796037268.507109,
+          "updated_at": "2026-11-30 11:14:28"
         },
         "https://www.dealabs.com/share-deal/3473854": {
           "status": "expired",
-          "reason": "Oferta antiga (43.0h) sem confirmação de estoque ativo na Grosbill",
+          "reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo na Grosbill",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Grosbill",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-twin-x2-v2-8-go-gddr7-dlss-4-3473854",
-          "tested_ts": 1796036959.060986,
-          "updated_at": "2026-11-30 11:09:19"
+          "tested_ts": 1796037268.507109,
+          "updated_at": "2026-11-30 11:14:28"
         },
         "chollometro_es/2095389": {
           "status": "untested",
@@ -52499,51 +52472,51 @@
         },
         "mydealz_de/2885057": {
           "status": "expired",
-          "reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-          "tested_ts": 1796036959.638912,
-          "updated_at": "2026-11-30 11:09:19"
+          "tested_ts": 1796037268.436326,
+          "updated_at": "2026-11-30 11:14:28"
         },
         "https://www.mydealz.de/share-deal/2885057": {
           "status": "expired",
-          "reason": "Oferta antiga (36.9h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (37.0h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057",
-          "tested_ts": 1796036959.638912,
-          "updated_at": "2026-11-30 11:09:19"
+          "tested_ts": 1796037268.436326,
+          "updated_at": "2026-11-30 11:14:28"
         },
         "mydealz_de/2885105": {
           "status": "expired",
-          "reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
-          "tested_ts": 1796036958.0339162,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.3992574,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.mydealz.de/share-deal/2885105": {
           "status": "expired",
-          "reason": "Oferta antiga (35.2h) sem confirmação de estoque ativo na Amazon BR",
+          "reason": "Oferta antiga (35.3h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
-          "tested_ts": 1796036958.0339162,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.3992574,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "mydealz_de/2885321": {
           "status": "expired",
@@ -52571,75 +52544,75 @@
         },
         "mydealz_de/2885524": {
           "status": "expired",
-          "reason": "Oferta antiga (17.4h) sem confirmação de estoque ativo na Lenovo",
+          "reason": "Oferta antiga (17.5h) sem confirmação de estoque ativo na Lenovo",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Lenovo",
           "final_url": "https://www.mydealz.de/deals/lenovo-loq-17i-gen-10-173-fhd-ips-165hz-i7-14700hx-24gb-ddr5-512gb-ssd-rtx-5070-115w-ohne-os-legion-rucksack-gb700-2885524",
-          "tested_ts": 1796036957.8730361,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.0433872,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.mydealz.de/share-deal/2885524": {
           "status": "expired",
-          "reason": "Oferta antiga (17.4h) sem confirmação de estoque ativo na Lenovo",
+          "reason": "Oferta antiga (17.5h) sem confirmação de estoque ativo na Lenovo",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "Lenovo",
           "final_url": "https://www.mydealz.de/deals/lenovo-loq-17i-gen-10-173-fhd-ips-165hz-i7-14700hx-24gb-ddr5-512gb-ssd-rtx-5070-115w-ohne-os-legion-rucksack-gb700-2885524",
-          "tested_ts": 1796036957.8730361,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.0433872,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "mydealz_de/2885704": {
           "status": "expired",
-          "reason": "Oferta antiga (11.9h) sem confirmação de estoque ativo na ASUS",
+          "reason": "Oferta antiga (12.0h) sem confirmação de estoque ativo na ASUS",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "ASUS",
           "final_url": "https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
-          "tested_ts": 1796036957.9005966,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.3761344,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.mydealz.de/share-deal/2885704": {
           "status": "expired",
-          "reason": "Oferta antiga (11.9h) sem confirmação de estoque ativo na ASUS",
+          "reason": "Oferta antiga (12.0h) sem confirmação de estoque ativo na ASUS",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "ASUS",
           "final_url": "https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
-          "tested_ts": 1796036957.9005966,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.3761344,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "dealabs_fr/3474912": {
           "status": "expired",
-          "reason": "Oferta antiga (10.9h) sem confirmação de estoque ativo na AliExpress",
+          "reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na AliExpress",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
-          "tested_ts": 1796036958.0067382,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.6102426,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.dealabs.com/share-deal/3474912": {
           "status": "expired",
-          "reason": "Oferta antiga (10.9h) sem confirmação de estoque ativo na AliExpress",
+          "reason": "Oferta antiga (11.0h) sem confirmação de estoque ativo na AliExpress",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
-          "tested_ts": 1796036958.0067382,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.6102426,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "dealabs_fr/3474909": {
           "status": "expired",
@@ -52650,8 +52623,8 @@
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9800x3d-3474909",
-          "tested_ts": 1796036958.1611836,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.2196124,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.dealabs.com/share-deal/3474909": {
           "status": "expired",
@@ -52662,32 +52635,32 @@
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9800x3d-3474909",
-          "tested_ts": 1796036958.1611836,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.2196124,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "dealabs_fr/3474914": {
           "status": "expired",
-          "reason": "Oferta antiga (10.7h) sem confirmação de estoque ativo na AliExpress",
+          "reason": "Oferta antiga (10.8h) sem confirmação de estoque ativo na AliExpress",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9700x-3474914",
-          "tested_ts": 1796036958.1376905,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.460654,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.dealabs.com/share-deal/3474914": {
           "status": "expired",
-          "reason": "Oferta antiga (10.7h) sem confirmação de estoque ativo na AliExpress",
+          "reason": "Oferta antiga (10.8h) sem confirmação de estoque ativo na AliExpress",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9700x-3474914",
-          "tested_ts": 1796036958.1376905,
-          "updated_at": "2026-11-30 11:09:18"
+          "tested_ts": 1796037267.460654,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "mydealz_de/2886005": {
           "status": "untested",
@@ -52698,8 +52671,8 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/gigabyte-b860m-e-gen5-mainboard-fur-intel-core-ultra-cpus-fur-8046eur-amazon-2886005",
-          "tested_ts": 1796036957.3646388,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.361959,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.mydealz.de/share-deal/2886005": {
           "status": "untested",
@@ -52710,8 +52683,8 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/gigabyte-b860m-e-gen5-mainboard-fur-intel-core-ultra-cpus-fur-8046eur-amazon-2886005",
-          "tested_ts": 1796036957.3646388,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.361959,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "mydealz_de/2886007": {
           "status": "untested",
@@ -52722,8 +52695,8 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-rog-strix-x870e-h-gaming-wifi7-mainboard-sockel-am5-2886007",
-          "tested_ts": 1796036957.9122598,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.3881104,
+          "updated_at": "2026-11-30 11:14:27"
         },
         "https://www.mydealz.de/share-deal/2886007": {
           "status": "untested",
@@ -52734,11 +52707,11 @@
           "coupon_status": "unverified",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/asus-rog-strix-x870e-h-gaming-wifi7-mainboard-sockel-am5-2886007",
-          "tested_ts": 1796036957.9122598,
-          "updated_at": "2026-11-30 11:09:17"
+          "tested_ts": 1796037267.3881104,
+          "updated_at": "2026-11-30 11:14:27"
         }
       },
-      "updated_at": "2026-11-30 11:09:19",
+      "updated_at": "2026-11-30 11:14:28",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -52758,11 +52731,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 1103,
+          "seen_count": 1105,
           "first_seen_ts": 1795695023.0,
           "last_seen_ts": 1795974178.0,
           "sample_info": "Code: BLACKFRIDAY1",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "10DES129": {
           "store_key": null,
@@ -52842,11 +52815,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 748,
+          "seen_count": 749,
           "first_seen_ts": 1795612973.0,
           "last_seen_ts": 1795998275.0,
           "sample_info": "Code: FRBF23",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "11FRBF60": {
           "store_key": null,
@@ -52854,11 +52827,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1120,
+          "seen_count": 1121,
           "first_seen_ts": 1795601779.0,
           "last_seen_ts": 1795997167.0,
           "sample_info": "Code: 11FRBF60",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "RSTRCW26": {
           "store_key": null,
@@ -52950,11 +52923,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 513,
+          "seen_count": 514,
           "first_seen_ts": 1795734142.0,
           "last_seen_ts": 1795997742.0,
           "sample_info": "Code: FRBF40",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "DEBF40": {
           "store_key": null,
@@ -53046,11 +53019,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 155,
+          "seen_count": 157,
           "first_seen_ts": 1795772584.0,
           "last_seen_ts": 1796025462.0,
           "sample_info": "Code: DEALSBF",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "PERFECTEBAY3": {
           "store_key": null,
@@ -53118,11 +53091,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 464,
+          "seen_count": 465,
           "first_seen_ts": 1795791080.0,
           "last_seen_ts": 1795864878.0,
           "sample_info": "Code: BLACKDEAL",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "CG1000": {
           "store_key": null,
@@ -53226,11 +53199,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 430,
+          "seen_count": 431,
           "first_seen_ts": 1795872187.0,
           "last_seen_ts": 1795872187.0,
           "sample_info": "Code: Paul20",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "NBB150": {
           "store_key": null,
@@ -53238,11 +53211,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 328,
+          "seen_count": 329,
           "first_seen_ts": 1795937337.0,
           "last_seen_ts": 1795937337.0,
           "sample_info": "Code: NBB150",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "SPECIAL04": {
           "store_key": null,
@@ -53250,11 +53223,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 251,
+          "seen_count": 252,
           "first_seen_ts": 1795960947.0,
           "last_seen_ts": 1795960947.0,
           "sample_info": "Code: SPECIAL04",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "BF26": {
           "store_key": null,
@@ -53262,11 +53235,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 191,
+          "seen_count": 192,
           "first_seen_ts": 1795979048.0,
           "last_seen_ts": 1795979048.0,
           "sample_info": "Code: BF26",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "MTSPAR-75FZG": {
           "store_key": null,
@@ -53274,11 +53247,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 184,
+          "seen_count": 185,
           "first_seen_ts": 1795981234.0,
           "last_seen_ts": 1795981234.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "FR2026BF": {
           "store_key": null,
@@ -53286,11 +53259,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 103,
+          "seen_count": 104,
           "first_seen_ts": 1795882617.0,
           "last_seen_ts": 1795882617.0,
           "sample_info": "Code: FR2026BF",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         },
         "MEGADEAL": {
           "store_key": null,
@@ -53298,11 +53271,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 51,
+          "seen_count": 52,
           "first_seen_ts": 1796021541.0,
           "last_seen_ts": 1796021541.0,
           "sample_info": "Code: MEGADEAL",
-          "updated_at": "2026-11-30 11:09:16"
+          "updated_at": "2026-11-30 11:14:26"
         }
       }
     }
