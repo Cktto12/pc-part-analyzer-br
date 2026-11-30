@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "14:04:18",
-  "last_sitewise_test_at": "2026-11-30 14:04:20",
+  "scanned_at": "14:08:59",
+  "last_sitewise_test_at": "2026-11-30 14:09:00",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -27,10 +27,10 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2886005",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.1,
+      "age_hours": 3.2,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -48,10 +48,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 80.46,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2886007",
@@ -70,7 +70,7 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2886007",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
       "age_hours": 3.1,
@@ -91,10 +91,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 264.99,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3475397",
@@ -116,7 +116,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.7,
+      "age_hours": 0.8,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -174,44 +174,6 @@
       "deal_status_reason": "Oferta antiga (20.2h) sem confirmação de estoque ativo na Lenovo"
     },
     {
-      "post_id": "mydealz_de/2885704",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "ASUS",
-      "post_url": "https://www.mydealz.de/share-deal/2885704",
-      "timestamp": "2026-11-29T23:13:52+00:00",
-      "title": "ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€",
-      "head_text": "ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€ 588.97 €",
-      "raw_text": "ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€ - ASUS - 588.97 €",
-      "price_brl": 588.97,
-      "raw_price_brl": 679.0,
-      "discount_applied": 90.03,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2885704",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 14.8,
-      "matched_kind": "gpu",
-      "matched_slug": "rx-9060-xt-16gb",
-      "matched_name": "RX 9060 XT 16GB",
-      "hb_price_brl": 737.0,
-      "savings_vs_hb_brl": 148.03,
-      "item_specs": {
-        "brand": "AMD",
-        "vram_gb": 16
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 588.97,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (14.7h) sem confirmação de estoque ativo na ASUS"
-    },
-    {
       "post_id": "dealabs_fr/3474914",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -235,8 +197,8 @@
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
-      "hb_price_brl": 264.0,
-      "savings_vs_hb_brl": 80.02,
+      "hb_price_brl": 345.0,
+      "savings_vs_hb_brl": 161.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -249,6 +211,44 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (13.5h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "mydealz_de/2885704",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "ASUS",
+      "post_url": "https://www.mydealz.de/share-deal/2885704",
+      "timestamp": "2026-11-29T23:13:52+00:00",
+      "title": "ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€",
+      "head_text": "ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€ 588.97 €",
+      "raw_text": "ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€ - ASUS - 588.97 €",
+      "price_brl": 588.97,
+      "raw_price_brl": 679.0,
+      "discount_applied": 90.03,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2885704",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 14.9,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9060-xt-16gb",
+      "matched_name": "RX 9060 XT 16GB",
+      "hb_price_brl": 737.0,
+      "savings_vs_hb_brl": 148.03,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 588.97,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (14.7h) sem confirmação de estoque ativo na ASUS"
     },
     {
       "post_id": "dealabs_fr/3474909",
@@ -274,8 +274,8 @@
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 379.0,
-      "savings_vs_hb_brl": 70.15,
+      "hb_price_brl": 434.0,
+      "savings_vs_hb_brl": 125.15,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -309,7 +309,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.8,
+      "age_hours": 13.9,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -348,7 +348,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.1,
+      "age_hours": 38.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
       "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -434,7 +434,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.9,
+      "age_hours": 46.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -475,7 +475,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.0,
+      "age_hours": 20.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -489,8 +489,8 @@
       },
       "requires_coupon": false,
       "promo_price_brl": 1099.0,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -513,7 +513,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.4,
+      "age_hours": 23.5,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -527,8 +527,8 @@
       },
       "requires_coupon": false,
       "promo_price_brl": 499.0,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -551,7 +551,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.8,
+      "age_hours": 45.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -565,8 +565,8 @@
       },
       "requires_coupon": true,
       "promo_price_brl": 749.9,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (45.8h) sem confirmação de estoque ativo na Oppo",
+      "is_expired": true,
       "coupon_status": "unverified"
     }
   ],
@@ -592,7 +592,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.1,
+      "age_hours": 1.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -620,8 +620,8 @@
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
       "promo_price_brl": 63.99,
-      "is_expired": false,
       "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+      "is_expired": false,
       "coupon_status": "none"
     },
     {
@@ -644,7 +644,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -672,8 +672,8 @@
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
       "promo_price_brl": 74.99,
-      "is_expired": false,
       "deal_status_reason": "Estoque/preço na Boulanger não pôde ser confirmado automaticamente",
+      "is_expired": false,
       "coupon_status": "none"
     },
     {
@@ -696,7 +696,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.1,
+      "age_hours": 6.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -724,8 +724,8 @@
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": true,
       "promo_price_brl": 114.39,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
+      "is_expired": true,
       "coupon_status": "unverified"
     },
     {
@@ -748,7 +748,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.7,
+      "age_hours": 7.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -776,8 +776,8 @@
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": true,
       "promo_price_brl": 110.49,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (7.7h) sem confirmação de estoque ativo na SharkNinja",
+      "is_expired": true,
       "coupon_status": "unverified"
     },
     {
@@ -800,7 +800,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.6,
+      "age_hours": 10.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -828,8 +828,8 @@
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
       "promo_price_brl": 254.0,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -852,7 +852,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.3,
+      "age_hours": 26.4,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -880,8 +880,8 @@
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
       "promo_price_brl": 47.99,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (26.3h) sem confirmação de estoque ativo na Carrefour",
+      "is_expired": true,
       "coupon_status": "none"
     }
   ],
@@ -957,7 +957,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.7,
+      "age_hours": 0.8,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -995,11 +995,11 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.1,
+      "age_hours": 1.2,
       "requires_coupon": false,
       "promo_price_brl": 63.99,
-      "is_expired": false,
       "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+      "is_expired": false,
       "coupon_status": "none"
     },
     {
@@ -1047,11 +1047,11 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.0,
       "requires_coupon": false,
       "promo_price_brl": 74.99,
-      "is_expired": false,
       "deal_status_reason": "Estoque/preço na Boulanger não pôde ser confirmado automaticamente",
+      "is_expired": false,
       "coupon_status": "none"
     },
     {
@@ -1071,7 +1071,7 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2886007",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
       "age_hours": 3.1,
@@ -1092,10 +1092,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 264.99,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2886005",
@@ -1114,10 +1114,10 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2886005",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.1,
+      "age_hours": 3.2,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -1135,10 +1135,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 80.46,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3475076",
@@ -1185,11 +1185,11 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.1,
+      "age_hours": 6.2,
       "requires_coupon": true,
       "promo_price_brl": 114.39,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
+      "is_expired": true,
       "coupon_status": "unverified"
     },
     {
@@ -1212,7 +1212,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.2,
+      "age_hours": 6.3,
       "requires_coupon": false,
       "promo_price_brl": 379.0,
       "is_expired": false
@@ -1262,7 +1262,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.2,
+      "age_hours": 7.3,
       "requires_coupon": true,
       "promo_price_brl": 855.95,
       "is_expired": false
@@ -1287,11 +1287,11 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.7,
+      "age_hours": 7.8,
       "requires_coupon": true,
       "promo_price_brl": 110.49,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (7.7h) sem confirmação de estoque ativo na SharkNinja",
+      "is_expired": true,
       "coupon_status": "unverified"
     },
     {
@@ -1314,11 +1314,11 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.6,
+      "age_hours": 10.7,
       "requires_coupon": false,
       "promo_price_brl": 254.0,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -1345,8 +1345,8 @@
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
-      "hb_price_brl": 264.0,
-      "savings_vs_hb_brl": 80.02,
+      "hb_price_brl": 345.0,
+      "savings_vs_hb_brl": 161.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -1380,7 +1380,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.8,
+      "age_hours": 13.9,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1423,8 +1423,8 @@
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 379.0,
-      "savings_vs_hb_brl": 70.15,
+      "hb_price_brl": 434.0,
+      "savings_vs_hb_brl": 125.15,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -1458,7 +1458,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 14.8,
+      "age_hours": 14.9,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -1521,7 +1521,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.4,
+      "age_hours": 18.5,
       "requires_coupon": true,
       "promo_price_brl": 646.95,
       "is_expired": false
@@ -1546,7 +1546,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.2,
+      "age_hours": 19.3,
       "requires_coupon": false,
       "promo_price_brl": 669.0,
       "is_expired": false
@@ -1571,11 +1571,11 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.0,
+      "age_hours": 20.1,
       "requires_coupon": false,
       "promo_price_brl": 1099.0,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -1637,11 +1637,11 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.4,
+      "age_hours": 23.5,
       "requires_coupon": false,
       "promo_price_brl": 499.0,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -1664,7 +1664,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.0,
+      "age_hours": 24.1,
       "requires_coupon": true,
       "promo_price_brl": 539.0,
       "is_expired": false
@@ -1689,11 +1689,11 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.3,
+      "age_hours": 26.4,
       "requires_coupon": false,
       "promo_price_brl": 47.99,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (26.3h) sem confirmação de estoque ativo na Carrefour",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -1716,34 +1716,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.2,
+      "age_hours": 28.3,
       "requires_coupon": false,
       "promo_price_brl": 99.9,
-      "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2885243",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "notebooksbilliger",
-      "post_url": "https://www.mydealz.de/share-deal/2885243",
-      "timestamp": "2026-11-29T09:29:29+00:00",
-      "title": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk)",
-      "head_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) 14.99 €",
-      "raw_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) - notebooksbilliger - 14.99 €",
-      "price_brl": 14.99,
-      "raw_price_brl": 24.02,
-      "discount_applied": 9.03,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2885243",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 28.6,
-      "requires_coupon": false,
-      "promo_price_brl": 14.99,
       "is_expired": false
     },
     {
@@ -1772,6 +1747,31 @@
       "is_expired": false
     },
     {
+      "post_id": "mydealz_de/2885243",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "notebooksbilliger",
+      "post_url": "https://www.mydealz.de/share-deal/2885243",
+      "timestamp": "2026-11-29T09:29:29+00:00",
+      "title": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk)",
+      "head_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) 14.99 €",
+      "raw_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) - notebooksbilliger - 14.99 €",
+      "price_brl": 14.99,
+      "raw_price_brl": 24.02,
+      "discount_applied": 9.03,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2885243",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 28.7,
+      "requires_coupon": false,
+      "promo_price_brl": 14.99,
+      "is_expired": false
+    },
+    {
       "post_id": "mydealz_de/2885239",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -1791,7 +1791,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.7,
+      "age_hours": 28.8,
       "requires_coupon": false,
       "promo_price_brl": 26.8,
       "is_expired": false
@@ -1816,7 +1816,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.6,
+      "age_hours": 30.7,
       "requires_coupon": true,
       "promo_price_brl": 405.0,
       "is_expired": false
@@ -1841,7 +1841,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.1,
+      "age_hours": 38.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
       "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -1952,11 +1952,11 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.8,
+      "age_hours": 45.9,
       "requires_coupon": true,
       "promo_price_brl": 749.9,
-      "is_expired": true,
       "deal_status_reason": "Oferta antiga (45.8h) sem confirmação de estoque ativo na Oppo",
+      "is_expired": true,
       "coupon_status": "unverified"
     },
     {
@@ -1979,7 +1979,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.9,
+      "age_hours": 46.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -3567,52 +3567,52 @@
         "updated_at": "2026-11-30 13:54:41"
       },
       "mydealz_de/2886005": {
-        "status": "untested",
-        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/gigabyte-b860m-e-gen5-mainboard-fur-intel-core-ultra-cpus-fur-8046eur-amazon-2886005",
-        "tested_ts": 1796046880.9307454,
-        "updated_at": "2026-11-30 13:54:40"
+        "tested_ts": 1796047740.5503209,
+        "updated_at": "2026-11-30 14:09:00"
       },
       "https://www.mydealz.de/share-deal/2886005": {
-        "status": "untested",
-        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/gigabyte-b860m-e-gen5-mainboard-fur-intel-core-ultra-cpus-fur-8046eur-amazon-2886005",
-        "tested_ts": 1796046880.9307454,
-        "updated_at": "2026-11-30 13:54:40"
+        "tested_ts": 1796047740.5503209,
+        "updated_at": "2026-11-30 14:09:00"
       },
       "mydealz_de/2886007": {
-        "status": "untested",
-        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-rog-strix-x870e-h-gaming-wifi7-mainboard-sockel-am5-2886007",
-        "tested_ts": 1796046880.8654473,
-        "updated_at": "2026-11-30 13:54:40"
+        "tested_ts": 1796047740.1603384,
+        "updated_at": "2026-11-30 14:09:00"
       },
       "https://www.mydealz.de/share-deal/2886007": {
-        "status": "untested",
-        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-rog-strix-x870e-h-gaming-wifi7-mainboard-sockel-am5-2886007",
-        "tested_ts": 1796046880.8654473,
-        "updated_at": "2026-11-30 13:54:40"
+        "tested_ts": 1796047740.1603384,
+        "updated_at": "2026-11-30 14:09:00"
       },
       "https://www.alternate.de/Intel/Core-Ultra-9-285K-Prozessor/html/product/100077062": {
         "status": "active",
@@ -3635,8 +3635,8 @@
         "coupon_status": "none",
         "store_name": "Fnac",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
-        "tested_ts": 1796046880.7090435,
-        "updated_at": "2026-11-30 13:54:40"
+        "tested_ts": 1796047740.2192984,
+        "updated_at": "2026-11-30 14:09:00"
       },
       "https://www.dealabs.com/share-deal/3475397": {
         "status": "untested",
@@ -3647,8 +3647,8 @@
         "coupon_status": "none",
         "store_name": "Fnac",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
-        "tested_ts": 1796046880.7090435,
-        "updated_at": "2026-11-30 13:54:40"
+        "tested_ts": 1796047740.2192984,
+        "updated_at": "2026-11-30 14:09:00"
       },
       "dealabs_fr/3474719": {
         "status": "expired",
@@ -3867,7 +3867,7 @@
         "updated_at": "2026-11-30 14:04:20"
       }
     },
-    "updated_at": "2026-11-30 14:04:20",
+    "updated_at": "2026-11-30 14:09:00",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -3971,11 +3971,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 779,
+        "seen_count": 780,
         "first_seen_ts": 1795612973.0,
         "last_seen_ts": 1795998275.0,
         "sample_info": "Code: FRBF23",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "11FRBF60": {
         "store_key": null,
@@ -3983,11 +3983,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1151,
+        "seen_count": 1152,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795997167.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -4079,11 +4079,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 544,
+        "seen_count": 545,
         "first_seen_ts": 1795734142.0,
         "last_seen_ts": 1795997742.0,
         "sample_info": "Code: FRBF40",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "DEBF40": {
         "store_key": null,
@@ -4175,11 +4175,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 217,
+        "seen_count": 219,
         "first_seen_ts": 1795772584.0,
         "last_seen_ts": 1796025462.0,
         "sample_info": "Code: DEALSBF",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "PERFECTEBAY3": {
         "store_key": null,
@@ -4367,11 +4367,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 359,
+        "seen_count": 360,
         "first_seen_ts": 1795937337.0,
         "last_seen_ts": 1795937337.0,
         "sample_info": "Code: NBB150",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "SPECIAL04": {
         "store_key": null,
@@ -4379,11 +4379,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 282,
+        "seen_count": 283,
         "first_seen_ts": 1795960947.0,
         "last_seen_ts": 1795960947.0,
         "sample_info": "Code: SPECIAL04",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "BF26": {
         "store_key": null,
@@ -4403,11 +4403,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 215,
+        "seen_count": 216,
         "first_seen_ts": 1795981234.0,
         "last_seen_ts": 1795981234.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "FR2026BF": {
         "store_key": null,
@@ -4415,11 +4415,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 134,
+        "seen_count": 135,
         "first_seen_ts": 1795882617.0,
         "last_seen_ts": 1795882617.0,
         "sample_info": "Code: FR2026BF",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "MEGADEAL": {
         "store_key": null,
@@ -4427,11 +4427,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 82,
+        "seen_count": 83,
         "first_seen_ts": 1796021541.0,
         "last_seen_ts": 1796021541.0,
         "sample_info": "Code: MEGADEAL",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       },
       "CYBER": {
         "store_key": null,
@@ -4439,11 +4439,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 6,
+        "seen_count": 7,
         "first_seen_ts": 1795974178.0,
         "last_seen_ts": 1795974178.0,
         "sample_info": "Code: CYBER",
-        "updated_at": "2026-11-30 14:04:18"
+        "updated_at": "2026-11-30 14:08:59"
       }
     }
   }
