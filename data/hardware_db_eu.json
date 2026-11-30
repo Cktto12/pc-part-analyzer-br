@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-11-30 16:39:40",
+  "updated_at": "2026-11-30 16:43:15",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -22642,9 +22642,9 @@
       "slug": "gigabyte-eagle-9mjr2def93sh-gaming-notebook",
       "zoom_product_id": "",
       "name": "GIGABYTE EAGLE 9MJR2DEF93SH, Gaming-Notebook",
-      "brand": "Lenovo",
-      "line": "Lenovo",
-      "category": "gaming_pro",
+      "brand": "Gigabyte",
+      "line": "Gigabyte",
+      "category": "gaming",
       "href": "https://www.alternate.de/GIGABYTE/EAGLE-9MJR2DEF93SH-Gaming-Notebook/html/product/100231147",
       "offer_url": "https://www.alternate.de/GIGABYTE/EAGLE-9MJR2DEF93SH-Gaming-Notebook/html/product/100231147",
       "offer_title": "GIGABYTE EAGLE 9MJR2DEF93SH, Gaming-Notebook",
@@ -22666,11 +22666,11 @@
       "cpu_multi_score": 7800,
       "cpu_arch": "AMD Ryzen 5 Mobile",
       "has_npu": false,
-      "gpu_name": "NVIDIA GeForce RTX 4050 (6GB • 98W TGP)",
+      "gpu_name": "NVIDIA GeForce RTX 4050 (6GB • 76W TGP)",
       "gpu_vram_gb": 6,
-      "gpu_tgp_w": 98,
+      "gpu_tgp_w": 76,
       "gpu_bw_gbs": 192,
-      "gpu_fp16_tflops": 18.8,
+      "gpu_fp16_tflops": 17.4,
       "gpu_brand": "NVIDIA",
       "gpu_arch": "Ada Mobile",
       "gpu_is_dedicated": true,
@@ -22680,24 +22680,24 @@
       "ram_max_gb": 64,
       "ram_soldered": false,
       "ram_slots": 2,
-      "storage_gb": 2048,
+      "storage_gb": 512,
       "storage_type": "SSD NVMe Gen4",
       "extra_m2_slots": 1,
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 144,
-      "panel_type": "AMOLED / OLED",
-      "srgb_pct": 100,
-      "brightness_nits": 450,
+      "panel_type": "IPS / WVA",
+      "srgb_pct": 63,
+      "brightness_nits": 250,
       "weight_kg": 2.25,
       "thickness_mm": 23.5,
       "width_mm": 358.0,
       "depth_mm": 245.0,
-      "battery_wh": 84,
-      "battery_hours_light": 11.2,
+      "battery_wh": 68,
+      "battery_hours_light": 9.1,
       "battery_hours_heavy": 1.5,
-      "charger_w": 240,
-      "usb_c_pd": true,
+      "charger_w": 135,
+      "usb_c_pd": false,
       "ports": [
         "HDMI",
         "USB-C",
@@ -22705,27 +22705,27 @@
         "Áudio"
       ],
       "usb_count": 3,
-      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
+      "wifi_spec": "Wi-Fi 6, Bluetooth 5.1",
       "keyboard_layout": "QWERTZ (DE)",
       "keyboard_backlit": true,
       "keyboard_numpad": true,
       "os": "Windows 11",
-      "gaming_score": 2139,
-      "workstation_render_score": 8802,
+      "gaming_score": 1981,
+      "workstation_render_score": 8466,
       "workstation_editing_score": 11268,
       "workstation_compile_score": 10616,
-      "workstation_score": 10086,
+      "workstation_score": 9952,
       "llm_8b_tok_s": 25.4,
       "llm_14b_tok_s": 4.7,
       "llm_32b_tok_s": 0.0,
-      "local_inf_score": 1352,
-      "ai_score": 1248,
-      "software_score": 8681,
-      "display_score": 79,
+      "local_inf_score": 1330,
+      "ai_score": 1233,
+      "software_score": 8564,
+      "display_score": 62,
       "portability_score": 56,
-      "battery_score": 80,
-      "connectivity_score": 98,
-      "upgradeability_score": 100,
+      "battery_score": 65,
+      "connectivity_score": 93,
+      "upgradeability_score": 95,
       "price_stats": {
         "target_price": 919.08,
         "min_all_time": 999.0,
@@ -48633,8 +48633,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "16:39:42",
-    "last_sitewise_test_at": "2026-11-30 16:39:42",
+    "scanned_at": "16:43:17",
+    "last_sitewise_test_at": "2026-11-30 16:43:18",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -48662,7 +48662,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.9,
+        "age_hours": 23.0,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
         "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -48701,7 +48701,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.4,
+        "age_hours": 17.5,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -48739,7 +48739,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.7,
+        "age_hours": 5.8,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -48860,7 +48860,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 16.4,
+        "age_hours": 16.5,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -48942,7 +48942,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.4,
+        "age_hours": 42.5,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
         "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -48985,7 +48985,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.6,
+        "age_hours": 5.7,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -49107,7 +49107,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.8,
+        "age_hours": 5.9,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s25-128gb",
         "matched_name": "Samsung Galaxy S25 128GB",
@@ -49183,7 +49183,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.0,
+        "age_hours": 26.1,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -49224,7 +49224,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.7,
+        "age_hours": 3.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -49276,7 +49276,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.5,
+        "age_hours": 5.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -49328,7 +49328,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.7,
+        "age_hours": 8.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -49380,7 +49380,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.3,
+        "age_hours": 10.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -49484,7 +49484,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.9,
+        "age_hours": 29.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -49654,7 +49654,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.7,
+        "age_hours": 3.8,
         "requires_coupon": false,
         "promo_price_brl": 63.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -49681,7 +49681,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.9,
+        "age_hours": 4.0,
         "requires_coupon": false,
         "promo_price_brl": 85.74,
         "is_expired": false
@@ -49706,7 +49706,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.5,
+        "age_hours": 5.6,
         "requires_coupon": false,
         "promo_price_brl": 74.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Boulanger",
@@ -49733,7 +49733,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.6,
+        "age_hours": 5.7,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -49776,7 +49776,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.7,
+        "age_hours": 5.8,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -49819,7 +49819,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.8,
+        "age_hours": 5.9,
         "requires_coupon": false,
         "promo_price_brl": 399.0,
         "deal_status_reason": "Oferta antiga (4.8h) sem confirmação de estoque ativo na RED by SFR",
@@ -49852,33 +49852,6 @@
         "is_expired": false
       },
       {
-        "post_id": "dealabs_fr/3475037",
-        "channel_id": "dealabs_fr",
-        "channel_name": "Dealabs FR",
-        "store_name": "SharkNinja",
-        "post_url": "https://www.dealabs.com/share-deal/3475037",
-        "timestamp": "2026-11-30T07:57:42+00:00",
-        "title": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc",
-        "head_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc 114.39 €",
-        "raw_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc - SharkNinja - 114.39 €",
-        "price_brl": 114.39,
-        "raw_price_brl": 114.39,
-        "discount_applied": 0.0,
-        "coupon_code": "DEALSBF",
-        "coupon_info": "Code: DEALSBF",
-        "buy_url": "https://www.dealabs.com/share-deal/3475037",
-        "coupon_url": null,
-        "deal_status": "expired",
-        "stock_verified": false,
-        "region_id": "eu",
-        "age_hours": 8.7,
-        "requires_coupon": true,
-        "promo_price_brl": 114.39,
-        "deal_status_reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
-        "is_expired": true,
-        "coupon_status": "unverified"
-      },
-      {
         "post_id": "mydealz_de/2885843",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -49902,6 +49875,33 @@
         "requires_coupon": false,
         "promo_price_brl": 379.0,
         "is_expired": false
+      },
+      {
+        "post_id": "dealabs_fr/3475037",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "SharkNinja",
+        "post_url": "https://www.dealabs.com/share-deal/3475037",
+        "timestamp": "2026-11-30T07:57:42+00:00",
+        "title": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc",
+        "head_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc 114.39 €",
+        "raw_text": "Friteuse sans huile Ninja DualZone DZ901EUWH - Airfryer 9,5L, 6-en-1, Blanc - SharkNinja - 114.39 €",
+        "price_brl": 114.39,
+        "raw_price_brl": 114.39,
+        "discount_applied": 0.0,
+        "coupon_code": "DEALSBF",
+        "coupon_info": "Code: DEALSBF",
+        "buy_url": "https://www.dealabs.com/share-deal/3475037",
+        "coupon_url": null,
+        "deal_status": "expired",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 8.8,
+        "requires_coupon": true,
+        "promo_price_brl": 114.39,
+        "deal_status_reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
+        "is_expired": true,
+        "coupon_status": "unverified"
       },
       {
         "post_id": "mydealz_de/2885829",
@@ -49973,7 +49973,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.3,
+        "age_hours": 10.4,
         "requires_coupon": true,
         "promo_price_brl": 110.49,
         "deal_status_reason": "Oferta antiga (7.7h) sem confirmação de estoque ativo na SharkNinja",
@@ -50066,7 +50066,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 16.4,
+        "age_hours": 16.5,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -50144,7 +50144,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.4,
+        "age_hours": 17.5,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -50182,7 +50182,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.8,
+        "age_hours": 20.9,
         "requires_coupon": false,
         "promo_price_brl": 86.51,
         "is_expired": false
@@ -50232,7 +50232,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.6,
+        "age_hours": 21.7,
         "requires_coupon": true,
         "promo_price_brl": 1610.0,
         "is_expired": false
@@ -50257,7 +50257,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.8,
+        "age_hours": 21.9,
         "requires_coupon": false,
         "promo_price_brl": 669.0,
         "is_expired": false
@@ -50309,7 +50309,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.9,
+        "age_hours": 23.0,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
         "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -50348,7 +50348,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.0,
+        "age_hours": 26.1,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "deal_status_reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
@@ -50375,7 +50375,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.6,
+        "age_hours": 26.7,
         "requires_coupon": true,
         "promo_price_brl": 539.0,
         "is_expired": false
@@ -50400,7 +50400,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.9,
+        "age_hours": 29.0,
         "requires_coupon": false,
         "promo_price_brl": 47.99,
         "deal_status_reason": "Oferta antiga (26.3h) sem confirmação de estoque ativo na Carrefour",
@@ -50620,7 +50620,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.4,
+        "age_hours": 42.5,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
         "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -52561,7 +52561,7 @@
           "updated_at": "2026-11-30 16:34:24"
         }
       },
-      "updated_at": "2026-11-30 16:39:42",
+      "updated_at": "2026-11-30 16:43:17",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -52665,11 +52665,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 809,
+          "seen_count": 810,
           "first_seen_ts": 1795612973.0,
           "last_seen_ts": 1795998275.0,
           "sample_info": "Code: FRBF23",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "11FRBF60": {
           "store_key": null,
@@ -52677,11 +52677,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1181,
+          "seen_count": 1182,
           "first_seen_ts": 1795601779.0,
           "last_seen_ts": 1795997167.0,
           "sample_info": "Code: 11FRBF60",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "RSTRCW26": {
           "store_key": null,
@@ -52773,11 +52773,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 574,
+          "seen_count": 575,
           "first_seen_ts": 1795734142.0,
           "last_seen_ts": 1795997742.0,
           "sample_info": "Code: FRBF40",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "DEBF40": {
           "store_key": null,
@@ -52869,11 +52869,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 277,
+          "seen_count": 279,
           "first_seen_ts": 1795772584.0,
           "last_seen_ts": 1796025462.0,
           "sample_info": "Code: DEALSBF",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "PERFECTEBAY3": {
           "store_key": null,
@@ -53061,11 +53061,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 389,
+          "seen_count": 390,
           "first_seen_ts": 1795937337.0,
           "last_seen_ts": 1795937337.0,
           "sample_info": "Code: NBB150",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "SPECIAL04": {
           "store_key": null,
@@ -53073,11 +53073,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 312,
+          "seen_count": 313,
           "first_seen_ts": 1795960947.0,
           "last_seen_ts": 1795960947.0,
           "sample_info": "Code: SPECIAL04",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "BF26": {
           "store_key": null,
@@ -53085,11 +53085,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 193,
+          "seen_count": 194,
           "first_seen_ts": 1795979048.0,
           "last_seen_ts": 1795979048.0,
           "sample_info": "Code: BF26",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "MTSPAR-75FZG": {
           "store_key": null,
@@ -53097,11 +53097,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 245,
+          "seen_count": 246,
           "first_seen_ts": 1795981234.0,
           "last_seen_ts": 1795981234.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "FR2026BF": {
           "store_key": null,
@@ -53121,11 +53121,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 112,
+          "seen_count": 113,
           "first_seen_ts": 1796021541.0,
           "last_seen_ts": 1796021541.0,
           "sample_info": "Code: MEGADEAL",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "CYBER": {
           "store_key": null,
@@ -53133,11 +53133,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 36,
+          "seen_count": 37,
           "first_seen_ts": 1795974178.0,
           "last_seen_ts": 1795974178.0,
           "sample_info": "Code: CYBER",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         },
         "26CYBER200": {
           "store_key": null,
@@ -53145,11 +53145,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 2,
+          "seen_count": 3,
           "first_seen_ts": 1796051065.0,
           "last_seen_ts": 1796051065.0,
           "sample_info": "Code: 26CYBER200",
-          "updated_at": "2026-11-30 16:39:42"
+          "updated_at": "2026-11-30 16:43:17"
         }
       }
     }
