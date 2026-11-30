@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "13:54:39",
-  "last_sitewise_test_at": "2026-11-30 13:54:42",
+  "scanned_at": "14:04:18",
+  "last_sitewise_test_at": "2026-11-30 14:04:20",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.1,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -73,7 +73,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.1,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -116,7 +116,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.5,
+      "age_hours": 0.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -154,7 +154,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.2,
+      "age_hours": 20.4,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
       "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -193,7 +193,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 14.7,
+      "age_hours": 14.8,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -231,7 +231,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.5,
+      "age_hours": 13.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -270,7 +270,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.8,
+      "age_hours": 14.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -309,7 +309,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.6,
+      "age_hours": 13.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -348,7 +348,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.9,
+      "age_hours": 38.1,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
       "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -391,7 +391,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.7,
+      "age_hours": 39.9,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
       "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -434,7 +434,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.8,
+      "age_hours": 45.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -472,10 +472,10 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474719",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.8,
+      "age_hours": 20.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -488,7 +488,10 @@
         "storage_gb": 0
       },
       "requires_coupon": false,
-      "promo_price_brl": 1099.0
+      "promo_price_brl": 1099.0,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3474596",
@@ -507,10 +510,10 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474596",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.3,
+      "age_hours": 23.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -523,7 +526,10 @@
         "storage_gb": 0
       },
       "requires_coupon": false,
-      "promo_price_brl": 499.0
+      "promo_price_brl": 499.0,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3473863",
@@ -542,10 +548,10 @@
       "coupon_info": "Code: FR2026BF",
       "buy_url": "https://www.dealabs.com/share-deal/3473863",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.6,
+      "age_hours": 45.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -558,42 +564,10 @@
         "storage_gb": 0
       },
       "requires_coupon": true,
-      "promo_price_brl": 749.9
-    },
-    {
-      "post_id": "mydealz_de/2883917",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Media Markt Tarifwelt",
-      "post_url": "https://www.mydealz.de/share-deal/2883917",
-      "timestamp": "2026-11-28T13:55:24+00:00",
-      "title": "63€ Gewinn nach Ankauf: Xiaomi Redmi Note 17 Pro Max 256GB | Allnet/SMS Flat: Vodafone Netz (Freenet): 20GB & O2 Netz: 40GB",
-      "head_text": "63€ Gewinn nach Ankauf: Xiaomi Redmi Note 17 Pro Max 256GB | Allnet/SMS Flat: Vodafone Netz (Freenet): 20GB & O2 Netz: 40GB 256.70 €",
-      "raw_text": "63€ Gewinn nach Ankauf: Xiaomi Redmi Note 17 Pro Max 256GB | Allnet/SMS Flat: Vodafone Netz (Freenet): 20GB & O2 Netz: 40GB - Media Markt Tarifwelt - 256.70 €",
-      "price_brl": 256.7,
-      "raw_price_brl": 256.7,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2883917",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "matched_kind": "smartphone",
-      "matched_slug": null,
-      "matched_name": null,
-      "brand": "Xiaomi",
-      "hb_price_brl": 0.0,
-      "savings_vs_hb_brl": 0.0,
-      "item_specs": {
-        "brand": "Xiaomi",
-        "ram_gb": 0,
-        "storage_gb": 0
-      },
-      "requires_coupon": false,
-      "promo_price_brl": 256.7
+      "promo_price_brl": 749.9,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (45.8h) sem confirmação de estoque ativo na Oppo",
+      "coupon_status": "unverified"
     }
   ],
   "peripheral_deals": [],
@@ -615,10 +589,10 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3475380",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "untested",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.0,
+      "age_hours": 1.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -645,7 +619,10 @@
       "hb_price_brl": 0.0,
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
-      "promo_price_brl": 63.99
+      "promo_price_brl": 63.99,
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3475282",
@@ -664,10 +641,10 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3475282",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "untested",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.8,
+      "age_hours": 2.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -694,7 +671,10 @@
       "hb_price_brl": 0.0,
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
-      "promo_price_brl": 74.99
+      "promo_price_brl": 74.99,
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Boulanger não pôde ser confirmado automaticamente",
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3475037",
@@ -713,10 +693,10 @@
       "coupon_info": "Code: DEALSBF",
       "buy_url": "https://www.dealabs.com/share-deal/3475037",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.9,
+      "age_hours": 6.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -743,7 +723,10 @@
       "hb_price_brl": 0.0,
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": true,
-      "promo_price_brl": 114.39
+      "promo_price_brl": 114.39,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
+      "coupon_status": "unverified"
     },
     {
       "post_id": "dealabs_fr/3474973",
@@ -762,10 +745,10 @@
       "coupon_info": "Code: DEALSBF",
       "buy_url": "https://www.dealabs.com/share-deal/3474973",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.6,
+      "age_hours": 7.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -792,13 +775,16 @@
       "hb_price_brl": 0.0,
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": true,
-      "promo_price_brl": 110.49
+      "promo_price_brl": 110.49,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (7.7h) sem confirmação de estoque ativo na SharkNinja",
+      "coupon_status": "unverified"
     },
     {
       "post_id": "dealabs_fr/3474943",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
-      "store_name": "Amazon",
+      "store_name": "Amazon BR",
       "post_url": "https://www.dealabs.com/share-deal/3474943",
       "timestamp": "2026-11-30T03:29:14+00:00",
       "title": "Four à micro-ondes combiné 4-en-1 Panasonic NN-CT57RMEPG, 27L avec mode Airfryer, Inverter 1000W, Gril 1300W, Chaleur Tournante",
@@ -811,10 +797,10 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474943",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.4,
+      "age_hours": 10.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -841,7 +827,10 @@
       "hb_price_brl": 0.0,
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
-      "promo_price_brl": 254.0
+      "promo_price_brl": 254.0,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3474312",
@@ -860,10 +849,10 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474312",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.2,
+      "age_hours": 26.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -890,7 +879,10 @@
       "hb_price_brl": 0.0,
       "savings_vs_hb_brl": 0.0,
       "requires_coupon": false,
-      "promo_price_brl": 47.99
+      "promo_price_brl": 47.99,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (26.3h) sem confirmação de estoque ativo na Carrefour",
+      "coupon_status": "none"
     }
   ],
   "misc_channels": [
@@ -965,7 +957,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.5,
+      "age_hours": 0.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -1000,12 +992,15 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3475380",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "untested",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.0,
+      "age_hours": 1.1,
       "requires_coupon": false,
-      "promo_price_brl": 63.99
+      "promo_price_brl": 63.99,
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+      "coupon_status": "none"
     },
     {
       "post_id": "mydealz_de/2886112",
@@ -1027,9 +1022,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.2,
+      "age_hours": 1.4,
       "requires_coupon": false,
-      "promo_price_brl": 85.74
+      "promo_price_brl": 85.74,
+      "is_expired": false
     },
     {
       "post_id": "dealabs_fr/3475282",
@@ -1048,12 +1044,15 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3475282",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "untested",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.8,
+      "age_hours": 2.9,
       "requires_coupon": false,
-      "promo_price_brl": 74.99
+      "promo_price_brl": 74.99,
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Boulanger não pôde ser confirmado automaticamente",
+      "coupon_status": "none"
     },
     {
       "post_id": "mydealz_de/2886007",
@@ -1075,7 +1074,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.1,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -1118,7 +1117,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.1,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -1161,9 +1160,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.4,
+      "age_hours": 5.6,
       "requires_coupon": false,
-      "promo_price_brl": 472.47
+      "promo_price_brl": 472.47,
+      "is_expired": false
     },
     {
       "post_id": "dealabs_fr/3475037",
@@ -1182,12 +1182,15 @@
       "coupon_info": "Code: DEALSBF",
       "buy_url": "https://www.dealabs.com/share-deal/3475037",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.9,
+      "age_hours": 6.1,
       "requires_coupon": true,
-      "promo_price_brl": 114.39
+      "promo_price_brl": 114.39,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
+      "coupon_status": "unverified"
     },
     {
       "post_id": "mydealz_de/2885843",
@@ -1209,9 +1212,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.0,
+      "age_hours": 6.2,
       "requires_coupon": false,
-      "promo_price_brl": 379.0
+      "promo_price_brl": 379.0,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885829",
@@ -1233,9 +1237,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.4,
+      "age_hours": 6.6,
       "requires_coupon": false,
-      "promo_price_brl": 1848.98
+      "promo_price_brl": 1848.98,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2875772",
@@ -1257,9 +1262,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.0,
+      "age_hours": 7.2,
       "requires_coupon": true,
-      "promo_price_brl": 855.95
+      "promo_price_brl": 855.95,
+      "is_expired": false
     },
     {
       "post_id": "dealabs_fr/3474973",
@@ -1278,18 +1284,21 @@
       "coupon_info": "Code: DEALSBF",
       "buy_url": "https://www.dealabs.com/share-deal/3474973",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.6,
+      "age_hours": 7.7,
       "requires_coupon": true,
-      "promo_price_brl": 110.49
+      "promo_price_brl": 110.49,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (7.7h) sem confirmação de estoque ativo na SharkNinja",
+      "coupon_status": "unverified"
     },
     {
       "post_id": "dealabs_fr/3474943",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
-      "store_name": "Amazon",
+      "store_name": "Amazon BR",
       "post_url": "https://www.dealabs.com/share-deal/3474943",
       "timestamp": "2026-11-30T03:29:14+00:00",
       "title": "Four à micro-ondes combiné 4-en-1 Panasonic NN-CT57RMEPG, 27L avec mode Airfryer, Inverter 1000W, Gril 1300W, Chaleur Tournante",
@@ -1302,12 +1311,15 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474943",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.4,
+      "age_hours": 10.6,
       "requires_coupon": false,
-      "promo_price_brl": 254.0
+      "promo_price_brl": 254.0,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3474914",
@@ -1329,7 +1341,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.5,
+      "age_hours": 13.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -1368,7 +1380,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.6,
+      "age_hours": 13.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1407,7 +1419,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.8,
+      "age_hours": 14.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1446,7 +1458,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 14.7,
+      "age_hours": 14.8,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -1484,9 +1496,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.1,
+      "age_hours": 18.3,
       "requires_coupon": false,
-      "promo_price_brl": 86.51
+      "promo_price_brl": 86.51,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885592",
@@ -1508,9 +1521,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.2,
+      "age_hours": 18.4,
       "requires_coupon": true,
-      "promo_price_brl": 646.95
+      "promo_price_brl": 646.95,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885562",
@@ -1532,9 +1546,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.0,
+      "age_hours": 19.2,
       "requires_coupon": false,
-      "promo_price_brl": 669.0
+      "promo_price_brl": 669.0,
+      "is_expired": false
     },
     {
       "post_id": "dealabs_fr/3474719",
@@ -1553,12 +1568,15 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474719",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.8,
+      "age_hours": 20.0,
       "requires_coupon": false,
-      "promo_price_brl": 1099.0
+      "promo_price_brl": 1099.0,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
+      "coupon_status": "none"
     },
     {
       "post_id": "mydealz_de/2885524",
@@ -1580,7 +1598,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.2,
+      "age_hours": 20.4,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
       "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
@@ -1616,12 +1634,15 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474596",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.3,
+      "age_hours": 23.4,
       "requires_coupon": false,
-      "promo_price_brl": 499.0
+      "promo_price_brl": 499.0,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
+      "coupon_status": "none"
     },
     {
       "post_id": "mydealz_de/2885402",
@@ -1643,9 +1664,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 23.9,
+      "age_hours": 24.0,
       "requires_coupon": true,
-      "promo_price_brl": 539.0
+      "promo_price_brl": 539.0,
+      "is_expired": false
     },
     {
       "post_id": "dealabs_fr/3474312",
@@ -1664,12 +1686,15 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3474312",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.2,
+      "age_hours": 26.3,
       "requires_coupon": false,
-      "promo_price_brl": 47.99
+      "promo_price_brl": 47.99,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (26.3h) sem confirmação de estoque ativo na Carrefour",
+      "coupon_status": "none"
     },
     {
       "post_id": "mydealz_de/2885258",
@@ -1691,9 +1716,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.0,
+      "age_hours": 28.2,
       "requires_coupon": false,
-      "promo_price_brl": 99.9
+      "promo_price_brl": 99.9,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885243",
@@ -1715,9 +1741,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.4,
+      "age_hours": 28.6,
       "requires_coupon": false,
-      "promo_price_brl": 14.99
+      "promo_price_brl": 14.99,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885240",
@@ -1739,9 +1766,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.5,
+      "age_hours": 28.7,
       "requires_coupon": false,
-      "promo_price_brl": 46.8
+      "promo_price_brl": 46.8,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885239",
@@ -1763,9 +1791,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.5,
+      "age_hours": 28.7,
       "requires_coupon": false,
-      "promo_price_brl": 26.8
+      "promo_price_brl": 26.8,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885173",
@@ -1787,9 +1816,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.4,
+      "age_hours": 30.6,
       "requires_coupon": true,
-      "promo_price_brl": 405.0
+      "promo_price_brl": 405.0,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885105",
@@ -1811,7 +1841,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.9,
+      "age_hours": 38.1,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5",
       "matched_name": "ASUS TUF Gaming B650-Plus WiFi Motherboard, Socket AM5, AMD B650, ATX, DDR5",
@@ -1854,9 +1884,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.0,
+      "age_hours": 38.2,
       "requires_coupon": false,
-      "promo_price_brl": 84.99
+      "promo_price_brl": 84.99,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2885057",
@@ -1878,7 +1909,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.7,
+      "age_hours": 39.9,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-b550m-plus-wi-fi-ii-amd-b550-motherboard-socket-am4",
       "matched_name": "ASUS TUF Gaming B550M-Plus Wi-Fi II, AMD B550 Motherboard - Socket AM4",
@@ -1918,12 +1949,15 @@
       "coupon_info": "Code: FR2026BF",
       "buy_url": "https://www.dealabs.com/share-deal/3473863",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "expired",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.6,
+      "age_hours": 45.8,
       "requires_coupon": true,
-      "promo_price_brl": 749.9
+      "promo_price_brl": 749.9,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (45.8h) sem confirmação de estoque ativo na Oppo",
+      "coupon_status": "unverified"
     },
     {
       "post_id": "dealabs_fr/3473854",
@@ -1945,7 +1979,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.8,
+      "age_hours": 45.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060",
       "matched_name": "RTX 5060",
@@ -1962,30 +1996,6 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Oferta antiga (45.8h) sem confirmação de estoque ativo na Grosbill"
-    },
-    {
-      "post_id": "mydealz_de/2883917",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Media Markt Tarifwelt",
-      "post_url": "https://www.mydealz.de/share-deal/2883917",
-      "timestamp": "2026-11-28T13:55:24+00:00",
-      "title": "63€ Gewinn nach Ankauf: Xiaomi Redmi Note 17 Pro Max 256GB | Allnet/SMS Flat: Vodafone Netz (Freenet): 20GB & O2 Netz: 40GB",
-      "head_text": "63€ Gewinn nach Ankauf: Xiaomi Redmi Note 17 Pro Max 256GB | Allnet/SMS Flat: Vodafone Netz (Freenet): 20GB & O2 Netz: 40GB 256.70 €",
-      "raw_text": "63€ Gewinn nach Ankauf: Xiaomi Redmi Note 17 Pro Max 256GB | Allnet/SMS Flat: Vodafone Netz (Freenet): 20GB & O2 Netz: 40GB - Media Markt Tarifwelt - 256.70 €",
-      "price_brl": 256.7,
-      "raw_price_brl": 256.7,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2883917",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "requires_coupon": false,
-      "promo_price_brl": 256.7
     }
   ],
   "coupon_status": {
@@ -3639,9 +3649,225 @@
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
         "tested_ts": 1796046880.7090435,
         "updated_at": "2026-11-30 13:54:40"
+      },
+      "dealabs_fr/3474719": {
+        "status": "expired",
+        "reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Boulanger",
+        "final_url": "https://www.dealabs.com/bons-plans/samsung-z-fold-8-3474719",
+        "tested_ts": 1796047459.1801164,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3474719": {
+        "status": "expired",
+        "reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Boulanger",
+        "final_url": "https://www.dealabs.com/bons-plans/samsung-z-fold-8-3474719",
+        "tested_ts": 1796047459.1801164,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3474973": {
+        "status": "expired",
+        "reason": "Oferta antiga (7.7h) sem confirmação de estoque ativo na SharkNinja",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "SharkNinja",
+        "final_url": "https://www.dealabs.com/bons-plans/friteuse-a-air-chaud-air-fryer-ninja-dualzone-xl-dz901eugn2-95l-2-bacs-2470w-3474973",
+        "tested_ts": 1796047459.2557774,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3474973": {
+        "status": "expired",
+        "reason": "Oferta antiga (7.7h) sem confirmação de estoque ativo na SharkNinja",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "SharkNinja",
+        "final_url": "https://www.dealabs.com/bons-plans/friteuse-a-air-chaud-air-fryer-ninja-dualzone-xl-dz901eugn2-95l-2-bacs-2470w-3474973",
+        "tested_ts": 1796047459.2557774,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3475282": {
+        "status": "untested",
+        "reason": "Estoque/preço na Boulanger não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Boulanger",
+        "final_url": "https://www.dealabs.com/bons-plans/airfryer-dreame-tasti-vert-3475282",
+        "tested_ts": 1796047459.3000507,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3475282": {
+        "status": "untested",
+        "reason": "Estoque/preço na Boulanger não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Boulanger",
+        "final_url": "https://www.dealabs.com/bons-plans/airfryer-dreame-tasti-vert-3475282",
+        "tested_ts": 1796047459.3000507,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3475380": {
+        "status": "untested",
+        "reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Carrefour",
+        "final_url": "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-ninja-crispi-cyberspace-fn201eubl1-1700w-2-recipients-en-verre-via-36eur-fidelite-selection-de-magasin-3475380",
+        "tested_ts": 1796047459.506294,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3475380": {
+        "status": "untested",
+        "reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Carrefour",
+        "final_url": "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-ninja-crispi-cyberspace-fn201eubl1-1700w-2-recipients-en-verre-via-36eur-fidelite-selection-de-magasin-3475380",
+        "tested_ts": 1796047459.506294,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3474596": {
+        "status": "expired",
+        "reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Media Markt",
+        "final_url": "https://www.dealabs.com/bons-plans/google-pixel-11-256gb-frontaliers-belgique-3474596",
+        "tested_ts": 1796047459.5289342,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3474596": {
+        "status": "expired",
+        "reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Media Markt",
+        "final_url": "https://www.dealabs.com/bons-plans/google-pixel-11-256gb-frontaliers-belgique-3474596",
+        "tested_ts": 1796047459.5289342,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3474943": {
+        "status": "expired",
+        "reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/panasonic-nn-ct57rmepg-combine-4-en-1-27-l-avec-mode-airfryer-inverter-1000-w-gril-1300-w-chaleur-tournante-19-prog-auto-airfryer-3474943",
+        "tested_ts": 1796047459.588151,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3474943": {
+        "status": "expired",
+        "reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/panasonic-nn-ct57rmepg-combine-4-en-1-27-l-avec-mode-airfryer-inverter-1000-w-gril-1300-w-chaleur-tournante-19-prog-auto-airfryer-3474943",
+        "tested_ts": 1796047459.588151,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3475037": {
+        "status": "expired",
+        "reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "SharkNinja",
+        "final_url": "https://www.dealabs.com/bons-plans/air-fryer-ninja-dualzone-95l-6-en-1-cyber-space-3475037",
+        "tested_ts": 1796047459.6530256,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3475037": {
+        "status": "expired",
+        "reason": "Oferta antiga (6.1h) sem confirmação de estoque ativo na SharkNinja",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "SharkNinja",
+        "final_url": "https://www.dealabs.com/bons-plans/air-fryer-ninja-dualzone-95l-6-en-1-cyber-space-3475037",
+        "tested_ts": 1796047459.6530256,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3473863": {
+        "status": "expired",
+        "reason": "Oferta antiga (45.8h) sem confirmação de estoque ativo na Oppo",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Oppo",
+        "final_url": "https://www.dealabs.com/bons-plans/oppo-find-x9-12-go-ram-512-go-ecran-amoled-120-hz-triple-camera-50-mp-3473863",
+        "tested_ts": 1796047459.898974,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "https://www.dealabs.com/share-deal/3473863": {
+        "status": "expired",
+        "reason": "Oferta antiga (45.8h) sem confirmação de estoque ativo na Oppo",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Oppo",
+        "final_url": "https://www.dealabs.com/bons-plans/oppo-find-x9-12-go-ram-512-go-ecran-amoled-120-hz-triple-camera-50-mp-3473863",
+        "tested_ts": 1796047459.898974,
+        "updated_at": "2026-11-30 14:04:19"
+      },
+      "dealabs_fr/3474312": {
+        "status": "expired",
+        "reason": "Oferta antiga (26.3h) sem confirmação de estoque ativo na Carrefour",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Carrefour",
+        "final_url": "https://www.dealabs.com/bons-plans/airfryer-moulinex-easy-fry-megae-75l-3474312",
+        "tested_ts": 1796047460.1163926,
+        "updated_at": "2026-11-30 14:04:20"
+      },
+      "https://www.dealabs.com/share-deal/3474312": {
+        "status": "expired",
+        "reason": "Oferta antiga (26.3h) sem confirmação de estoque ativo na Carrefour",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Carrefour",
+        "final_url": "https://www.dealabs.com/bons-plans/airfryer-moulinex-easy-fry-megae-75l-3474312",
+        "tested_ts": 1796047460.1163926,
+        "updated_at": "2026-11-30 14:04:20"
       }
     },
-    "updated_at": "2026-11-30 13:54:42",
+    "updated_at": "2026-11-30 14:04:20",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -3745,11 +3971,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 778,
+        "seen_count": 779,
         "first_seen_ts": 1795612973.0,
         "last_seen_ts": 1795998275.0,
         "sample_info": "Code: FRBF23",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "11FRBF60": {
         "store_key": null,
@@ -3757,11 +3983,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1150,
+        "seen_count": 1151,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795997167.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -3853,11 +4079,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 543,
+        "seen_count": 544,
         "first_seen_ts": 1795734142.0,
         "last_seen_ts": 1795997742.0,
         "sample_info": "Code: FRBF40",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "DEBF40": {
         "store_key": null,
@@ -3949,11 +4175,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 215,
+        "seen_count": 217,
         "first_seen_ts": 1795772584.0,
         "last_seen_ts": 1796025462.0,
         "sample_info": "Code: DEALSBF",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "PERFECTEBAY3": {
         "store_key": null,
@@ -4141,11 +4367,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 358,
+        "seen_count": 359,
         "first_seen_ts": 1795937337.0,
         "last_seen_ts": 1795937337.0,
         "sample_info": "Code: NBB150",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "SPECIAL04": {
         "store_key": null,
@@ -4153,11 +4379,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 281,
+        "seen_count": 282,
         "first_seen_ts": 1795960947.0,
         "last_seen_ts": 1795960947.0,
         "sample_info": "Code: SPECIAL04",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "BF26": {
         "store_key": null,
@@ -4177,11 +4403,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 214,
+        "seen_count": 215,
         "first_seen_ts": 1795981234.0,
         "last_seen_ts": 1795981234.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "FR2026BF": {
         "store_key": null,
@@ -4189,11 +4415,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 133,
+        "seen_count": 134,
         "first_seen_ts": 1795882617.0,
         "last_seen_ts": 1795882617.0,
         "sample_info": "Code: FR2026BF",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "MEGADEAL": {
         "store_key": null,
@@ -4201,11 +4427,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 81,
+        "seen_count": 82,
         "first_seen_ts": 1796021541.0,
         "last_seen_ts": 1796021541.0,
         "sample_info": "Code: MEGADEAL",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       },
       "CYBER": {
         "store_key": null,
@@ -4213,11 +4439,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 5,
+        "seen_count": 6,
         "first_seen_ts": 1795974178.0,
         "last_seen_ts": 1795974178.0,
         "sample_info": "Code: CYBER",
-        "updated_at": "2026-11-30 13:54:39"
+        "updated_at": "2026-11-30 14:04:18"
       }
     }
   }

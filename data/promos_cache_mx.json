@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "mx",
-  "scanned_at": "13:53:58",
-  "last_sitewise_test_at": "2026-11-30 13:54:02",
+  "scanned_at": "14:03:30",
+  "last_sitewise_test_at": "2026-11-30 14:03:34",
   "channels_scanned": [
     "promodescuentos_gpus",
     "promodescuentos_pc",
@@ -10,44 +10,6 @@
   ],
   "matched_count": 2,
   "matched_deals": [
-    {
-      "post_id": "pdmx/1215015",
-      "channel_id": "promodescuentos_gpus",
-      "channel_name": "Promodescuentos GPUs",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.promodescuentos.com/share-deal/1215015",
-      "timestamp": "2026-11-30T07:58:44+00:00",
-      "title": "Amazon: Tarjeta Gráfica Gaming MSI GeForce RTX 3070 VENTUS 3X PLUS 8G OC CON DESCUENTO Y A MESES SIN INTERES con BBVA",
-      "head_text": "Amazon: Tarjeta Gráfica Gaming MSI GeForce RTX 3070 VENTUS 3X PLUS 8G OC CON DESCUENTO Y A MESES SIN INTERES con BBVA $7,404 MXN",
-      "raw_text": "Amazon: Tarjeta Gráfica Gaming MSI GeForce RTX 3070 VENTUS 3X PLUS 8G OC CON DESCUENTO Y A MESES SIN INTERES con BBVA - Amazon - $7,404 MXN",
-      "price_brl": 7404,
-      "raw_price_brl": 7404,
-      "discount_applied": 0,
-      "coupon_code": "BBVAPAVO",
-      "coupon_info": "Cupón MX: BBVAPAVO",
-      "buy_url": "https://www.promodescuentos.com/share-deal/1215015",
-      "coupon_url": null,
-      "region_id": "mx",
-      "age_hours": 5.9,
-      "matched_kind": "gpu",
-      "matched_slug": "rtx-3070",
-      "matched_name": "RTX 3070",
-      "hb_price_brl": 9393.0,
-      "savings_vs_hb_brl": 1989.0,
-      "item_specs": {
-        "brand": "NVIDIA",
-        "vram_gb": 8
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 7404,
-      "is_expired": false,
-      "deal_status": "untested",
-      "stock_verified": false,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
-    },
     {
       "post_id": "pdmx/1214501",
       "channel_id": "promodescuentos_pc",
@@ -66,7 +28,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1214501",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 47.5,
+      "age_hours": 47.7,
       "matched_kind": "laptop",
       "matched_slug": "notebook-asus-vivobook-go-e1504fa-nj732-amd-ryzen-5-7520u-15-6-8gb-ssd-512-gb-linux",
       "matched_name": "Notebook Asus VivoBook GO 15 AMD Ryzen 5 7520U 15,6\" 8GB SSD 512GB Linux E1504FA-NJ732",
@@ -86,6 +48,44 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (47.5h) sem confirmação de estoque ativo na Coppel"
+    },
+    {
+      "post_id": "pdmx/1215015",
+      "channel_id": "promodescuentos_gpus",
+      "channel_name": "Promodescuentos GPUs",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.promodescuentos.com/share-deal/1215015",
+      "timestamp": "2026-11-30T07:58:44+00:00",
+      "title": "Amazon: Tarjeta Gráfica Gaming MSI GeForce RTX 3070 VENTUS 3X PLUS 8G OC CON DESCUENTO Y A MESES SIN INTERES con BBVA",
+      "head_text": "Amazon: Tarjeta Gráfica Gaming MSI GeForce RTX 3070 VENTUS 3X PLUS 8G OC CON DESCUENTO Y A MESES SIN INTERES con BBVA $7,404 MXN",
+      "raw_text": "Amazon: Tarjeta Gráfica Gaming MSI GeForce RTX 3070 VENTUS 3X PLUS 8G OC CON DESCUENTO Y A MESES SIN INTERES con BBVA - Amazon - $7,404 MXN",
+      "price_brl": 7404,
+      "raw_price_brl": 7404,
+      "discount_applied": 0,
+      "coupon_code": "BBVAPAVO",
+      "coupon_info": "Cupón MX: BBVAPAVO",
+      "buy_url": "https://www.promodescuentos.com/share-deal/1215015",
+      "coupon_url": null,
+      "region_id": "mx",
+      "age_hours": 6.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-3070",
+      "matched_name": "RTX 3070",
+      "hb_price_brl": 9393.0,
+      "savings_vs_hb_brl": 1989.0,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 8
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 7404,
+      "is_expired": true,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (6.1h) sem confirmação na loja"
     }
   ],
   "best_by_slug": {},
@@ -151,9 +151,9 @@
       "store_name": "Amazon",
       "post_url": "https://www.promodescuentos.com/share-deal/1215032",
       "timestamp": "2026-11-30T11:04:56+00:00",
-      "title": "RTX 3090 24GB RAM",
-      "head_text": "RTX 3090 24GB RAM $31,158 MXN",
-      "raw_text": "RTX 3090 24GB RAM - Amazon - $31,158 MXN",
+      "title": "Amazon: RTX 3090 24GB RAM",
+      "head_text": "Amazon: RTX 3090 24GB RAM $31,158 MXN",
+      "raw_text": "Amazon: RTX 3090 24GB RAM - Amazon - $31,158 MXN",
       "price_brl": 31158,
       "raw_price_brl": 47937,
       "discount_applied": 16779,
@@ -162,9 +162,12 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1215032",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 2.8,
+      "age_hours": 3.0,
       "requires_coupon": true,
-      "promo_price_brl": 31158
+      "promo_price_brl": 31158,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "is_expired": false
     },
     {
       "post_id": "pdmx/1215015",
@@ -184,7 +187,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1215015",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 5.9,
+      "age_hours": 6.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3070",
       "matched_name": "RTX 3070",
@@ -197,12 +200,12 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 7404,
-      "is_expired": false,
-      "deal_status": "untested",
+      "is_expired": true,
+      "deal_status": "expired",
       "stock_verified": false,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (6.1h) sem confirmação na loja"
     },
     {
       "post_id": "pdmx/1214701",
@@ -222,9 +225,13 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1214701",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 35.5,
+      "age_hours": 35.7,
       "requires_coupon": true,
-      "promo_price_brl": 993
+      "promo_price_brl": 993,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (35.7h) sem confirmação de estoque ativo"
     },
     {
       "post_id": "pdmx/1214542",
@@ -244,9 +251,13 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1214542",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 46.7,
+      "age_hours": 46.8,
       "requires_coupon": true,
-      "promo_price_brl": 12499
+      "promo_price_brl": 12499,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (46.8h) sem confirmação de estoque ativo"
     },
     {
       "post_id": "pdmx/1214501",
@@ -266,7 +277,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1214501",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 47.5,
+      "age_hours": 47.7,
       "matched_kind": "laptop",
       "matched_slug": "notebook-asus-vivobook-go-e1504fa-nj732-amd-ryzen-5-7520u-15-6-8gb-ssd-512-gb-linux",
       "matched_name": "Notebook Asus VivoBook GO 15 AMD Ryzen 5 7520U 15,6\" 8GB SSD 512GB Linux E1504FA-NJ732",
@@ -503,8 +514,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206600%20XT",
-        "tested_ts": 1796046840.5047424,
-        "updated_at": "2026-11-30 13:54:00"
+        "tested_ts": 1796047412.6131973,
+        "updated_at": "2026-11-30 14:03:32"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT": {
         "status": "untested",
@@ -515,8 +526,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT",
-        "tested_ts": 1796046841.0145075,
-        "updated_at": "2026-11-30 13:54:01"
+        "tested_ts": 1796047413.3093224,
+        "updated_at": "2026-11-30 14:03:33"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D": {
         "status": "untested",
@@ -527,8 +538,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D",
-        "tested_ts": 1796046841.4972706,
-        "updated_at": "2026-11-30 13:54:01"
+        "tested_ts": 1796047414.4107184,
+        "updated_at": "2026-11-30 14:03:34"
       },
       "pdmx/1214501": {
         "status": "expired",
@@ -579,7 +590,7 @@
         "updated_at": "2026-11-30 13:54:02"
       }
     },
-    "updated_at": "2026-11-30 13:54:02",
+    "updated_at": "2026-11-30 14:03:34",
     "group_coupons": {
       "MXBF1": {
         "store_key": null,
@@ -611,11 +622,11 @@
         "channels": [
           "promodescuentos_pc"
         ],
-        "seen_count": 554,
+        "seen_count": 555,
         "first_seen_ts": 1795878855.0,
         "last_seen_ts": 1795878855.0,
         "sample_info": "Cupón MX: BNRTT526",
-        "updated_at": "2026-11-30 13:53:56"
+        "updated_at": "2026-11-30 14:03:30"
       },
       "MXBF2": {
         "store_key": null,
@@ -623,11 +634,11 @@
         "channels": [
           "promodescuentos_gpus"
         ],
-        "seen_count": 420,
+        "seen_count": 421,
         "first_seen_ts": 1795919040.0,
         "last_seen_ts": 1795919040.0,
         "sample_info": "Cupón MX: MXBF2",
-        "updated_at": "2026-11-30 13:53:56"
+        "updated_at": "2026-11-30 14:03:30"
       },
       "BBVAPAVO": {
         "store_key": "amazon",
@@ -635,11 +646,11 @@
         "channels": [
           "promodescuentos_gpus"
         ],
-        "seen_count": 68,
+        "seen_count": 69,
         "first_seen_ts": 1796025524.0,
         "last_seen_ts": 1796025524.0,
         "sample_info": "Cupón MX: BBVAPAVO",
-        "updated_at": "2026-11-30 13:53:56"
+        "updated_at": "2026-11-30 14:03:30"
       },
       "OUTLET35": {
         "store_key": "amazon",
@@ -647,11 +658,11 @@
         "channels": [
           "promodescuentos_gpus"
         ],
-        "seen_count": 31,
+        "seen_count": 32,
         "first_seen_ts": 1796036696.0,
         "last_seen_ts": 1796036696.0,
         "sample_info": "Cupón MX: OUTLET35",
-        "updated_at": "2026-11-30 13:53:56"
+        "updated_at": "2026-11-30 14:03:30"
       }
     }
   }
