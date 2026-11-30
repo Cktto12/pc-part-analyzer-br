@@ -44,29 +44,40 @@ def get_status_file(reg_id=None):
 
 # Non-coupon words that can follow or precede 'expirou'/'acabou'
 STOP_WORDS = {
-    "PARA", "ESTA", "ESSA", "ESSE", "HOJE", "AQUI", "MAIS", "MENOS", "PELO", "SITE", "LOJA",
-    "SHOPEE", "KABUM", "MAGALU", "MERCADO", "LIVRE", "AMAZON", "PROMO", "OFERTA",
+    "PARA", "ESTA", "ESSA", "ESSE", "ISTO", "ISSO", "HOJE", "AQUI", "MAIS", "MENOS", "PELO", "PELA", "SITE", "LOJA", "LOJAS",
+    "SHOPEE", "KABUM", "MAGALU", "MERCADO", "LIVRE", "AMAZON", "ALIEXPRESS", "TERABYTE", "PICHAU", "PROMO", "OFERTA", "OFERTAS",
     "LINK", "DISPONIVEL", "DISPONÍVEL", "VALOR", "PRECO", "PREÇO", "ESTOQUE",
-    "PRODUTO", "AINDA", "AGORA", "TUDO", "NAQUELE", "KKKKKKK", "PISCOU",
-    "CUPOMO", "BLUSINHAS", "RESGATE", "SUBSTITUEM", "APARECER", "IFP43VOM",
-    "QUEM", "QUAL", "ONDE", "QUANDO", "MUITO", "POUCO", "GRATIS", "GRÁTIS",
-    "PIX", "NOPIX", "APP", "NOAPP", "PELOAPP", "MOEDAS", "SEGUIR", "TECNOLOGIA",
-    "CLIENTES", "MEMBROS", "EXCLUSIVO", "NOTES", "INTEL", "AMD", "NVIDIA",
+    "PRODUTO", "AINDA", "AGORA", "TUDO", "TODOS", "TODAS", "NAQUELE", "KKKKKKK", "PISCOU",
+    "CUPOM", "CUPONS", "CUPON", "CUPÓN", "CUPOMO", "CODIGO", "CÓDIGO", "COUPON", "DESCONTO", "DESCUENTO",
+    "BLUSINHAS", "RESGATE", "RESGATEM", "RESGATAR", "ATIVE", "ATIVAR", "APLICAR", "APLIQUE", "APLICATIVO", "ANUNCIO", "ANÚNCIO",
+    "SUBSTITUEM", "APARECER", "IFP43VOM",
+    "QUEM", "QUAL", "ONDE", "QUANDO", "MUITO", "POUCO", "GRATIS", "GRÁTIS", "ABAIXO", "ACIMA",
+    "PIX", "NOPIX", "APP", "NOAPP", "PELOAPP", "DOAPP", "MOEDAS", "SEGUIR", "TECNOLOGIA", "PAGINA", "PÁGINA",
+    "CLIENTES", "CLIENTE", "MEMBROS", "MEMBRO", "EXCLUSIVO", "EXCLUSIVA", "CREDITO", "CRÉDITO", "PARCELADO", "PARCELA", "JUROS",
+    "BLACK", "FRIDAY", "FRETE", "CARRINHO", "CONTA", "BANCO", "GARANTIA", "BOLETO", "CARTAO", "CARTÃO", "PRIME", "MELI",
+    "ESGOTOU", "ESGOTADO", "ESGOTADA", "ESGOTANDO", "ACABOU", "EXPIROU", "EXPIRADO", "EXPIRADA", "ENCERRADO", "ENCERRADA", "ENCERROU",
+    "FINALIZADO", "FINALIZADA", "FINALIZOU", "INVALIDO", "INVÁLIDO", "PAUSADO", "PAUSADA", "CANCELADO", "CANCELADA", "MORREU", "SONHO",
+    "NOTES", "INTEL", "AMD", "NVIDIA",
     "HTTPS", "HTTP", "WWW", "COM", "BR", "MX", "CYBERPUERTA", "DDTECH", "PROMODESCUENTOS"
 }
 
 _HYPE_NEGATION_RE = re.compile(
-    r"(?:piscou\s+acabou|achou\s+que\s+acabou|n[ãa]o\s+acabou|n[ãa]o\s+expirou|n[ãa]o\s+esgotou|ainda\s+n[ãa]o\s+(?:acabou|expirou|esgotou)|quase\s+(?:acabando|esgotando)|esgotando)",
+    r"(?:piscou\s+acabou|achou\s+que\s+acabou|acabou\s+de\s+(?:sair|cair|chegar|voltar|entrar|liberar|baixar|lan[çc]ar)|n[ãa]o\s+(?:acabou|expirou|esgotou)|n[ãa]o\s+est[áa]\s+(?:esgotad[oa]|encerrad[oa]|expirad[oa])|ainda\s+n[ãa]o\s+(?:acabou|expirou|esgotou)|quase\s+(?:acabando|esgotando)|esgotando)",
     re.IGNORECASE,
 )
 
+_EXP_STATES = r"(?:expirou|expirad[oa]s?|acabou|acabad[oa]s?|esgotou|esgotad[oa]s?|encerrou|encerrad[oa]s?|morreu|inv[áa]lid[oa]s?|finalizou|finalizad[oa]s?|pausad[oa]s?|cancelad[oa]s?|suspens[oa]s?|foi\s+de\s+base|j[áa]\s+era|expir[óo]|agot[óo]|agotad[oa]s?|termin[óo]|venci[óo])"
+_EXP_LINK = r"(?:(?:j[áa]\s+)?(?:t[áa]|est[áa]|foi)\s+)?"
+_COUP_TOK = r"""["'`\*]?([A-Z0-9][A-Z0-9_\-]{3,21})["'`\*]?"""
+
 EXPIRY_REGEXES = [
-    re.compile(r"\b([A-Z0-9][A-Z0-9_\-]{3,21})\s+(?:expirou|acabou|esgotou|encerrou|morreu|invalido|inválido|finalizou|expiró|expiro|agotó|agoto|terminó|termino|venció|vencio)\b", re.IGNORECASE),
-    re.compile(r"(?:^|\n)\s*([A-Z0-9][A-Z0-9_\-]{3,21})\s*\n+\s*(?:expirou|acabou|esgotou|encerrou|morreu|invalido|inválido|finalizou|foi\s+de\s+base|j[aá]\s+era)\b", re.IGNORECASE),
-    re.compile(r"(?:cupom|cupón|cupon|c[oó]digo)\s+([A-Z0-9][A-Z0-9_\-]{3,21})\s+(?:expirou|acabou|esgotou|encerrou|invalido|inválido|expiró|expiro|agotó|agoto|terminó|termino|venció|vencio)\b", re.IGNORECASE),
-    re.compile(r"(?:expirou|acabou|esgotou|encerrou|finalizou|expiró|expiro|agotó|agoto|terminó|termino|venció|vencio)\s+(?:o\s+|el\s+)?(?:cupom\s+|cupón\s+|cupon\s+)?[:\-]?\s*\b([A-Z0-9][A-Z0-9_\-]{3,21})\b", re.IGNORECASE),
-    re.compile(r"(?:o|el)\s+(?:cupom|cupón|cupon)\s+([A-Z0-9][A-Z0-9_\-]{3,21})\s+(?:expirou|expiró)", re.IGNORECASE),
-    re.compile(r"(?:cupom|cupón|cupon)\s+(?:expirou|expiró|esgotado|agotado|inv[aá]lido)[\s\S]{1,80}?(?:cupom|cupón|cupon|c[oó]digo)\s*[:\-]?\s*\b([A-Z0-9][A-Z0-9_\-]{3,21})\b", re.IGNORECASE),
+    re.compile(rf"(?<![A-Z0-9_\-]){_COUP_TOK}\s+{_EXP_LINK}{_EXP_STATES}\b", re.IGNORECASE),
+    re.compile(rf"(?:^|\n)\s*{_COUP_TOK}\s*\n+\s*{_EXP_LINK}{_EXP_STATES}\b", re.IGNORECASE),
+    re.compile(rf"(?:cupom|cup[óo]n|cupon|c[oó]digo)(?:\s+(?:do|da|de|no|na)\s+[A-Za-zÀ-ÿ0-9\+\-\s]{{2,28}})?\s*[:\-]?\s*{_COUP_TOK}\s+{_EXP_LINK}{_EXP_STATES}\b", re.IGNORECASE),
+    re.compile(rf"{_EXP_STATES}\s+(?:o\s+|el\s+)?(?:cupom\s+|cup[óo]n\s+|cupon\s+)?[:\-]?\s*{_COUP_TOK}(?![A-Z0-9_\-])", re.IGNORECASE),
+    re.compile(rf"(?:o|el)\s+(?:cupom|cup[óo]n|cupon)\s+{_COUP_TOK}\s+{_EXP_LINK}(?:expirou|expirad[oa]|esgotou|esgotad[oa]|encerrad[oa]|acabou|expir[óo])", re.IGNORECASE),
+    re.compile(rf"cupons?\s+{_COUP_TOK}\s+(?:e|,|\/)\s+{_COUP_TOK}\s+{_EXP_LINK}(?:esgotados?|encerrados?|expirados?|acabaram|expiraram|esgotaram|encerraram|inv[áa]lidos?)\b", re.IGNORECASE),
+    re.compile(rf"(?:cupom|cup[óo]n|cupon)\s+(?:expirou|expir[óo]|esgotado|agotado|inv[aá]lido)[\s\S]{{1,80}}?(?:cupom|cup[óo]n|cupon|c[oó]digo)\s*[:\-]?\s*{_COUP_TOK}", re.IGNORECASE),
 ]
 
 OOS_PATTERNS_BR = [
@@ -74,13 +85,22 @@ OOS_PATTERNS_BR = [
     (r"publica[cç][aã]o\s+pausada", "Publicação pausada no Mercado Livre"),
     (r"este\s+produto\s+est[aá]\s+esgotado", "Produto esgotado no Mercado Livre"),
     (r"an[uú]ncio\s+finalizado", "Anúncio finalizado no Mercado Livre"),
+    (r"n[ãa]o\s+temos\s+mais\s+este\s+produto", "Produto sem estoque na loja"),
     (r"ops!\s*produto\s*indispon[ií]vel", "Produto indisponível na KaBuM"),
     (r"produto-esgotado", "Produto esgotado na KaBuM"),
     (r"avise-me\s+quando\s+chegar", "Sem estoque na loja (avise-me)"),
+    (r"este\s+produto\s+est[aá]\s+indispon[ií]vel", "Produto indisponível na loja"),
+    (r"produto\s+temporariamente\s+indispon[ií]vel", "Produto temporariamente indisponível"),
     (r"produto\s+indispon[ií]vel", "Produto indisponível na loja"),
+    (r"item\s+indispon[ií]vel", "Item indisponível na loja"),
     (r"atualmente\s+indispon[ií]vel", "Atualmente indisponível na Amazon"),
     (r"n[aã]o\s+dispon[ií]vel\s+em\s+estoque", "Não disponível em estoque"),
     (r"produto\s+sem\s+estoque", "Produto sem estoque"),
+    (r"sem\s+estoque\s+no\s+momento", "Sem estoque no momento"),
+    (r"estoque\s+esgotado", "Estoque esgotado na loja"),
+    (r"fora\s+de\s+estoque", "Produto fora de estoque"),
+    (r"produto\s+esgotado", "Produto esgotado na loja"),
+    (r"oferta\s+encerrada|promo[cç][aã]o\s+encerrada", "Oferta encerrada na página"),
 ]
 
 OOS_PATTERNS_MX = [
@@ -321,106 +341,302 @@ def parse_price_str(s):
 parse_brl_str = parse_price_str
 
 
+_ML_SOCIAL_STOP_TOKENS = {
+    "oferta", "promo", "promocao", "black", "friday", "cyber", "monday", "frete", "gratis",
+    "pix", "cupom", "menor", "preco", "voltou", "por", "com", "para", "preto", "branco",
+    "azul", "cinza", "verde", "prata", "roxo", "rosa", "dourado", "titaneo", "titanio",
+    "original", "oficial", "distribuidor", "autorizado", "smartphone", "celular", "placa",
+    "video", "mae", "fonte", "memoria", "monitor", "gamer", "teclado", "mouse", "headset",
+    "fritadeira", "eletrica", "fralda", "pacote", "unidades", "sem", "fio", "gb", "tb",
+    "hz", "pol", "5g", "pro", "max", "plus", "ultra", "mini", "lite", "novo", "nova",
+    "edicao", "claro", "escuro", "com", "off", "imperdivel", "mais", "vendido", "ultima",
+}
+
+
+def _strip_accents_lower(txt):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(txt or ""))
+    return "".join(ch for ch in s if not unicodedata.combining(ch)).lower()
+
+
+def _extract_ml_social_card_info(body_html):
+    """
+    Extracts featured product title, live Pix price, optional coupon price, and availability
+    strictly from the primary poly-card--xlarge block of a Mercado Livre /social/ hub page.
+    """
+    out = {
+        "has_xlarge": False,
+        "card_title": "",
+        "live_price": None,
+        "coupon_price": None,
+        "is_unavailable": False,
+    }
+    if not body_html:
+        return out
+    m_start = re.search(r'<div[^>]+class=["\'][^"\']*poly-card--xlarge[^"\']*["\']', body_html, re.I)
+    if not m_start:
+        return out
+    out["has_xlarge"] = True
+    start_idx = m_start.start()
+    rest = body_html[m_start.end():m_start.end() + 9000]
+    m_next = re.search(r'<div[^>]+class=["\'][^"\']*\bpoly-card\b(?!--xlarge)', rest, re.I)
+    card_html = body_html[start_idx:m_start.end() + (m_next.start() if m_next else 9000)]
+
+    m_title = re.search(r'class=["\'][^"\']*poly-component__title[^"\']*["\'][^>]*>(.*?)</a>', card_html, re.I | re.S)
+    if not m_title:
+        m_title = re.search(r'class=["\'][^"\']*poly-component__title[^"\']*["\'][^>]*>(.*?)</', card_html, re.I | re.S)
+    if m_title:
+        ct = html.unescape(re.sub(r"<[^>]+>", " ", m_title.group(1)))
+        out["card_title"] = re.sub(r"\s+", " ", ct).strip()
+
+    card_vis = re.sub(r"<(?:script|style)[^>]*>[\s\S]*?</(?:script|style)>", " ", card_html, flags=re.I)
+    card_txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", card_vis))).strip()
+    if re.search(r"\b(?:indispon[ií]vel|esgotad[oa]|sem\s+estoque|pausad[oa]|an[uú]ncio\s+finalizado|n[ãa]o\s+est[aá]\s+dispon[ií]vel)\b", card_txt, re.I):
+        out["is_unavailable"] = True
+
+    m_cur = re.search(r'poly-price__current[\s\S]{0,900}?andes-money-amount__fraction[^>]*>([\d\.]+)<', card_html, re.I)
+    if m_cur:
+        chunk_after = card_html[m_cur.start():m_cur.start() + 300]
+        m_cents = re.search(r'andes-money-amount__cents[^>]*>(\d{2})<', chunk_after, re.I)
+        cents = ("." + m_cents.group(1)) if m_cents else ""
+        p = parse_price_str(m_cur.group(1) + cents)
+        if p and p >= 15:
+            out["live_price"] = p
+
+    m_cp = re.search(r'R\$\s*([\d\.]+(?:,\d{2})?)\s*com\s+cupom', card_txt, re.I)
+    if m_cp:
+        cp = parse_price_str(m_cp.group(1))
+        if cp and cp >= 15:
+            out["coupon_price"] = cp
+
+    return out
+
+
+def _ml_social_title_matches(deal_title, matched_name, card_title):
+    """Returns False only when both titles have >=2 distinctive tokens and 0 overlap (link now shows a substituted product)."""
+    def _toks(s):
+        norm = _strip_accents_lower(s)
+        parts = re.findall(r"[a-z0-9]{2,}", norm)
+        return [
+            t for t in parts
+            if t not in _ML_SOCIAL_STOP_TOKENS and not re.fullmatch(r"\d+(?:gb|tb|w|hz|l|g|ml|kg)", t)
+        ]
+
+    d_toks = _toks(f"{deal_title or ''} {matched_name or ''}")
+    c_toks = _toks(card_title)
+    if len(d_toks) < 2 or len(c_toks) < 2:
+        return True
+    c_set = set(c_toks)
+    for dt in d_toks:
+        if dt in c_set:
+            return True
+        if len(dt) >= 4:
+            for ct_tok in c_toks:
+                if len(ct_tok) >= 4 and (dt.startswith(ct_tok[:4]) or ct_tok.startswith(dt[:4])):
+                    return True
+    return False
+
+
+def _extract_ka_product_node(nd_obj):
+    if not isinstance(nd_obj, dict):
+        return None
+    pp = nd_obj.get("props", {}).get("pageProps")
+    if not isinstance(pp, dict):
+        return None
+    prod = pp.get("product")
+    if isinstance(prod, str):
+        try:
+            prod = json.loads(prod)
+        except Exception:
+            prod = None
+    if isinstance(prod, dict) and prod:
+        return prod
+    data_node = pp.get("data")
+    if isinstance(data_node, str):
+        try:
+            data_node = json.loads(data_node)
+        except Exception:
+            data_node = None
+    if isinstance(data_node, dict):
+        if isinstance(data_node.get("product"), dict):
+            return data_node["product"]
+        return data_node
+    return None
+
+
 def extract_store_price_and_availability(body, final_url=""):
     """
     Extracts (live_price, is_available, active_page_coupons) from merchant HTML.
     Crucially:
-    - On KaBuM, extracts 'priceWithDiscount' (Pix price) from __NEXT_DATA__, NOT 'price' (installment price),
-      and checks 'available' boolean.
-    - On Shopee and Mercado Livre '/social/' hub pages, returns None for live_price so random carousel/shell
-      values are never mistaken for the product's price.
+    - On KaBuM, parses props.pageProps.product from __NEXT_DATA__ directly so related/carousel items never bleed in.
+    - On Magalu, inspects props.pageProps.data.product from __NEXT_DATA__ and visible OOS text.
+    - On Shopee and Mercado Livre '/social/' hub pages, avoids guessing from random carousel/shell values.
     """
     if not body:
         return None, True, set()
 
     u_low = (final_url or "").lower()
     page_coupons = set()
+    visible_body = re.sub(r"<(?:script|style|noscript)[^>]*>[\s\S]*?</(?:script|style|noscript)>", " ", body, flags=re.I)
 
-    # 1. KaBuM! (__NEXT_DATA__ contains exact Pix price and stock status)
+    # 1. KaBuM! (__NEXT_DATA__ props.pageProps.product contains exact Pix price and stock status)
     if "kabum.com.br" in u_low:
         m_nd = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', body)
         if m_nd:
             s_nd = m_nd.group(1)
-            avail_m = re.search(r'"available"\s*:\s*(true|false)', s_nd)
-            stock_m = re.search(r'"hasStock"\s*:\s*(true|false)', s_nd)
-            if (avail_m and avail_m.group(1) == "false") or (stock_m and stock_m.group(1) == "false"):
-                return None, False, page_coupons
-            pwd_m = re.findall(r'"priceWithDiscount"\s*:\s*([0-9]+(?:\.[0-9]+)?)', s_nd)
-            valid_pwd = [float(x) for x in pwd_m if float(x) > 50]
-            if valid_pwd:
-                return round(valid_pwd[0], 2), True, page_coupons
+            prod = None
+            try:
+                prod = _extract_ka_product_node(json.loads(s_nd))
+            except Exception:
+                prod = None
+            if isinstance(prod, dict):
+                offer_obj = prod.get("offer") if isinstance(prod.get("offer"), dict) else None
+                if (
+                    prod.get("available") is False
+                    or prod.get("hasStock") is False
+                    or prod.get("isAvailable") is False
+                    or prod.get("stock") == 0
+                    or prod.get("quantity") == 0
+                    or (offer_obj is not None and offer_obj.get("quantity") == 0)
+                    or str(prod.get("status") or "").lower() in ("indisponivel", "unavailable", "out_of_stock", "sold_out")
+                ):
+                    return None, False, page_coupons
+                prices_obj = prod.get("prices") if isinstance(prod.get("prices"), dict) else {}
+                for cand_p in (
+                    (offer_obj or {}).get("priceWithDiscount"),
+                    prices_obj.get("priceWithDiscount"),
+                    prod.get("priceWithDiscount"),
+                    (offer_obj or {}).get("price"),
+                    prices_obj.get("price"),
+                    prod.get("price"),
+                ):
+                    if isinstance(cand_p, (int, float)) and float(cand_p) >= 15:
+                        return round(float(cand_p), 2), True, page_coupons
+            else:
+                avail_m = re.search(r'"available"\s*:\s*(true|false)', s_nd)
+                stock_m = re.search(r'"hasStock"\s*:\s*(true|false)', s_nd)
+                if (avail_m and avail_m.group(1) == "false") or (stock_m and stock_m.group(1) == "false"):
+                    return None, False, page_coupons
+                pwd_m = re.findall(r'"priceWithDiscount"\s*:\s*([0-9]+(?:\.[0-9]+)?)', s_nd)
+                valid_pwd = [float(x) for x in pwd_m if float(x) >= 15]
+                if valid_pwd:
+                    return round(valid_pwd[0], 2), True, page_coupons
+        if re.search(r'ops!\s*produto\s*indispon[íi]vel|produto\s+indispon[íi]vel|avise-me\s+quando\s+chegar', visible_body, re.I):
+            return None, False, page_coupons
 
     # 2. Pichau (Next.js __NEXT_DATA__ and HTML Pix price & stock verification)
     if "pichau.com.br" in u_low:
-        # Check out-of-stock indicators
-        if re.search(r'indispon[íi]vel|produto\s*esgotado|avise-me\s*quando\s*chegar|"inStock"\s*:\s*false|"available"\s*:\s*false', body, re.I):
+        if re.search(r'produto\s*esgotado|avise-me\s*quando\s*chegar|produto\s+indispon[íi]vel|out[_\s]*of[_\s]*stock', visible_body, re.I):
             return None, False, page_coupons
         m_nd_p = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', body)
         if m_nd_p:
             s_p = m_nd_p.group(1)
+            prod_p = _extract_ka_product_node(json.loads(s_p)) if s_p.startswith("{") else None
+            if isinstance(prod_p, dict):
+                if prod_p.get("inStock") is False or prod_p.get("available") is False or prod_p.get("isAvailable") is False or prod_p.get("stock") == 0:
+                    return None, False, page_coupons
+                for pk in ("pixPrice", "finalPrice", "priceWithDiscount", "price"):
+                    pv = prod_p.get(pk)
+                    if isinstance(pv, (int, float)) and float(pv) >= 15:
+                        return round(float(pv), 2), True, page_coupons
             if re.search(r'"inStock"\s*:\s*false|"available"\s*:\s*false', s_p):
                 return None, False, page_coupons
             pix_m = re.findall(r'"(?:pixPrice|finalPrice|price)"\s*:\s*([0-9]+(?:\.[0-9]+)?)', s_p)
-            valid_pix = [float(x) for x in pix_m if float(x) > 50]
+            valid_pix = [float(x) for x in pix_m if float(x) >= 15]
             if valid_pix:
                 return round(min(valid_pix), 2), True, page_coupons
-        # Fallback HTML Pix price
-        pix_html = re.search(r'(?:à\s*vista|no\s*Pix)[^<]{0,100}?(?:R\$|\$)\s*([0-9\.,]+)', body, re.I)
+        pix_html = re.search(r'(?:à\s*vista|no\s*Pix)[^<]{0,100}?(?:R\$|\$)\s*([0-9\.,]+)', visible_body, re.I)
         if pix_html:
             p = parse_price_str(pix_html.group(1))
-            if p and p > 50:
+            if p and p >= 15:
                 return p, True, page_coupons
 
     # 3. Terabyte (valVista cash/Pix price & explicit stock checks)
     if "terabyteshop.com.br" in u_low:
-        if re.search(r'id=[\'"]btn-comprar-esgotado[\'"]|class=[\'"][^\'"]*tit-indisponivel[^\'"]*[\'"]|Produto\s*Indispon[íi]vel|avise-me\s*quando\s*chegar', body, re.I):
+        if re.search(r'id=[\'"]btn-comprar-esgotado[\'"]|class=[\'"][^\'"]*tit-indisponivel[^\'"]*[\'"]|Produto\s*Indispon[íi]vel|avise-me\s+quando\s+chegar', body, re.I):
             return None, False, page_coupons
         tb_vista = re.search(r'id=[\'"]valVista[\'"][^>]*>\s*R?\$?\s*([0-9\.,]+)', body, re.I)
         if not tb_vista:
             tb_vista = re.search(r'class=[\'"][^\'"]*val-prod[^\'"]*[\'"][^>]*>\s*R?\$?\s*([0-9\.,]+)', body, re.I)
         if tb_vista:
             p = parse_price_str(tb_vista.group(1))
-            if p and p > 50:
+            if p and p >= 15:
                 return p, True, page_coupons
 
-    # 4. Amazon BR (priceToPay / apexPriceToPay cash price & stock check)
+    # 4. Magalu / Magazine Você (__NEXT_DATA__ & visible OOS)
+    if "magazineluiza.com.br" in u_low or "magazinevoce.com.br" in u_low or "divulgador.magalu" in u_low:
+        if re.search(r'este\s+produto\s+est[aá]\s+indispon[íi]vel|produto\s+indispon[íi]vel|avise-me\s+quando\s+chegar|produto\s+esgotado', visible_body, re.I):
+            return None, False, page_coupons
+        m_nd_m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', body)
+        if m_nd_m:
+            try:
+                prod_m = _extract_ka_product_node(json.loads(m_nd_m.group(1)))
+            except Exception:
+                prod_m = None
+            if isinstance(prod_m, dict):
+                if prod_m.get("available") is False or prod_m.get("hasStock") is False or prod_m.get("isAvailable") is False:
+                    return None, False, page_coupons
+                p_obj = prod_m.get("price") if isinstance(prod_m.get("price"), dict) else {}
+                for cand_m in (p_obj.get("bestPrice"), p_obj.get("price"), prod_m.get("bestPrice"), prod_m.get("price")):
+                    pm = parse_price_str(str(cand_m)) if cand_m is not None else None
+                    if pm and pm >= 15:
+                        return pm, True, page_coupons
+
+    # 5. Amazon BR (priceToPay / apexPriceToPay cash price & stock check)
     if "amazon.com.br" in u_low or "amzn.to" in u_low or "a.co/" in u_low:
-        if re.search(r'Não temos previsão de quando este produto estará novamente em estoque|Atualmente indisponível|Disponibilidade:\s*Não disponível|Este item não está disponível|id=[\'"]outOfStock[\'"]', body, re.I):
+        if re.search(r'Não temos previsão de quando este produto estará novamente em estoque|Atualmente indisponível|Disponibilidade:\s*Não disponível|Este item não está disponível|Temporariamente fora de estoque|id=[\'"]outOfStock[\'"]', visible_body, re.I):
             return None, False, page_coupons
         az_m = re.search(r'class=[\'"][^\'"]*(?:priceToPay|apexPriceToPay)[^\'"]*[\'"][\s\S]{1,300}?class=[\'"]a-offscreen[\'"][^>]*>\s*R?\$?\s*([0-9\.,]+)', body, re.I)
         if az_m:
             p = parse_price_str(az_m.group(1))
-            if p and p > 50:
+            if p and p >= 15:
                 return p, True, page_coupons
 
-    # 5. Shopee (100% client-rendered SPA shell -> do not guess price/stock from empty HTML)
+    # 6. Shopee (100% client-rendered SPA shell -> do not guess price/stock from empty HTML)
     if "shopee.com" in u_low or "s.shopee" in u_low:
         return None, None, page_coupons
 
-    # 6. Mercado Livre /social/ affiliate feed -> not a single product page
+    # 7. Mercado Livre /social/ affiliate feed -> handled by _extract_ml_social_card_info()
     if ("mercadolivre.com" in u_low or "mercadolibre.com" in u_low) and "/social/" in u_low:
+        sc = _extract_ml_social_card_info(body)
+        if sc["has_xlarge"]:
+            if sc["is_unavailable"]:
+                return None, False, page_coupons
+            if sc["live_price"] and sc["live_price"] >= 15:
+                return sc["live_price"], True, page_coupons
         return None, None, page_coupons
 
-    # 7. Mercado Livre / Mercado Libre direct product page (Cash price, ignore previous old price)
+    # 8. Mercado Livre / Mercado Libre direct product page (Cash price, ignore <s/> / --previous old price)
     if "mercadolivre.com" in u_low or "mercadolibre.com" in u_low:
-        if re.search(r'class=[\'"][^\'"]*ui-pdp-buybox__quantity__unavailable[^\'"]*[\'"]|Estoque esgotado|O vendedor pausou o anúncio', body, re.I):
+        if re.search(r'class=[\'"][^\'"]*ui-pdp-buybox__quantity__unavailable[^\'"]*[\'"]|Estoque esgotado|O vendedor pausou o anúncio|Publica[cç][aã]o pausada|An[uú]ncio pausado|An[uú]ncio finalizado|Sem estoque|N[ãa]o h[aá] estoque|Produto indispon[ií]vel|Este produto n[ãa]o est[aá] mais dispon[ií]vel', visible_body, re.I) or re.search(r'"available_quantity"\s*:\s*0\b|"status"\s*:\s*"(?:paused|closed|inactive)"', body, re.I):
             return None, False, page_coupons
         pdp_match = re.search(r'class=[\'"][^\'"]*ui-pdp-price__second-line[^\'"]*[\'"][\s\S]{1,500}?class=[\'"][^\'"]*andes-money-amount__fraction[^\'"]*[\'"][^>]*>([\d\.]+)<', body)
-        if not pdp_match:
-            pdp_match = re.search(r'class=[\'"][^\'"]*ui-pdp-price[^\'"]*[\'"][\s\S]{1,500}?(?<!andes-money-amount--previous[\s\S]{0,80})class=[\'"][^\'"]*andes-money-amount__fraction[^\'"]*[\'"][^>]*>([\d\.]+)<', body)
         if pdp_match:
-            cents_match = re.search(r'class=[\'"][^\'"]*ui-pdp-price[^\'"]*[\'"][\s\S]{1,700}?class=[\'"][^\'"]*andes-money-amount__cents[^\'"]*[\'"][^>]*>(\d{2})<', body)
+            chunk = pdp_match.group(0)
+            cents_match = re.search(r'class=[\'"][^\'"]*andes-money-amount__cents[^\'"]*[\'"][^>]*>(\d{2})<', body[pdp_match.start():pdp_match.start() + 700])
             cents = ("." + cents_match.group(1)) if cents_match else ""
             p = parse_price_str(pdp_match.group(1) + cents)
-            if p and p > 50:
+            if p and p >= 15:
                 return p, True, page_coupons
+        # Fallback: inspect ui-pdp-price container after stripping crossed-out previous prices (never use variable-width lookbehind!)
+        m_price_box = re.search(r'class=[\'"][^\'"]*ui-pdp-price\b[^\'"]*[\'"][\s\S]{0,1800}', body)
+        if m_price_box:
+            box_clean = re.sub(r'<s\b[^>]*>[\s\S]*?</s>', ' ', m_price_box.group(0), flags=re.I)
+            box_clean = re.sub(r'andes-money-amount--previous[\s\S]{0,350}?andes-money-amount__fraction[^>]*>[\d\.]+<', ' ', box_clean, flags=re.I)
+            frac_m = re.search(r'class=[\'"][^\'"]*andes-money-amount__fraction[^\'"]*[\'"][^>]*>([\d\.]+)<', box_clean)
+            if frac_m:
+                cents_m = re.search(r'class=[\'"][^\'"]*andes-money-amount__cents[^\'"]*[\'"][^>]*>(\d{2})<', box_clean[frac_m.start():frac_m.start() + 300])
+                cents = ("." + cents_m.group(1)) if cents_m else ""
+                p = parse_price_str(frac_m.group(1) + cents)
+                if p and p >= 15:
+                    return p, True, page_coupons
 
-    # 8. Cyberpuerta & DDTech (Mexico)
+    # 9. Cyberpuerta & DDTech (Mexico)
     if "cyberpuerta.mx" in u_low or "ddtech.mx" in u_low:
         cp_match = re.search(r'class=[\'"][^\'"]*price[^\'"]*[\'"][^>]*>\s*\$?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{2})?)', body)
         if cp_match:
             p = parse_price_str(cp_match.group(1))
-            if p and p > 50:
+            if p and p >= 15:
                 return p, True, page_coupons
 
     # Parse JSON-LD Schema.org availability BEFORE meta tags so OOS overrides stale price meta tags
@@ -450,31 +666,31 @@ def extract_store_price_and_availability(body, final_url=""):
                         return None, False, page_coupons
                     if "price" in off:
                         p = parse_price_str(str(off["price"]))
-                        if p and p > 50:
+                        if p and p >= 15:
                             json_ld_prices.append(p)
         except Exception:
             pass
 
-    # 6. Meta tags (Amazon, Magalu, Pichau, Terabyte, Cyberpuerta)
+    # 10. Meta tags (Amazon, Magalu, Pichau, Terabyte, Cyberpuerta)
     meta_p = re.findall(r'<meta[^>]+property=[\'"]product:price:amount[\'"][^>]+content=[\'"]([\d\.,]+)[\'"]', body, re.I)
     meta_p += re.findall(r'<meta[^>]+content=[\'"]([\d\.,]+)[\'"][^>]+property=[\'"]product:price:amount[\'"]', body, re.I)
     meta_p += re.findall(r'<meta[^>]+itemprop=[\'"]price[\'"][^>]+content=[\'"]([\d\.,]+)[\'"]', body, re.I)
     meta_p += re.findall(r'<meta[^>]+content=[\'"]([\d\.,]+)[\'"][^>]+itemprop=[\'"]price[\'"]', body, re.I)
     for m in meta_p:
         p = parse_price_str(m)
-        if p and p > 50:
+        if p and p >= 15:
             return p, True, page_coupons
 
-    # 7. JSON-LD schema fallback prices
+    # 11. JSON-LD schema fallback prices
     if json_ld_prices:
         return json_ld_prices[0], True, page_coupons
 
-    # 8. Promodescuentos thread price
+    # 12. Promodescuentos thread price
     if "promodescuentos.com" in u_low:
         pd_match = re.search(r'class=[\'"][^\'"]*thread-price[^\'"]*[\'"][^>]*>\s*\$?\s*([0-9]{1,3}(?:,[0-9]{3})*)', body)
         if pd_match:
             p = parse_price_str(pd_match.group(1))
-            if p and p > 50:
+            if p and p >= 15:
                 return p, True, page_coupons
 
     return None, None, page_coupons
@@ -504,17 +720,35 @@ def _load_coupon_status_unlocked(reg_id=None):
     return {"coupons": {}, "deals": {}, "group_coupons": {}, "updated_at": time.strftime("%Y-%m-%d %H:%M:%S")}
 
 
+def _atomic_write_json(fpath, payload):
+    os.makedirs(os.path.dirname(fpath), exist_ok=True)
+    tmp_path = f"{fpath}.tmp.{os.getpid()}.{threading.get_ident()}"
+    try:
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=2)
+            f.flush()
+            try:
+                os.fsync(f.fileno())
+            except Exception:
+                pass
+        os.replace(tmp_path, fpath)
+    finally:
+        if os.path.exists(tmp_path):
+            try:
+                os.remove(tmp_path)
+            except Exception:
+                pass
+
+
 def _save_coupon_status_unlocked(data, reg_id=None):
     fpath = get_status_file(reg_id)
     try:
-        os.makedirs(os.path.dirname(fpath), exist_ok=True)
         # Keep coupon_status files lean over time
         if isinstance(data.get("deals"), dict) and len(data["deals"]) > 2400:
             sorted_d = sorted(data["deals"].items(), key=lambda kv: str((kv[1] or {}).get("updated_at") or ""), reverse=True)[:2200]
             data["deals"] = dict(sorted_d)
         data["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
-        with open(fpath, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
+        _atomic_write_json(fpath, data)
     except Exception as e:
         print(f"[CouponTracker ({reg_id or 'br'})] Erro ao salvar status: {e}")
 
@@ -690,88 +924,203 @@ def record_group_coupon_announcements(messages, reg_id=None):
     return updated
 
 
+_SELF_EXPIRY_LINE_RE = re.compile(
+    r"(?:^|\n)\s*(?:edit\s*:\s*|aviso\s*:\s*|atualiza[çc][ãa]o\s*:\s*)?[\[\(❌🚫🔴⛔⚠️🚨\s]*(?:esgotou|esgotad[oa]|acabou(?:\s+o\s+estoque)?|encerrad[oa]|expirad[oa]|finalizad[oa]|sem\s+estoque|indispon[ií]vel|oferta\s+(?:encerrada|esgotada|finalizada|expirada)|promo[çc][ãa]o\s+(?:encerrada|esgotada|finalizada|expirada)|pre[çc]o\s+subiu|an[úu]ncio\s+pausado|o\s+sonho\s+acabou|foi\s+de\s+base)[\]\)\!❌🚫🔴⛔\.\s]*(?=$|\n)",
+    re.IGNORECASE,
+)
+
+_STANDALONE_EXPIRY_MSG_RE = re.compile(
+    r"^[\s\[\(❌🚫🔴⛔⚠️🚨\-\*•]*(?:o\s+cupom\s+)?(?:(?:cupom|oferta|promo[çc][ãa]o|estoque|link)\s+)?(?:(?:j[áa]\s+)?(?:t[áa]|est[áa]|foi)\s+)?(?:esgotou|esgotad[oa]|acabou(?:\s+o\s+estoque)?|encerrad[oa]|expirad[oa]|finalizad[oa]|sem\s+estoque|indispon[ií]vel|pre[çc]o\s+subiu|o\s+sonho\s+acabou|foi\s+de\s+base|j[áa]\s+era)(?:\s+o\s+sonho\s+acabou|\s+o\s+cupom|\s+rapaz[^?\n]{0,40}|\s+gente[^?\n]{0,30}|\s+pessoal[^?\n]{0,30}|,\s+o\s+sonho\s+acabou|\.\s*o\s+sonho\s+acabou)?[\s\]\)!❌🚫🔴⛔\.\,😢🥹😔🙏]*$",
+    re.IGNORECASE,
+)
+
+
 def scan_texts_for_expiries(texts_or_messages, reg_id=None):
     data = load_coupon_status(reg_id)
     detected = {"coupons": {}, "deals": {}}
     now_ts = time.time()
 
+    parsed_msgs = []
+    by_channel = {}
+
     for msg in texts_or_messages:
         if isinstance(msg, dict):
             text = (msg.get("title", "") + "\n" + msg.get("head_text", "") + "\n" + msg.get("raw_text", "")).strip()
-            ch_id = msg.get("channel_id", "")
-            post_id = msg.get("post_id", "")
+            ch_id = (msg.get("channel_id") or "").strip()
+            post_id = (msg.get("post_id") or "").strip()
             reply_to_post_id = msg.get("reply_to_post_id")
             post_ts = _iso_to_epoch(msg.get("timestamp")) or now_ts
+            is_strike_exp = bool(msg.get("is_strikethrough_expired"))
+            msg_price = float(msg.get("price_brl") or 0)
+            msg_buy_url = (msg.get("buy_url") or "").strip()
+            is_signal_only = bool(msg.get("is_signal_only"))
+            raw_msg = msg
         else:
             text = str(msg).strip()
             ch_id = ""
             post_id = ""
             reply_to_post_id = None
             post_ts = now_ts
+            is_strike_exp = False
+            msg_price = 0.0
+            msg_buy_url = ""
+            is_signal_only = True
+            raw_msg = None
 
-        if not text:
+        if not text and not is_strike_exp:
             continue
 
-        clean = html.unescape(re.sub(r"<[^>]+>", " ", text))
-        # Strip hype/negation phrases ("PISCOU ACABOU", "NÃO ACABOU", "esgotando") BEFORE checking expiries
-        clean_eff = _HYPE_NEGATION_RE.sub(" ", clean)
-        low_eff = clean_eff.lower()
+        clean = html.unescape(re.sub(r"<[^>]+>", " ", text)) if text else ""
+        # Strip hype/negation phrases ("PISCOU ACABOU", "ACABOU DE CAIR", "NÃO ACABOU", "esgotando") BEFORE checking expiries
+        clean_eff = _HYPE_NEGATION_RE.sub(" ", clean).strip()
+        rec = {
+            "clean": clean,
+            "clean_eff": clean_eff,
+            "low_eff": clean_eff.lower(),
+            "ch_id": ch_id,
+            "post_id": post_id,
+            "reply_to_post_id": reply_to_post_id,
+            "post_ts": post_ts,
+            "is_strike_exp": is_strike_exp,
+            "msg_price": msg_price,
+            "msg_buy_url": msg_buy_url,
+            "is_signal_only": is_signal_only,
+            "raw_msg": raw_msg,
+            "post_num": None,
+        }
+        m_num = re.match(r"^([^/]+)/(\d+)$", post_id)
+        if m_num:
+            rec["ch_id"] = rec["ch_id"] or m_num.group(1)
+            rec["post_num"] = int(m_num.group(2))
+            by_channel.setdefault(rec["ch_id"].lower(), []).append(rec)
+        parsed_msgs.append(rec)
 
-        has_exp_kw = any(k in low_eff for k in ["acabou", "expir", "esgot", "encerr", "finaliz", "invalido", "inválido", "morreu", "agot", "venc", "foi de base"])
+    def _mark_deal_report(tgt_pid, status, reason, coupon_status=None, ts_val=None):
+        if not tgt_pid:
+            return
+        prev = data["deals"].get(tgt_pid) or data["deals"].get(tgt_pid.lower())
+        if prev and prev.get("source") == "user_override":
+            return
+        entry = {
+            "status": status,
+            "reason": reason,
+            "source": "channel_report",
+            "tested_ts": float(ts_val or now_ts),
+            "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+        }
+        if coupon_status:
+            entry["coupon_status"] = coupon_status
+        data["deals"][tgt_pid] = entry
+        data["deals"][tgt_pid.lower()] = entry
+        detected["deals"][tgt_pid] = entry
+
+    for rec in parsed_msgs:
+        clean = rec["clean"]
+        clean_eff = rec["clean_eff"]
+        low_eff = rec["low_eff"]
+        ch_id = rec["ch_id"]
+        post_id = rec["post_id"]
+        reply_to_post_id = rec["reply_to_post_id"]
+        post_ts = rec["post_ts"]
+
+        if post_id and rec["is_strike_exp"]:
+            _mark_deal_report(post_id, "out_of_stock", "Post tachado (riscado) como encerrado/esgotado no canal", ts_val=post_ts)
+
+        has_exp_kw = any(k in low_eff for k in ["acabou", "expir", "esgot", "encerr", "finaliz", "invalido", "inválido", "morreu", "agot", "venc", "foi de base", "sem estoque", "indispon", "preco subiu", "preço subiu"])
         if not has_exp_kw and not (reply_to_post_id and any(k in low_eff for k in ["subiu", "pausad", "ja era", "já era"])):
             continue
 
         ref_post = re.search(r"t\.me/([^/\s]+)/(\d+)", clean_eff)
         ref_post_id = f"{ref_post.group(1)}/{ref_post.group(2)}" if ref_post else None
 
+        found_codes_in_msg = 0
         for pat in EXPIRY_REGEXES:
             for m in pat.finditer(clean_eff):
-                raw_code = m.group(1).strip("-_ ")
-                code = raw_code.upper()
-                if code in STOP_WORDS or len(code) < 4 or code.isdigit() or not re.search(r"[A-Z]", code):
-                    continue
-                prev_c = data["coupons"].get(code)
-                prev_rep = float((prev_c or {}).get("reported_ts") or 0)
-                if prev_c and prev_c.get("source") == "channel_report" and prev_rep > post_ts + 60:
-                    continue
-                reason = f"Grupo/Canal @{ch_id or 'radar'} avisou: '{clean[:80]}...'"
-                data["coupons"][code] = {
-                    "status": "expired",
-                    "reason": reason,
-                    "source": "channel_report",
-                    "reported_ts": post_ts,
-                    "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
-                }
-                detected["coupons"][code] = data["coupons"][code]
+                for raw_grp in m.groups():
+                    if not raw_grp:
+                        continue
+                    code = raw_grp.strip("-_\"'`* ").upper()
+                    if code in STOP_WORDS or len(code) < 4 or code.isdigit() or not re.search(r"[A-Z]", code):
+                        continue
+                    found_codes_in_msg += 1
+                    prev_c = data["coupons"].get(code)
+                    prev_rep = float((prev_c or {}).get("reported_ts") or 0)
+                    if prev_c and prev_c.get("source") == "user_override":
+                        continue
+                    if prev_c and prev_c.get("source") == "channel_report" and prev_rep > post_ts + 60:
+                        continue
+                    reason = f"Grupo/Canal @{ch_id or 'radar'} avisou: '{clean[:80]}...'"
+                    data["coupons"][code] = {
+                        "status": "expired",
+                        "reason": reason,
+                        "source": "channel_report",
+                        "reported_ts": post_ts,
+                        "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+                    }
+                    detected["coupons"][code] = data["coupons"][code]
 
         target_post_ids = [pid for pid in (reply_to_post_id, ref_post_id) if pid]
         if target_post_ids and any(k in low_eff for k in ["acabou", "esgot", "expir", "encerr", "finaliz", "agot", "morreu", "subiu", "pausad", "foi de base", "já era", "ja era"]):
             for tgt_pid in target_post_ids:
-                entry = {
-                    "status": "out_of_stock",
-                    "reason": f"Resposta/Canal avisou término: '{clean[:80]}...'",
-                    "source": "channel_report",
-                    "tested_ts": post_ts,
-                    "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
-                }
-                data["deals"][tgt_pid] = entry
-                data["deals"][tgt_pid.lower()] = entry
-                detected["deals"][tgt_pid] = entry
+                _mark_deal_report(tgt_pid, "out_of_stock", f"Resposta/Canal avisou término: '{clean[:80]}...'", ts_val=post_ts)
 
-        if post_id and (
-            re.search(r"^\s*\[?(?:esgotou|esgotado|acabou|encerrado|expirado|finalizado|agotado|expir[oó])\]?", clean_eff, re.I)
-            or re.search(r"(?:^|\n)\s*(?:edit\s*:\s*|❌\s*|🚫\s*)(?:esgotou|esgotado|acabou|encerrado|expirado|finalizado)\b", clean_eff, re.I)
+        is_question = clean_eff.rstrip().endswith("?")
+        if post_id and not is_question and (
+            re.search(r"^\s*\[?(?:esgotou|esgotad[oa]|acabou(?:\s+o\s+estoque)?|encerrad[oa]|expirad[oa]|finalizad[oa]|agotad[oa]|expir[óo])\]?", clean_eff, re.I)
+            or _SELF_EXPIRY_LINE_RE.search(clean_eff)
         ):
-            entry = {
-                "status": "out_of_stock",
-                "reason": "Post editado para Esgotado / Acabou",
-                "source": "channel_report",
-                "tested_ts": post_ts,
-                "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
-            }
-            data["deals"][post_id] = entry
-            data["deals"][post_id.lower()] = entry
-            detected["deals"][post_id] = entry
+            _mark_deal_report(post_id, "out_of_stock", "Post editado para Esgotado / Acabou", ts_val=post_ts)
+
+        # Standalone reply-less follow-up correlation in the same Telegram channel
+        if (
+            rec["post_num"] is not None
+            and not reply_to_post_id
+            and not ref_post_id
+            and not is_question
+            and len(clean_eff) <= 110
+            and rec["msg_price"] <= 0
+            and (not rec["msg_buy_url"] or "t.me/" in rec["msg_buy_url"].lower())
+            and _STANDALONE_EXPIRY_MSG_RE.match(clean_eff)
+        ):
+            ch_list = by_channel.get(ch_id.lower(), [])
+            mentions_coupon = bool(re.search(r"\b(?:cupom|c[oó]digo|cup[oó]n)\b", low_eff)) and found_codes_in_msg == 0
+            max_gap = 4 if mentions_coupon else 2
+            max_dt = 2700 if mentions_coupon else 1800
+            best_prev = None
+            for cand in ch_list:
+                if cand["post_num"] is None:
+                    continue
+                gap = rec["post_num"] - cand["post_num"]
+                if gap <= 0 or gap > max_gap:
+                    continue
+                dt_diff = post_ts - cand["post_ts"]
+                if dt_diff < -30 or dt_diff > max_dt:
+                    continue
+                cm = cand["raw_msg"] or {}
+                if mentions_coupon:
+                    if not (cm.get("coupon_code") or cm.get("coupon_codes") or cm.get("requires_coupon")):
+                        continue
+                else:
+                    if cand["is_signal_only"] or cand["msg_price"] <= 0:
+                        continue
+                if best_prev is None or cand["post_num"] > best_prev["post_num"]:
+                    best_prev = cand
+            if best_prev and best_prev["post_id"]:
+                if mentions_coupon:
+                    _mark_deal_report(
+                        best_prev["post_id"],
+                        "expired",
+                        f"Follow-up @{ch_id}/{rec['post_num']} avisou: '{clean[:70]}'",
+                        coupon_status="expired",
+                        ts_val=post_ts,
+                    )
+                else:
+                    _mark_deal_report(
+                        best_prev["post_id"],
+                        "out_of_stock",
+                        f"Follow-up @{ch_id}/{rec['post_num']} avisou: '{clean[:70]}'",
+                        ts_val=post_ts,
+                    )
 
     if detected["coupons"] or detected["deals"]:
         save_coupon_status(data, reg_id)
@@ -815,6 +1164,9 @@ def _is_direct_store_product_url(url_str):
 
 def _is_bot_challenge_html(body, final_url=""):
     low = (body or "").lower()
+    u_low = (final_url or "").lower()
+    if any(tok in u_low for tok in ("/gz/account-verification", "mercadolivre.com.br/login", "mercadolibre.com/login")):
+        return True
     if not low:
         return False
     if any(k in low for k in (
@@ -823,7 +1175,6 @@ def _is_bot_challenge_html(body, final_url=""):
         "enable javascript and cookies to continue", "g-recaptcha", "hcaptcha"
     )):
         return True
-    u_low = (final_url or "").lower()
     if "amazon.com" in u_low and len(body) < 12000 and "producttitle" not in low and "pricetopay" not in low:
         return True
     return False
@@ -862,7 +1213,7 @@ def _extract_ml_social_product_url(body_html):
 def _extract_aggregator_outgoing_url(body_html, base_url):
     unescaped = html.unescape(body_html or "")
     candidates = re.findall(
-        r'(https?://(?:www\.)?(?:awin1\.com/cread\.php\?[^"\'\s<>\\]+|meli\.la/[^"\'\s<>\\]+|mercadolivre\.com\.br/[^"\'\s<>\\]+|kabum\.com\.br/produto/[^"\'\s<>\\]+|pichau\.com\.br/[^"\'\s<>\\]+|terabyteshop\.com\.br/produto/[^"\'\s<>\\]+|amzn\.to/[^"\'\s<>\\]+|amazon\.com\.br/[^"\'\s<>\\]+|s\.shopee\.com\.br/[^"\'\s<>\\]+|magazinevoce\.com\.br/[^"\'\s<>\\]+|divulgador\.magalu\.com/[^"\'\s<>\\]+))',
+        r'(https?://(?:www\.)?(?:awin1\.com/cread\.php\?[^"\'\s<>\\]+|meli\.la/[^"\'\s<>\\]+|mercadolivre\.com/sec/[^"\'\s<>\\]+|mercadolivre\.com\.br/[^"\'\s<>\\]+|kabum\.com\.br/produto/[^"\'\s<>\\]+|pichau\.com\.br/[^"\'\s<>\\]+|terabyteshop\.com\.br/produto/[^"\'\s<>\\]+|amzn\.to/[^"\'\s<>\\]+|amazon\.com\.br/[^"\'\s<>\\]+|s\.shopee\.com\.br/[^"\'\s<>\\]+|magazinevoce\.com\.br/[^"\'\s<>\\]+|divulgador\.magalu\.com/[^"\'\s<>\\]+|ofertou\.ai/[^"\'\s<>\\]+|gl7u\.short\.gy/[^"\'\s<>\\]+))',
         unescaped,
         re.I,
     )
@@ -883,9 +1234,9 @@ def _extract_aggregator_outgoing_url(body_html, base_url):
         score = 0
         if "/produto/" in u_low or "/dp/" in u_low or "/p/mlb" in u_low or "produto.mercadolivre" in u_low:
             score += 60
-        if any(s in u_low for s in ("kabum.com.br", "terabyteshop.com.br", "pichau.com.br", "amazon.com.br", "mercadolivre.com.br")):
+        if any(s in u_low for s in ("kabum.com.br", "terabyteshop.com.br", "pichau.com.br", "amazon.com.br", "mercadolivre.com.br", "magazineluiza.com.br", "magazinevoce.com.br")):
             score += 30
-        if "awin1.com/cread.php" in raw_u.lower() or "meli.la" in u_low or "amzn.to" in u_low or "s.shopee" in u_low:
+        if any(s in u_low for s in ("awin1.com/cread.php", "meli.la", "amzn.to", "s.shopee", "mercadolivre.com/sec/")):
             score += 10
         scored.append((score, u))
     if not scored:
@@ -1020,11 +1371,14 @@ def _fetch_resolved_product_page(start_url, timeout=5):
             target_url = unwrap_affiliate_url(meta_refresh.group(1).strip())
         elif js_redirect:
             target_url = unwrap_affiliate_url(js_redirect.group(1).strip())
-        elif "mercadolivre.com.br/social/" in f_low:
+        elif ("mercadolivre.com.br/social/" in f_low or "mercadolibre.com" in f_low and "/social/" in f_low):
+            # Keep featured card on /social/ when present (direct PDP links often hit /gz/account-verification login wall)
+            if "poly-card--xlarge" in body:
+                break
             target_url = _extract_ml_social_product_url(body)
-        elif "pechinchou.com.br" in f_low and re.search(r"oferta\s+encerrada|promo[çc][ãa]o\s+encerrada|cupom\s+esgotado", body, re.I):
+        elif any(k in f_low for k in ("pechinchou.com.br", "benchpromos.com.br", "pelando.com.br")) and re.search(r"oferta\s+encerrada|promo[çc][ãa]o\s+encerrada|cupom\s+esgotado|oferta\s+esgotada", body, re.I):
             break
-        elif any(k in f_low for k in ("benchpromos.com.br", "promocoes", "adrena.click", "seuhardware", "aoferta.net", "nerdofertas", "linkmc.click", "tidd.ly", "pechinchou.com.br", "pechin.co", "curt.link", "link.amazon")):
+        elif any(k in f_low for k in ("benchpromos.com.br", "promocoes", "adrena.click", "seuhardware", "aoferta.net", "nerdofertas", "linkmc.click", "tidd.ly", "pechinchou.com.br", "pechin.co", "curt.link", "link.amazon", "ofertou.ai", "short.gy", "pelando.promo", "pelando.com.br", "mercadolivre.com/sec/")):
             target_url = _extract_aggregator_outgoing_url(body, final_url)
 
         if target_url and target_url.startswith("http") and target_url not in visited:
@@ -1058,6 +1412,17 @@ def _is_channel_coupon_expired(coup_entry, post_ts=None):
     if rep_ts <= 0:
         return True
     return rep_ts >= (float(post_ts) - 1800.0)
+
+
+def _calc_max_plausible_base(expected_price):
+    p = float(expected_price or 0)
+    if p <= 0:
+        return 0.0
+    if p < 300:
+        return round(p * 1.35, 2)
+    if p < 1500:
+        return round(p * 1.28, 2)
+    return round(min(p * 1.30, max(p * 1.22, p + 450.0)), 2)
 
 
 def test_deal_url_and_coupon(
@@ -1170,11 +1535,23 @@ def test_deal_url_and_coupon(
         record_deal_status(post_id, "out_of_stock", res["reason"], url=buy_url, reg_id=reg, store_name=store_label, final_url=final_url)
         return res
 
-    bot_blocked = _is_bot_challenge_html(body, final_url)
+    bot_blocked = bool(http_error_code == 403 or code == 403 or _is_bot_challenge_html(body, final_url))
     if bot_blocked:
         body = ""
 
-    page_title = _extract_page_product_title(body, final_url) if body else ""
+    ml_social_card = None
+    f_low_url = (final_url or "").lower()
+    if body and ("mercadolivre.com" in f_low_url or "mercadolibre.com" in f_low_url) and "/social/" in f_low_url:
+        ml_social_card = _extract_ml_social_card_info(body)
+        if ml_social_card.get("has_xlarge") and ml_social_card.get("card_title"):
+            if (title or matched_slug) and not _ml_social_title_matches(title or "", matched_slug or "", ml_social_card["card_title"]):
+                res["valid"] = False
+                res["status"] = "out_of_stock"
+                res["reason"] = f"Anúncio esgotado/removido no Mercado Livre (link passou a exibir '{ml_social_card['card_title'][:55]}')"
+                record_deal_status(post_id, "out_of_stock", res["reason"], url=buy_url, reg_id=reg, store_name=store_label, final_url=final_url)
+                return res
+
+    page_title = (ml_social_card.get("card_title") if ml_social_card and ml_social_card.get("card_title") else "") or (_extract_page_product_title(body, final_url) if body else "")
     res["page_title"] = page_title
 
     is_mismatch, mismatch_reason = _check_resolved_page_mismatch(matched_kind, matched_slug, item_specs, final_url, page_title)
@@ -1186,32 +1563,46 @@ def test_deal_url_and_coupon(
         record_deal_status(post_id, "mismatch", res["reason"], url=buy_url, reg_id=reg, stock_verified=False, store_name=store_label, final_url=final_url)
         return res
 
+    on_page_coupon_price = None
     if body:
-        low = body.lower()
-        if "pechinchou.com" in (final_url or "").lower() and re.search(r"oferta\s+encerrada|promo[çc][ãa]o\s+encerrada|cupom\s+esgotado", low):
+        visible_html = re.sub(r"<(?:script|style|noscript)[^>]*>[\s\S]*?</(?:script|style|noscript)>", " ", body, flags=re.I)
+        low_vis = visible_html.lower()
+        if any(k in f_low_url for k in ("pechinchou.com", "benchpromos.com", "pelando.com")) and re.search(r"oferta\s+encerrada|promo[çc][ãa]o\s+encerrada|cupom\s+esgotado|oferta\s+esgotada", low_vis):
             res["valid"] = False
             res["status"] = "out_of_stock"
-            res["reason"] = "Oferta encerrada / cupom esgotado no Pechinchou"
+            res["reason"] = "Oferta encerrada / cupom esgotado no agregador"
             record_deal_status(post_id, "out_of_stock", res["reason"], url=buy_url, reg_id=reg, store_name=store_label, final_url=final_url)
             return res
 
-        # Check region-appropriate Out-Of-Stock patterns
-        oos_list = OOS_PATTERNS_MX if reg == "mx" else (OOS_PATTERNS_EU if reg == "eu" else OOS_PATTERNS_BR)
-        for pat, reason_text in oos_list:
-            if re.search(pat, low):
+        # Check region-appropriate Out-Of-Stock patterns ONLY against visible (script-stripped) markup
+        # unless ML /social/ already scoped availability directly on its featured card
+        if ml_social_card and ml_social_card.get("has_xlarge"):
+            if ml_social_card.get("is_unavailable"):
                 res["valid"] = False
                 res["status"] = "out_of_stock"
-                res["reason"] = reason_text
+                res["reason"] = "Produto esgotado / indisponível no cartão do Mercado Livre"
                 record_deal_status(post_id, "out_of_stock", res["reason"], url=buy_url, reg_id=reg, store_name=store_label, final_url=final_url)
                 return res
+            direct_live_price = ml_social_card.get("live_price")
+            direct_is_available = True if direct_live_price else None
+            on_page_coupon_price = ml_social_card.get("coupon_price")
+        else:
+            oos_list = OOS_PATTERNS_MX if reg == "mx" else (OOS_PATTERNS_EU if reg == "eu" else OOS_PATTERNS_BR)
+            for pat, reason_text in oos_list:
+                if re.search(pat, low_vis):
+                    res["valid"] = False
+                    res["status"] = "out_of_stock"
+                    res["reason"] = reason_text
+                    record_deal_status(post_id, "out_of_stock", res["reason"], url=buy_url, reg_id=reg, store_name=store_label, final_url=final_url)
+                    return res
 
-        direct_live_price, direct_is_available, page_coupons = extract_store_price_and_availability(body, final_url)
-        if direct_is_available is False:
-            res["valid"] = False
-            res["status"] = "out_of_stock"
-            res["reason"] = "Produto esgotado / indisponível na loja"
-            record_deal_status(post_id, "out_of_stock", res["reason"], url=buy_url, reg_id=reg, store_name=store_label, final_url=final_url)
-            return res
+            direct_live_price, direct_is_available, page_coupons = extract_store_price_and_availability(body, final_url)
+            if direct_is_available is False:
+                res["valid"] = False
+                res["status"] = "out_of_stock"
+                res["reason"] = "Produto esgotado / indisponível na loja"
+                record_deal_status(post_id, "out_of_stock", res["reason"], url=buy_url, reg_id=reg, store_name=store_label, final_url=final_url)
+                return res
 
     # --- LAYER 2: Cross-Verify Against Hardware Barato Live In-Stock Index & Global Coupons (Brazil) ---
     store_key, store_label = normalize_br_store_key(final_url or buy_url, store_name)
@@ -1303,7 +1694,7 @@ def test_deal_url_and_coupon(
                     confirmed_code = cand
                     break
 
-            max_plausible_base = max(expected_price * 1.25, expected_price + 450)
+            max_plausible_base = _calc_max_plausible_base(expected_price)
 
             # Check min_spend violation when no backup code passed
             if min_spend_fail_reason and not confirmed_code:
@@ -1315,15 +1706,16 @@ def test_deal_url_and_coupon(
                 record_deal_status(post_id, "expired", res["reason"], url=buy_url, reg_id=reg, live_price=effective_live_price, stock_verified=True, coupon_status="expired", store_name=store_label, final_url=final_url)
                 return res
 
-            # If store base price already matches expected_price without needing a coupon
-            if effective_live_price <= expected_price * 1.03:
+            # If store base price (or explicit on-page coupon price on ML card) already matches expected_price
+            if effective_live_price <= expected_price * 1.03 or (on_page_coupon_price and on_page_coupon_price <= expected_price * 1.06):
+                matched_val = on_page_coupon_price if (on_page_coupon_price and on_page_coupon_price <= expected_price * 1.06 and effective_live_price > expected_price * 1.03) else effective_live_price
                 res["valid"] = True
                 res["status"] = "active"
                 res["coupon_status"] = "verified"
                 res["working_coupon_code"] = confirmed_code or clean_coup
                 res["stock_verified"] = True
-                res["reason"] = f"Em estoque na {store_label} já por R$ {effective_live_price:,.2f} direto!"
-                record_deal_status(post_id, "active", res["reason"], url=buy_url, reg_id=reg, live_price=effective_live_price, stock_verified=True, coupon_status="verified", store_name=store_label, final_url=final_url)
+                res["reason"] = f"Em estoque na {store_label} já por R$ {matched_val:,.2f} direto!"
+                record_deal_status(post_id, "active", res["reason"], url=buy_url, reg_id=reg, live_price=matched_val, stock_verified=True, coupon_status="verified", store_name=store_label, final_url=final_url)
                 return res
 
             if confirmed_code and effective_live_price <= max_plausible_base and (not store_min_coup or store_min_coup <= expected_price * 1.08 or (direct_live_price and direct_live_price <= max_plausible_base)):
@@ -1347,8 +1739,8 @@ def test_deal_url_and_coupon(
                 record_deal_status(post_id, "expired", res["reason"], url=buy_url, reg_id=reg, live_price=effective_live_price, stock_verified=False, coupon_status="expired", store_name=store_label, final_url=final_url)
                 return res
 
-            # If post is > 6 hours old and coupon is NOT confirmed -> expired for this deal
-            if age_hours > 6.0 and not confirmed_code:
+            # If post is > 4 hours old and coupon is NOT confirmed -> expired for this deal
+            if age_hours > 4.0 and not confirmed_code:
                 res["valid"] = False
                 res["status"] = "expired"
                 res["coupon_status"] = "expired"
@@ -1357,7 +1749,7 @@ def test_deal_url_and_coupon(
                 record_deal_status(post_id, "expired", res["reason"], url=buy_url, reg_id=reg, live_price=effective_live_price, stock_verified=True, coupon_status="expired", store_name=store_label, final_url=final_url)
                 return res
 
-            # Fresh post (<= 6h) with product in stock; check if multiple groups corroborated the coupon
+            # Fresh post (<= 4h) with product in stock; check if multiple groups corroborated the coupon
             gc_info = group_coupons_db.get(clean_coup) if clean_coup else None
             seen_cnt = int((gc_info or {}).get("seen_count") or 0)
             res["valid"] = True
@@ -1372,9 +1764,9 @@ def test_deal_url_and_coupon(
 
     # If we could not extract a live price from either Layer 1 or Layer 2:
     # Check if at least the coupon itself is confirmed active globally for this store
-    if clean_coup and store_key and clean_coup in store_active_coupons and age_hours <= 6.0:
+    if clean_coup and store_key and clean_coup in store_active_coupons and age_hours <= 4.0:
         res["coupon_status"] = "verified"
-    if age_hours > 8.0:
+    if age_hours > 3.0:
         res["valid"] = False
         res["status"] = "expired"
         res["reason"] = f"Oferta antiga ({age_hours:.1f}h) sem confirmação de estoque ativo na {store_label}"
@@ -1490,25 +1882,47 @@ def verify_deal_before_notify(deal, reg_id="br", freshness_secs=90):
     return True, ver, ""
 
 
-def test_deals_batch(deals, max_items=60, reg_id=None):
+def test_deals_batch(deals, max_items=60, reg_id=None, force_retest=False, retest_after_secs=600, max_workers=10):
     """
     Tests URLs, live store prices, and coupons for candidate deals concurrently.
-    Pre-warms Hardware Barato live slug cache for all unique slugs first so store checks are instant.
+    Skips user_override, already terminal deals, and fresh (< retest_after_secs) live tests
+    so re-tests happen continuously every ~10 minutes across active and untested items.
     """
     reg = (reg_id or "br").lower().strip()
-    by_slug_cheapest = {}
+    status_db = load_coupon_status(reg)
+    deals_map = status_db.get("deals", {})
+    now_ts = time.time()
+
+    filtered = []
     for d in deals:
+        p_id = d.get("post_id") or ""
+        b_url = d.get("buy_url") or d.get("post_url") or ""
+        prev = (deals_map.get(p_id) if p_id else None) or (deals_map.get(p_id.lower()) if p_id else None) or (deals_map.get(b_url) if b_url else None)
+        if prev and not force_retest:
+            if prev.get("source") == "user_override":
+                continue
+            if prev.get("status") in ("expired", "out_of_stock", "mismatch"):
+                continue
+            tested_ts = float(prev.get("tested_ts") or _iso_to_epoch(prev.get("updated_at")) or 0)
+            if tested_ts > 0 and (now_ts - tested_ts) < retest_after_secs:
+                continue
+        filtered.append(d)
+
+    by_slug_cheapest = {}
+    for d in filtered:
         s = d.get("matched_slug")
         if s and (s not in by_slug_cheapest or d.get("price_brl", 999999) < by_slug_cheapest[s].get("price_brl", 999999)):
             by_slug_cheapest[s] = d
 
     prioritized = list(by_slug_cheapest.values())
-    seen_ids = {d.get("post_id") for d in prioritized}
+    seen_ids = {d.get("post_id") for d in prioritized if d.get("post_id")}
 
-    remaining = [d for d in deals if d.get("post_id") not in seen_ids]
+    remaining = [d for d in filtered if d.get("post_id") not in seen_ids]
     remaining.sort(key=lambda x: (x.get("age_hours", 999) > 12, x.get("age_hours", 999), -x.get("savings_vs_hb_brl", 0)))
 
     to_test = (prioritized + remaining)[:max_items]
+    if not to_test:
+        return {}
 
     # Pre-warm Hardware Barato live slug cache with gentle concurrency (avoids rate limiting)
     if reg == "br":
@@ -1552,7 +1966,7 @@ def test_deals_batch(deals, max_items=60, reg_id=None):
         deal_id = p_id or url
         return deal_id, r
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as ex:
         futures = [ex.submit(_worker, d) for d in to_test]
         for fut in concurrent.futures.as_completed(futures):
             try:
@@ -1575,6 +1989,11 @@ def _overlay_deal_status_entry(item, coupons, deals_map, reg_id=None, is_core_hw
     p_id = item.get("post_id", "")
     b_url = item.get("buy_url", "")
     post_ts = _iso_to_epoch(item.get("timestamp"))
+    if post_ts is not None and not item.get("_isStoreDirect"):
+        item["age_hours"] = round(max(0.05, (time.time() - post_ts) / 3600.0), 1)
+    age_hours = float(item.get("age_hours") or 0.0)
+    reg_eff = (reg_id or item.get("region_id") or "br").lower().strip()
+
     candidate_coupons = _collect_candidate_coupons(item.get("coupon_code"), item.get("coupon_codes"))
     coupon_mode = item.get("coupon_mode")
     req_coup = bool(item.get("requires_coupon") or candidate_coupons or item.get("coupon_info"))
@@ -1598,15 +2017,31 @@ def _overlay_deal_status_entry(item, coupons, deals_map, reg_id=None, is_core_hw
                     item["savings_vs_hb_brl"] = round(item["hb_price_brl"] - item["price_brl"], 2)
         if st_val in ("expired", "out_of_stock", "mismatch"):
             item["is_expired"] = True
+        elif reg_eff != "eu" and not item.get("_isStoreDirect") and st_val == "unverified_coupon" and age_hours > 4.0:
+            item["deal_status"] = "expired"
+            item["coupon_status"] = "expired"
+            item["is_coupon_expired"] = True
+            item["is_expired"] = True
+            item["deal_status_reason"] = f"Cupom não confirmado após 4h ({age_hours:.1f}h)"
+        elif reg_eff != "eu" and not item.get("_isStoreDirect") and st_val == "untested" and age_hours > 3.0:
+            item["deal_status"] = "expired"
+            item["stock_verified"] = False
+            item["is_expired"] = True
+            item["deal_status_reason"] = f"Oferta antiga ({age_hours:.1f}h) sem confirmação na loja"
         else:
             item["is_expired"] = False
-    elif is_core_hw:
-        if reg_id == "eu" and item.get("deal_status") == "active" and item.get("stock_verified"):
-            item["is_expired"] = bool(item.get("is_expired"))
+    elif reg_eff == "eu" and item.get("deal_status") == "active" and item.get("stock_verified"):
+        item["is_expired"] = bool(item.get("is_expired"))
+    elif not item.get("_isStoreDirect"):
+        if reg_eff != "eu" and age_hours > 3.0:
+            item["deal_status"] = "expired"
+            item["stock_verified"] = False
+            item["is_expired"] = True
+            item["deal_status_reason"] = f"Oferta antiga ({age_hours:.1f}h) sem confirmação de estoque ativo"
         else:
             item["deal_status"] = "untested"
             item["stock_verified"] = False
-            item["is_expired"] = bool(item.get("age_hours", 0) > 8.0)
+            item["is_expired"] = False
 
     # Multi-coupon aware status resolution (promote backup 'ou' code if primary expired)
     surviving = []
@@ -1617,7 +2052,7 @@ def _overlay_deal_status_entry(item, coupons, deals_map, reg_id=None, is_core_hw
         if cs and _is_channel_coupon_expired(cs, post_ts):
             first_expired_entry = first_expired_entry or cs
             continue
-        if cs and cs.get("status") == "expired" and not (deal_st and deal_st.get("status") == "unverified_coupon" and item.get("age_hours", 99) <= 6.0):
+        if cs and cs.get("status") == "expired" and not (deal_st and deal_st.get("status") == "unverified_coupon" and age_hours <= 4.0):
             first_expired_entry = first_expired_entry or cs
             continue
         surviving.append(code)

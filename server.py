@@ -1383,7 +1383,27 @@ def _refresh_deals_age_and_prune(deals, max_age_hours=48.0):
     return fresh
 
 
-def run_sitewise_coupon_validator(reg_id=None, max_items=60, target_deals=None):
+def _atomic_write_json(fpath, payload):
+    os.makedirs(os.path.dirname(fpath), exist_ok=True)
+    tmp_path = f"{fpath}.tmp.{os.getpid()}.{threading.get_ident()}"
+    try:
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=2)
+            f.flush()
+            try:
+                os.fsync(f.fileno())
+            except Exception:
+                pass
+        os.replace(tmp_path, fpath)
+    finally:
+        if os.path.exists(tmp_path):
+            try:
+                os.remove(tmp_path)
+            except Exception:
+                pass
+
+
+def run_sitewise_coupon_validator(reg_id=None, max_items=80, target_deals=None):
     """Runs a continuous sitewise validation of links and coupons in regional promos_cache and updates the regional DB."""
     try:
         reg = (reg_id or get_active_region_id()).lower()
@@ -1393,7 +1413,23 @@ def run_sitewise_coupon_validator(reg_id=None, max_items=60, target_deals=None):
             with open(cache_path, "r", encoding="utf-8") as f:
                 data = json.load(f)
         deals = _refresh_deals_age_and_prune(data.get("matched_deals", []), max_age_hours=48.0)
-        to_validate = _refresh_deals_age_and_prune(target_deals, max_age_hours=48.0) if (isinstance(target_deals, list) and target_deals) else deals
+        s_deals = _refresh_deals_age_and_prune(data.get("smartphone_deals", []), max_age_hours=48.0)
+        p_deals = _refresh_deals_age_and_prune(data.get("peripheral_deals", []), max_age_hours=48.0)
+        m_deals = _refresh_deals_age_and_prune(data.get("misc_deals", []), max_age_hours=48.0)
+        recent_feed = _refresh_deals_age_and_prune(data.get("recent_feed", []), max_age_hours=48.0)
+
+        if isinstance(target_deals, list) and target_deals:
+            to_validate = _refresh_deals_age_and_prune(target_deals, max_age_hours=48.0)
+        else:
+            combined = deals[:40] + s_deals[:15] + p_deals[:15] + m_deals[:15]
+            seen_ids = set()
+            to_validate = []
+            for x in combined:
+                k = x.get("post_id") or x.get("buy_url")
+                if k and k not in seen_ids:
+                    seen_ids.add(k)
+                    to_validate.append(x)
+
         if not to_validate:
             import coupon_tracker
             return {"ok": True, "tested": 0, "results": {}, "matched_deals": deals, "best_by_slug": data.get("best_by_slug", {}), "coupon_status": coupon_tracker.load_coupon_status(reg)}
@@ -1401,24 +1437,30 @@ def run_sitewise_coupon_validator(reg_id=None, max_items=60, target_deals=None):
         import coupon_tracker
         results = coupon_tracker.test_deals_batch(to_validate, max_items=max_items, reg_id=reg)
         base_deals = deals if deals else to_validate
-        rewired, best_slug = coupon_tracker.rewire_deals_and_best_by_slug(base_deals, data.get("recent_feed", []), reg_id=reg)
+        rewired, best_slug = coupon_tracker.rewire_deals_and_best_by_slug(
+            base_deals,
+            recent_feed,
+            reg_id=reg,
+            extra_deal_lists=(s_deals, p_deals, m_deals),
+        )
         data["matched_deals"] = rewired
+        data["smartphone_deals"] = s_deals
+        data["peripheral_deals"] = p_deals
+        data["misc_deals"] = m_deals
+        data["recent_feed"] = recent_feed
         data["best_by_slug"] = best_slug
         data["coupon_status"] = coupon_tracker.load_coupon_status(reg)
         data["last_sitewise_test_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
         data["region_id"] = reg
 
-        os.makedirs(os.path.dirname(cache_path), exist_ok=True)
-        with open(cache_path, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
+        _atomic_write_json(cache_path, data)
 
         target_db_path = get_db_path(reg)
         if os.path.exists(target_db_path):
             with open(target_db_path, "r", encoding="utf-8") as f:
                 db = json.load(f)
             db["live_promos"] = data
-            with open(target_db_path, "w", encoding="utf-8") as f:
-                json.dump(db, f, ensure_ascii=False, indent=2)
+            _atomic_write_json(target_db_path, db)
 
         print(f"[Sitewise Validator ({reg.upper()})] {len(results)} ofertas/cupons verificados na base em segundo plano.")
         return {
@@ -1748,9 +1790,22 @@ class AppRequestHandler(SimpleHTTPRequestHandler):
                         with open(reg_cache_file, "r", encoding="utf-8") as f:
                             data = json.load(f)
                         fresh_deals = _refresh_deals_age_and_prune(data.get("matched_deals", []), max_age_hours=max_age)
+                        s_deals = _refresh_deals_age_and_prune(data.get("smartphone_deals", []), max_age_hours=max_age)
+                        p_deals = _refresh_deals_age_and_prune(data.get("peripheral_deals", []), max_age_hours=max_age)
+                        m_deals = _refresh_deals_age_and_prune(data.get("misc_deals", []), max_age_hours=max_age)
+                        recent_feed = _refresh_deals_age_and_prune(data.get("recent_feed", []), max_age_hours=max_age)
                         import coupon_tracker
-                        rewired, best_slug = coupon_tracker.rewire_deals_and_best_by_slug(fresh_deals, data.get("recent_feed", []), reg_id=reg_id)
+                        rewired, best_slug = coupon_tracker.rewire_deals_and_best_by_slug(
+                            fresh_deals,
+                            recent_feed,
+                            reg_id=reg_id,
+                            extra_deal_lists=(s_deals, p_deals, m_deals),
+                        )
                         data["matched_deals"] = rewired
+                        data["smartphone_deals"] = s_deals
+                        data["peripheral_deals"] = p_deals
+                        data["misc_deals"] = m_deals
+                        data["recent_feed"] = recent_feed
                         data["best_by_slug"] = best_slug
                         data["coupon_status"] = coupon_tracker.load_coupon_status(reg_id)
                         return self.send_json(data)

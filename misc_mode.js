@@ -289,9 +289,12 @@ async function searchMiscLiveNow(explicitQuery = null) {
 function _getMiscDealsFromPromoCache() {
   const fromPromo = (typeof PROMO_STATE !== 'undefined' && PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.misc_deals))
     ? PROMO_STATE.lastData.misc_deals : null;
-  if (fromPromo && fromPromo.length) return fromPromo;
-  return (typeof DB !== 'undefined' && DB.live_promos && Array.isArray(DB.live_promos.misc_deals))
-    ? DB.live_promos.misc_deals : [];
+  const raw = (fromPromo && fromPromo.length)
+    ? fromPromo
+    : ((typeof DB !== 'undefined' && DB.live_promos && Array.isArray(DB.live_promos.misc_deals)) ? DB.live_promos.misc_deals : []);
+  return raw
+    .map(d => (typeof _applyCouponAndExpiryOverlay === 'function' ? _applyCouponAndExpiryOverlay({ ...d }) : { ...d }))
+    .filter(d => !d.is_expired && !d.is_coupon_expired && d.deal_status !== 'expired' && d.deal_status !== 'out_of_stock' && d.deal_status !== 'mismatch');
 }
 
 function _renderMiscCategoryFiltersHTML(catId) {
@@ -494,6 +497,8 @@ function renderMiscTab() {
   const rawDeals = _getMiscDealsFromPromoCache();
   let deals = (_miscLiveSearchState.telegram_deals && _miscLiveSearchState.telegram_deals.length)
     ? _miscLiveSearchState.telegram_deals
+        .map(d => (typeof _applyCouponAndExpiryOverlay === 'function' ? _applyCouponAndExpiryOverlay({ ...d }) : { ...d }))
+        .filter(d => !d.is_expired && !d.is_coupon_expired && d.deal_status !== 'expired' && d.deal_status !== 'out_of_stock' && d.deal_status !== 'mismatch')
     : rawDeals.filter(d => {
         if (d.misc_category === _miscActiveCatId) return true;
         if (cat && !cat.builtin) {
@@ -521,13 +526,20 @@ function renderMiscTab() {
       promosEl.innerHTML = deals.slice(0, 24).map(d => {
         const sp = d.misc_specs || {};
         const ppu = sp.price_per_unit ? `<span class="ui-badge ui-badge--good ui-mono">${_miscUnitMoney(sp.price_per_unit, 2)}/unid</span>` : '';
-        const link = d.url || d.post_url || '#';
+        const link = d.buy_url || d.url || d.post_url || '#';
+        const storeLabel = d.store_name || d.store || _miscStoreFallback();
+        const verPill = (d.deal_status === 'active' && d.stock_verified)
+          ? '<span class="ui-badge ui-badge--good">✅ Em estoque</span>'
+          : (d.deal_status === 'unverified_coupon'
+              ? '<span class="ui-badge ui-badge--warn">⚠️ Validar cupom</span>'
+              : '<span class="ui-badge">⏳ Não verificado</span>');
+        const escJs = s => String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
         return `
           <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-emerald-500/40 transition flex flex-col justify-between gap-2.5">
             <div class="space-y-1.5">
               <div class="flex items-center justify-between gap-2 flex-wrap">
-                <span class="ui-badge ui-badge--a">${_escMiscHtml(d.channel_name || ('@' + (d.channel || 'deals')))}</span>
-                <span class="text-xs ui-mono text-slate-400">${Math.round(Number(d.age_hours || 1))}h • ${_escMiscHtml(d.store || _miscStoreFallback())}</span>
+                <div class="flex items-center gap-1.5 flex-wrap"><span class="ui-badge ui-badge--a">${_escMiscHtml(d.channel_name || ('@' + (d.channel_id || d.channel || 'deals')))}</span>${verPill}</div>
+                <span class="text-xs ui-mono text-slate-400">${Math.max(1, Math.round(Number(d.age_hours || 1)))}h • ${_escMiscHtml(storeLabel)}</span>
               </div>
               <div class="text-xs sm:text-sm font-bold text-white line-clamp-2" title="${_escMiscHtml(d.title)}">${_escMiscHtml(d.title)}</div>
               ${sp.summary ? `<div class="text-xs ui-mono text-slate-300">${_escMiscHtml(sp.summary)}</div>` : ''}
@@ -538,7 +550,10 @@ function renderMiscTab() {
                 <span class="text-base font-black ui-mono text-emerald-400">${fmtBRL(d.price_brl)}</span>
                 ${ppu}
               </div>
-              <a href="${_escMiscHtml(link)}" target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--sm ui-btn--primary shrink-0">Pegar ↗</a>
+              <div class="flex items-center gap-1.5 shrink-0">
+                ${typeof markDealOutOfStock === 'function' ? `<button type="button" onclick="markDealOutOfStock('${escJs(d.post_id || '')}', '${escJs(link)}', '${escJs(d.coupon_code || '')}')" class="ui-btn ui-btn--sm ui-btn--ghost text-rose-300" title="Marcar esta oferta como esgotada e remover">👎</button>` : ''}
+                <a href="${_escMiscHtml(link)}" target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--sm ui-btn--primary">Pegar ↗</a>
+              </div>
             </div>
           </div>
         `;

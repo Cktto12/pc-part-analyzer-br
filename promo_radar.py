@@ -10,6 +10,7 @@ import re
 import html
 import json
 import time
+import threading
 import urllib.request
 import urllib.parse
 import concurrent.futures
@@ -1119,6 +1120,65 @@ def _classify_and_rank_br_links(raw_html):
     return extracted, buy_url, coupon_link
 
 
+def _atomic_write_json(fpath, payload):
+    os.makedirs(os.path.dirname(fpath), exist_ok=True)
+    tmp_path = f"{fpath}.tmp.{os.getpid()}.{threading.get_ident()}"
+    try:
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=2)
+            f.flush()
+            try:
+                os.fsync(f.fileno())
+            except Exception:
+                pass
+        os.replace(tmp_path, fpath)
+    finally:
+        if os.path.exists(tmp_path):
+            try:
+                os.remove(tmp_path)
+            except Exception:
+                pass
+
+
+def _detect_html_strikethrough_expired(raw_html):
+    """Detects Telegram messages struck out with <s>/<del>/<strike>, ignoring 'de <s>R$ 999</s> por R$ 599' price drops."""
+    if not raw_html or not re.search(r"<(?:s|del|strike)\b", raw_html, re.I):
+        return False
+    strike_blocks = re.findall(r"<(?:s|del|strike)(?:\s[^>]*)?>([\s\S]*?)</(?:s|del|strike)>", raw_html, re.I)
+    if not strike_blocks:
+        return False
+
+    def _vis_text(fragment):
+        s = re.sub(r"<[^>]+>", " ", fragment or "")
+        return html.unescape(re.sub(r"\s+", " ", s)).strip()
+
+    def _alnum_len(s):
+        return len(re.sub(r"[^a-zA-Z0-9À-ÿ]", "", s or ""))
+
+    struck_parts = [_vis_text(b) for b in strike_blocks]
+    struck_joined = " ".join(p for p in struck_parts if p).strip()
+    struck_alnum = _alnum_len(struck_joined)
+    if struck_alnum < 4:
+        return False
+
+    outside_html = re.sub(r"<(?:s|del|strike)(?:\s[^>]*)?>[\s\S]*?</(?:s|del|strike)>", " ", raw_html, flags=re.I)
+    outside_txt = _vis_text(outside_html)
+    total_alnum = struck_alnum + _alnum_len(outside_txt)
+    if total_alnum >= 10 and (struck_alnum / float(total_alnum)) >= 0.35:
+        return True
+    for part_html in strike_blocks:
+        if re.search(r"https?://(?!t\.me/)", part_html, re.I):
+            return True
+    non_price_struck = re.sub(r"r\$\s*[\d\.,]+", " ", struck_joined, flags=re.I)
+    if _alnum_len(non_price_struck) >= 18:
+        return True
+    has_struck_price = bool(re.search(r"r\$\s*[\d\.,]+", struck_joined, re.I))
+    has_unstruck_price = bool(re.search(r"r\$\s*[\d\.,]+", outside_txt, re.I))
+    if has_struck_price and not has_unstruck_price:
+        return True
+    return False
+
+
 def fetch_channel_query(ch_id, ch_name, query=""):
     q_param = f"?q={urllib.parse.quote(query)}" if query else ""
     url = f"https://t.me/s/{ch_id}{q_param}"
@@ -1158,6 +1218,7 @@ def fetch_channel_query(ch_id, ch_name, query=""):
         if not buy_url:
             buy_url = f"https://t.me/{post_id}"
 
+        is_strike_exp = _detect_html_strikethrough_expired(raw_html)
         text_with_lines = re.sub(r"<br\s*/?>", "\n", raw_html, flags=re.IGNORECASE)
         clean_text = html.unescape(re.sub(r"<[^>]+>", "", text_with_lines))
         lines = [ln.strip() for ln in clean_text.splitlines() if ln.strip() and ln.strip() != "⠀"]
@@ -1187,7 +1248,7 @@ def fetch_channel_query(ch_id, ch_name, query=""):
         coupon_info = det["coupon_info"]
         is_conditional_voucher = det["is_conditional_voucher"]
 
-        has_expiry_cue = bool(re.search(r"acabou|expir|esgot|encerr|finaliz|inv[aá]lid|morreu|pausad|subiu|foi\s+de\s+base|j[aá]\s+era", clean_text, re.I))
+        has_expiry_cue = bool(is_strike_exp or re.search(r"acabou|expir|esgot|encerr|finaliz|inv[aá]lid|morreu|pausad|subiu|foi\s+de\s+base|j[aá]\s+era", clean_text, re.I))
         is_signal_only = False
         if not price:
             if has_expiry_cue or reply_to_post_id or coupon_codes:
@@ -1216,6 +1277,7 @@ def fetch_channel_query(ch_id, ch_name, query=""):
             "coupon_mode": coupon_mode,
             "coupon_info": coupon_info,
             "is_conditional_voucher": is_conditional_voucher,
+            "is_strikethrough_expired": is_strike_exp,
             "image_url": image_url,
             "buy_url": buy_url,
             "coupon_url": alt_coupon_url,
@@ -1886,13 +1948,32 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
         coupon_tracker.scan_texts_for_expiries(all_signal_inputs, reg_id=reg)
         coupon_tracker.record_group_coupon_announcements(all_signal_inputs, reg_id=reg)
         if reg != "eu":
+            all_pools = matched_deals[:40] + smartphone_deals[:15] + peripheral_deals[:15] + misc_deals[:15]
+            seen_batch_pids = set()
+            batch_candidates = []
+            for d in all_pools:
+                pid = d.get("post_id")
+                key = pid or d.get("buy_url")
+                if key and key not in seen_batch_pids:
+                    seen_batch_pids.add(key)
+                    batch_candidates.append(d)
             if fast_poll:
                 existing_deals_status = coupon_tracker.load_coupon_status(reg).get("deals", {})
-                untested_or_new = [d for d in matched_deals if not existing_deals_status.get(d.get("post_id", ""))]
-                if untested_or_new:
-                    coupon_tracker.test_deals_batch(untested_or_new, max_items=12, reg_id=reg)
+                now_chk = time.time()
+                untested_or_stale = []
+                for d in batch_candidates:
+                    pid = d.get("post_id", "")
+                    prev_st = existing_deals_status.get(pid) or (existing_deals_status.get(pid.lower()) if pid else None)
+                    if not prev_st:
+                        untested_or_stale.append(d)
+                    elif prev_st.get("source") != "user_override" and prev_st.get("status") in ("active", "unverified_coupon", "untested"):
+                        t_ts = float(prev_st.get("tested_ts") or coupon_tracker._iso_to_epoch(prev_st.get("updated_at")) or 0)
+                        if t_ts <= 0 or (now_chk - t_ts) >= 720:
+                            untested_or_stale.append(d)
+                if untested_or_stale:
+                    coupon_tracker.test_deals_batch(untested_or_stale, max_items=16, reg_id=reg)
             else:
-                coupon_tracker.test_deals_batch(matched_deals, max_items=40, reg_id=reg)
+                coupon_tracker.test_deals_batch(batch_candidates, max_items=85, reg_id=reg)
         matched_deals, best_by_slug = coupon_tracker.rewire_deals_and_best_by_slug(
             matched_deals,
             all_promos,
@@ -1933,9 +2014,7 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
     _PROMO_CACHE["data"] = payload
 
     try:
-        os.makedirs(os.path.dirname(cache_path), exist_ok=True)
-        with open(cache_path, "w", encoding="utf-8") as f:
-            json.dump(payload, f, ensure_ascii=False, indent=2)
+        _atomic_write_json(cache_path, payload)
     except Exception:
         pass
 
@@ -1989,8 +2068,7 @@ if __name__ == "__main__":
         if reg == "br" and db_br and os.path.exists(db_br_path):
             db_br["live_promos"] = res
             try:
-                with open(db_br_path, "w", encoding="utf-8") as f:
-                    json.dump(db_br, f, ensure_ascii=False, indent=2)
+                _atomic_write_json(db_br_path, db_br)
                 print(f"[BR] Successfully embedded fresh live_promos into hardware_db.json")
             except Exception as e:
                 print(f"[BR] Warning saving embedded live_promos: {e}")

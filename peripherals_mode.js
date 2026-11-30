@@ -177,10 +177,14 @@ function renderPeripheralsTab() {
     return Number(b.cb_score || 0) - Number(a.cb_score || 0);
   });
 
-  // Live peripheral deals from PROMO_STATE or DB.live_promos
-  const promoSrc = (typeof PROMO_STATE !== 'undefined' && PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.peripheral_deals))
+  // Live peripheral deals from PROMO_STATE or DB.live_promos (filtered through live expiry overlay)
+  const rawPromoSrc = (typeof PROMO_STATE !== 'undefined' && PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.peripheral_deals))
     ? PROMO_STATE.lastData.peripheral_deals
     : ((typeof DB !== 'undefined' && DB.live_promos && Array.isArray(DB.live_promos.peripheral_deals)) ? DB.live_promos.peripheral_deals : []);
+
+  const promoSrc = rawPromoSrc
+    .map(d => (typeof _applyCouponAndExpiryOverlay === 'function' ? _applyCouponAndExpiryOverlay({ ...d }) : { ...d }))
+    .filter(d => !d.is_expired && !d.is_coupon_expired && d.deal_status !== 'expired' && d.deal_status !== 'out_of_stock' && d.deal_status !== 'mismatch');
 
   const scopedDeals = promoSrc.filter(d => {
     if (_periphKindFilter !== 'all' && d.peripheral_kind !== _periphKindFilter) return false;
@@ -387,23 +391,33 @@ function renderPeripheralsTab() {
     } else {
       promosGrid.innerHTML = scopedDeals.slice(0, 18).map(d => {
         const kBadge = d.peripheral_kind === 'mouse' ? '🖱️ Mouse' : (d.peripheral_kind === 'keyboard' ? '⌨️ Teclado' : '🎧 Headset');
-        const link = d.url || d.post_url || '#';
+        const link = d.buy_url || d.url || d.post_url || '#';
+        const storeLabel = d.store_name || d.store || ((typeof getActiveRegionId === 'function' && getActiveRegionId() === 'eu') ? 'EU Store' : (typeof getActiveRegionId === 'function' && getActiveRegionId() === 'mx' ? 'Tienda MX' : 'Loja BR'));
+        const verPill = (d.deal_status === 'active' && d.stock_verified)
+          ? '<span class="ui-badge ui-badge--good">✅ Em estoque</span>'
+          : (d.deal_status === 'unverified_coupon'
+              ? '<span class="ui-badge ui-badge--warn">⚠️ Validar cupom</span>'
+              : '<span class="ui-badge">⏳ Não verificado</span>');
+        const escJs = s => String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
         return `
           <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-sky-500/40 transition flex flex-col justify-between gap-2.5">
             <div class="space-y-1.5">
-              <div class="flex items-center justify-between gap-2">
-                <span class="ui-badge ui-badge--a">${kBadge}</span>
-                <span class="text-xs ui-mono text-slate-400">${_escPerHtml(d.channel_name || d.channel || 'Telegram')} • ${Math.round(Number(d.age_hours || 1))}h</span>
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <div class="flex items-center gap-1.5 flex-wrap"><span class="ui-badge ui-badge--a">${kBadge}</span>${verPill}</div>
+                <span class="text-xs ui-mono text-slate-400">${_escPerHtml(d.channel_name || d.channel_id || d.channel || 'Telegram')} • ${Math.max(1, Math.round(Number(d.age_hours || 1)))}h</span>
               </div>
               <div class="text-xs sm:text-sm font-bold text-white line-clamp-2" title="${_escPerHtml(d.title)}">${_escPerHtml(d.title)}</div>
               ${d.coupon_code ? `<div class="text-xs ui-mono text-amber-300">🎟️ Cupom: <strong>${_escPerHtml(d.coupon_code)}</strong></div>` : ''}
             </div>
-            <div class="flex items-center justify-between pt-2 border-t border-slate-800/80">
+            <div class="flex items-center justify-between pt-2 border-t border-slate-800/80 gap-2">
               <div>
                 <span class="text-base font-black ui-mono text-emerald-400">${fmtBRL(d.price_brl)}</span>
-                <span class="text-xs text-slate-400 block">${_escPerHtml(d.store || ((typeof getActiveRegionId === 'function' && getActiveRegionId() === 'eu') ? 'EU Store' : (typeof getActiveRegionId === 'function' && getActiveRegionId() === 'mx' ? 'Tienda MX' : 'Loja BR')))}</span>
+                <span class="text-xs text-slate-400 block">${_escPerHtml(storeLabel)}</span>
               </div>
-              <a href="${_escPerHtml(link)}" target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--sm ui-btn--primary">Ver Oferta ↗</a>
+              <div class="flex items-center gap-1.5 shrink-0">
+                ${typeof markDealOutOfStock === 'function' ? `<button type="button" onclick="markDealOutOfStock('${escJs(d.post_id || '')}', '${escJs(link)}', '${escJs(d.coupon_code || '')}')" class="ui-btn ui-btn--sm ui-btn--ghost text-rose-300" title="Marcar esta oferta como esgotada e remover">👎</button>` : ''}
+                <a href="${_escPerHtml(link)}" target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--sm ui-btn--primary">Ver Oferta ↗</a>
+              </div>
             </div>
           </div>
         `;

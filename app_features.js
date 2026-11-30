@@ -4524,6 +4524,87 @@ function setCouponUserStatus(couponCode, status, postId = null) {
   if (typeof onBFTargetItemChange === 'function') onBFTargetItemChange(true);
 }
 
+window.markDealOutOfStock = function markDealOutOfStock(postId, buyUrl = '', couponCode = '') {
+  const pid = String(postId || '').trim();
+  const urlStr = String(buyUrl || '').trim();
+  if (!pid && !urlStr) return;
+
+  if (!PROMO_STATE.couponStatus) PROMO_STATE.couponStatus = { coupons: {}, deals: {} };
+  if (!PROMO_STATE.couponStatus.coupons) PROMO_STATE.couponStatus.coupons = {};
+  if (!PROMO_STATE.couponStatus.deals) PROMO_STATE.couponStatus.deals = {};
+
+  const nowStr = new Date().toLocaleTimeString('pt-BR');
+  const entry = {
+    status: 'out_of_stock',
+    stock_verified: false,
+    source: 'user_feedback',
+    reason: 'Marcado como esgotado pelo usuário',
+    updated_at: nowStr
+  };
+  if (pid) {
+    PROMO_STATE.couponStatus.deals[pid] = entry;
+    PROMO_STATE.couponStatus.deals[pid.toLowerCase()] = entry;
+  }
+  if (urlStr) {
+    PROMO_STATE.couponStatus.deals[urlStr] = entry;
+  }
+
+  try {
+    localStorage.setItem(getCouponStatusCacheKey(), JSON.stringify(PROMO_STATE.couponStatus));
+  } catch (_) {}
+
+  const allPools = [
+    ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.matched_deals) ? PROMO_STATE.lastData.matched_deals : []),
+    ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.smartphone_deals) ? PROMO_STATE.lastData.smartphone_deals : []),
+    ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.peripheral_deals) ? PROMO_STATE.lastData.peripheral_deals : []),
+    ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.misc_deals) ? PROMO_STATE.lastData.misc_deals : []),
+    ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.recent_feed) ? PROMO_STATE.lastData.recent_feed : [])
+  ];
+  allPools.forEach(d => {
+    if (!d) return;
+    if ((pid && d.post_id === pid) || (urlStr && d.buy_url === urlStr)) {
+      d.is_expired = true;
+      d.deal_status = 'out_of_stock';
+      d.stock_verified = false;
+      d.deal_status_reason = entry.reason;
+    }
+  });
+
+  const isStatic = window.location.hostname.endsWith('github.io') || window.location.protocol === 'file:';
+  const apiBase = !isStatic ? '' : (_localBridgeAlive === true ? 'http://127.0.0.1:8080' : null);
+  if (apiBase !== null) {
+    fetch(`${apiBase}/api/mark-coupon-status`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        coupon_code: null,
+        post_id: pid || null,
+        url: urlStr || null,
+        status: 'out_of_stock',
+        reason: entry.reason
+      })
+    }).catch(() => {});
+  }
+
+  if (typeof rebuildBestPromoMaps === 'function') rebuildBestPromoMaps(PROMO_STATE.lastData);
+  if (typeof applyFlashPromosToCatalog === 'function') applyFlashPromosToCatalog(true);
+  if (typeof renderBFPromosCardsTab === 'function') renderBFPromosCardsTab();
+  if (typeof renderPromoRadarPanel === 'function') renderPromoRadarPanel();
+  if (typeof onBFTargetItemChange === 'function') onBFTargetItemChange(true);
+  if (typeof renderPeripheralsTab === 'function' && typeof STATE !== 'undefined' && STATE.context === 'peripherals') renderPeripheralsTab();
+  if (typeof renderMiscTab === 'function' && typeof STATE !== 'undefined' && STATE.context === 'misc') renderMiscTab();
+
+  if (typeof showWebToastNotification === 'function') {
+    showWebToastNotification('👎 Oferta marcada como Esgotada', 'Card removido da listagem ativa.');
+  } else if (typeof showDealToastNotification === 'function') {
+    showDealToastNotification({
+      title: 'Oferta marcada como Esgotada',
+      head_text: 'Card removido da listagem ativa.',
+      buy_url: '#'
+    });
+  }
+};
+
 function copyCouponAndOpen(couponCode, buyUrl) {
   if (!couponCode) return;
   const clean = couponCode.trim();
@@ -5968,6 +6049,32 @@ function _unwrapAffiliateUrlClient(rawUrl) {
   return u;
 }
 
+function _detectHtmlStrikethroughExpired(rawHtml) {
+  if (!rawHtml || !/<(?:s|del|strike)\b/i.test(rawHtml)) return false;
+  const blocks = [...rawHtml.matchAll(/<(?:s|del|strike)(?:\s[^>]*)?>([\s\S]*?)<\/(?:s|del|strike)>/gi)].map(m => m[1]);
+  if (!blocks.length) return false;
+
+  const visText = frag => String(frag || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&#0?36;/g, '$').replace(/\s+/g, ' ').trim();
+  const alnumLen = s => String(s || '').replace(/[^a-zA-Z0-9À-ÿ]/g, '').length;
+
+  const struckParts = blocks.map(visText).filter(Boolean);
+  const struckJoined = struckParts.join(' ').trim();
+  const struckAlnum = alnumLen(struckJoined);
+  if (struckAlnum < 4) return false;
+
+  const outsideHtml = rawHtml.replace(/<(?:s|del|strike)(?:\s[^>]*)?>[\s\S]*?<\/(?:s|del|strike)>/gi, ' ');
+  const outsideTxt = visText(outsideHtml);
+  const totalAlnum = struckAlnum + alnumLen(outsideTxt);
+  if (totalAlnum >= 10 && (struckAlnum / totalAlnum) >= 0.35) return true;
+  if (blocks.some(b => /https?:\/\/(?!t\.me\/)/i.test(b))) return true;
+  const nonPriceStruck = struckJoined.replace(/r\$\s*[\d\.,]+/gi, ' ');
+  if (alnumLen(nonPriceStruck) >= 18) return true;
+  const hasStruckPrice = /r\$\s*[\d\.,]+/i.test(struckJoined);
+  const hasUnstruckPrice = /r\$\s*[\d\.,]+/i.test(outsideTxt);
+  if (hasStruckPrice && !hasUnstruckPrice) return true;
+  return false;
+}
+
 // Parse raw Telegram HTML directly inside the user's browser using native DOMParser
 function parseTelegramHTMLInBrowser(rawHtml, chId, chName) {
   const parser = new DOMParser();
@@ -5999,6 +6106,7 @@ function parseTelegramHTMLInBrowser(rawHtml, chId, chName) {
 
     // Extract lines preserving link context per line
     const htmlWithNewlines = txtEl.innerHTML || '';
+    const isStrikeExpired = _detectHtmlStrikethroughExpired(htmlWithNewlines);
     const htmlLines = htmlWithNewlines.split(/<br\s*\/?>|\n/i);
     const extractedLinks = [];
     const seenUrls = new Set();
@@ -6069,7 +6177,7 @@ function parseTelegramHTMLInBrowser(rawHtml, chId, chName) {
     const title = (titleCand || lines[0]).replace(/^[ ⭐️🔥🚨⚡🏹]+/, '').slice(0, 160);
     const parsed = extractPriceAndCouponClient(lines);
     let { price, rawPrice, discountApplied, couponCode, couponCodes, couponMode, couponInfo, isConditionalVoucher, requiresCoupon } = parsed;
-    const hasExpiryCue = /acabou|expir|esgot|encerr|finaliz|inv[aá]lid|morreu|pausad|subiu|foi\s+de\s+base|j[aá]\s+era/i.test(cleanText);
+    const hasExpiryCue = Boolean(isStrikeExpired || /acabou|expir|esgot|encerr|finaliz|inv[aá]lid|morreu|pausad|subiu|foi\s+de\s+base|j[aá]\s+era/i.test(cleanText));
     let isSignalOnly = false;
     if (!price) {
       if (hasExpiryCue || replyToPostId || (couponCodes && couponCodes.length)) {
@@ -6116,6 +6224,7 @@ function parseTelegramHTMLInBrowser(rawHtml, chId, chName) {
       coupon_mode: couponMode || 'none',
       coupon_info: couponInfo,
       is_conditional_voucher: Boolean(isConditionalVoucher),
+      is_strikethrough_expired: isStrikeExpired,
       requires_coupon: Boolean(requiresCoupon),
       image_url: imageUrl,
       store_name: storeName,
@@ -6127,7 +6236,10 @@ function parseTelegramHTMLInBrowser(rawHtml, chId, chName) {
   return results;
 }
 
-const _CLIENT_HYPE_NEGATION_RE = /(?:piscou\s+acabou|achou\s+que\s+acabou|n[ãa]o\s+acabou|n[ãa]o\s+expirou|n[ãa]o\s+esgotou|ainda\s+n[ãa]o\s+(?:acabou|expirou|esgotou)|quase\s+(?:acabando|esgotando)|esgotando)/gi;
+const _CLIENT_HYPE_NEGATION_RE = /(?:piscou\s+acabou|achou\s+que\s+acabou|acabou\s+de\s+(?:sair|cair|chegar|voltar|entrar|liberar|baixar|lan[çc]ar)|n[ãa]o\s+(?:acabou|expirou|esgotou)|n[ãa]o\s+est[áa]\s+(?:esgotad[oa]|encerrad[oa]|expirad[oa])|ainda\s+n[ãa]o\s+(?:acabou|expirou|esgotou)|quase\s+(?:acabando|esgotando)|esgotando)/gi;
+
+const _CLIENT_SELF_EXPIRY_LINE_RE = /(?:^|\n)\s*(?:edit\s*:\s*|aviso\s*:\s*|atualiza[çc][ãa]o\s*:\s*)?[\[\(❌🚫🔴⛔⚠️🚨\s]*(?:esgotou|esgotad[oa]|acabou(?:\s+o\s+estoque)?|encerrad[oa]|expirad[oa]|finalizad[oa]|sem\s+estoque|indispon[ií]vel|oferta\s+(?:encerrada|esgotada|finalizada|expirada)|promo[çc][ãa]o\s+(?:encerrada|esgotada|finalizada|expirada)|pre[çc]o\s+subiu|an[úu]ncio\s+pausado|o\s+sonho\s+acabou|foi\s+de\s+base)[\]\)\!❌🚫🔴⛔\.\s]*(?=$|\n)/i;
+const _CLIENT_STANDALONE_EXPIRY_RE = /^[\s\[\(❌🚫🔴⛔⚠️🚨\-\*•]*(?:o\s+cupom\s+)?(?:(?:cupom|oferta|promo[çc][ãa]o|estoque|link)\s+)?(?:(?:j[áa]\s+)?(?:t[áa]|est[áa]|foi)\s+)?(?:esgotou|esgotad[oa]|acabou(?:\s+o\s+estoque)?|encerrad[oa]|expirad[oa]|finalizad[oa]|sem\s+estoque|indispon[ií]vel|pre[çc]o\s+subiu|o\s+sonho\s+acabou|foi\s+de\s+base|j[áa]\s+era)(?:\s+o\s+sonho\s+acabou|\s+o\s+cupom|\s+rapaz[^?\n]{0,40}|\s+gente[^?\n]{0,30}|\s+pessoal[^?\n]{0,30}|,\s+o\s+sonho\s+acabou|\.\s*o\s+sonho\s+acabou)?[\s\]\)!❌🚫🔴⛔\.\,😢🥹😔🙏]*$/i;
 
 function _scanPostsForClientExpiries(rawPosts) {
   if (!Array.isArray(rawPosts) || !rawPosts.length) return;
@@ -6135,79 +6247,153 @@ function _scanPostsForClientExpiries(rawPosts) {
   if (!PROMO_STATE.couponStatus.coupons) PROMO_STATE.couponStatus.coupons = {};
   if (!PROMO_STATE.couponStatus.deals) PROMO_STATE.couponStatus.deals = {};
 
+  const expStates = '(?:expirou|expirad[oa]s?|acabou|acabad[oa]s?|esgotou|esgotad[oa]s?|encerrou|encerrad[oa]s?|morreu|inv[áa]lid[oa]s?|finalizou|finalizad[oa]s?|pausad[oa]s?|cancelad[oa]s?|suspens[oa]s?|foi\\s+de\\s+base|j[áa]\\s+era)';
+  const expLink = '(?:(?:j[áa]\\s+)?(?:t[áa]|est[áa]|foi)\\s+)?';
+  const coupTok = '["\'`\\*]?([A-Z0-9][A-Z0-9_\\-]{3,21})["\'`\\*]?';
   const clientExpiryRegexes = [
-    /\b([A-Z0-9][A-Z0-9_\-]{3,21})\s+(?:expirou|acabou|esgotou|encerrou|morreu|invalido|inválido|finalizou)\b/gi,
-    /(?:^|\n)\s*([A-Z0-9][A-Z0-9_\-]{3,21})\s*\n+\s*(?:expirou|acabou|esgotou|encerrou|morreu|invalido|inválido|finalizou|foi\s+de\s+base|j[aá]\s+era)\b/gi,
-    /(?:cupom|c[oó]digo)\s+([A-Z0-9][A-Z0-9_\-]{3,21})\s+(?:expirou|acabou|esgotou|encerrou|invalido|inválido)\b/gi,
-    /(?:expirou|acabou|esgotou|encerrou|finalizou)\s+(?:o\s+)?(?:cupom\s+)?[:\-]?\s*\b([A-Z0-9][A-Z0-9_\-]{3,21})\b/gi,
-    /o\s+cupom\s+([A-Z0-9][A-Z0-9_\-]{3,21})\s+expirou/gi
+    new RegExp(`(?:^|[^A-Z0-9_\\-])${coupTok}\\s+${expLink}${expStates}\\b`, 'gi'),
+    new RegExp(`(?:^|\\n)\\s*${coupTok}\\s*\\n+\\s*${expLink}${expStates}\\b`, 'gi'),
+    new RegExp(`(?:cupom|c[oó]digo)(?:\\s+(?:do|da|de|no|na)\\s+[A-Za-zÀ-ÿ0-9\\+\\-\\s]{2,28})?\\s*[:\\-]?\\s*${coupTok}\\s+${expLink}${expStates}\\b`, 'gi'),
+    new RegExp(`${expStates}\\s+(?:o\\s+)?(?:cupom\\s+)?[:\\-]?\\s*${coupTok}(?![A-Z0-9_\\-])`, 'gi'),
+    new RegExp(`o\\s+cupom\\s+${coupTok}\\s+${expLink}(?:expirou|expirad[oa]|esgotou|esgotad[oa]|encerrad[oa]|acabou)`, 'gi'),
+    new RegExp(`cupons?\\s+${coupTok}\\s+(?:e|,|\\/)\\s+${coupTok}\\s+${expLink}(?:esgotados?|encerrados?|expirados?|acabaram|expiraram|esgotaram|encerraram|inv[áa]lidos?)\\b`, 'gi')
   ];
 
+  const byChannel = new Map();
+  const parsedRecs = [];
   rawPosts.forEach(p => {
     if (!p) return;
     const rawTxt = [p.title || '', p.head_text || '', p.raw_text || ''].filter(Boolean).join('\n');
-    const cleanEff = rawTxt.replace(_CLIENT_HYPE_NEGATION_RE, ' ');
-    const lowEff = cleanEff.toLowerCase();
-    const hasExpKw = /acabou|expir|esgot|encerr|finaliz|invalido|inválido|morreu|foi\s+de\s+base/.test(lowEff);
+    const cleanEff = rawTxt.replace(_CLIENT_HYPE_NEGATION_RE, ' ').trim();
+    const postId = String(p.post_id || '').trim();
+    const mNum = postId.match(/^([^/]+)\/(\d+)$/);
+    const chId = String(p.channel_id || (mNum ? mNum[1] : '')).trim();
+    const postNum = mNum ? Number(mNum[2]) : null;
+    const postTs = p.timestamp ? Date.parse(p.timestamp) : NaN;
+    const rec = { p, rawTxt, cleanEff, lowEff: cleanEff.toLowerCase(), chId, postId, postNum, postTs };
+    parsedRecs.push(rec);
+    if (chId && postNum !== null) {
+      const k = chId.toLowerCase();
+      if (!byChannel.has(k)) byChannel.set(k, []);
+      byChannel.get(k).push(rec);
+    }
+  });
+
+  const markDealReport = (tgtPid, status, reason, couponStatus = null) => {
+    if (!tgtPid) return;
+    const prev = PROMO_STATE.couponStatus.deals[tgtPid] || PROMO_STATE.couponStatus.deals[String(tgtPid).toLowerCase()];
+    if (prev && prev.source === 'user_feedback') return;
+    const entry = { status, source: 'channel_report', reason };
+    if (couponStatus) entry.coupon_status = couponStatus;
+    PROMO_STATE.couponStatus.deals[tgtPid] = entry;
+    PROMO_STATE.couponStatus.deals[String(tgtPid).toLowerCase()] = entry;
+  };
+
+  parsedRecs.forEach(rec => {
+    const { p, rawTxt, cleanEff, lowEff, chId, postId, postNum, postTs } = rec;
+    if (postId && p.is_strikethrough_expired) {
+      markDealReport(postId, 'out_of_stock', 'Post tachado (riscado) como encerrado/esgotado no canal');
+    }
+    const hasExpKw = /acabou|expir|esgot|encerr|finaliz|invalido|inválido|morreu|foi\s+de\s+base|sem\s+estoque|indispon|pre[çc]o\s+subiu/.test(lowEff);
     const hasReplyCue = Boolean(p.reply_to_post_id && (hasExpKw || /subiu|pausad|j[aá]\s+era/.test(lowEff)));
     if (!hasExpKw && !hasReplyCue) return;
 
+    let foundCodes = 0;
     clientExpiryRegexes.forEach(re => {
       re.lastIndex = 0;
       let m;
       while ((m = re.exec(cleanEff)) !== null) {
-        const c = (m[1] || '').replace(/^[\-_ ]+|[\-_ ]+$/g, '').toUpperCase();
-        if (!CLIENT_COUPON_STOP_WORDS.has(c) && c.length >= 4 && !/^\d+$/.test(c) && /[A-Z]/.test(c)) {
-          PROMO_STATE.couponStatus.coupons[c] = {
-            status: 'expired',
-            source: 'channel_report',
-            reason: `Canal @${p.channel_id || 'radar'} avisou: '${rawTxt.slice(0, 70)}...'`,
-            updated_at: new Date().toLocaleTimeString('pt-BR')
-          };
+        for (let gi = 1; gi < m.length; gi++) {
+          const rawG = m[gi];
+          if (!rawG) continue;
+          const c = rawG.replace(/^[\-_"'`* ]+|[\-_"'`* ]+$/g, '').toUpperCase();
+          if (!CLIENT_COUPON_STOP_WORDS.has(c) && c.length >= 4 && !/^\d+$/.test(c) && /[A-Z]/.test(c)) {
+            foundCodes++;
+            const prevC = PROMO_STATE.couponStatus.coupons[c];
+            if (!prevC || prevC.source !== 'user_feedback') {
+              PROMO_STATE.couponStatus.coupons[c] = {
+                status: 'expired',
+                source: 'channel_report',
+                reason: `Canal @${chId || 'radar'} avisou: '${rawTxt.slice(0, 70)}...'`,
+                updated_at: new Date().toLocaleTimeString('pt-BR')
+              };
+            }
+          }
         }
         if (m.index === re.lastIndex) re.lastIndex++;
       }
     });
 
     if (hasReplyCue && p.reply_to_post_id) {
-      const entry = {
-        status: 'out_of_stock',
-        source: 'channel_report',
-        reason: `Resposta avisou término: '${rawTxt.slice(0, 70)}...'`
-      };
-      PROMO_STATE.couponStatus.deals[p.reply_to_post_id] = entry;
-      PROMO_STATE.couponStatus.deals[String(p.reply_to_post_id).toLowerCase()] = entry;
+      markDealReport(p.reply_to_post_id, 'out_of_stock', `Resposta avisou término: '${rawTxt.slice(0, 70)}...'`);
     }
 
     const refMatch = cleanEff.match(/t\.me\/([^/\s]+\/\d+)/i);
     if (refMatch && hasExpKw) {
-      const entry = {
-        status: 'out_of_stock',
-        source: 'channel_report',
-        reason: `Canal avisou término: '${rawTxt.slice(0, 70)}...'`
-      };
-      PROMO_STATE.couponStatus.deals[refMatch[1]] = entry;
-      PROMO_STATE.couponStatus.deals[refMatch[1].toLowerCase()] = entry;
+      markDealReport(refMatch[1], 'out_of_stock', `Canal avisou término: '${rawTxt.slice(0, 70)}...'`);
     }
 
+    const isQuestion = cleanEff.trim().endsWith('?');
     if (
-      p.post_id &&
-      (/^\s*\[?(?:esgotou|esgotado|acabou|encerrado|expirado|finalizado)\]?/i.test(cleanEff) ||
-       /(?:^|\n)\s*(?:edit\s*:\s*|❌\s*|🚫\s*)(?:esgotou|esgotado|acabou|encerrado|expirado|finalizado)\b/i.test(cleanEff))
+      postId &&
+      !isQuestion &&
+      (/^\s*\[?(?:esgotou|esgotad[oa]|acabou(?:\s+o\s+estoque)?|encerrad[oa]|expirad[oa]|finalizad[oa])\]?/i.test(cleanEff) ||
+       _CLIENT_SELF_EXPIRY_LINE_RE.test(cleanEff))
     ) {
-      const entry = {
-        status: 'out_of_stock',
-        source: 'channel_report',
-        reason: 'Post editado para Esgotado/Acabou'
-      };
-      PROMO_STATE.couponStatus.deals[p.post_id] = entry;
-      PROMO_STATE.couponStatus.deals[String(p.post_id).toLowerCase()] = entry;
+      markDealReport(postId, 'out_of_stock', 'Post editado para Esgotado/Acabou');
+    }
+
+    // Standalone reply-less follow-up correlation per Telegram channel
+    if (
+      postNum !== null &&
+      !p.reply_to_post_id &&
+      !refMatch &&
+      !isQuestion &&
+      cleanEff.length <= 110 &&
+      Number(p.price_brl || 0) <= 0 &&
+      (!p.buy_url || String(p.buy_url).toLowerCase().includes('t.me/')) &&
+      _CLIENT_STANDALONE_EXPIRY_RE.test(cleanEff)
+    ) {
+      const chList = byChannel.get(chId.toLowerCase()) || [];
+      const mentionsCoupon = /\b(?:cupom|c[oó]digo|cup[oó]n)\b/i.test(lowEff) && foundCodes === 0;
+      const maxGap = mentionsCoupon ? 4 : 2;
+      const maxDtMs = (mentionsCoupon ? 2700 : 1800) * 1000;
+      let bestPrev = null;
+      chList.forEach(cand => {
+        if (cand.postNum === null) return;
+        const gap = postNum - cand.postNum;
+        if (gap <= 0 || gap > maxGap) return;
+        if (!isNaN(postTs) && !isNaN(cand.postTs)) {
+          const dt = postTs - cand.postTs;
+          if (dt < -30000 || dt > maxDtMs) return;
+        }
+        if (mentionsCoupon) {
+          if (!(cand.p.coupon_code || (cand.p.coupon_codes && cand.p.coupon_codes.length) || cand.p.requires_coupon)) return;
+        } else {
+          if (cand.p.is_signal_only || Number(cand.p.price_brl || 0) <= 0) return;
+        }
+        if (!bestPrev || cand.postNum > bestPrev.postNum) bestPrev = cand;
+      });
+      if (bestPrev && bestPrev.postId) {
+        if (mentionsCoupon) {
+          markDealReport(bestPrev.postId, 'expired', `Follow-up @${chId}/${postNum} avisou: '${rawTxt.slice(0, 70)}'`, 'expired');
+        } else {
+          markDealReport(bestPrev.postId, 'out_of_stock', `Follow-up @${chId}/${postNum} avisou: '${rawTxt.slice(0, 70)}'`);
+        }
+      }
     }
   });
 }
 
 function _applyCouponAndExpiryOverlay(item) {
   if (!item) return item;
+  if (item.timestamp && !item._isStoreDirect) {
+    const parsedTs = Date.parse(item.timestamp);
+    if (!isNaN(parsedTs)) {
+      item.age_hours = Math.round(Math.max(0.05, (Date.now() - parsedTs) / 3600000) * 10) / 10;
+    }
+  }
+  const ageHrs = Number(item.age_hours || 0);
   const hbPrice = Number(item.hb_price_brl || 0);
   const candCoupons = [];
   const seenC = new Set();
@@ -6254,24 +6440,53 @@ function _applyCouponAndExpiryOverlay(item) {
       item.is_expired = true;
       item.deal_status = dStatus.status;
     } else if (dStatus.status === 'unverified_coupon') {
-      item.is_expired = false;
-      item.deal_status = 'unverified_coupon';
+      if (activeReg !== 'eu' && !item._isStoreDirect && ageHrs > 4) {
+        item.is_expired = true;
+        item.is_coupon_expired = true;
+        item.deal_status = 'expired';
+        item.coupon_status = 'expired';
+        item.deal_status_reason = `Cupom não confirmado após 4h (${ageHrs.toFixed(1)}h)`;
+      } else {
+        item.is_expired = false;
+        item.deal_status = 'unverified_coupon';
+      }
     } else if (dStatus.status === 'active') {
       item.is_expired = false;
       item.deal_status = 'active';
     } else {
-      item.is_expired = Boolean(!item._isStoreDirect && (item.age_hours || 0) > 8);
+      item.is_expired = Boolean(activeReg !== 'eu' && !item._isStoreDirect && ageHrs > 3);
       item.deal_status = item.is_expired ? 'expired' : 'untested';
+      if (item.is_expired && !item.deal_status_reason) {
+        item.deal_status_reason = `Oferta antiga (${ageHrs.toFixed(1)}h) sem confirmação na loja`;
+      }
     }
-  } else if (!item._isStoreDirect && (item.age_hours || 0) > 8) {
+  } else if (item.deal_status === 'expired' || item.deal_status === 'out_of_stock' || item.deal_status === 'mismatch') {
+    item.is_expired = true;
+  } else if (item.deal_status === 'active' && item.stock_verified) {
+    item.is_expired = Boolean(item.is_expired);
+  } else if (item.deal_status === 'unverified_coupon') {
+    if (activeReg !== 'eu' && !item._isStoreDirect && ageHrs > 4) {
+      item.is_expired = true;
+      item.is_coupon_expired = true;
+      item.deal_status = 'expired';
+      item.coupon_status = 'expired';
+      if (!item.deal_status_reason) {
+        item.deal_status_reason = `Cupom não confirmado após 4h (${ageHrs.toFixed(1)}h)`;
+      }
+    } else {
+      item.is_expired = Boolean(item.is_expired);
+    }
+  } else if (activeReg !== 'eu' && !item._isStoreDirect && ageHrs > 3) {
     item.is_expired = true;
     item.deal_status = 'expired';
     item.stock_verified = false;
-    item.deal_status_reason = `Oferta antiga (${item.age_hours}h atrás) sem confirmação de estoque ativo`;
-  } else if (!item.deal_status) {
+    item.deal_status_reason = `Oferta antiga (${ageHrs.toFixed(1)}h atrás) sem confirmação de estoque ativo`;
+  } else {
     item.is_expired = Boolean(item.is_expired);
-    item.deal_status = item._isStoreDirect ? 'active' : (reqCoupon ? 'unverified_coupon' : 'untested');
-    item.stock_verified = Boolean(item._isStoreDirect);
+    if (!item.deal_status) {
+      item.deal_status = item._isStoreDirect ? 'active' : (reqCoupon ? 'unverified_coupon' : 'untested');
+      item.stock_verified = Boolean(item._isStoreDirect);
+    }
   }
 
   // Multi-coupon evaluation (promote backup OR-code if primary expired)
@@ -6280,7 +6495,7 @@ function _applyCouponAndExpiryOverlay(item) {
   let firstExpired = null;
   candCoupons.forEach(c => {
     const st = couponsMap[c];
-    if (st && st.status === 'expired' && !(dStatus && dStatus.status === 'unverified_coupon' && (item.age_hours || 99) <= 6 && st.source !== 'channel_report')) {
+    if (st && st.status === 'expired' && !(dStatus && dStatus.status === 'unverified_coupon' && ageHrs <= 4 && st.source !== 'channel_report')) {
       if (!firstExpired) firstExpired = st;
       return;
     }
@@ -6369,16 +6584,18 @@ function buildPromoPayloadClient(rawPosts, channelsScanned, maxAgeHours) {
     if (local.coupons) {
       Object.keys(local.coupons).forEach(k => {
         const cur = PROMO_STATE.couponStatus.coupons[k];
-        if (!cur || cur.status !== 'expired') {
-          PROMO_STATE.couponStatus.coupons[k] = local.coupons[k];
+        const loc = local.coupons[k];
+        if (!cur || (loc && loc.source === 'user_feedback') || !['expired', 'out_of_stock', 'mismatch'].includes(cur.status)) {
+          PROMO_STATE.couponStatus.coupons[k] = loc;
         }
       });
     }
     if (local.deals) {
       Object.keys(local.deals).forEach(k => {
         const cur = PROMO_STATE.couponStatus.deals[k];
-        if (!cur || cur.status !== 'expired') {
-          PROMO_STATE.couponStatus.deals[k] = local.deals[k];
+        const loc = local.deals[k];
+        if (!cur || (loc && loc.source === 'user_feedback') || !['expired', 'out_of_stock', 'mismatch'].includes(cur.status)) {
+          PROMO_STATE.couponStatus.deals[k] = loc;
         }
       });
     }
@@ -9833,7 +10050,7 @@ function renderPromoRadarPanel() {
   }).filter(d => {
     if (!d._isStoreDirect && !d.timestamp) return false;
     if ((d.age_hours != null ? Number(d.age_hours) : 999) > maxAge) return false;
-    if (d.is_expired || d.is_coupon_expired || d.deal_status === 'out_of_stock' || d.deal_status === 'expired') return false;
+    if (d.is_expired || d.is_coupon_expired || d.deal_status === 'out_of_stock' || d.deal_status === 'expired' || d.deal_status === 'mismatch') return false;
     if (!dealMatchesPromoPreferences(d)) return false;
     return true;
   });
@@ -9990,7 +10207,9 @@ function renderPromoRadarPanel() {
   }
 
   if (feedEl) {
-    const feed = data.recent_feed || [];
+    const feed = (data.recent_feed || [])
+      .map(f => _applyCouponAndExpiryOverlay({ ...f }))
+      .filter(f => !f.is_expired && !f.is_coupon_expired && f.deal_status !== 'out_of_stock' && f.deal_status !== 'expired' && f.deal_status !== 'mismatch');
     feedEl.innerHTML = feed.map(f => `
       <div class="p-2.5 rounded-lg bg-slate-950/70 border border-slate-800/80 text-xs flex items-center justify-between gap-2">
         <div class="min-w-0">
@@ -9999,7 +10218,7 @@ function renderPromoRadarPanel() {
             ${f.coupon_code ? `<span class="px-1 py-0.2 rounded bg-amber-500/20 text-amber-300 font-mono text-xs">🎟️ ${f.coupon_code}</span>` : ''}
             <span class="text-xs font-mono text-slate-500">@${f.channel_id} • ${f.age_hours}h</span>
           </div>
-          <div class="text-xs text-slate-300 truncate" title="${f.title}">${f.title}</div>
+          <div class="text-xs text-slate-300 truncate" title="${_escInlinePromoHtml(f.title)}">${_escInlinePromoHtml(f.title)}</div>
         </div>
         <a href="${f.buy_url}" target="_blank" class="px-2 py-1 rounded bg-slate-800 hover:bg-sky-500 hover:text-slate-950 text-sky-300 text-xs font-semibold shrink-0">Abrir ↗</a>
       </div>
@@ -10106,6 +10325,14 @@ async function _fetchHBLiveTextCached(kind, slug) {
   return await p;
 }
 
+function _calcMaxPlausibleBaseClient(expectedPrice) {
+  const p = Number(expectedPrice || 0);
+  if (p <= 0) return 0;
+  if (p < 300) return Math.round(p * 1.35 * 100) / 100;
+  if (p < 1500) return Math.round(p * 1.28 * 100) / 100;
+  return Math.round(Math.min(p * 1.30, Math.max(p * 1.22, p + 450)) * 100) / 100;
+}
+
 async function verifyDealOnStaticClient(postId, buyUrl, couponCode, expectedPrice, slug, kind, options = {}) {
   if (!options.skipSync) {
     await syncCouponStatusFromServer();
@@ -10194,7 +10421,7 @@ async function verifyDealOnStaticClient(postId, buyUrl, couponCode, expectedPric
               reason: `Cupom ${cleanCoup} confirmado ativo na ${storeLabel}!`
             };
           }
-          if (expectedPrice && minStorePrice > Math.max(expectedPrice * 1.22, expectedPrice + 400)) {
+          if (expectedPrice && minStorePrice > _calcMaxPlausibleBaseClient(expectedPrice)) {
             return {
               status: 'expired',
               coupon_status: 'expired',
@@ -10202,6 +10429,16 @@ async function verifyDealOnStaticClient(postId, buyUrl, couponCode, expectedPric
               stock_verified: false,
               store_name: storeLabel,
               reason: `Oferta encerrada na ${storeLabel} — preço subiu para ${fmtBRL(minStorePrice)}`
+            };
+          }
+          if (options.age_hours != null && Number(options.age_hours) > 4) {
+            return {
+              status: 'expired',
+              coupon_status: 'expired',
+              live_price: minStorePrice,
+              stock_verified: true,
+              store_name: storeLabel,
+              reason: `Cupom ${cleanCoup} não confirmado após 4h (${Number(options.age_hours).toFixed(1)}h)`
             };
           }
           return {
@@ -10222,6 +10459,15 @@ async function verifyDealOnStaticClient(postId, buyUrl, couponCode, expectedPric
   const cStat = cleanCoup ? couponsMap[cleanCoup] : null;
   if (dStat) return dStat;
   if (cStat) return cStat;
+  const ageFallback = options.age_hours != null ? Number(options.age_hours) : null;
+  if (ageFallback !== null && ((cleanCoup && ageFallback > 4) || (!cleanCoup && ageFallback > 3))) {
+    return {
+      status: 'expired',
+      coupon_status: cleanCoup ? 'expired' : 'none',
+      stock_verified: false,
+      reason: `Oferta antiga (${ageFallback.toFixed(1)}h) sem confirmação de estoque ativo`
+    };
+  }
   return {
     status: cleanCoup ? 'unverified_coupon' : 'untested',
     coupon_status: cleanCoup ? 'unverified' : 'none',
@@ -10581,7 +10827,12 @@ let BF_CARDS_FILTER = 'all';
 let _bfLiveTimer = null;
 let _bfLiveEnabled = true;
 let _bfLiveBusy = false;
-const _bfAutoTestedIds = new Set();
+const _bfAutoTestedAt = new Map();
+function _isRecentlyAutoTested(id, cooldownMs = 600000) {
+  if (!id) return false;
+  const ts = _bfAutoTestedAt.get(id);
+  return Boolean(ts && (Date.now() - ts) < cooldownMs);
+}
 
 function setBFCardsFilter(filterKey) {
   BF_CARDS_FILTER = filterKey || 'all';
@@ -10704,14 +10955,18 @@ async function pollBFLiveCardsFeed(manual) {
           age_hours: Math.round(ageHours * 100) / 100,
           region_id: getActiveRegionId()
         });
-        existingById.set(p.post_id, merged);
+        if (!merged.is_expired && !merged.is_coupon_expired && merged.deal_status !== 'out_of_stock' && merged.deal_status !== 'expired' && merged.deal_status !== 'mismatch') {
+          existingById.set(p.post_id, merged);
+        } else {
+          existingById.delete(p.post_id);
+        }
 
         const alreadyRecorded = Boolean(dealsStatusMap[merged.post_id] || dealsStatusMap[String(merged.post_id).toLowerCase()] || (merged.buy_url && dealsStatusMap[merged.buy_url]));
         if (
           !merged.is_expired &&
           !alreadyRecorded &&
           (merged.deal_status === 'untested' || merged.deal_status === 'unverified_coupon') &&
-          !_bfAutoTestedIds.has(merged.post_id)
+          !_isRecentlyAutoTested(merged.post_id)
         ) {
           newlyQueued.push(merged);
         }
@@ -10754,26 +11009,37 @@ async function pollBFLiveCardsFeed(manual) {
           });
           Object.entries(cloudData.coupon_status.deals || {}).forEach(([k, v]) => {
             const cur = PROMO_STATE.couponStatus.deals[k];
-            if ((!cur || cur.source !== 'user_feedback') && !_bfAutoTestedIds.has(k)) {
+            const isCloudTerminal = Boolean(v && (v.status === 'expired' || v.status === 'out_of_stock' || v.status === 'mismatch'));
+            if ((!cur || cur.source !== 'user_feedback') && (isCloudTerminal || !_isRecentlyAutoTested(k, 120000))) {
               PROMO_STATE.couponStatus.deals[k] = v;
             }
           });
         }
+        // Re-overlay every existing entry so newly-synced cloud OOS/expired verdicts immediately prune existingById
+        [...existingById.entries()].forEach(([pid, exItem]) => {
+          const reOverlaid = _applyCouponAndExpiryOverlay({ ...exItem });
+          if (reOverlaid.is_expired || reOverlaid.is_coupon_expired || reOverlaid.deal_status === 'out_of_stock' || reOverlaid.deal_status === 'expired' || reOverlaid.deal_status === 'mismatch') {
+            existingById.delete(pid);
+          } else {
+            existingById.set(pid, reOverlaid);
+          }
+        });
         cloudData.matched_deals.forEach(cd => {
           if (!cd || !cd.post_id) return;
-          if (freshPostIds.has(cd.post_id) || _bfAutoTestedIds.has(cd.post_id)) return;
+          if (freshPostIds.has(cd.post_id) || _isRecentlyAutoTested(cd.post_id, 120000)) return;
           const ts = cd.timestamp ? Date.parse(cd.timestamp) : NaN;
           const ageHrs = !isNaN(ts) ? Math.max(0.01, (Date.now() - ts) / 3600000) : (typeof cd.age_hours === 'number' ? cd.age_hours : 999);
           if (!cd._isStoreDirect && (isNaN(ts) || ageHrs > maxAge)) return;
           const overlaid = _applyCouponAndExpiryOverlay({ ...cd, age_hours: Math.round(ageHrs * 100) / 100 });
-          if (!overlaid.is_expired && overlaid.deal_status !== 'out_of_stock' && overlaid.deal_status !== 'expired') {
+          if (!overlaid.is_expired && !overlaid.is_coupon_expired && overlaid.deal_status !== 'out_of_stock' && overlaid.deal_status !== 'expired' && overlaid.deal_status !== 'mismatch') {
             existingById.set(cd.post_id, overlaid);
           }
         });
         PROMO_STATE.lastData.matched_deals = [...existingById.values()];
-        if (Array.isArray(cloudData.smartphone_deals)) PROMO_STATE.lastData.smartphone_deals = cloudData.smartphone_deals;
-        if (Array.isArray(cloudData.peripheral_deals)) PROMO_STATE.lastData.peripheral_deals = cloudData.peripheral_deals;
-        if (Array.isArray(cloudData.misc_deals)) PROMO_STATE.lastData.misc_deals = cloudData.misc_deals;
+        if (Array.isArray(cloudData.smartphone_deals)) PROMO_STATE.lastData.smartphone_deals = cloudData.smartphone_deals.map(sd => _applyCouponAndExpiryOverlay({ ...sd }));
+        if (Array.isArray(cloudData.peripheral_deals)) PROMO_STATE.lastData.peripheral_deals = cloudData.peripheral_deals.map(pd => _applyCouponAndExpiryOverlay({ ...pd }));
+        if (Array.isArray(cloudData.misc_deals)) PROMO_STATE.lastData.misc_deals = cloudData.misc_deals.map(md => _applyCouponAndExpiryOverlay({ ...md }));
+        if (Array.isArray(cloudData.recent_feed)) PROMO_STATE.lastData.recent_feed = cloudData.recent_feed.map(rf => _applyCouponAndExpiryOverlay({ ...rf }));
         PROMO_STATE.lastData.scanned_at = cloudData.scanned_at || cloudSyncedTime;
         cloudSyncedTime = PROMO_STATE.lastData.scanned_at;
       }
@@ -10788,7 +11054,8 @@ async function pollBFLiveCardsFeed(manual) {
 
     if (newlyQueued.length && typeof testDealCouponNow === 'function') {
       const batch = newlyQueued.slice(0, 4);
-      batch.forEach(d => _bfAutoTestedIds.add(d.post_id));
+      const testedNowMs = Date.now();
+      batch.forEach(d => _bfAutoTestedAt.set(d.post_id, testedNowMs));
       Promise.all(
         batch.map(d =>
           testDealCouponNow(
@@ -10986,6 +11253,7 @@ function renderBFPromosCardsTab() {
       d.is_coupon_expired ||
       d.deal_status === 'out_of_stock' ||
       d.deal_status === 'expired' ||
+      d.deal_status === 'mismatch' ||
       (!d._isStoreDirect && (!d.timestamp || ageHrs > maxAge))
     );
     const isHistoricalMin = !isOutOfStock && Boolean(allMin && d.price_brl <= allMin * 1.015);
@@ -11366,11 +11634,19 @@ function renderBFPromosCardsTab() {
       ...specTagVals.slice(0, 3).map(v => `<span class="ui-spec-tag">${v}</span>`),
       (d._unverifiedMemType || d.unverified_memory_type)
         ? `<span class="ui-badge ui-badge--warn" title="Anúncio não especifica DDR4 ou DDR5 — confirme antes de comprar">⚠️ Verificar DDR4/DDR5</span>`
+        : '',
+      !d._isStoreDirect
+        ? (d.deal_status === 'active' && d.stock_verified
+            ? `<span class="ui-badge ui-badge--good" title="${_escInlinePromoHtml(d.deal_status_reason || 'Confirmado em estoque na loja')}">✅ Em estoque</span>`
+            : d.deal_status === 'unverified_coupon'
+              ? `<span class="ui-badge ui-badge--warn" title="${_escInlinePromoHtml(d.deal_status_reason || 'Depende do cupom no carrinho')}">⚠️ Validar cupom</span>`
+              : `<span class="ui-badge" title="${_escInlinePromoHtml(d.deal_status_reason || 'Pendente de confirmação automática na loja')}">⏳ Não verificado</span>`)
         : ''
     ].filter(Boolean).join('');
     const actionBtnLabel = ['mobo', 'ram', 'psu'].includes(d.matched_kind)
       ? 'Montar'
       : (['gpu', 'laptop', 'cpu', 'smartphone', 'peripheral', 'air_fryer', 'diapers'].includes(d.matched_kind) ? 'Duelo' : 'Ver BF');
+    const safeCardId = String(d.post_id || '').replace(/[^a-zA-Z0-9]/g, '_');
 
     return `
       <article class="ui-promo-card ${cardModifier}">
@@ -11415,19 +11691,23 @@ function renderBFPromosCardsTab() {
 
           <!-- Coupon Pill (if present) -->
           ${cleanCoup ? `
-            <button type="button" onclick="copyCouponAndOpen('${cleanCoup}', '${d.buy_url || d.post_url}')" class="w-full ui-btn ui-btn--sm justify-between" style="background:var(--ui-warn-soft); border-color:var(--ui-warn-border); color:var(--ui-warn-text);" title="Copiar cupom e abrir loja">
-              <span class="ui-mono font-bold">🎟️ Cupom: ${cleanCoup}</span>
+            <button type="button" onclick="copyCouponAndOpen('${_escInlineJsArg(cleanCoup)}', '${_escInlineJsArg(d.buy_url || d.post_url)}')" class="w-full ui-btn ui-btn--sm justify-between" style="background:var(--ui-warn-soft); border-color:var(--ui-warn-border); color:var(--ui-warn-text);" title="Copiar cupom e abrir loja">
+              <span class="ui-mono font-bold">🎟️ Cupom: ${_escInlinePromoHtml(cleanCoup)}</span>
               <span class="text-xs">Copiar ↗</span>
             </button>
           ` : ''}
 
           <!-- Actions Footer -->
           <div class="ui-promo-footer">
-            <div class="flex items-center gap-1.5">
-              <button type="button" onclick="sendPromoToDuelOrBF('${d.matched_kind}', '${d.matched_slug}', ${d.price_brl})" class="ui-btn ui-btn--sm">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <button type="button" onclick="sendPromoToDuelOrBF('${_escInlineJsArg(d.matched_kind)}', '${_escInlineJsArg(d.matched_slug)}', ${d.price_brl})" class="ui-btn ui-btn--sm">
                 ${actionBtnLabel}
               </button>
               <a href="${d.post_url}" target="_blank" class="ui-btn ui-btn--sm ui-btn--ghost">Post ↗</a>
+              ${!d._isStoreDirect ? `
+                <button id="btn-test-${safeCardId}" type="button" onclick="testDealCouponNow('${_escInlineJsArg(d.post_id || '')}', '${_escInlineJsArg(d.buy_url || d.post_url || '')}', '${_escInlineJsArg(cleanCoup)}', ${Number(d.promo_price_brl || d.price_brl || 0)}, '${_escInlineJsArg(d.matched_slug || '')}', '${_escInlineJsArg(d.matched_kind || 'gpu')}')" class="ui-btn ui-btn--sm ui-btn--ghost" title="Revalidar estoque/preço agora na loja">🧪</button>
+                <button type="button" onclick="markDealOutOfStock('${_escInlineJsArg(d.post_id || '')}', '${_escInlineJsArg(d.buy_url || '')}', '${_escInlineJsArg(cleanCoup)}')" class="ui-btn ui-btn--sm ui-btn--ghost text-rose-300" title="Marcar esta oferta como esgotada e remover">👎 Esgotou</button>
+              ` : ''}
             </div>
             <a href="${d.buy_url}" target="_blank" class="ui-btn ui-btn--good ui-btn--sm">Ver oferta ↗</a>
           </div>
