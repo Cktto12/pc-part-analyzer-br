@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-01 16:05:15",
+  "updated_at": "2026-12-01 16:14:12",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -1056,7 +1056,7 @@
     {
       "slug": "rx-9060-xt-16gb",
       "name": "RX 9060 XT 16GB",
-      "href": "https://www.alternate.de/PowerColor/Radeon-RX-9060-XT-Hellhound-16GB-Grafikkarte/html/product/100133840",
+      "href": "https://www.alternate.de/PowerColor/Radeon-RX-9060-XT-Reaper-16GB-Grafikkarte/html/product/100133841",
       "brand": "AMD",
       "arch": "RDNA 4",
       "vram_gb": 16,
@@ -1065,16 +1065,16 @@
       "bandwidth_gbs": 320,
       "fp16_tflops": 45.0,
       "tdp_w": 150,
-      "price_brl": 810.0,
-      "regular_price_brl": 810.0,
+      "price_brl": 801.0,
+      "regular_price_brl": 801.0,
       "coupon_price_brl": null,
-      "installment_price_brl": 810.0,
+      "installment_price_brl": 801.0,
       "coupon": null,
       "coupon_label": null,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/PowerColor/Radeon-RX-9060-XT-Hellhound-16GB-Grafikkarte/html/product/100133840",
-      "offer_title": "PowerColor Radeon RX 9060 XT Hellhound 16GB, Grafikkarte",
-      "image": "https://www.alternate.de/p/200x200/0/4/PowerColor_Radeon_RX_9060_XT_Hellhound_16GB__Grafikkarte@@100133840.jpg",
+      "offer_url": "https://www.alternate.de/PowerColor/Radeon-RX-9060-XT-Reaper-16GB-Grafikkarte/html/product/100133841",
+      "offer_title": "PowerColor Radeon RX 9060 XT Reaper 16GB, Grafikkarte",
+      "image": "https://www.alternate.de/p/200x200/1/4/PowerColor_Radeon_RX_9060_XT_Reaper_16GB__Grafikkarte@@100133841.jpg",
       "hb_cb_score": 75,
       "gaming_score": 3791,
       "ai_score": 4103,
@@ -1087,12 +1087,12 @@
         "target_price": 659.0,
         "min_all_time": 659.0,
         "min_90d": 659.0,
-        "avg_30d": 726.62,
-        "avg_90d": 726.62,
+        "avg_30d": 725.5,
+        "avg_90d": 725.5,
         "median_180d": 737.0,
-        "vs_avg_90d_pct": 11.5,
-        "vs_min_90d_pct": 22.9,
-        "vs_target_brl": 151.0,
+        "vs_avg_90d_pct": 10.4,
+        "vs_min_90d_pct": 21.5,
+        "vs_target_brl": 142.0,
         "status": "rising"
       },
       "history": [
@@ -15229,6 +15229,42 @@
       ]
     },
     {
+      "slug": "team-group-d516gb-6400-32-rgb-wh-k2-tem",
+      "name": "Team Group D516GB 6400-32 RGB wh K2 TEM",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6400,
+      "tdp_w": 8,
+      "price_brl": 614.0,
+      "regular_price_brl": 614.0,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Team-Group/D516GB-6400-32-RGB-wh-K2-TEM-Arbeitsspeicher/html/product/100072055",
+      "href": "https://www.alternate.de/Team-Group/D516GB-6400-32-RGB-wh-K2-TEM-Arbeitsspeicher/html/product/100072055",
+      "image": "https://www.alternate.de/p/200x200/5/5/Team_Group_D516GB_6400_32_RGB_wh_K2_TEM__Arbeitsspeicher@@100072055.jpg",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 564.88,
+        "min_all_time": 614.0,
+        "min_90d": 614.0,
+        "avg_30d": 614.0,
+        "avg_90d": 614.0,
+        "median_180d": 614.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 49.12,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 614.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "klevv-cras-v-rgb-ddr5-6000-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-black",
       "name": "KLEVV CRAS V RGB DDR5-6000 RAM, CL30, XMP 3.0, EXPO - 32 GB Dual Kit, black",
       "memory_type": "DDR5",
@@ -16141,48 +16177,6 @@
         {
           "date": "2026-12-01",
           "price": 670.12,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "klevv-cras-v-rgb-ddr5-6000-ram-cl28-xmp-3-0-expo-32-gb-dual-kit-white",
-      "name": "KLEVV CRAS V RGB DDR5-6000 RAM, CL28, XMP 3.0, EXPO - 32 GB Dual Kit, white",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 6000,
-      "tdp_w": 8,
-      "price_brl": 673.98,
-      "regular_price_brl": 673.98,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-expo-32-gb-dual-kit-white/MEKV-035.html",
-      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-expo-32-gb-dual-kit-white/MEKV-035.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwc7911003/images/data/product/MEKV/MEKV-035/MEKV-035_f5ca4884b042a9d89c9b9123ffaf8624ddf113fb.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 620.06,
-        "min_all_time": 673.98,
-        "min_90d": 673.98,
-        "avg_30d": 673.98,
-        "avg_90d": 673.98,
-        "median_180d": 673.98,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 53.92,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 673.98,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 673.98,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -21520,15 +21514,15 @@
       "ram_max_gb": 64,
       "ram_soldered": false,
       "ram_slots": 2,
-      "storage_gb": 2048,
+      "storage_gb": 256,
       "storage_type": "SSD NVMe Gen3",
       "extra_m2_slots": 0,
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 60,
-      "panel_type": "AMOLED / OLED",
-      "srgb_pct": 100,
-      "brightness_nits": 450,
+      "panel_type": "IPS / WVA",
+      "srgb_pct": 63,
+      "brightness_nits": 250,
       "weight_kg": 1.62,
       "thickness_mm": 18.0,
       "width_mm": 358.0,
@@ -21549,7 +21543,7 @@
       "keyboard_layout": "QWERTZ (DE)",
       "keyboard_backlit": true,
       "keyboard_numpad": true,
-      "os": "macOS",
+      "os": "Windows 11",
       "gaming_score": 355,
       "workstation_render_score": 5742,
       "workstation_editing_score": 9936,
@@ -21561,11 +21555,11 @@
       "local_inf_score": 261,
       "ai_score": 215,
       "software_score": 4110,
-      "display_score": 62,
+      "display_score": 45,
       "portability_score": 82,
       "battery_score": 32,
       "connectivity_score": 93,
-      "upgradeability_score": 85,
+      "upgradeability_score": 80,
       "price_stats": {
         "target_price": 689.08,
         "min_all_time": 749.0,
@@ -22841,8 +22835,8 @@
       "slug": "hp-probook-4-g2ir-14-e04ftet-notebook",
       "zoom_product_id": "",
       "name": "HP ProBook 4 G2iR 14 (E04FTET), Notebook",
-      "brand": "HP",
-      "line": "HP",
+      "brand": "Dell",
+      "line": "Dell",
       "category": "ultrabook",
       "href": "https://www.alternate.de/HP/ProBook-4-G2iR-14-E04FTET-Notebook/html/product/100230953",
       "offer_url": "https://www.alternate.de/HP/ProBook-4-G2iR-14-E04FTET-Notebook/html/product/100230953",
@@ -22879,15 +22873,15 @@
       "ram_max_gb": 64,
       "ram_soldered": false,
       "ram_slots": 2,
-      "storage_gb": 512,
+      "storage_gb": 2048,
       "storage_type": "SSD NVMe Gen4",
       "extra_m2_slots": 0,
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 60,
-      "panel_type": "IPS / WVA",
-      "srgb_pct": 63,
-      "brightness_nits": 250,
+      "panel_type": "AMOLED / OLED",
+      "srgb_pct": 100,
+      "brightness_nits": 450,
       "weight_kg": 1.62,
       "thickness_mm": 18.0,
       "width_mm": 358.0,
@@ -22908,7 +22902,7 @@
       "keyboard_layout": "QWERTZ (DE)",
       "keyboard_backlit": true,
       "keyboard_numpad": true,
-      "os": "Windows 11",
+      "os": "macOS",
       "gaming_score": 847,
       "workstation_render_score": 6424,
       "workstation_editing_score": 10616,
@@ -22920,11 +22914,11 @@
       "local_inf_score": 858,
       "ai_score": 786,
       "software_score": 4690,
-      "display_score": 45,
+      "display_score": 62,
       "portability_score": 82,
       "battery_score": 38,
       "connectivity_score": 98,
-      "upgradeability_score": 80,
+      "upgradeability_score": 85,
       "price_stats": {
         "target_price": 827.08,
         "min_all_time": 899.0,
@@ -50289,8 +50283,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "16:05:18",
-    "last_sitewise_test_at": "2026-12-01 16:05:19",
+    "scanned_at": "16:14:14",
+    "last_sitewise_test_at": "2026-12-01 16:14:14",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -50318,7 +50312,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -50356,7 +50350,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.1,
+        "age_hours": 29.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -50399,7 +50393,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -50438,7 +50432,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 40.0,
+        "age_hours": 40.1,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -50477,7 +50471,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.8,
+        "age_hours": 40.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -50516,7 +50510,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.0,
+        "age_hours": 8.1,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -50554,7 +50548,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.7,
+        "age_hours": 26.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -50592,7 +50586,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.1,
+        "age_hours": 29.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -50638,7 +50632,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.7,
+        "age_hours": 0.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -50676,7 +50670,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.2,
+        "age_hours": 7.3,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-fold8-256gb",
         "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -50714,7 +50708,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.4,
+        "age_hours": 8.6,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s26-fe-128gb",
         "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -50752,7 +50746,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.7,
+        "age_hours": 8.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -50790,7 +50784,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.4,
+        "age_hours": 15.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -50828,7 +50822,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.7,
+        "age_hours": 15.8,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -50866,7 +50860,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.8,
+        "age_hours": 15.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -50904,7 +50898,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.3,
+        "age_hours": 24.5,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -50942,7 +50936,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.0,
+        "age_hours": 25.2,
         "matched_kind": "smartphone",
         "matched_slug": "google-pixel-10-pro-128gb",
         "matched_name": "Google Pixel 10 Pro 128GB",
@@ -50980,7 +50974,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.9,
+        "age_hours": 45.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51073,7 +51067,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -51111,7 +51105,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.6,
+        "age_hours": 0.7,
         "requires_coupon": true,
         "promo_price_brl": 795.62,
         "is_expired": false
@@ -51136,7 +51130,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.7,
+        "age_hours": 0.9,
         "requires_coupon": true,
         "promo_price_brl": 1012.7,
         "deal_status_reason": "Estoque/preço na Back Market não pôde ser confirmado automaticamente",
@@ -51163,7 +51157,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.2,
+        "age_hours": 6.3,
         "requires_coupon": true,
         "promo_price_brl": 847.1,
         "is_expired": false
@@ -51188,7 +51182,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.2,
+        "age_hours": 7.3,
         "requires_coupon": false,
         "promo_price_brl": 1129.0,
         "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -51215,7 +51209,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.0,
+        "age_hours": 8.1,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51253,7 +51247,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.4,
+        "age_hours": 8.6,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -51280,7 +51274,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.7,
+        "age_hours": 8.9,
         "requires_coupon": false,
         "promo_price_brl": 349.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -51307,7 +51301,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.4,
+        "age_hours": 15.6,
         "requires_coupon": false,
         "promo_price_brl": 749.0,
         "deal_status_reason": "Oferta antiga (15.3h) sem confirmação de estoque ativo na Orange",
@@ -51334,7 +51328,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.7,
+        "age_hours": 15.8,
         "requires_coupon": false,
         "promo_price_brl": 549.0,
         "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na Orange",
@@ -51361,7 +51355,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.8,
+        "age_hours": 15.9,
         "requires_coupon": true,
         "promo_price_brl": 429.0,
         "deal_status_reason": "Oferta antiga (6.5h) sem confirmação de estoque ativo na Orange",
@@ -51388,7 +51382,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.2,
+        "age_hours": 23.4,
         "requires_coupon": false,
         "promo_price_brl": 779.0,
         "is_expired": false
@@ -51413,7 +51407,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.3,
+        "age_hours": 24.5,
         "requires_coupon": true,
         "promo_price_brl": 409.0,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Sosh",
@@ -51440,7 +51434,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.0,
+        "age_hours": 25.2,
         "requires_coupon": true,
         "promo_price_brl": 529.0,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Sosh",
@@ -51467,7 +51461,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.7,
+        "age_hours": 26.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -51505,7 +51499,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.4,
+        "age_hours": 27.5,
         "requires_coupon": false,
         "promo_price_brl": 85.74,
         "is_expired": false
@@ -51530,7 +51524,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 28.4,
+        "age_hours": 28.6,
         "requires_coupon": false,
         "promo_price_brl": 478.75,
         "is_expired": false
@@ -51555,7 +51549,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.1,
+        "age_hours": 29.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -51598,7 +51592,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.1,
+        "age_hours": 29.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -51641,7 +51635,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 30.1,
+        "age_hours": 30.2,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "is_expired": false
@@ -51666,7 +51660,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.6,
+        "age_hours": 31.7,
         "requires_coupon": false,
         "promo_price_brl": 472.47,
         "is_expired": false
@@ -51691,7 +51685,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.2,
+        "age_hours": 32.3,
         "requires_coupon": false,
         "promo_price_brl": 379.0,
         "is_expired": false
@@ -51716,7 +51710,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.6,
+        "age_hours": 32.7,
         "requires_coupon": false,
         "promo_price_brl": 1848.98,
         "is_expired": false
@@ -51741,7 +51735,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 33.2,
+        "age_hours": 33.4,
         "requires_coupon": true,
         "promo_price_brl": 855.95,
         "is_expired": false
@@ -51766,7 +51760,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -51805,7 +51799,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.8,
+        "age_hours": 40.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -51844,7 +51838,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 40.0,
+        "age_hours": 40.1,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -51883,7 +51877,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.3,
+        "age_hours": 44.4,
         "requires_coupon": false,
         "promo_price_brl": 86.51,
         "is_expired": false
@@ -51908,7 +51902,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.4,
+        "age_hours": 44.6,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -51933,7 +51927,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.9,
+        "age_hours": 45.0,
         "requires_coupon": true,
         "promo_price_brl": 1081.46,
         "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -54278,7 +54272,7 @@
           "updated_at": "2026-12-01 16:05:19"
         }
       },
-      "updated_at": "2026-12-01 16:05:19",
+      "updated_at": "2026-12-01 16:14:14",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -54382,11 +54376,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1074,
+          "seen_count": 1075,
           "first_seen_ts": 1795612973.0,
           "last_seen_ts": 1795998275.0,
           "sample_info": "Code: FRBF23",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "11FRBF60": {
           "store_key": null,
@@ -54394,11 +54388,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1446,
+          "seen_count": 1447,
           "first_seen_ts": 1795601779.0,
           "last_seen_ts": 1795997167.0,
           "sample_info": "Code: 11FRBF60",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "RSTRCW26": {
           "store_key": null,
@@ -54478,11 +54472,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 839,
+          "seen_count": 840,
           "first_seen_ts": 1795734142.0,
           "last_seen_ts": 1795997742.0,
           "sample_info": "Code: FRBF40",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "DEBF40": {
           "store_key": null,
@@ -54802,11 +54796,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 510,
+          "seen_count": 511,
           "first_seen_ts": 1795981234.0,
           "last_seen_ts": 1795981234.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "FR2026BF": {
           "store_key": null,
@@ -54838,11 +54832,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 153,
+          "seen_count": 154,
           "first_seen_ts": 1795974178.0,
           "last_seen_ts": 1796118848.0,
           "sample_info": "Code: CYBER",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "26CYBER200": {
           "store_key": null,
@@ -54850,11 +54844,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 267,
+          "seen_count": 268,
           "first_seen_ts": 1796051065.0,
           "last_seen_ts": 1796051065.0,
           "sample_info": "Code: 26CYBER200",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "26CYBER150": {
           "store_key": null,
@@ -54862,11 +54856,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 358,
+          "seen_count": 360,
           "first_seen_ts": 1796053588.0,
           "last_seen_ts": 1796084404.0,
           "sample_info": "Code: 26CYBER150",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "CHD26": {
           "store_key": null,
@@ -54874,11 +54868,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 238,
+          "seen_count": 239,
           "first_seen_ts": 1795979574.0,
           "last_seen_ts": 1795979574.0,
           "sample_info": "Code: CHD26",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "CYBERDEAL": {
           "store_key": null,
@@ -54886,11 +54880,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 110,
+          "seen_count": 111,
           "first_seen_ts": 1796021541.0,
           "last_seen_ts": 1796021541.0,
           "sample_info": "Code: CYBERDEAL",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         },
         "5SPAREN": {
           "store_key": null,
@@ -54898,11 +54892,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 7,
+          "seen_count": 9,
           "first_seen_ts": 1796139033.0,
           "last_seen_ts": 1796139033.0,
           "sample_info": "Code: 5SPAREN",
-          "updated_at": "2026-12-01 16:05:17"
+          "updated_at": "2026-12-01 16:14:14"
         }
       }
     }
