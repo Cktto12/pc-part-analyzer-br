@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-01 01:05:07",
+  "updated_at": "2026-12-01 01:14:38",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -1641,6 +1641,44 @@
   ],
   "cpus": [
     {
+      "slug": "ryzen-5-5500",
+      "name": "Ryzen 5 5500",
+      "tdp_w": 65,
+      "benchmark": 5422,
+      "price_brl": 77.89,
+      "regular_price_brl": 77.89,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM4",
+      "ddr": "DDR4",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 77.89,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
+      "offer_title": "AMD Ryzen 5 5500 3,6 GHz (Cezanne) Sockel AM4 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwee4244ee/images/data/product/HPAM/HPAM-234/HPAM-234_033b2ba53b0dbb9cdc844da15cbc4dacc7dc7dcc.jpg?sw=500",
+      "price_stats": {
+        "target_price": 71.66,
+        "min_all_time": 77.89,
+        "min_90d": 77.89,
+        "avg_30d": 77.89,
+        "avg_90d": 77.89,
+        "median_180d": 77.89,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 6.23,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "core-i3-14100f",
       "name": "Core i3 14100F",
       "tdp_w": 58,
@@ -1981,6 +2019,80 @@
       }
     },
     {
+      "slug": "ryzen-5-5600",
+      "name": "Ryzen 5 5600",
+      "tdp_w": 65,
+      "benchmark": 5675,
+      "price_brl": 128.85,
+      "regular_price_brl": 128.85,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM4",
+      "ddr": "DDR4",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5600-3-5-ghz-vermeer-sockel-am4-boxed/HPAM-235.html",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 139.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/amd-ryzen-5-5600-3-5-ghz-vermeer-sockel-am4-boxed/HPAM-235.html",
+      "offer_title": "AMD Ryzen 5 5600 3,5 GHz (Vermeer) Sockel AM4 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw0413c5ce/images/data/product/HPAM/HPAM-235/HPAM-235_852fb25b94c8bad646256c1b257945c515ca159a.jpg?sw=500",
+      "price_stats": {
+        "target_price": 119.81,
+        "min_all_time": 128.85,
+        "min_90d": 128.85,
+        "avg_30d": 130.23,
+        "avg_90d": 130.23,
+        "median_180d": 128.85,
+        "vs_avg_90d_pct": -1.1,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 9.04,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "core-i5-14400f",
       "name": "Core i5 14400F",
       "tdp_w": 65,
@@ -2052,80 +2164,6 @@
         "vs_min_90d_pct": 0.7,
         "vs_target_brl": 3.94,
         "status": "great"
-      }
-    },
-    {
-      "slug": "ryzen-5-5600",
-      "name": "Ryzen 5 5600",
-      "tdp_w": 65,
-      "benchmark": 5675,
-      "price_brl": 139.9,
-      "regular_price_brl": 139.9,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "AM4",
-      "ddr": "DDR4",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/AMD/Ryzen-5-5600-Prozessor/html/product/1831263",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 139.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 139.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/AMD/Ryzen-5-5600-Prozessor/html/product/1831263",
-      "offer_title": "AMD Ryzen™ 5 5600, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/3/6/AMD_Ryzen__5_5600__Prozessor@@1831263.jpg",
-      "price_stats": {
-        "target_price": 122.35,
-        "min_all_time": 128.85,
-        "min_90d": 128.85,
-        "avg_30d": 132.99,
-        "avg_90d": 132.99,
-        "median_180d": 128.85,
-        "vs_avg_90d_pct": 5.2,
-        "vs_min_90d_pct": 8.6,
-        "vs_target_brl": 17.55,
-        "status": "rising"
       }
     },
     {
@@ -3959,6 +3997,80 @@
       }
     },
     {
+      "slug": "core-i7-12700k",
+      "name": "Core i7 12700K",
+      "tdp_w": 125,
+      "benchmark": 9997,
+      "price_brl": 263.8,
+      "regular_price_brl": 263.8,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/intel-core-i7-12700k-3.60-ghz-alder-lake-s-socket-1700-boxed/HPIT-745.html",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 270.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/intel-core-i7-12700k-3.60-ghz-alder-lake-s-socket-1700-boxed/HPIT-745.html",
+      "offer_title": "Intel Core i7-12700K 3.60 GHz (Alder Lake-S) Socket 1700 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw97975247/images/data/product/HPIT/HPIT-745/HPIT-745_728cc2a011b6f95975d2d6d0d3f79f6940275c6c.jpg?sw=500",
+      "price_stats": {
+        "target_price": 243.4,
+        "min_all_time": 263.8,
+        "min_90d": 263.8,
+        "avg_30d": 264.57,
+        "avg_90d": 264.57,
+        "median_180d": 263.8,
+        "vs_avg_90d_pct": -0.3,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 20.4,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "ryzen-7-9700x",
       "name": "Ryzen 7 9700X",
       "tdp_w": 65,
@@ -4103,80 +4215,6 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 21.14,
-        "status": "normal"
-      }
-    },
-    {
-      "slug": "core-i7-12700k",
-      "name": "Core i7 12700K",
-      "tdp_w": 125,
-      "benchmark": 9997,
-      "price_brl": 270.0,
-      "regular_price_brl": 270.0,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Intel/Core-i7-12700K-Prozessor/html/product/1778357",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 270.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 270.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/Intel/Core-i7-12700K-Prozessor/html/product/1778357",
-      "offer_title": "Intel® Core™ i7-12700K, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/7/5/Intel__Core__i7_12700K__Prozessor@@1778357.jpg",
-      "price_stats": {
-        "target_price": 244.83,
-        "min_all_time": 263.8,
-        "min_90d": 263.8,
-        "avg_30d": 266.12,
-        "avg_90d": 266.12,
-        "median_180d": 263.8,
-        "vs_avg_90d_pct": 1.5,
-        "vs_min_90d_pct": 2.4,
-        "vs_target_brl": 25.17,
         "status": "normal"
       }
     },
@@ -4671,6 +4709,80 @@
       }
     },
     {
+      "slug": "ryzen-7-7700x3d",
+      "name": "Ryzen 7 7700X3D",
+      "tdp_w": 120,
+      "benchmark": 3000,
+      "price_brl": 318.55,
+      "regular_price_brl": 318.55,
+      "coupon_price_brl": 1706.54,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM5",
+      "ddr": "DDR5",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/amd-ryzen-7-7700x3d-4.5-ghz-raphael-am5-boxed/HPAM-327.html",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 318.55,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 318.55,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 318.55,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 318.55,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 318.55,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 318.55,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 318.55,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/amd-ryzen-7-7700x3d-4.5-ghz-raphael-am5-boxed/HPAM-327.html",
+      "offer_title": "AMD Ryzen 7 7700X3D 4.5 GHz (Raphael) AM5 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwe2856d61/images/data/product/HPAM/HPAM-327/HPAM-327_59d15cd04ac7670eb67f4601da1ecf10c4d2dfd8.jpg?sw=500",
+      "price_stats": {
+        "target_price": 293.07,
+        "min_all_time": 318.55,
+        "min_90d": 318.55,
+        "avg_30d": 318.55,
+        "avg_90d": 318.55,
+        "median_180d": 318.55,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 25.48,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "core-i9-12900kf",
       "name": "Core i9 12900KF",
       "tdp_w": 125,
@@ -4741,6 +4853,80 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 25.84,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-i7-14700kf",
+      "name": "Core i7 14700KF",
+      "tdp_w": 125,
+      "benchmark": 14487,
+      "price_brl": 324.9,
+      "regular_price_brl": 324.9,
+      "coupon_price_brl": 1799.99,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 356.17,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
+      "offer_title": "Intel Core i7-14700KF 3.4 GHz (Raptor Lake Refresh) Socket 1700 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw80b6fe51/images/data/product/HPIT/HPIT-807/HPIT-807_37f6ca3f782af10064a248da424873f026fd47c9.jpg?sw=500",
+      "price_stats": {
+        "target_price": 302.51,
+        "min_all_time": 324.9,
+        "min_90d": 324.9,
+        "avg_30d": 328.81,
+        "avg_90d": 328.81,
+        "median_180d": 324.9,
+        "vs_avg_90d_pct": -1.2,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 22.39,
         "status": "normal"
       }
     },
@@ -5038,154 +5224,6 @@
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 26.72,
         "status": "normal"
-      }
-    },
-    {
-      "slug": "core-i7-14700kf",
-      "name": "Core i7 14700KF",
-      "tdp_w": 125,
-      "benchmark": 14487,
-      "price_brl": 342.0,
-      "regular_price_brl": 342.0,
-      "coupon_price_brl": 1799.99,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 356.17,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 342.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
-      "offer_title": "Intel® Core™ i7-14700KF, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/5/0/Intel__Core__i7_14700KF__Prozessor@@100009805.jpg",
-      "price_stats": {
-        "target_price": 306.43,
-        "min_all_time": 324.9,
-        "min_90d": 324.9,
-        "avg_30d": 333.08,
-        "avg_90d": 333.08,
-        "median_180d": 324.9,
-        "vs_avg_90d_pct": 2.7,
-        "vs_min_90d_pct": 5.3,
-        "vs_target_brl": 35.57,
-        "status": "normal"
-      }
-    },
-    {
-      "slug": "ryzen-7-7700x3d",
-      "name": "Ryzen 7 7700X3D",
-      "tdp_w": 120,
-      "benchmark": 3000,
-      "price_brl": 345.0,
-      "regular_price_brl": 345.0,
-      "coupon_price_brl": 1706.54,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/AMD/Ryzen-7-7700X3D-Prozessor/html/product/100210064",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 318.55,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 318.55,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 318.55,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 318.55,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 318.55,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 318.55,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 345.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/AMD/Ryzen-7-7700X3D-Prozessor/html/product/100210064",
-      "offer_title": "AMD Ryzen™ 7 7700X3D, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/4/6/AMD_Ryzen__7_7700X3D__Prozessor@@100210064.jpg",
-      "price_stats": {
-        "target_price": 299.15,
-        "min_all_time": 318.55,
-        "min_90d": 318.55,
-        "avg_30d": 325.16,
-        "avg_90d": 325.16,
-        "median_180d": 318.55,
-        "vs_avg_90d_pct": 6.1,
-        "vs_min_90d_pct": 8.3,
-        "vs_target_brl": 45.85,
-        "status": "rising"
       }
     },
     {
@@ -13019,48 +13057,6 @@
       ]
     },
     {
-      "slug": "v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black",
-      "name": "V-Color Prism Pro RGB DDR4-3200 RAM, CL16 - 32 GB Dual Kit, black",
-      "memory_type": "DDR4",
-      "capacity_gb": 32,
-      "speed_mtps": 3200,
-      "tdp_w": 8,
-      "price_brl": 279.9,
-      "regular_price_brl": 279.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black/MEVC-060.html",
-      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black/MEVC-060.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwf3f091f0/images/data/product/MEVC/MEVC-060/MEVC-060_8449020f61b226410faaba30f44ec9ee8a125754.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 257.51,
-        "min_all_time": 279.9,
-        "min_90d": 279.9,
-        "avg_30d": 279.9,
-        "avg_90d": 279.9,
-        "median_180d": 279.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 22.39,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 279.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 279.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
       "slug": "v-color-skywalker-plus-rgb-ddr4-3200-ram-cl22-32-gb-dual-kit-black",
       "name": "V-Color Skywalker Plus RGB DDR4-3200 RAM, CL22 - 32 GB Dual Kit, black",
       "memory_type": "DDR4",
@@ -13091,6 +13087,48 @@
         {
           "date": "2026-11-30",
           "price": 249.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 279.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black",
+      "name": "V-Color Prism Pro RGB DDR4-3200 RAM, CL16 - 32 GB Dual Kit, black",
+      "memory_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mtps": 3200,
+      "tdp_w": 8,
+      "price_brl": 279.9,
+      "regular_price_brl": 279.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black/MEVC-060.html",
+      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black/MEVC-060.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwf3f091f0/images/data/product/MEVC/MEVC-060/MEVC-060_8449020f61b226410faaba30f44ec9ee8a125754.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 257.51,
+        "min_all_time": 279.9,
+        "min_90d": 279.9,
+        "avg_30d": 279.9,
+        "avg_90d": 279.9,
+        "median_180d": 279.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 22.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 279.9,
           "store": "Caseking DE",
           "eu_live": true
         },
@@ -14003,8 +14041,8 @@
       ]
     },
     {
-      "slug": "klevv-cras-v-rgb-expo-ddr5-6400-ram-cl32-xmp-3-0-expo-32-gb-dual-kit-white",
-      "name": "KLEVV CRAS V RGB EXPO DDR5-6400 RAM, CL32, XMP 3.0 & EXPO - 32 GB Dual Kit, white",
+      "slug": "klevv-cras-v-rgb-expo-ddr5-6400-ram-cl32-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV CRAS V RGB EXPO DDR5-6400 RAM, CL32, XMP 3.0 & EXPO - 32 GB Dual Kit, black",
       "memory_type": "DDR5",
       "capacity_gb": 32,
       "speed_mtps": 6400,
@@ -14012,9 +14050,9 @@
       "price_brl": 517.26,
       "regular_price_brl": 517.26,
       "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6400-ram-cl32-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-050.html",
-      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6400-ram-cl32-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-050.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw5b07d190/images/data/product/MEKV/MEKV-050/MEKV-050_f5ca4884b042a9d89c9b9123ffaf8624ddf113fb.jpg?sw=500",
+      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6400-ram-cl32-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-049.html",
+      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6400-ram-cl32-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-049.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw907c238e/images/data/product/MEKV/MEKV-049/MEKV-049_3cb5bd2238e98f0974c47e2133f5bcf4ff4aaf03.jpg?sw=500",
       "coupon": null,
       "coupon_label": null,
       "price_stats": {
@@ -14031,56 +14069,8 @@
       },
       "history": [
         {
-          "date": "2026-11-30",
-          "price": 517.26,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
           "date": "2026-12-01",
           "price": 517.26,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "klevv-cras-v-rgb-expo-ddr5-6400-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-white",
-      "name": "KLEVV CRAS V RGB EXPO DDR5-6400 RAM, CL30, XMP 3.0 & EXPO - 32 GB Dual Kit, white",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 6400,
-      "tdp_w": 8,
-      "price_brl": 518.4,
-      "regular_price_brl": 518.4,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6400-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-048.html",
-      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6400-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-048.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw34a4b52f/images/data/product/MEKV/MEKV-048/MEKV-048_f5ca4884b042a9d89c9b9123ffaf8624ddf113fb.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 476.93,
-        "min_all_time": 518.4,
-        "min_90d": 518.4,
-        "avg_30d": 518.4,
-        "avg_90d": 518.4,
-        "median_180d": 518.4,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 41.47,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-11-30",
-          "price": 518.4,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 518.4,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -16461,6 +16451,42 @@
           "eu_live": true
         }
       ]
+    },
+    {
+      "slug": "klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV CRAS V RGB DDR5-7200 RAM, CL34, XMP 3.0 & EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 7200,
+      "tdp_w": 8,
+      "price_brl": 677.84,
+      "regular_price_brl": 677.84,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-041.html",
+      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-041.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw354329bb/images/data/product/MEKV/MEKV-041/MEKV-041_3cb5bd2238e98f0974c47e2133f5bcf4ff4aaf03.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 623.61,
+        "min_all_time": 677.84,
+        "min_90d": 677.84,
+        "avg_30d": 677.84,
+        "avg_90d": 677.84,
+        "median_180d": 677.84,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 54.23,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 677.84,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
     }
   ],
   "psus": [
@@ -18111,6 +18137,68 @@
       ]
     },
     {
+      "slug": "lian-li-edge-gold-v2-power-supply-black-850w",
+      "name": "Lian Li EDGE Gold V2 Power Supply - black, 850W",
+      "brand": "Lian Li",
+      "watts": 850,
+      "modularity": "Non-Modular",
+      "certs": [
+        "80 Plus Bronze"
+      ],
+      "price_brl": 99.9,
+      "regular_price_brl": 99.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/lian-li-edge-gold-v2-power-supply-black-850w/NELI-073.html",
+      "href": "https://www.caseking.de/en/lian-li-edge-gold-v2-power-supply-black-850w/NELI-073.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwede82fca/images/data/product/NELI/NELI-073/NELI-073_e3d411896a4bc4f2086c0856506ce3eef40f8a11.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 91.91,
+        "min_all_time": 99.9,
+        "min_90d": 99.9,
+        "avg_30d": 99.9,
+        "avg_90d": 99.9,
+        "median_180d": 99.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 7.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-11-27",
+          "price": 99.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 99.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 99.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 99.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 99.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "phanteks-amp-gh-750w-80-plus-gold-power-supply-pcie-5-1-atx-3-1-750-watt-white",
       "name": "Phanteks AMP GH 750W 80 PLUS Gold Power Supply, PCIe 5.1, ATX 3.1 - 750 Watt, white",
       "brand": "Phanteks",
@@ -18152,68 +18240,6 @@
           "store": "Caseking DE",
           "eu_live": true
         },
-        {
-          "date": "2026-11-27",
-          "price": 99.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 99.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 99.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 99.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 99.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "lian-li-edge-gold-v2-power-supply-black-850w",
-      "name": "Lian Li EDGE Gold V2 Power Supply - black, 850W",
-      "brand": "Lian Li",
-      "watts": 850,
-      "modularity": "Non-Modular",
-      "certs": [
-        "80 Plus Bronze"
-      ],
-      "price_brl": 99.9,
-      "regular_price_brl": 99.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/lian-li-edge-gold-v2-power-supply-black-850w/NELI-073.html",
-      "href": "https://www.caseking.de/en/lian-li-edge-gold-v2-power-supply-black-850w/NELI-073.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwede82fca/images/data/product/NELI/NELI-073/NELI-073_e3d411896a4bc4f2086c0856506ce3eef40f8a11.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 91.91,
-        "min_all_time": 99.9,
-        "min_90d": 99.9,
-        "avg_30d": 99.9,
-        "avg_90d": 99.9,
-        "median_180d": 99.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 7.99,
-        "status": "normal"
-      },
-      "history": [
         {
           "date": "2026-11-27",
           "price": 99.9,
@@ -31025,13 +31051,13 @@
       "line": "",
       "category": "flagship",
       "os": "Android",
-      "price_brl": 564.0,
+      "price_brl": 567.0,
       "regular_price_brl": 899.0,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Samsung/Galaxy-S25-128GB-Handy/html/product/100112528",
-      "image_url": "https://www.alternate.de/p/200x200/8/2/Samsung_Galaxy_S25_128GB__Handy@@100112528.jpg",
+      "offer_url": "https://www.alternate.de/Samsung/Galaxy-S25-128GB-Handy/html/product/100112033",
+      "image_url": "https://www.alternate.de/p/200x200/3/3/Samsung_Galaxy_S25_128GB__Handy@@100112033.jpg",
       "num_parcels": 1,
-      "total_parceled_brl": 564.0,
+      "total_parceled_brl": 567.0,
       "soc_name": "Snapdragon 8 Elite",
       "soc_arch": "Oryon 3nm",
       "soc_nm": 3,
@@ -31078,12 +31104,12 @@
         "target_price": 564.0,
         "min_all_time": 564.0,
         "min_90d": 564.0,
-        "avg_30d": 643.8,
-        "avg_90d": 643.8,
-        "median_180d": 564.0,
-        "vs_avg_90d_pct": -12.4,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 0.0,
+        "avg_30d": 644.4,
+        "avg_90d": 644.4,
+        "median_180d": 567.0,
+        "vs_avg_90d_pct": -12.0,
+        "vs_min_90d_pct": 0.5,
+        "vs_target_brl": 3.0,
         "status": "great"
       },
       "history": [
@@ -31112,8 +31138,8 @@
           "eu_live": true
         }
       ],
-      "href": "https://www.alternate.de/Samsung/Galaxy-S25-128GB-Handy/html/product/100112528",
-      "image": "https://www.alternate.de/p/200x200/8/2/Samsung_Galaxy_S25_128GB__Handy@@100112528.jpg",
+      "href": "https://www.alternate.de/Samsung/Galaxy-S25-128GB-Handy/html/product/100112033",
+      "image": "https://www.alternate.de/p/200x200/3/3/Samsung_Galaxy_S25_128GB__Handy@@100112033.jpg",
       "coupon": null,
       "coupon_label": null
     },
@@ -32127,13 +32153,13 @@
       "line": "",
       "category": "flagship",
       "os": "Android",
-      "price_brl": 1084.0,
+      "price_brl": 1070.0,
       "regular_price_brl": 1449.0,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Samsung/Galaxy-S26-Ultra-256GB-Handy/html/product/100191448",
-      "image_url": "https://www.alternate.de/p/200x200/8/4/Samsung_Galaxy_S26_Ultra_256GB__Handy@@100191448.jpg",
+      "offer_url": "https://www.alternate.de/Samsung/Galaxy-S26-Ultra-256GB-Handy/html/product/100191447",
+      "image_url": "https://www.alternate.de/p/200x200/7/4/Samsung_Galaxy_S26_Ultra_256GB__Handy@@100191447.jpg",
       "num_parcels": 1,
-      "total_parceled_brl": 1084.0,
+      "total_parceled_brl": 1070.0,
       "soc_name": "Snapdragon 8 Elite Gen 5",
       "soc_arch": "Oryon Gen 3 3nm",
       "soc_nm": 3,
@@ -32177,15 +32203,15 @@
       "connectivity_score": 100,
       "longevity_score": 100,
       "price_stats": {
-        "target_price": 986.35,
+        "target_price": 984.75,
         "min_all_time": 1053.0,
         "min_90d": 1053.0,
-        "avg_30d": 1072.12,
-        "avg_90d": 1072.12,
-        "median_180d": 1077.0,
-        "vs_avg_90d_pct": 1.1,
-        "vs_min_90d_pct": 2.9,
-        "vs_target_brl": 97.65,
+        "avg_30d": 1070.38,
+        "avg_90d": 1070.38,
+        "median_180d": 1070.0,
+        "vs_avg_90d_pct": -0.0,
+        "vs_min_90d_pct": 1.6,
+        "vs_target_brl": 85.25,
         "status": "normal"
       },
       "history": [
@@ -32232,8 +32258,8 @@
           "eu_live": true
         }
       ],
-      "href": "https://www.alternate.de/Samsung/Galaxy-S26-Ultra-256GB-Handy/html/product/100191448",
-      "image": "https://www.alternate.de/p/200x200/8/4/Samsung_Galaxy_S26_Ultra_256GB__Handy@@100191448.jpg",
+      "href": "https://www.alternate.de/Samsung/Galaxy-S26-Ultra-256GB-Handy/html/product/100191447",
+      "image": "https://www.alternate.de/p/200x200/7/4/Samsung_Galaxy_S26_Ultra_256GB__Handy@@100191447.jpg",
       "coupon": null,
       "coupon_label": null
     },
@@ -51153,8 +51179,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "01:05:10",
-    "last_sitewise_test_at": "2026-12-01 01:05:10",
+    "scanned_at": "01:14:40",
+    "last_sitewise_test_at": "2026-12-01 01:14:40",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -51182,7 +51208,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.1,
+        "age_hours": 14.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -51225,7 +51251,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.7,
+        "age_hours": 24.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -51264,7 +51290,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.0,
+        "age_hours": 25.1,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -51303,7 +51329,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.8,
+        "age_hours": 25.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -51342,7 +51368,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.7,
+        "age_hours": 11.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -51380,7 +51406,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.1,
+        "age_hours": 14.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -51426,7 +51452,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.3,
+        "age_hours": 9.5,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51464,7 +51490,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.0,
+        "age_hours": 10.2,
         "matched_kind": "smartphone",
         "matched_slug": "google-pixel-10-pro-xl-256gb",
         "matched_name": "Google Pixel 10 Pro XL 256GB",
@@ -51502,7 +51528,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.9,
+        "age_hours": 30.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51540,7 +51566,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.0,
+        "age_hours": 31.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51578,7 +51604,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.5,
+        "age_hours": 34.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51619,7 +51645,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.9,
+        "age_hours": 14.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -51671,7 +51697,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.6,
+        "age_hours": 21.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -51776,7 +51802,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.0,
+        "age_hours": 2.2,
         "requires_coupon": false,
         "promo_price_brl": 285.0,
         "is_expired": false
@@ -51801,7 +51827,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.3,
+        "age_hours": 9.5,
         "requires_coupon": true,
         "promo_price_brl": 509.0,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Sosh",
@@ -51828,7 +51854,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.0,
+        "age_hours": 10.2,
         "requires_coupon": true,
         "promo_price_brl": 529.0,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Sosh",
@@ -51855,7 +51881,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.7,
+        "age_hours": 11.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -51893,7 +51919,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 12.4,
+        "age_hours": 12.5,
         "requires_coupon": false,
         "promo_price_brl": 85.74,
         "is_expired": false
@@ -51918,7 +51944,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.4,
+        "age_hours": 13.6,
         "requires_coupon": false,
         "promo_price_brl": 478.75,
         "is_expired": false
@@ -51943,7 +51969,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.9,
+        "age_hours": 14.1,
         "requires_coupon": false,
         "promo_price_brl": 74.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Boulanger",
@@ -51970,7 +51996,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.1,
+        "age_hours": 14.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -52013,7 +52039,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.1,
+        "age_hours": 14.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -52056,7 +52082,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.1,
+        "age_hours": 15.2,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "is_expired": false
@@ -52081,7 +52107,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.6,
+        "age_hours": 16.7,
         "requires_coupon": false,
         "promo_price_brl": 472.47,
         "is_expired": false
@@ -52106,7 +52132,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.2,
+        "age_hours": 17.3,
         "requires_coupon": false,
         "promo_price_brl": 379.0,
         "is_expired": false
@@ -52131,7 +52157,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.6,
+        "age_hours": 17.7,
         "requires_coupon": false,
         "promo_price_brl": 1848.98,
         "is_expired": false
@@ -52156,7 +52182,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 18.2,
+        "age_hours": 18.4,
         "requires_coupon": true,
         "promo_price_brl": 855.95,
         "is_expired": false
@@ -52181,7 +52207,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.6,
+        "age_hours": 21.8,
         "requires_coupon": false,
         "promo_price_brl": 254.0,
         "deal_status_reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
@@ -52208,7 +52234,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.7,
+        "age_hours": 24.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -52247,7 +52273,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.8,
+        "age_hours": 25.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -52286,7 +52312,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.0,
+        "age_hours": 25.1,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -52325,7 +52351,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 29.3,
+        "age_hours": 29.4,
         "requires_coupon": false,
         "promo_price_brl": 86.51,
         "is_expired": false
@@ -52350,7 +52376,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 29.4,
+        "age_hours": 29.6,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -52375,7 +52401,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.9,
+        "age_hours": 30.0,
         "requires_coupon": true,
         "promo_price_brl": 1081.46,
         "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -52402,7 +52428,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 30.2,
+        "age_hours": 30.4,
         "requires_coupon": false,
         "promo_price_brl": 669.0,
         "is_expired": false
@@ -52427,7 +52453,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.0,
+        "age_hours": 31.2,
         "requires_coupon": false,
         "promo_price_brl": 1099.0,
         "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
@@ -52454,7 +52480,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.5,
+        "age_hours": 34.6,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "deal_status_reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
@@ -52481,34 +52507,9 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.0,
+        "age_hours": 35.2,
         "requires_coupon": true,
         "promo_price_brl": 539.0,
-        "is_expired": false
-      },
-      {
-        "post_id": "mydealz_de/2885243",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "notebooksbilliger",
-        "post_url": "https://www.mydealz.de/share-deal/2885243",
-        "timestamp": "2026-11-29T09:29:29+00:00",
-        "title": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk)",
-        "head_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) 14.99 €",
-        "raw_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) - notebooksbilliger - 14.99 €",
-        "price_brl": 14.99,
-        "raw_price_brl": 24.02,
-        "discount_applied": 9.03,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2885243",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 39.6,
-        "requires_coupon": false,
-        "promo_price_brl": 14.99,
         "is_expired": false
       },
       {
@@ -52531,9 +52532,34 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.8,
         "requires_coupon": false,
         "promo_price_brl": 46.8,
+        "is_expired": false
+      },
+      {
+        "post_id": "mydealz_de/2885243",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "notebooksbilliger",
+        "post_url": "https://www.mydealz.de/share-deal/2885243",
+        "timestamp": "2026-11-29T09:29:29+00:00",
+        "title": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk)",
+        "head_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) 14.99 €",
+        "raw_text": "[notebooksbilliger] Lenovo USB-C 65-W-Netzteil (GX20P92529)| Ladekabel fest, abnehmbares Netzkabel | (Abholung, sonst zzgl. 5,99€ Vsk) - notebooksbilliger - 14.99 €",
+        "price_brl": 14.99,
+        "raw_price_brl": 24.02,
+        "discount_applied": 9.03,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2885243",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 39.8,
+        "requires_coupon": false,
+        "promo_price_brl": 14.99,
         "is_expired": false
       },
       {
@@ -52556,7 +52582,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.9,
         "requires_coupon": false,
         "promo_price_brl": 26.8,
         "is_expired": false
@@ -54551,7 +54577,7 @@
           "updated_at": "2026-11-30 19:04:35"
         }
       },
-      "updated_at": "2026-12-01 01:05:10",
+      "updated_at": "2026-12-01 01:14:40",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -54655,11 +54681,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 904,
+          "seen_count": 905,
           "first_seen_ts": 1795612973.0,
           "last_seen_ts": 1795998275.0,
           "sample_info": "Code: FRBF23",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "11FRBF60": {
           "store_key": null,
@@ -54667,11 +54693,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1276,
+          "seen_count": 1277,
           "first_seen_ts": 1795601779.0,
           "last_seen_ts": 1795997167.0,
           "sample_info": "Code: 11FRBF60",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "RSTRCW26": {
           "store_key": null,
@@ -54763,11 +54789,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 669,
+          "seen_count": 670,
           "first_seen_ts": 1795734142.0,
           "last_seen_ts": 1795997742.0,
           "sample_info": "Code: FRBF40",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "DEBF40": {
           "store_key": null,
@@ -55063,11 +55089,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 407,
+          "seen_count": 408,
           "first_seen_ts": 1795960947.0,
           "last_seen_ts": 1795960947.0,
           "sample_info": "Code: SPECIAL04",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "BF26": {
           "store_key": null,
@@ -55087,11 +55113,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 340,
+          "seen_count": 341,
           "first_seen_ts": 1795981234.0,
           "last_seen_ts": 1795981234.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "FR2026BF": {
           "store_key": null,
@@ -55111,11 +55137,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 207,
+          "seen_count": 208,
           "first_seen_ts": 1796021541.0,
           "last_seen_ts": 1796021541.0,
           "sample_info": "Code: MEGADEAL",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "CYBER": {
           "store_key": null,
@@ -55135,11 +55161,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 97,
+          "seen_count": 98,
           "first_seen_ts": 1796051065.0,
           "last_seen_ts": 1796051065.0,
           "sample_info": "Code: 26CYBER200",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "26CYBER150": {
           "store_key": null,
@@ -55147,11 +55173,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 84,
+          "seen_count": 85,
           "first_seen_ts": 1796053588.0,
           "last_seen_ts": 1796053588.0,
           "sample_info": "Code: 26CYBER150",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         },
         "CHD26": {
           "store_key": null,
@@ -55159,11 +55185,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 68,
+          "seen_count": 69,
           "first_seen_ts": 1795979574.0,
           "last_seen_ts": 1795979574.0,
           "sample_info": "Code: CHD26",
-          "updated_at": "2026-12-01 01:05:10"
+          "updated_at": "2026-12-01 01:14:40"
         }
       }
     }
