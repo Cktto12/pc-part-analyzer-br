@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-01 09:19:05",
+  "updated_at": "2026-12-01 09:24:39",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -1640,44 +1640,6 @@
     }
   ],
   "cpus": [
-    {
-      "slug": "ryzen-5-5500",
-      "name": "Ryzen 5 5500",
-      "tdp_w": 65,
-      "benchmark": 5422,
-      "price_brl": 77.89,
-      "regular_price_brl": 77.89,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "AM4",
-      "ddr": "DDR4",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
-      "history": [
-        {
-          "date": "2026-12-01",
-          "price": 77.89,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
-      "offer_title": "AMD Ryzen 5 5500 3,6 GHz (Cezanne) Sockel AM4 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwee4244ee/images/data/product/HPAM/HPAM-234/HPAM-234_033b2ba53b0dbb9cdc844da15cbc4dacc7dc7dcc.jpg?sw=500",
-      "price_stats": {
-        "target_price": 71.66,
-        "min_all_time": 77.89,
-        "min_90d": 77.89,
-        "avg_30d": 77.89,
-        "avg_90d": 77.89,
-        "median_180d": 77.89,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 6.23,
-        "status": "normal"
-      }
-    },
     {
       "slug": "core-i3-14100f",
       "name": "Core i3 14100F",
@@ -3967,80 +3929,6 @@
       }
     },
     {
-      "slug": "core-i7-12700k",
-      "name": "Core i7 12700K",
-      "tdp_w": 125,
-      "benchmark": 9997,
-      "price_brl": 263.8,
-      "regular_price_brl": 263.8,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/intel-core-i7-12700k-3.60-ghz-alder-lake-s-socket-1700-boxed/HPIT-745.html",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 270.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/intel-core-i7-12700k-3.60-ghz-alder-lake-s-socket-1700-boxed/HPIT-745.html",
-      "offer_title": "Intel Core i7-12700K 3.60 GHz (Alder Lake-S) Socket 1700 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw97975247/images/data/product/HPIT/HPIT-745/HPIT-745_728cc2a011b6f95975d2d6d0d3f79f6940275c6c.jpg?sw=500",
-      "price_stats": {
-        "target_price": 243.4,
-        "min_all_time": 263.8,
-        "min_90d": 263.8,
-        "avg_30d": 264.57,
-        "avg_90d": 264.57,
-        "median_180d": 263.8,
-        "vs_avg_90d_pct": -0.3,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 20.4,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "ryzen-7-9700x",
       "name": "Ryzen 7 9700X",
       "tdp_w": 65,
@@ -4185,6 +4073,80 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 21.14,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-i7-12700k",
+      "name": "Core i7 12700K",
+      "tdp_w": 125,
+      "benchmark": 9997,
+      "price_brl": 270.0,
+      "regular_price_brl": 270.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-i7-12700K-Prozessor/html/product/1778357",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 270.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-i7-12700K-Prozessor/html/product/1778357",
+      "offer_title": "Intel® Core™ i7-12700K, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/7/5/Intel__Core__i7_12700K__Prozessor@@1778357.jpg",
+      "price_stats": {
+        "target_price": 244.12,
+        "min_all_time": 263.8,
+        "min_90d": 263.8,
+        "avg_30d": 265.35,
+        "avg_90d": 265.35,
+        "median_180d": 263.8,
+        "vs_avg_90d_pct": 1.8,
+        "vs_min_90d_pct": 2.4,
+        "vs_target_brl": 25.88,
         "status": "normal"
       }
     },
@@ -4753,80 +4715,6 @@
       }
     },
     {
-      "slug": "core-i7-14700kf",
-      "name": "Core i7 14700KF",
-      "tdp_w": 125,
-      "benchmark": 14487,
-      "price_brl": 324.9,
-      "regular_price_brl": 324.9,
-      "coupon_price_brl": 1799.99,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 356.17,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
-      "offer_title": "Intel Core i7-14700KF 3.4 GHz (Raptor Lake Refresh) Socket 1700 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw80b6fe51/images/data/product/HPIT/HPIT-807/HPIT-807_37f6ca3f782af10064a248da424873f026fd47c9.jpg?sw=500",
-      "price_stats": {
-        "target_price": 302.51,
-        "min_all_time": 324.9,
-        "min_90d": 324.9,
-        "avg_30d": 328.81,
-        "avg_90d": 328.81,
-        "median_180d": 324.9,
-        "vs_avg_90d_pct": -1.2,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 22.39,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "core-i9-12900k",
       "name": "Core i9 12900K",
       "tdp_w": 125,
@@ -5119,6 +5007,80 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 26.72,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-i7-14700kf",
+      "name": "Core i7 14700KF",
+      "tdp_w": 125,
+      "benchmark": 14487,
+      "price_brl": 342.0,
+      "regular_price_brl": 342.0,
+      "coupon_price_brl": 1799.99,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 356.17,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
+      "offer_title": "Intel® Core™ i7-14700KF, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/5/0/Intel__Core__i7_14700KF__Prozessor@@100009805.jpg",
+      "price_stats": {
+        "target_price": 304.47,
+        "min_all_time": 324.9,
+        "min_90d": 324.9,
+        "avg_30d": 330.95,
+        "avg_90d": 330.95,
+        "median_180d": 324.9,
+        "vs_avg_90d_pct": 3.3,
+        "vs_min_90d_pct": 5.3,
+        "vs_target_brl": 37.53,
         "status": "normal"
       }
     },
@@ -40440,6 +40402,58 @@
       "coupon_label": null
     },
     {
+      "slug": "razer-cobra-gaming-mouse-usb",
+      "zoom_product_id": "",
+      "kind": "mouse",
+      "name": "Razer Cobra Gaming Mouse USB",
+      "brand": "Razer",
+      "is_wireless": false,
+      "is_gamer": true,
+      "price_brl": 33.09,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/razer-cobra-gaming-mouse-usb/GAMO-1162.html",
+      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw668a4833/images/data/product/GAMO/GAMO-1162/GAMO-1162_8c942dc751060cec9ac02be99f3f07ecfec807ac.jpg?sw=500",
+      "perf_score": 78,
+      "build_score": 74,
+      "feature_score": 64,
+      "overall_score": 73,
+      "cb_score": 76,
+      "specs": {
+        "sensor_tier": "Óptico Gamer Preciso",
+        "dpi_max": 16000,
+        "weight_g": 95,
+        "polling_hz": 1000,
+        "buttons": 6,
+        "connection": "Com fio USB",
+        "summary": "Óptico Gamer Preciso • 95g • 1000Hz • Com fio"
+      },
+      "price_stats": {
+        "target_price": 29.78,
+        "min_all_time": 33.09,
+        "min_90d": 33.09,
+        "avg_30d": 33.09,
+        "avg_90d": 33.09,
+        "median_180d": 33.09,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 3.31,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 33.09,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "regular_price_brl": 33.09,
+      "href": "https://www.caseking.de/en/razer-cobra-gaming-mouse-usb/GAMO-1162.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw668a4833/images/data/product/GAMO/GAMO-1162/GAMO-1162_8c942dc751060cec9ac02be99f3f07ecfec807ac.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null
+    },
+    {
       "slug": "logitech-gaming-g502-hero",
       "zoom_product_id": "",
       "kind": "mouse",
@@ -41564,58 +41578,6 @@
       "regular_price_brl": 58.9,
       "href": "https://www.caseking.de/en/razer-viper-v3-hyperspeed-wireless-esports-gaming-mouse-black/GAMO-1175.html",
       "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw362d9ab5/images/data/product/GAMO/GAMO-1175/GAMO-1175_61bd6159f161a4d0484d7c8eadfb56d61661aff5.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null
-    },
-    {
-      "slug": "atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black",
-      "zoom_product_id": "",
-      "kind": "mouse",
-      "name": "ATK VXE Dragonfly R1 PRO Wireless Gaming Mouse, PAW3950, 30,000 DPI, 4,000Hz – Black",
-      "brand": "ATK",
-      "is_wireless": true,
-      "is_gamer": false,
-      "price_brl": 59.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black/GAMO-1501.html",
-      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwefbbdda2/images/data/product/GAMO/GAMO-1501/GAMO-1501_f01d5911276f6eb44e76754ddb8fb99cff822df9.jpg?sw=500",
-      "perf_score": 97,
-      "build_score": 68,
-      "feature_score": 72,
-      "overall_score": 83,
-      "cb_score": 69,
-      "specs": {
-        "sensor_tier": "Flagship (HERO 2 / PAW3950)",
-        "dpi_max": 0,
-        "weight_g": 90,
-        "polling_hz": 125,
-        "buttons": 3,
-        "connection": "Sem fio 2.4GHz / BT",
-        "summary": "Flagship (HERO 2 / PAW3950) • 90g • 125Hz • Sem fio"
-      },
-      "price_stats": {
-        "target_price": 53.91,
-        "min_all_time": 59.9,
-        "min_90d": 59.9,
-        "avg_30d": 59.9,
-        "avg_90d": 59.9,
-        "median_180d": 59.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 5.99,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-01",
-          "price": 59.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "regular_price_brl": 59.9,
-      "href": "https://www.caseking.de/en/atk-vxe-dragonfly-r1-pro-wireless-gaming-mouse-paw3950-30-000-dpi-4-000hz-black/GAMO-1501.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwefbbdda2/images/data/product/GAMO/GAMO-1501/GAMO-1501_f01d5911276f6eb44e76754ddb8fb99cff822df9.jpg?sw=500",
       "coupon": null,
       "coupon_label": null
     },
@@ -50140,51 +50102,6 @@
         "cb_score": 72.2
       },
       {
-        "slug": "babylove-windeln-premium-gr-8-18-kg-monatspack-112-st",
-        "category_id": "diapers",
-        "name": "babylove Windeln Premium Gr. 8 (18+ kg) Monatspack, 112 St",
-        "brand": "babylove",
-        "price_brl": 21.45,
-        "regular_price_brl": 21.45,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "href": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "specs": {
-          "brand": "babylove",
-          "size": "Gr. 8",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 112,
-          "price_per_unit": 0.19,
-          "summary": "babylove • Gr. 8 • Tape (Classic) • 112 St • € 0.19/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-01",
-            "price": 21.45,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 19.3,
-          "min_all_time": 21.45,
-          "min_90d": 21.45,
-          "avg_30d": 21.45,
-          "avg_90d": 21.45,
-          "median_180d": 21.45,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 2.15,
-          "status": "normal"
-        },
-        "overall_score": 79.4,
-        "cb_score": 69.6
-      },
-      {
         "slug": "pampers-baby-dry-windeln-gr-2-4-8-kg-big-pack-98-st",
         "category_id": "diapers",
         "name": "Pampers baby-dry Windeln Gr. 2 (4-8 kg) Big Pack, 98 St",
@@ -50885,14 +50802,59 @@
         },
         "overall_score": 72.2,
         "cb_score": 63.9
+      },
+      {
+        "slug": "pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack-82-st",
+        "category_id": "diapers",
+        "name": "Pampers premium protection Windeln Gr. 2 (4-8 kg) Big Pack, 82 St",
+        "brand": "Pampers premium protection",
+        "price_brl": 19.95,
+        "regular_price_brl": 19.95,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "href": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "specs": {
+          "brand": "Pampers premium protection",
+          "size": "Gr. 2",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 82,
+          "price_per_unit": 0.24,
+          "summary": "Pampers premium protection • Gr. 2 • Tape (Classic) • 82 St • € 0.24/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-01",
+            "price": 19.95,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 17.95,
+          "min_all_time": 19.95,
+          "min_90d": 19.95,
+          "avg_30d": 19.95,
+          "avg_90d": 19.95,
+          "median_180d": 19.95,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 2.0,
+          "status": "normal"
+        },
+        "overall_score": 76.3,
+        "cb_score": 66.0
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "09:19:08",
-    "last_sitewise_test_at": "2026-12-01 09:19:10",
+    "scanned_at": "09:24:41",
+    "last_sitewise_test_at": "2026-12-01 09:24:43",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -50920,7 +50882,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.2,
+        "age_hours": 1.3,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -50958,7 +50920,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.3,
+        "age_hours": 22.4,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -51001,7 +50963,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.9,
+        "age_hours": 33.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -51040,7 +51002,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.2,
+        "age_hours": 33.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -51079,7 +51041,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.1,
+        "age_hours": 33.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -51118,7 +51080,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 19.9,
+        "age_hours": 20.0,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -51156,7 +51118,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.3,
+        "age_hours": 22.4,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -51202,7 +51164,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.6,
+        "age_hours": 1.7,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s26-fe-128gb",
         "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -51240,7 +51202,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.9,
+        "age_hours": 2.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51278,7 +51240,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.9,
+        "age_hours": 9.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51316,7 +51278,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.0,
+        "age_hours": 9.1,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51354,7 +51316,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.5,
+        "age_hours": 17.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51392,7 +51354,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.2,
+        "age_hours": 18.3,
         "matched_kind": "smartphone",
         "matched_slug": "google-pixel-10-pro-xl-256gb",
         "matched_name": "Google Pixel 10 Pro XL 256GB",
@@ -51430,7 +51392,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 38.1,
+        "age_hours": 38.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51471,7 +51433,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.8,
+        "age_hours": 29.9,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -51557,31 +51519,6 @@
     ],
     "recent_feed": [
       {
-        "post_id": "mydealz_de/2886740",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Joybuy",
-        "post_url": "https://www.mydealz.de/share-deal/2886740",
-        "timestamp": "2026-12-01T09:05:26+00:00",
-        "title": "Acer TravelMate P2 Laptop: 16\", WUXGA, 100% sRGB, Ryzen 7 7735U, AMD 680M, 16/512GB, USB-C, 2x TB4/USB4, Wi-Fi 6E , Fingerprint, Win11 Pro",
-        "head_text": "Acer TravelMate P2 Laptop: 16\", WUXGA, 100% sRGB, Ryzen 7 7735U, AMD 680M, 16/512GB, USB-C, 2x TB4/USB4, Wi-Fi 6E , Fingerprint, Win11 Pro 549.00 €",
-        "raw_text": "Acer TravelMate P2 Laptop: 16\", WUXGA, 100% sRGB, Ryzen 7 7735U, AMD 680M, 16/512GB, USB-C, 2x TB4/USB4, Wi-Fi 6E , Fingerprint, Win11 Pro - Joybuy - 549.00 €",
-        "price_brl": 549.0,
-        "raw_price_brl": 699.0,
-        "discount_applied": 150.0,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2886740",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 0.2,
-        "requires_coupon": false,
-        "promo_price_brl": 549.0,
-        "is_expired": false
-      },
-      {
         "post_id": "dealabs_fr/3475955",
         "channel_id": "dealabs_fr",
         "channel_name": "Dealabs FR",
@@ -51601,7 +51538,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 1.0,
+        "age_hours": 1.1,
         "requires_coupon": false,
         "promo_price_brl": 898.64,
         "is_expired": false
@@ -51626,7 +51563,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.2,
+        "age_hours": 1.3,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51664,7 +51601,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.6,
+        "age_hours": 1.7,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "deal_status_reason": "Estoque/preço na RED by SFR não pôde ser confirmado automaticamente",
@@ -51691,7 +51628,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.9,
+        "age_hours": 2.0,
         "requires_coupon": false,
         "promo_price_brl": 349.0,
         "deal_status_reason": "Estoque/preço na RED by SFR não pôde ser confirmado automaticamente",
@@ -51718,7 +51655,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.9,
+        "age_hours": 9.0,
         "requires_coupon": false,
         "promo_price_brl": 549.0,
         "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na Orange",
@@ -51745,7 +51682,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.0,
+        "age_hours": 9.1,
         "requires_coupon": true,
         "promo_price_brl": 429.0,
         "deal_status_reason": "Oferta antiga (6.5h) sem confirmação de estoque ativo na Orange",
@@ -51772,7 +51709,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.4,
+        "age_hours": 16.5,
         "requires_coupon": false,
         "promo_price_brl": 779.0,
         "is_expired": false
@@ -51797,7 +51734,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.5,
+        "age_hours": 17.6,
         "requires_coupon": true,
         "promo_price_brl": 409.0,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Sosh",
@@ -51824,7 +51761,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.2,
+        "age_hours": 18.3,
         "requires_coupon": true,
         "promo_price_brl": 529.0,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Sosh",
@@ -51851,7 +51788,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 19.9,
+        "age_hours": 20.0,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -51889,7 +51826,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.6,
+        "age_hours": 20.7,
         "requires_coupon": false,
         "promo_price_brl": 85.74,
         "is_expired": false
@@ -51914,7 +51851,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.3,
+        "age_hours": 22.4,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -51957,7 +51894,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.3,
+        "age_hours": 22.4,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -52000,7 +51937,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.3,
+        "age_hours": 23.4,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "is_expired": false
@@ -52025,7 +51962,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.8,
+        "age_hours": 24.9,
         "requires_coupon": false,
         "promo_price_brl": 472.47,
         "is_expired": false
@@ -52050,7 +51987,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.4,
+        "age_hours": 25.5,
         "requires_coupon": false,
         "promo_price_brl": 379.0,
         "is_expired": false
@@ -52075,7 +52012,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.8,
+        "age_hours": 25.9,
         "requires_coupon": false,
         "promo_price_brl": 1848.98,
         "is_expired": false
@@ -52100,7 +52037,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.4,
+        "age_hours": 26.5,
         "requires_coupon": true,
         "promo_price_brl": 855.95,
         "is_expired": false
@@ -52125,7 +52062,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.8,
+        "age_hours": 29.9,
         "requires_coupon": false,
         "promo_price_brl": 254.0,
         "deal_status_reason": "Oferta antiga (10.6h) sem confirmação de estoque ativo na Amazon BR",
@@ -52152,7 +52089,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.9,
+        "age_hours": 33.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -52191,7 +52128,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.1,
+        "age_hours": 33.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -52230,7 +52167,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.2,
+        "age_hours": 33.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -52269,7 +52206,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.6,
         "requires_coupon": false,
         "promo_price_brl": 86.51,
         "is_expired": false
@@ -52294,7 +52231,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 37.6,
+        "age_hours": 37.7,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -52319,7 +52256,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 38.1,
+        "age_hours": 38.2,
         "requires_coupon": true,
         "promo_price_brl": 1081.46,
         "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -52346,7 +52283,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.3,
+        "age_hours": 43.4,
         "requires_coupon": true,
         "promo_price_brl": 539.0,
         "is_expired": false
@@ -52371,7 +52308,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.8,
+        "age_hours": 47.9,
         "requires_coupon": false,
         "promo_price_brl": 14.99,
         "is_expired": false
@@ -52396,7 +52333,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.9,
+        "age_hours": 48.0,
         "requires_coupon": false,
         "promo_price_brl": 46.8,
         "is_expired": false
@@ -52421,7 +52358,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.9,
+        "age_hours": 48.0,
         "requires_coupon": false,
         "promo_price_brl": 26.8,
         "is_expired": false
@@ -54520,8 +54457,8 @@
           "coupon_status": "none",
           "store_name": "EU Shop",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-asrock-rx9070-xt-16gb-challenger-3475938",
-          "tested_ts": 1796116462.2477653,
-          "updated_at": "2026-12-01 09:14:22"
+          "tested_ts": 1796117083.8477933,
+          "updated_at": "2026-12-01 09:24:43"
         },
         "https://www.dealabs.com/share-deal/3475938": {
           "status": "untested",
@@ -54532,8 +54469,8 @@
           "coupon_status": "none",
           "store_name": "EU Shop",
           "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-asrock-rx9070-xt-16gb-challenger-3475938",
-          "tested_ts": 1796116462.2477653,
-          "updated_at": "2026-12-01 09:14:22"
+          "tested_ts": 1796117083.8477933,
+          "updated_at": "2026-12-01 09:24:43"
         },
         "dealabs_fr/3475879": {
           "status": "untested",
@@ -54544,8 +54481,8 @@
           "coupon_status": "none",
           "store_name": "RED by SFR",
           "final_url": "https://www.dealabs.com/bons-plans/client-red-galaxy-s26-via-odr-3475879",
-          "tested_ts": 1796116462.283752,
-          "updated_at": "2026-12-01 09:14:22"
+          "tested_ts": 1796117083.5244255,
+          "updated_at": "2026-12-01 09:24:43"
         },
         "https://www.dealabs.com/share-deal/3475879": {
           "status": "untested",
@@ -54556,8 +54493,8 @@
           "coupon_status": "none",
           "store_name": "RED by SFR",
           "final_url": "https://www.dealabs.com/bons-plans/client-red-galaxy-s26-via-odr-3475879",
-          "tested_ts": 1796116462.283752,
-          "updated_at": "2026-12-01 09:14:22"
+          "tested_ts": 1796117083.5244255,
+          "updated_at": "2026-12-01 09:24:43"
         },
         "https://www.caseking.de/en/gainward-geforce-rtx-5060-ti-ghost-graphics-card-8192-mb-gddr7/GCGW-164.html": {
           "status": "active",
@@ -54596,7 +54533,7 @@
           "updated_at": "2026-12-01 09:19:10"
         }
       },
-      "updated_at": "2026-12-01 09:19:10",
+      "updated_at": "2026-12-01 09:24:43",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -54700,11 +54637,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1000,
+          "seen_count": 1001,
           "first_seen_ts": 1795612973.0,
           "last_seen_ts": 1795998275.0,
           "sample_info": "Code: FRBF23",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "11FRBF60": {
           "store_key": null,
@@ -54712,11 +54649,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1372,
+          "seen_count": 1373,
           "first_seen_ts": 1795601779.0,
           "last_seen_ts": 1795997167.0,
           "sample_info": "Code: 11FRBF60",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "RSTRCW26": {
           "store_key": null,
@@ -54808,11 +54745,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 765,
+          "seen_count": 766,
           "first_seen_ts": 1795734142.0,
           "last_seen_ts": 1795997742.0,
           "sample_info": "Code: FRBF40",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "DEBF40": {
           "store_key": null,
@@ -55108,11 +55045,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 503,
+          "seen_count": 504,
           "first_seen_ts": 1795960947.0,
           "last_seen_ts": 1795960947.0,
           "sample_info": "Code: SPECIAL04",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "BF26": {
           "store_key": null,
@@ -55132,11 +55069,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 436,
+          "seen_count": 437,
           "first_seen_ts": 1795981234.0,
           "last_seen_ts": 1795981234.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "FR2026BF": {
           "store_key": null,
@@ -55180,11 +55117,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 193,
+          "seen_count": 194,
           "first_seen_ts": 1796051065.0,
           "last_seen_ts": 1796051065.0,
           "sample_info": "Code: 26CYBER200",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "26CYBER150": {
           "store_key": null,
@@ -55192,11 +55129,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 210,
+          "seen_count": 212,
           "first_seen_ts": 1796053588.0,
           "last_seen_ts": 1796084404.0,
           "sample_info": "Code: 26CYBER150",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "CHD26": {
           "store_key": null,
@@ -55204,11 +55141,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 164,
+          "seen_count": 165,
           "first_seen_ts": 1795979574.0,
           "last_seen_ts": 1795979574.0,
           "sample_info": "Code: CHD26",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         },
         "CYBERDEAL": {
           "store_key": null,
@@ -55216,11 +55153,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 36,
+          "seen_count": 37,
           "first_seen_ts": 1796021541.0,
           "last_seen_ts": 1796021541.0,
           "sample_info": "Code: CYBERDEAL",
-          "updated_at": "2026-12-01 09:19:08"
+          "updated_at": "2026-12-01 09:24:41"
         }
       }
     }
