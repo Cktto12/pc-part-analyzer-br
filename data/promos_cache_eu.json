@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "18:19:30",
-  "last_sitewise_test_at": "2026-12-01 18:19:31",
+  "scanned_at": "18:25:06",
+  "last_sitewise_test_at": "2026-12-01 18:25:08",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.3,
+      "age_hours": 2.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -111,7 +111,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.9,
+      "age_hours": 42.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -150,7 +150,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.2,
+      "age_hours": 42.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -189,7 +189,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.1,
+      "age_hours": 42.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -228,7 +228,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.2,
+      "age_hours": 10.3,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -266,7 +266,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.9,
+      "age_hours": 29.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -304,7 +304,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.3,
+      "age_hours": 31.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -331,6 +331,44 @@
   "best_by_slug": {},
   "smartphone_deals": [
     {
+      "post_id": "dealabs_fr/3476399",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3476399",
+      "timestamp": "2026-12-01T17:07:58+00:00",
+      "title": "Smartphone Samsung Galaxy S26 Ultra - 512 Go, blanc (via 200€ ODR)",
+      "head_text": "Smartphone Samsung Galaxy S26 Ultra - 512 Go, blanc (via 200€ ODR) 989.00 €",
+      "raw_text": "Smartphone Samsung Galaxy S26 Ultra - 512 Go, blanc (via 200€ ODR) - Amazon - 989.00 €",
+      "price_brl": 989.0,
+      "raw_price_brl": 1582.0,
+      "discount_applied": 593.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3476399",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 1.3,
+      "matched_kind": "smartphone",
+      "matched_slug": "samsung-galaxy-s26-ultra-256gb",
+      "matched_name": "Samsung Galaxy S26 Ultra 256GB",
+      "brand": "Samsung",
+      "hb_price_brl": 1088.0,
+      "savings_vs_hb_brl": 99.0,
+      "item_specs": {
+        "brand": "Samsung",
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      "requires_coupon": false,
+      "promo_price_brl": 989.0,
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "coupon_status": "none"
+    },
+    {
       "post_id": "mydealz_de/2871924",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -347,10 +385,10 @@
       "coupon_info": "Code: 5SPAREN",
       "buy_url": "https://www.mydealz.de/share-deal/2871924",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -364,8 +402,8 @@
       },
       "requires_coupon": true,
       "promo_price_brl": 1012.7,
-      "deal_status_reason": "Estoque/preço na Back Market não pôde ser confirmado automaticamente",
-      "is_expired": false,
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
+      "is_expired": true,
       "coupon_status": "unverified"
     },
     {
@@ -388,7 +426,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.9,
+      "age_hours": 9.0,
       "matched_kind": "smartphone",
       "matched_slug": "google-pixel-10-128gb",
       "matched_name": "Google Pixel 10 128GB",
@@ -426,7 +464,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.1,
+      "age_hours": 9.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -464,7 +502,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.4,
+      "age_hours": 9.5,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -502,7 +540,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.6,
+      "age_hours": 10.7,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-fe-128gb",
       "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -540,7 +578,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.9,
+      "age_hours": 11.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -578,7 +616,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.7,
+      "age_hours": 17.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -616,7 +654,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.9,
+      "age_hours": 18.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -654,7 +692,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.0,
+      "age_hours": 18.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -768,7 +806,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.1,
+      "age_hours": 47.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -842,6 +880,33 @@
   ],
   "recent_feed": [
     {
+      "post_id": "dealabs_fr/3476399",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3476399",
+      "timestamp": "2026-12-01T17:07:58+00:00",
+      "title": "Smartphone Samsung Galaxy S26 Ultra - 512 Go, blanc (via 200€ ODR)",
+      "head_text": "Smartphone Samsung Galaxy S26 Ultra - 512 Go, blanc (via 200€ ODR) 989.00 €",
+      "raw_text": "Smartphone Samsung Galaxy S26 Ultra - 512 Go, blanc (via 200€ ODR) - Amazon - 989.00 €",
+      "price_brl": 989.0,
+      "raw_price_brl": 1582.0,
+      "discount_applied": 593.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3476399",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 1.3,
+      "requires_coupon": false,
+      "promo_price_brl": 989.0,
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "coupon_status": "none"
+    },
+    {
       "post_id": "dealabs_fr/3476350",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -861,7 +926,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.3,
+      "age_hours": 2.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -899,7 +964,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.8,
+      "age_hours": 2.9,
       "requires_coupon": true,
       "promo_price_brl": 795.62,
       "is_expired": false
@@ -921,14 +986,14 @@
       "coupon_info": "Code: 5SPAREN",
       "buy_url": "https://www.mydealz.de/share-deal/2871924",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.1,
       "requires_coupon": true,
       "promo_price_brl": 1012.7,
-      "deal_status_reason": "Estoque/preço na Back Market não pôde ser confirmado automaticamente",
-      "is_expired": false,
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
+      "is_expired": true,
       "coupon_status": "unverified"
     },
     {
@@ -951,7 +1016,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.4,
+      "age_hours": 8.5,
       "requires_coupon": true,
       "promo_price_brl": 847.1,
       "is_expired": false
@@ -976,7 +1041,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.9,
+      "age_hours": 9.0,
       "requires_coupon": false,
       "promo_price_brl": 279.0,
       "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na RED by SFR",
@@ -1003,7 +1068,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.1,
+      "age_hours": 9.2,
       "requires_coupon": false,
       "promo_price_brl": 429.0,
       "deal_status_reason": "Oferta antiga (8.0h) sem confirmação de estoque ativo na Orange",
@@ -1030,7 +1095,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.4,
+      "age_hours": 9.5,
       "requires_coupon": false,
       "promo_price_brl": 1129.0,
       "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -1057,7 +1122,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.2,
+      "age_hours": 10.3,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1095,7 +1160,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.6,
+      "age_hours": 10.7,
       "requires_coupon": false,
       "promo_price_brl": 299.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -1122,7 +1187,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.9,
+      "age_hours": 11.0,
       "requires_coupon": false,
       "promo_price_brl": 349.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -1149,7 +1214,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.7,
+      "age_hours": 17.8,
       "requires_coupon": false,
       "promo_price_brl": 749.0,
       "deal_status_reason": "Oferta antiga (15.3h) sem confirmação de estoque ativo na Orange",
@@ -1176,7 +1241,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.9,
+      "age_hours": 18.0,
       "requires_coupon": false,
       "promo_price_brl": 549.0,
       "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na Orange",
@@ -1203,7 +1268,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.0,
+      "age_hours": 18.1,
       "requires_coupon": true,
       "promo_price_brl": 429.0,
       "deal_status_reason": "Oferta antiga (6.5h) sem confirmação de estoque ativo na Orange",
@@ -1230,7 +1295,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.4,
+      "age_hours": 24.5,
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "is_expired": false
@@ -1334,7 +1399,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.9,
+      "age_hours": 29.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -1372,7 +1437,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.6,
+      "age_hours": 29.7,
       "requires_coupon": false,
       "promo_price_brl": 85.74,
       "is_expired": false
@@ -1397,7 +1462,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.7,
+      "age_hours": 30.8,
       "requires_coupon": false,
       "promo_price_brl": 478.75,
       "is_expired": false
@@ -1422,7 +1487,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.3,
+      "age_hours": 31.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -1508,7 +1573,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.3,
+      "age_hours": 32.4,
       "requires_coupon": false,
       "promo_price_brl": 499.0,
       "is_expired": false
@@ -1533,7 +1598,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.8,
+      "age_hours": 33.9,
       "requires_coupon": false,
       "promo_price_brl": 472.47,
       "is_expired": false
@@ -1558,7 +1623,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.4,
+      "age_hours": 34.5,
       "requires_coupon": false,
       "promo_price_brl": 379.0,
       "is_expired": false
@@ -1583,7 +1648,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.4,
+      "age_hours": 34.5,
       "requires_coupon": false,
       "promo_price_brl": 189.99,
       "is_expired": false
@@ -1608,7 +1673,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.8,
+      "age_hours": 34.9,
       "requires_coupon": false,
       "promo_price_brl": 1848.98,
       "is_expired": false
@@ -1658,7 +1723,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.9,
+      "age_hours": 42.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -1697,7 +1762,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.1,
+      "age_hours": 42.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1736,7 +1801,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.2,
+      "age_hours": 42.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1775,7 +1840,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.5,
+      "age_hours": 46.6,
       "requires_coupon": false,
       "promo_price_brl": 86.51,
       "is_expired": false
@@ -1800,7 +1865,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.6,
+      "age_hours": 46.7,
       "requires_coupon": true,
       "promo_price_brl": 646.95,
       "is_expired": false
@@ -1825,7 +1890,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.1,
+      "age_hours": 47.2,
       "requires_coupon": true,
       "promo_price_brl": 1081.46,
       "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -4098,28 +4163,28 @@
         "updated_at": "2026-12-01 14:09:08"
       },
       "mydealz_de/2871924": {
-        "status": "untested",
-        "reason": "Estoque/preço na Back Market não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Back Market",
         "final_url": "https://www.mydealz.de/deals/iphone-17-pro-max-cosmic-orange-256-gb-esim-zustand-premium-12-monate-garantie-2871924",
-        "tested_ts": 1796148838.1020756,
-        "updated_at": "2026-12-01 18:13:58"
+        "tested_ts": 1796149508.1437235,
+        "updated_at": "2026-12-01 18:25:08"
       },
       "https://www.mydealz.de/share-deal/2871924": {
-        "status": "untested",
-        "reason": "Estoque/preço na Back Market não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "Back Market",
         "final_url": "https://www.mydealz.de/deals/iphone-17-pro-max-cosmic-orange-256-gb-esim-zustand-premium-12-monate-garantie-2871924",
-        "tested_ts": 1796148838.1020756,
-        "updated_at": "2026-12-01 18:13:58"
+        "tested_ts": 1796149508.1437235,
+        "updated_at": "2026-12-01 18:25:08"
       },
       "dealabs_fr/3475786": {
         "status": "expired",
@@ -4154,8 +4219,8 @@
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-8-go-gddr7-3476350",
-        "tested_ts": 1796148838.6722171,
-        "updated_at": "2026-12-01 18:13:58"
+        "tested_ts": 1796149507.8563015,
+        "updated_at": "2026-12-01 18:25:07"
       },
       "https://www.dealabs.com/share-deal/3476350": {
         "status": "untested",
@@ -4166,8 +4231,8 @@
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-8-go-gddr7-3476350",
-        "tested_ts": 1796148838.6722171,
-        "updated_at": "2026-12-01 18:13:58"
+        "tested_ts": 1796149507.8563015,
+        "updated_at": "2026-12-01 18:25:07"
       },
       "dealabs_fr/3476009": {
         "status": "expired",
@@ -4216,9 +4281,33 @@
         "final_url": "https://www.dealabs.com/bons-plans/google-pixel-11-256go-3475990",
         "tested_ts": 1796145301.931978,
         "updated_at": "2026-12-01 17:15:01"
+      },
+      "dealabs_fr/3476399": {
+        "status": "untested",
+        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-ultra512-go-blanc-3476399",
+        "tested_ts": 1796149508.1612437,
+        "updated_at": "2026-12-01 18:25:08"
+      },
+      "https://www.dealabs.com/share-deal/3476399": {
+        "status": "untested",
+        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-ultra512-go-blanc-3476399",
+        "tested_ts": 1796149508.1612437,
+        "updated_at": "2026-12-01 18:25:08"
       }
     },
-    "updated_at": "2026-12-01 18:19:30",
+    "updated_at": "2026-12-01 18:25:08",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -4322,11 +4411,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1095,
+        "seen_count": 1096,
         "first_seen_ts": 1795612973.0,
         "last_seen_ts": 1795998275.0,
         "sample_info": "Code: FRBF23",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "11FRBF60": {
         "store_key": null,
@@ -4334,11 +4423,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1467,
+        "seen_count": 1468,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795997167.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -4418,11 +4507,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 860,
+        "seen_count": 861,
         "first_seen_ts": 1795734142.0,
         "last_seen_ts": 1795997742.0,
         "sample_info": "Code: FRBF40",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "DEBF40": {
         "store_key": null,
@@ -4742,11 +4831,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 531,
+        "seen_count": 532,
         "first_seen_ts": 1795981234.0,
         "last_seen_ts": 1795981234.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "FR2026BF": {
         "store_key": null,
@@ -4778,11 +4867,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 174,
+        "seen_count": 175,
         "first_seen_ts": 1795974178.0,
         "last_seen_ts": 1796118848.0,
         "sample_info": "Code: CYBER",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "26CYBER200": {
         "store_key": null,
@@ -4790,11 +4879,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 288,
+        "seen_count": 289,
         "first_seen_ts": 1796051065.0,
         "last_seen_ts": 1796051065.0,
         "sample_info": "Code: 26CYBER200",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "26CYBER150": {
         "store_key": null,
@@ -4802,11 +4891,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 400,
+        "seen_count": 402,
         "first_seen_ts": 1796053588.0,
         "last_seen_ts": 1796084404.0,
         "sample_info": "Code: 26CYBER150",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "CHD26": {
         "store_key": null,
@@ -4814,11 +4903,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 259,
+        "seen_count": 260,
         "first_seen_ts": 1795979574.0,
         "last_seen_ts": 1795979574.0,
         "sample_info": "Code: CHD26",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "CYBERDEAL": {
         "store_key": null,
@@ -4826,11 +4915,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 131,
+        "seen_count": 132,
         "first_seen_ts": 1796021541.0,
         "last_seen_ts": 1796021541.0,
         "sample_info": "Code: CYBERDEAL",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       },
       "5SPAREN": {
         "store_key": null,
@@ -4838,11 +4927,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 49,
+        "seen_count": 51,
         "first_seen_ts": 1796139033.0,
         "last_seen_ts": 1796139033.0,
         "sample_info": "Code: 5SPAREN",
-        "updated_at": "2026-12-01 18:19:30"
+        "updated_at": "2026-12-01 18:25:06"
       }
     }
   }
