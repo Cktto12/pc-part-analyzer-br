@@ -1,15 +1,53 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "08:38:59",
-  "last_sitewise_test_at": "2026-12-01 08:39:00",
+  "scanned_at": "08:43:43",
+  "last_sitewise_test_at": "2026-12-01 08:43:45",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 6,
+  "matched_count": 7,
   "matched_deals": [
+    {
+      "post_id": "dealabs_fr/3475938",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "EU Shop",
+      "post_url": "https://www.dealabs.com/share-deal/3475938",
+      "timestamp": "2026-12-01T08:06:54+00:00",
+      "title": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it)",
+      "head_text": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it) 871.26 €",
+      "raw_text": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it) - EU Shop - 871.26 €",
+      "price_brl": 871.26,
+      "raw_price_brl": 871.26,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3475938",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.6,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070-xt",
+      "matched_name": "RX 9070 XT",
+      "hb_price_brl": 899.0,
+      "savings_vs_hb_brl": 27.74,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 871.26,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na EU Shop não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "dealabs_fr/3474914",
       "channel_id": "dealabs_fr",
@@ -30,7 +68,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.2,
+      "age_hours": 32.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -69,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.5,
+      "age_hours": 32.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -108,7 +146,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.7,
+      "age_hours": 21.8,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -151,7 +189,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.4,
+      "age_hours": 32.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -228,7 +266,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.6,
+      "age_hours": 21.7,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -350,7 +388,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.3,
+      "age_hours": 8.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -388,7 +426,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.9,
+      "age_hours": 17.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -426,7 +464,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.6,
+      "age_hours": 17.7,
       "matched_kind": "smartphone",
       "matched_slug": "google-pixel-10-pro-xl-256gb",
       "matched_name": "Google Pixel 10 Pro XL 256GB",
@@ -464,7 +502,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.4,
+      "age_hours": 37.5,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -610,10 +648,48 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "requires_coupon": false,
       "promo_price_brl": 898.64,
       "is_expired": false
+    },
+    {
+      "post_id": "dealabs_fr/3475938",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "EU Shop",
+      "post_url": "https://www.dealabs.com/share-deal/3475938",
+      "timestamp": "2026-12-01T08:06:54+00:00",
+      "title": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it)",
+      "head_text": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it) 871.26 €",
+      "raw_text": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it) - EU Shop - 871.26 €",
+      "price_brl": 871.26,
+      "raw_price_brl": 871.26,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3475938",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.6,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070-xt",
+      "matched_name": "RX 9070 XT",
+      "hb_price_brl": 899.0,
+      "savings_vs_hb_brl": 27.74,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 871.26,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na EU Shop não pôde ser confirmado automaticamente"
     },
     {
       "post_id": "dealabs_fr/3475879",
@@ -689,7 +765,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.3,
+      "age_hours": 8.4,
       "requires_coupon": true,
       "promo_price_brl": 429.0,
       "deal_status_reason": "Oferta antiga (6.5h) sem confirmação de estoque ativo na Orange",
@@ -716,7 +792,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 15.8,
+      "age_hours": 15.9,
       "requires_coupon": false,
       "promo_price_brl": 779.0,
       "is_expired": false
@@ -741,7 +817,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.9,
+      "age_hours": 17.0,
       "requires_coupon": true,
       "promo_price_brl": 409.0,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Sosh",
@@ -768,7 +844,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.6,
+      "age_hours": 17.7,
       "requires_coupon": true,
       "promo_price_brl": 529.0,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Sosh",
@@ -833,7 +909,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.9,
+      "age_hours": 20.0,
       "requires_coupon": false,
       "promo_price_brl": 85.74,
       "is_expired": false
@@ -858,7 +934,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.6,
+      "age_hours": 21.7,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -901,7 +977,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.7,
+      "age_hours": 21.8,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -944,7 +1020,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 22.6,
+      "age_hours": 22.7,
       "requires_coupon": false,
       "promo_price_brl": 499.0,
       "is_expired": false
@@ -969,7 +1045,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.1,
+      "age_hours": 24.2,
       "requires_coupon": false,
       "promo_price_brl": 472.47,
       "is_expired": false
@@ -1019,7 +1095,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.1,
+      "age_hours": 25.2,
       "requires_coupon": false,
       "promo_price_brl": 1848.98,
       "is_expired": false
@@ -1044,7 +1120,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.8,
+      "age_hours": 25.9,
       "requires_coupon": true,
       "promo_price_brl": 855.95,
       "is_expired": false
@@ -1096,7 +1172,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.2,
+      "age_hours": 32.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -1135,7 +1211,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.4,
+      "age_hours": 32.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1174,7 +1250,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.5,
+      "age_hours": 32.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1213,7 +1289,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.8,
+      "age_hours": 36.9,
       "requires_coupon": false,
       "promo_price_brl": 86.51,
       "is_expired": false
@@ -1238,7 +1314,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.0,
+      "age_hours": 37.1,
       "requires_coupon": true,
       "promo_price_brl": 646.95,
       "is_expired": false
@@ -1263,7 +1339,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.4,
+      "age_hours": 37.5,
       "requires_coupon": true,
       "promo_price_brl": 1081.46,
       "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -1290,34 +1366,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.6,
+      "age_hours": 42.7,
       "requires_coupon": true,
       "promo_price_brl": 539.0,
-      "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2885240",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "your next IT",
-      "post_url": "https://www.mydealz.de/share-deal/2885240",
-      "timestamp": "2026-11-29T09:24:36+00:00",
-      "title": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT]",
-      "head_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] 46.80 €",
-      "raw_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] - your next IT - 46.80 €",
-      "price_brl": 46.8,
-      "raw_price_brl": 46.8,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2885240",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 47.2,
-      "requires_coupon": false,
-      "promo_price_brl": 46.8,
       "is_expired": false
     },
     {
@@ -1343,6 +1394,31 @@
       "age_hours": 47.2,
       "requires_coupon": false,
       "promo_price_brl": 14.99,
+      "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2885240",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "your next IT",
+      "post_url": "https://www.mydealz.de/share-deal/2885240",
+      "timestamp": "2026-11-29T09:24:36+00:00",
+      "title": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT]",
+      "head_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] 46.80 €",
+      "raw_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] - your next IT - 46.80 €",
+      "price_brl": 46.8,
+      "raw_price_brl": 46.8,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2885240",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 47.3,
+      "requires_coupon": false,
+      "promo_price_brl": 46.8,
       "is_expired": false
     },
     {
@@ -3488,8 +3564,8 @@
         "coupon_status": "none",
         "store_name": "RED by SFR",
         "final_url": "https://www.dealabs.com/bons-plans/client-red-galaxy-s26-via-odr-3475879",
-        "tested_ts": 1796113771.9871626,
-        "updated_at": "2026-12-01 08:29:31"
+        "tested_ts": 1796114625.1650567,
+        "updated_at": "2026-12-01 08:43:45"
       },
       "https://www.dealabs.com/share-deal/3475879": {
         "status": "untested",
@@ -3500,8 +3576,8 @@
         "coupon_status": "none",
         "store_name": "RED by SFR",
         "final_url": "https://www.dealabs.com/bons-plans/client-red-galaxy-s26-via-odr-3475879",
-        "tested_ts": 1796113771.9871626,
-        "updated_at": "2026-12-01 08:29:31"
+        "tested_ts": 1796114625.1650567,
+        "updated_at": "2026-12-01 08:43:45"
       },
       "https://www.caseking.de/en/gainward-geforce-rtx-5060-ti-ghost-graphics-card-8192-mb-gddr7/GCGW-164.html": {
         "status": "active",
@@ -3516,7 +3592,7 @@
         "updated_at": "2026-12-01 08:39:00"
       }
     },
-    "updated_at": "2026-12-01 08:39:00",
+    "updated_at": "2026-12-01 08:43:45",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -3620,11 +3696,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 993,
+        "seen_count": 994,
         "first_seen_ts": 1795612973.0,
         "last_seen_ts": 1795998275.0,
         "sample_info": "Code: FRBF23",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "11FRBF60": {
         "store_key": null,
@@ -3632,11 +3708,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1365,
+        "seen_count": 1366,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795997167.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -3728,11 +3804,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 758,
+        "seen_count": 759,
         "first_seen_ts": 1795734142.0,
         "last_seen_ts": 1795997742.0,
         "sample_info": "Code: FRBF40",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "DEBF40": {
         "store_key": null,
@@ -4028,11 +4104,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 496,
+        "seen_count": 497,
         "first_seen_ts": 1795960947.0,
         "last_seen_ts": 1795960947.0,
         "sample_info": "Code: SPECIAL04",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "BF26": {
         "store_key": null,
@@ -4052,11 +4128,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 429,
+        "seen_count": 430,
         "first_seen_ts": 1795981234.0,
         "last_seen_ts": 1795981234.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "FR2026BF": {
         "store_key": null,
@@ -4100,11 +4176,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 186,
+        "seen_count": 187,
         "first_seen_ts": 1796051065.0,
         "last_seen_ts": 1796051065.0,
         "sample_info": "Code: 26CYBER200",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "26CYBER150": {
         "store_key": null,
@@ -4112,11 +4188,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 196,
+        "seen_count": 198,
         "first_seen_ts": 1796053588.0,
         "last_seen_ts": 1796084404.0,
         "sample_info": "Code: 26CYBER150",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "CHD26": {
         "store_key": null,
@@ -4124,11 +4200,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 157,
+        "seen_count": 158,
         "first_seen_ts": 1795979574.0,
         "last_seen_ts": 1795979574.0,
         "sample_info": "Code: CHD26",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       },
       "CYBERDEAL": {
         "store_key": null,
@@ -4136,11 +4212,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 29,
+        "seen_count": 30,
         "first_seen_ts": 1796021541.0,
         "last_seen_ts": 1796021541.0,
         "sample_info": "Code: CYBERDEAL",
-        "updated_at": "2026-12-01 08:38:59"
+        "updated_at": "2026-12-01 08:43:43"
       }
     }
   }
