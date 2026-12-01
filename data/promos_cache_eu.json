@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "19:09:23",
-  "last_sitewise_test_at": "2026-12-01 19:09:23",
+  "scanned_at": "19:14:22",
+  "last_sitewise_test_at": "2026-12-01 19:14:23",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -27,7 +27,7 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3476350",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
       "age_hours": 3.2,
@@ -43,10 +43,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": false,
       "promo_price_brl": 579.0,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Estoque/preço na Grosbill não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Grosbill"
     },
     {
       "post_id": "dealabs_fr/3474914",
@@ -68,7 +68,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.7,
+      "age_hours": 42.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -146,7 +146,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.2,
+      "age_hours": 32.3,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -189,7 +189,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.9,
+      "age_hours": 43.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -228,7 +228,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.0,
+      "age_hours": 11.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -266,12 +266,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.8,
+      "age_hours": 29.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
-      "hb_price_brl": 924.0,
-      "savings_vs_hb_brl": 24.01,
+      "hb_price_brl": 919.0,
+      "savings_vs_hb_brl": 19.01,
       "item_specs": {
         "brand": "NVIDIA",
         "vram_gb": 12
@@ -304,7 +304,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.1,
+      "age_hours": 32.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -350,7 +350,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.8,
+      "age_hours": 3.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -388,7 +388,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.7,
+      "age_hours": 9.8,
       "matched_kind": "smartphone",
       "matched_slug": "google-pixel-10-128gb",
       "matched_name": "Google Pixel 10 128GB",
@@ -426,7 +426,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -502,7 +502,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.5,
+      "age_hours": 11.6,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-fe-128gb",
       "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -540,7 +540,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.8,
+      "age_hours": 11.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -578,7 +578,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.5,
+      "age_hours": 18.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -654,7 +654,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.8,
+      "age_hours": 18.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -692,7 +692,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 27.4,
+      "age_hours": 27.5,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -730,7 +730,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.1,
+      "age_hours": 28.2,
       "matched_kind": "smartphone",
       "matched_slug": "google-pixel-10-pro-128gb",
       "matched_name": "Google Pixel 10 Pro 128GB",
@@ -768,7 +768,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.9,
+      "age_hours": 48.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -858,7 +858,7 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3476350",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
       "age_hours": 3.2,
@@ -874,10 +874,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": false,
       "promo_price_brl": 579.0,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Estoque/preço na Grosbill não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Grosbill"
     },
     {
       "post_id": "mydealz_de/2866429",
@@ -899,7 +899,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.6,
+      "age_hours": 3.7,
       "requires_coupon": true,
       "promo_price_brl": 795.62,
       "is_expired": false
@@ -924,7 +924,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.8,
+      "age_hours": 3.9,
       "requires_coupon": true,
       "promo_price_brl": 1012.7,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
@@ -976,7 +976,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.7,
+      "age_hours": 9.8,
       "requires_coupon": false,
       "promo_price_brl": 279.0,
       "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na RED by SFR",
@@ -1003,7 +1003,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.0,
       "requires_coupon": false,
       "promo_price_brl": 429.0,
       "deal_status_reason": "Oferta antiga (8.0h) sem confirmação de estoque ativo na Orange",
@@ -1057,7 +1057,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.0,
+      "age_hours": 11.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1095,7 +1095,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.5,
+      "age_hours": 11.6,
       "requires_coupon": false,
       "promo_price_brl": 299.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -1122,7 +1122,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.8,
+      "age_hours": 11.9,
       "requires_coupon": false,
       "promo_price_brl": 349.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -1149,7 +1149,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.5,
+      "age_hours": 18.6,
       "requires_coupon": false,
       "promo_price_brl": 749.0,
       "deal_status_reason": "Oferta antiga (15.3h) sem confirmação de estoque ativo na Orange",
@@ -1203,7 +1203,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.8,
+      "age_hours": 18.9,
       "requires_coupon": true,
       "promo_price_brl": 429.0,
       "deal_status_reason": "Oferta antiga (6.5h) sem confirmação de estoque ativo na Orange",
@@ -1230,7 +1230,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.2,
+      "age_hours": 25.3,
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "is_expired": false
@@ -1255,7 +1255,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.3,
+      "age_hours": 26.4,
       "requires_coupon": false,
       "promo_price_brl": 779.0,
       "is_expired": false
@@ -1280,7 +1280,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 27.4,
+      "age_hours": 27.5,
       "requires_coupon": true,
       "promo_price_brl": 409.0,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Sosh",
@@ -1307,7 +1307,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.1,
+      "age_hours": 28.2,
       "requires_coupon": true,
       "promo_price_brl": 529.0,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Sosh",
@@ -1334,12 +1334,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.8,
+      "age_hours": 29.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
-      "hb_price_brl": 924.0,
-      "savings_vs_hb_brl": 24.01,
+      "hb_price_brl": 919.0,
+      "savings_vs_hb_brl": 19.01,
       "item_specs": {
         "brand": "NVIDIA",
         "vram_gb": 12
@@ -1372,7 +1372,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.4,
+      "age_hours": 30.5,
       "requires_coupon": false,
       "promo_price_brl": 85.74,
       "is_expired": false
@@ -1397,7 +1397,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.5,
+      "age_hours": 31.6,
       "requires_coupon": false,
       "promo_price_brl": 478.75,
       "is_expired": false
@@ -1422,7 +1422,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.1,
+      "age_hours": 32.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -1465,7 +1465,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.2,
+      "age_hours": 32.3,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -1508,7 +1508,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.1,
+      "age_hours": 33.2,
       "requires_coupon": false,
       "promo_price_brl": 499.0,
       "is_expired": false
@@ -1583,7 +1583,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.3,
+      "age_hours": 35.4,
       "requires_coupon": false,
       "promo_price_brl": 189.99,
       "is_expired": false
@@ -1633,7 +1633,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.3,
+      "age_hours": 36.4,
       "requires_coupon": true,
       "promo_price_brl": 855.95,
       "is_expired": false
@@ -1658,7 +1658,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.7,
+      "age_hours": 42.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -1697,7 +1697,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.9,
+      "age_hours": 43.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1775,7 +1775,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.3,
+      "age_hours": 47.4,
       "requires_coupon": false,
       "promo_price_brl": 86.51,
       "is_expired": false
@@ -1800,7 +1800,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.6,
       "requires_coupon": true,
       "promo_price_brl": 646.95,
       "is_expired": false
@@ -1825,7 +1825,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.9,
+      "age_hours": 48.0,
       "requires_coupon": true,
       "promo_price_brl": 1081.46,
       "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -4146,28 +4146,28 @@
         "updated_at": "2026-12-01 15:55:15"
       },
       "dealabs_fr/3476350": {
-        "status": "untested",
-        "reason": "Estoque/preço na Grosbill não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Grosbill",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-8-go-gddr7-3476350",
-        "tested_ts": 1796151586.959892,
-        "updated_at": "2026-12-01 18:59:46"
+        "tested_ts": 1796152463.9662209,
+        "updated_at": "2026-12-01 19:14:23"
       },
       "https://www.dealabs.com/share-deal/3476350": {
-        "status": "untested",
-        "reason": "Estoque/preço na Grosbill não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Grosbill",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Grosbill",
         "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-8-go-gddr7-3476350",
-        "tested_ts": 1796151586.959892,
-        "updated_at": "2026-12-01 18:59:46"
+        "tested_ts": 1796152463.9662209,
+        "updated_at": "2026-12-01 19:14:23"
       },
       "dealabs_fr/3476009": {
         "status": "expired",
@@ -4242,7 +4242,7 @@
         "updated_at": "2026-12-01 18:25:08"
       }
     },
-    "updated_at": "2026-12-01 19:09:23",
+    "updated_at": "2026-12-01 19:14:23",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -4346,11 +4346,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1103,
+        "seen_count": 1104,
         "first_seen_ts": 1795612973.0,
         "last_seen_ts": 1795998275.0,
         "sample_info": "Code: FRBF23",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "11FRBF60": {
         "store_key": null,
@@ -4358,11 +4358,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1475,
+        "seen_count": 1476,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795997167.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -4442,11 +4442,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 868,
+        "seen_count": 869,
         "first_seen_ts": 1795734142.0,
         "last_seen_ts": 1795997742.0,
         "sample_info": "Code: FRBF40",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "DEBF40": {
         "store_key": null,
@@ -4766,11 +4766,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 539,
+        "seen_count": 540,
         "first_seen_ts": 1795981234.0,
         "last_seen_ts": 1795981234.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "FR2026BF": {
         "store_key": null,
@@ -4802,11 +4802,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 182,
+        "seen_count": 183,
         "first_seen_ts": 1795974178.0,
         "last_seen_ts": 1796118848.0,
         "sample_info": "Code: CYBER",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "26CYBER200": {
         "store_key": null,
@@ -4814,11 +4814,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 296,
+        "seen_count": 297,
         "first_seen_ts": 1796051065.0,
         "last_seen_ts": 1796051065.0,
         "sample_info": "Code: 26CYBER200",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "26CYBER150": {
         "store_key": null,
@@ -4826,11 +4826,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 416,
+        "seen_count": 418,
         "first_seen_ts": 1796053588.0,
         "last_seen_ts": 1796084404.0,
         "sample_info": "Code: 26CYBER150",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "CHD26": {
         "store_key": null,
@@ -4850,11 +4850,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 139,
+        "seen_count": 140,
         "first_seen_ts": 1796021541.0,
         "last_seen_ts": 1796021541.0,
         "sample_info": "Code: CYBERDEAL",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       },
       "5SPAREN": {
         "store_key": null,
@@ -4862,11 +4862,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 65,
+        "seen_count": 67,
         "first_seen_ts": 1796139033.0,
         "last_seen_ts": 1796139033.0,
         "sample_info": "Code: 5SPAREN",
-        "updated_at": "2026-12-01 19:09:23"
+        "updated_at": "2026-12-01 19:14:22"
       }
     }
   }
