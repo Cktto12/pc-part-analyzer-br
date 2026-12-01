@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-01 04:08:42",
+  "updated_at": "2026-12-01 04:14:01",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -29064,40 +29064,40 @@
       ]
     },
     {
-      "slug": "lenovo-thinkpad-l16-amd-g3-21xc001wge-notebook",
+      "slug": "hp-elitebook-6-g1a-ad3k1et-notebook",
       "zoom_product_id": "",
-      "name": "Lenovo ThinkPad L16 AMD G3 (21XC001WGE), Notebook",
+      "name": "HP EliteBook 6 G1a (AD3K1ET), Notebook",
       "brand": "Lenovo",
       "line": "Lenovo",
       "category": "ultrabook",
-      "href": "https://www.alternate.de/Lenovo/ThinkPad-L16-AMD-G3-21XC001WGE-Notebook/html/product/100210129",
-      "offer_url": "https://www.alternate.de/Lenovo/ThinkPad-L16-AMD-G3-21XC001WGE-Notebook/html/product/100210129",
-      "offer_title": "Lenovo ThinkPad L16 AMD G3 (21XC001WGE), Notebook",
-      "image": "https://www.alternate.de/p/200x200/9/2/Lenovo_ThinkPad_L16_AMD_G3__21XC001WGE___Notebook@@100210129.jpg",
+      "href": "https://www.alternate.de/HP/EliteBook-6-G1a-AD3K1ET-Notebook/html/product/100153829",
+      "offer_url": "https://www.alternate.de/HP/EliteBook-6-G1a-AD3K1ET-Notebook/html/product/100153829",
+      "offer_title": "HP EliteBook 6 G1a (AD3K1ET), Notebook",
+      "image": "https://www.alternate.de/p/200x200/9/2/HP_EliteBook_6_G1a__AD3K1ET___Notebook@@100153829.jpg",
       "store_name": "Alternate DE",
-      "price_brl": 1959.0,
-      "regular_price_brl": 1959.0,
-      "installment_price_brl": 1959.0,
+      "price_brl": 1930.0,
+      "regular_price_brl": 1930.0,
+      "installment_price_brl": 1930.0,
       "installments": 1,
       "coupon": null,
       "coupon_label": null,
       "cpu_name": "Processador Mobile",
       "cpu_cores": 8,
-      "cpu_threads": 12,
-      "cpu_boost_ghz": 4.4,
-      "cpu_cache_mb": 12,
-      "cpu_tdp_w": 28,
-      "cpu_single_score": 75,
-      "cpu_multi_score": 9000,
-      "cpu_arch": "Mobile SoC",
+      "cpu_threads": 16,
+      "cpu_boost_ghz": 4.7,
+      "cpu_cache_mb": 16,
+      "cpu_tdp_w": 35,
+      "cpu_single_score": 81,
+      "cpu_multi_score": 12500,
+      "cpu_arch": "AMD Ryzen 7 Mobile",
       "has_npu": false,
-      "gpu_name": "Intel Iris Xe / AMD Radeon Graphics (Integrada)",
-      "gpu_vram_gb": 2,
-      "gpu_tgp_w": 15,
-      "gpu_bw_gbs": 68,
-      "gpu_fp16_tflops": 2.2,
+      "gpu_name": "Intel Arc / Radeon 780M (Integrada)",
+      "gpu_vram_gb": 10,
+      "gpu_tgp_w": 28,
+      "gpu_bw_gbs": 96,
+      "gpu_fp16_tflops": 8.4,
       "gpu_brand": "AMD",
-      "gpu_arch": "Integrated iGPU",
+      "gpu_arch": "Integrated Arc/RDNA3",
       "gpu_is_dedicated": false,
       "is_apple_unified": false,
       "ram_gb": 32,
@@ -29105,22 +29105,22 @@
       "ram_max_gb": 64,
       "ram_soldered": false,
       "ram_slots": 2,
-      "storage_gb": 512,
+      "storage_gb": 1024,
       "storage_type": "SSD NVMe Gen3",
       "extra_m2_slots": 0,
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 60,
-      "panel_type": "IPS / WVA",
-      "srgb_pct": 63,
-      "brightness_nits": 250,
+      "panel_type": "IPS 100% sRGB",
+      "srgb_pct": 100,
+      "brightness_nits": 350,
       "weight_kg": 1.62,
       "thickness_mm": 18.0,
       "width_mm": 358.0,
       "depth_mm": 245.0,
       "battery_wh": 56,
       "battery_hours_light": 4.1,
-      "battery_hours_heavy": 1.6,
+      "battery_hours_heavy": 1.4,
       "charger_w": 65,
       "usb_c_pd": true,
       "ports": [
@@ -29134,69 +29134,39 @@
       "keyboard_layout": "QWERTZ (DE)",
       "keyboard_backlit": true,
       "keyboard_numpad": true,
-      "os": "Windows 11",
-      "gaming_score": 351,
-      "workstation_render_score": 5192,
-      "workstation_editing_score": 11440,
-      "workstation_compile_score": 13375,
-      "workstation_score": 9521,
-      "llm_8b_tok_s": 4.2,
-      "llm_14b_tok_s": 2.2,
+      "os": "Linux",
+      "gaming_score": 856,
+      "workstation_render_score": 7799,
+      "workstation_editing_score": 13082,
+      "workstation_compile_score": 16165,
+      "workstation_score": 11894,
+      "llm_8b_tok_s": 8.8,
+      "llm_14b_tok_s": 4.5,
       "llm_32b_tok_s": 0.0,
-      "local_inf_score": 261,
-      "ai_score": 215,
-      "software_score": 3735,
-      "display_score": 45,
+      "local_inf_score": 1621,
+      "ai_score": 1436,
+      "software_score": 6241,
+      "display_score": 54,
       "portability_score": 82,
       "battery_score": 38,
       "connectivity_score": 98,
-      "upgradeability_score": 80,
+      "upgradeability_score": 85,
       "price_stats": {
-        "target_price": 1648.51,
-        "min_all_time": 1736.0,
-        "min_90d": 1736.0,
-        "avg_30d": 1791.86,
-        "avg_90d": 1791.86,
-        "median_180d": 1792.0,
-        "vs_avg_90d_pct": 9.3,
-        "vs_min_90d_pct": 12.8,
-        "vs_target_brl": 310.49,
-        "status": "rising"
+        "target_price": 1775.6,
+        "min_all_time": 1930.0,
+        "min_90d": 1930.0,
+        "avg_30d": 1930.0,
+        "avg_90d": 1930.0,
+        "median_180d": 1930.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 154.4,
+        "status": "normal"
       },
       "history": [
         {
-          "date": "2026-11-26",
-          "price": 1736.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 1736.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 1736.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 1792.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 1792.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
           "date": "2026-12-01",
-          "price": 1792.0,
+          "price": 1930.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -29250,9 +29220,9 @@
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 60,
-      "panel_type": "IPS 100% sRGB",
-      "srgb_pct": 100,
-      "brightness_nits": 350,
+      "panel_type": "IPS / WVA",
+      "srgb_pct": 63,
+      "brightness_nits": 250,
       "weight_kg": 1.62,
       "thickness_mm": 18.0,
       "width_mm": 358.0,
@@ -29273,7 +29243,7 @@
       "keyboard_layout": "QWERTZ (DE)",
       "keyboard_backlit": true,
       "keyboard_numpad": true,
-      "os": "Linux",
+      "os": "Windows 11",
       "gaming_score": 847,
       "workstation_render_score": 6424,
       "workstation_editing_score": 10616,
@@ -29285,7 +29255,7 @@
       "local_inf_score": 858,
       "ai_score": 786,
       "software_score": 4690,
-      "display_score": 54,
+      "display_score": 45,
       "portability_score": 82,
       "battery_score": 38,
       "connectivity_score": 98,
@@ -50276,6 +50246,51 @@
         "cb_score": 72.2
       },
       {
+        "slug": "babylove-windeln-premium-gr-8-18-kg-monatspack-112-st",
+        "category_id": "diapers",
+        "name": "babylove Windeln Premium Gr. 8 (18+ kg) Monatspack, 112 St",
+        "brand": "babylove",
+        "price_brl": 21.45,
+        "regular_price_brl": 21.45,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "href": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "specs": {
+          "brand": "babylove",
+          "size": "Gr. 8",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 112,
+          "price_per_unit": 0.19,
+          "summary": "babylove • Gr. 8 • Tape (Classic) • 112 St • € 0.19/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-01",
+            "price": 21.45,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 19.3,
+          "min_all_time": 21.45,
+          "min_90d": 21.45,
+          "avg_30d": 21.45,
+          "avg_90d": 21.45,
+          "median_180d": 21.45,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 2.15,
+          "status": "normal"
+        },
+        "overall_score": 79.4,
+        "cb_score": 69.6
+      },
+      {
         "slug": "pampers-baby-dry-windeln-gr-2-4-8-kg-big-pack-98-st",
         "category_id": "diapers",
         "name": "Pampers baby-dry Windeln Gr. 2 (4-8 kg) Big Pack, 98 St",
@@ -50976,59 +50991,14 @@
         },
         "overall_score": 72.2,
         "cb_score": 63.9
-      },
-      {
-        "slug": "pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack-82-st",
-        "category_id": "diapers",
-        "name": "Pampers premium protection Windeln Gr. 2 (4-8 kg) Big Pack, 82 St",
-        "brand": "Pampers premium protection",
-        "price_brl": 19.95,
-        "regular_price_brl": 19.95,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "href": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "specs": {
-          "brand": "Pampers premium protection",
-          "size": "Gr. 2",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 82,
-          "price_per_unit": 0.24,
-          "summary": "Pampers premium protection • Gr. 2 • Tape (Classic) • 82 St • € 0.24/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-01",
-            "price": 19.95,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 17.95,
-          "min_all_time": 19.95,
-          "min_90d": 19.95,
-          "avg_30d": 19.95,
-          "avg_90d": 19.95,
-          "median_180d": 19.95,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 2.0,
-          "status": "normal"
-        },
-        "overall_score": 76.3,
-        "cb_score": 66.0
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "04:08:45",
-    "last_sitewise_test_at": "2026-12-01 04:08:45",
+    "scanned_at": "04:14:03",
+    "last_sitewise_test_at": "2026-12-01 04:14:03",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -51056,7 +51026,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.2,
+        "age_hours": 17.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -51099,7 +51069,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 27.7,
+        "age_hours": 27.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -51138,7 +51108,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.0,
+        "age_hours": 28.1,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -51177,7 +51147,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 27.9,
+        "age_hours": 28.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -51216,7 +51186,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.8,
+        "age_hours": 14.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -51254,7 +51224,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -51300,7 +51270,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 12.4,
+        "age_hours": 12.5,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51338,7 +51308,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.1,
+        "age_hours": 13.2,
         "matched_kind": "smartphone",
         "matched_slug": "google-pixel-10-pro-xl-256gb",
         "matched_name": "Google Pixel 10 Pro XL 256GB",
@@ -51376,7 +51346,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.9,
+        "age_hours": 33.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51414,7 +51384,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.1,
+        "age_hours": 34.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51452,7 +51422,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51598,7 +51568,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.1,
+        "age_hours": 5.2,
         "requires_coupon": false,
         "promo_price_brl": 285.0,
         "is_expired": false
@@ -51623,7 +51593,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 12.4,
+        "age_hours": 12.5,
         "requires_coupon": true,
         "promo_price_brl": 509.0,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Sosh",
@@ -51650,7 +51620,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.1,
+        "age_hours": 13.2,
         "requires_coupon": true,
         "promo_price_brl": 529.0,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Sosh",
@@ -51677,7 +51647,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.8,
+        "age_hours": 14.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -51715,7 +51685,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.4,
+        "age_hours": 15.5,
         "requires_coupon": false,
         "promo_price_brl": 85.74,
         "is_expired": false
@@ -51740,7 +51710,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.5,
+        "age_hours": 16.6,
         "requires_coupon": false,
         "promo_price_brl": 478.75,
         "is_expired": false
@@ -51765,7 +51735,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -51808,7 +51778,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.2,
+        "age_hours": 17.3,
         "matched_kind": "mobo",
         "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
         "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -51851,7 +51821,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 18.1,
+        "age_hours": 18.2,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "is_expired": false
@@ -51876,7 +51846,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 19.6,
+        "age_hours": 19.7,
         "requires_coupon": false,
         "promo_price_brl": 472.47,
         "is_expired": false
@@ -51926,7 +51896,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.6,
+        "age_hours": 20.7,
         "requires_coupon": false,
         "promo_price_brl": 1848.98,
         "is_expired": false
@@ -51951,7 +51921,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.3,
+        "age_hours": 21.4,
         "requires_coupon": true,
         "promo_price_brl": 855.95,
         "is_expired": false
@@ -52003,7 +51973,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 27.7,
+        "age_hours": 27.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9700x",
         "matched_name": "Ryzen 7 9700X",
@@ -52042,7 +52012,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 27.9,
+        "age_hours": 28.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -52081,7 +52051,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.0,
+        "age_hours": 28.1,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -52120,7 +52090,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.3,
+        "age_hours": 32.4,
         "requires_coupon": false,
         "promo_price_brl": 86.51,
         "is_expired": false
@@ -52145,7 +52115,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.5,
+        "age_hours": 32.6,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -52170,7 +52140,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.9,
+        "age_hours": 33.0,
         "requires_coupon": true,
         "promo_price_brl": 1081.46,
         "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -52197,7 +52167,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 33.3,
+        "age_hours": 33.4,
         "requires_coupon": false,
         "promo_price_brl": 669.0,
         "is_expired": false
@@ -52222,7 +52192,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.1,
+        "age_hours": 34.2,
         "requires_coupon": false,
         "promo_price_brl": 1099.0,
         "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Boulanger",
@@ -52249,7 +52219,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.6,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "deal_status_reason": "Oferta antiga (23.4h) sem confirmação de estoque ativo na Media Markt",
@@ -52276,34 +52246,9 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 38.1,
+        "age_hours": 38.2,
         "requires_coupon": true,
         "promo_price_brl": 539.0,
-        "is_expired": false
-      },
-      {
-        "post_id": "mydealz_de/2885240",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "your next IT",
-        "post_url": "https://www.mydealz.de/share-deal/2885240",
-        "timestamp": "2026-11-29T09:24:36+00:00",
-        "title": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT]",
-        "head_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] 46.80 €",
-        "raw_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] - your next IT - 46.80 €",
-        "price_brl": 46.8,
-        "raw_price_brl": 46.8,
-        "discount_applied": 0.0,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2885240",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 42.7,
-        "requires_coupon": false,
-        "promo_price_brl": 46.8,
         "is_expired": false
       },
       {
@@ -52329,6 +52274,31 @@
         "age_hours": 42.7,
         "requires_coupon": false,
         "promo_price_brl": 14.99,
+        "is_expired": false
+      },
+      {
+        "post_id": "mydealz_de/2885240",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "your next IT",
+        "post_url": "https://www.mydealz.de/share-deal/2885240",
+        "timestamp": "2026-11-29T09:24:36+00:00",
+        "title": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT]",
+        "head_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] 46.80 €",
+        "raw_text": "Dell Thunderbolt Dock TB16 mit 240W-Netzteil (refurbished) für 46,80 € inkl. Versand [your next IT] - your next IT - 46.80 €",
+        "price_brl": 46.8,
+        "raw_price_brl": 46.8,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2885240",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 42.8,
+        "requires_coupon": false,
+        "promo_price_brl": 46.8,
         "is_expired": false
       },
       {
@@ -54346,7 +54316,7 @@
           "updated_at": "2026-11-30 19:04:35"
         }
       },
-      "updated_at": "2026-12-01 04:08:44",
+      "updated_at": "2026-12-01 04:14:03",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -54450,11 +54420,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 940,
+          "seen_count": 941,
           "first_seen_ts": 1795612973.0,
           "last_seen_ts": 1795998275.0,
           "sample_info": "Code: FRBF23",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "11FRBF60": {
           "store_key": null,
@@ -54462,11 +54432,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1312,
+          "seen_count": 1313,
           "first_seen_ts": 1795601779.0,
           "last_seen_ts": 1795997167.0,
           "sample_info": "Code: 11FRBF60",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "RSTRCW26": {
           "store_key": null,
@@ -54558,11 +54528,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 705,
+          "seen_count": 706,
           "first_seen_ts": 1795734142.0,
           "last_seen_ts": 1795997742.0,
           "sample_info": "Code: FRBF40",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "DEBF40": {
           "store_key": null,
@@ -54858,11 +54828,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 443,
+          "seen_count": 444,
           "first_seen_ts": 1795960947.0,
           "last_seen_ts": 1795960947.0,
           "sample_info": "Code: SPECIAL04",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "BF26": {
           "store_key": null,
@@ -54882,11 +54852,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 376,
+          "seen_count": 377,
           "first_seen_ts": 1795981234.0,
           "last_seen_ts": 1795981234.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "FR2026BF": {
           "store_key": null,
@@ -54906,11 +54876,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 243,
+          "seen_count": 244,
           "first_seen_ts": 1796021541.0,
           "last_seen_ts": 1796021541.0,
           "sample_info": "Code: MEGADEAL",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "CYBER": {
           "store_key": null,
@@ -54930,11 +54900,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 133,
+          "seen_count": 134,
           "first_seen_ts": 1796051065.0,
           "last_seen_ts": 1796051065.0,
           "sample_info": "Code: 26CYBER200",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "26CYBER150": {
           "store_key": null,
@@ -54942,11 +54912,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 120,
+          "seen_count": 121,
           "first_seen_ts": 1796053588.0,
           "last_seen_ts": 1796053588.0,
           "sample_info": "Code: 26CYBER150",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         },
         "CHD26": {
           "store_key": null,
@@ -54954,11 +54924,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 104,
+          "seen_count": 105,
           "first_seen_ts": 1795979574.0,
           "last_seen_ts": 1795979574.0,
           "sample_info": "Code: CHD26",
-          "updated_at": "2026-12-01 04:08:44"
+          "updated_at": "2026-12-01 04:14:03"
         }
       }
     }
