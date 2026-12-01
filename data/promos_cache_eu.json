@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "15:43:59",
-  "last_sitewise_test_at": "2026-12-01 15:43:59",
+  "scanned_at": "15:49:26",
+  "last_sitewise_test_at": "2026-12-01 15:49:27",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -10,6 +10,49 @@
   ],
   "matched_count": 7,
   "matched_deals": [
+    {
+      "post_id": "mydealz_de/2886005",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2886005",
+      "timestamp": "2026-11-30T10:58:12+00:00",
+      "title": "GIGABYTE B860M E GEN5 Mainboard für Intel Core Ultra CPUs für 80,46€ (Amazon)",
+      "head_text": "GIGABYTE B860M E GEN5 Mainboard für Intel Core Ultra CPUs für 80,46€ (Amazon) 80.46 €",
+      "raw_text": "GIGABYTE B860M E GEN5 Mainboard für Intel Core Ultra CPUs für 80,46€ (Amazon) - Amazon - 80.46 €",
+      "price_brl": 80.46,
+      "raw_price_brl": 137.0,
+      "discount_applied": 56.54,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2886005",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 28.9,
+      "matched_kind": "mobo",
+      "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
+      "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
+      "hb_price_brl": 175.71,
+      "savings_vs_hb_brl": 95.25,
+      "item_specs": {
+        "brand": "Gigabyte",
+        "socket": "LGA1851",
+        "platform": "Intel",
+        "memory_type": "DDR5",
+        "memory_type_ambiguous": false,
+        "chipset": "B860M",
+        "chip_base": "b860"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 80.46,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
+    },
     {
       "post_id": "dealabs_fr/3474914",
       "channel_id": "dealabs_fr",
@@ -30,12 +73,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.3,
+      "age_hours": 39.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
-      "hb_price_brl": 345.0,
-      "savings_vs_hb_brl": 161.02,
+      "hb_price_brl": 264.0,
+      "savings_vs_hb_brl": 80.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -69,12 +112,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.6,
+      "age_hours": 39.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 437.0,
-      "savings_vs_hb_brl": 128.15,
+      "hb_price_brl": 384.0,
+      "savings_vs_hb_brl": 75.15,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -87,49 +130,6 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (13.8h) sem confirmação de estoque ativo na AliExpress"
-    },
-    {
-      "post_id": "mydealz_de/2886005",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2886005",
-      "timestamp": "2026-11-30T10:58:12+00:00",
-      "title": "GIGABYTE B860M E GEN5 Mainboard für Intel Core Ultra CPUs für 80,46€ (Amazon)",
-      "head_text": "GIGABYTE B860M E GEN5 Mainboard für Intel Core Ultra CPUs für 80,46€ (Amazon) 80.46 €",
-      "raw_text": "GIGABYTE B860M E GEN5 Mainboard für Intel Core Ultra CPUs für 80,46€ (Amazon) - Amazon - 80.46 €",
-      "price_brl": 80.46,
-      "raw_price_brl": 137.0,
-      "discount_applied": 56.54,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2886005",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 28.8,
-      "matched_kind": "mobo",
-      "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
-      "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
-      "hb_price_brl": 175.71,
-      "savings_vs_hb_brl": 95.25,
-      "item_specs": {
-        "brand": "Gigabyte",
-        "socket": "LGA1851",
-        "platform": "Intel",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "B860M",
-        "chip_base": "b860"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 80.46,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3474912",
@@ -151,7 +151,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.5,
+      "age_hours": 39.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -190,7 +190,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.6,
+      "age_hours": 7.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -266,7 +266,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.7,
+      "age_hours": 28.8,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -312,7 +312,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.8,
+      "age_hours": 6.9,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -426,7 +426,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.3,
+      "age_hours": 15.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -464,7 +464,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.4,
+      "age_hours": 15.5,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -540,7 +540,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.7,
+      "age_hours": 24.8,
       "matched_kind": "smartphone",
       "matched_slug": "google-pixel-10-pro-128gb",
       "matched_name": "Google Pixel 10 Pro 128GB",
@@ -578,7 +578,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.5,
+      "age_hours": 44.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -671,7 +671,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.2,
+      "age_hours": 0.3,
       "requires_coupon": true,
       "promo_price_brl": 795.62,
       "is_expired": false
@@ -696,7 +696,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.8,
+      "age_hours": 5.9,
       "requires_coupon": true,
       "promo_price_brl": 847.1,
       "is_expired": false
@@ -721,7 +721,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.8,
+      "age_hours": 6.9,
       "requires_coupon": false,
       "promo_price_brl": 1129.0,
       "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -748,7 +748,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.6,
+      "age_hours": 7.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -840,7 +840,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.3,
+      "age_hours": 15.4,
       "requires_coupon": false,
       "promo_price_brl": 549.0,
       "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na Orange",
@@ -867,7 +867,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.4,
+      "age_hours": 15.5,
       "requires_coupon": true,
       "promo_price_brl": 429.0,
       "deal_status_reason": "Oferta antiga (6.5h) sem confirmação de estoque ativo na Orange",
@@ -894,7 +894,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 22.9,
+      "age_hours": 23.0,
       "requires_coupon": false,
       "promo_price_brl": 779.0,
       "is_expired": false
@@ -946,7 +946,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.7,
+      "age_hours": 24.8,
       "requires_coupon": true,
       "promo_price_brl": 529.0,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Sosh",
@@ -1011,7 +1011,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.0,
+      "age_hours": 27.1,
       "requires_coupon": false,
       "promo_price_brl": 85.74,
       "is_expired": false
@@ -1036,7 +1036,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.1,
+      "age_hours": 28.2,
       "requires_coupon": false,
       "promo_price_brl": 478.75,
       "is_expired": false
@@ -1061,7 +1061,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.7,
+      "age_hours": 28.8,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
       "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -1104,7 +1104,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.8,
+      "age_hours": 28.9,
       "matched_kind": "mobo",
       "matched_slug": "gigabyte-b860-gaming-x-wifi6e-motherboard-lga-1851-socket-intel-b860-atx-ddr5",
       "matched_name": "Gigabyte B860 Gaming X WiFi6E motherboard, LGA 1851 socket, Intel B860, ATX, DDR5",
@@ -1147,7 +1147,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.7,
+      "age_hours": 29.8,
       "requires_coupon": false,
       "promo_price_brl": 499.0,
       "is_expired": false
@@ -1172,7 +1172,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.2,
+      "age_hours": 31.3,
       "requires_coupon": false,
       "promo_price_brl": 472.47,
       "is_expired": false
@@ -1197,7 +1197,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.8,
+      "age_hours": 31.9,
       "requires_coupon": false,
       "promo_price_brl": 379.0,
       "is_expired": false
@@ -1222,7 +1222,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.2,
+      "age_hours": 32.3,
       "requires_coupon": false,
       "promo_price_brl": 1848.98,
       "is_expired": false
@@ -1247,7 +1247,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.9,
+      "age_hours": 33.0,
       "requires_coupon": true,
       "promo_price_brl": 855.95,
       "is_expired": false
@@ -1272,12 +1272,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.3,
+      "age_hours": 39.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
-      "hb_price_brl": 345.0,
-      "savings_vs_hb_brl": 161.02,
+      "hb_price_brl": 264.0,
+      "savings_vs_hb_brl": 80.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -1311,7 +1311,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.5,
+      "age_hours": 39.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1350,12 +1350,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.6,
+      "age_hours": 39.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 437.0,
-      "savings_vs_hb_brl": 128.15,
+      "hb_price_brl": 384.0,
+      "savings_vs_hb_brl": 75.15,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -1389,7 +1389,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 43.9,
+      "age_hours": 44.0,
       "requires_coupon": false,
       "promo_price_brl": 86.51,
       "is_expired": false
@@ -1439,7 +1439,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.5,
+      "age_hours": 44.6,
       "requires_coupon": true,
       "promo_price_brl": 1081.46,
       "deal_status_reason": "Oferta antiga (23.9h) sem confirmação de estoque ativo na Fnac",
@@ -3712,7 +3712,7 @@
         "updated_at": "2026-12-01 14:09:08"
       }
     },
-    "updated_at": "2026-12-01 15:43:59",
+    "updated_at": "2026-12-01 15:49:26",
     "group_coupons": {
       "AFBF26": {
         "store_key": null,
@@ -3816,11 +3816,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1071,
+        "seen_count": 1072,
         "first_seen_ts": 1795612973.0,
         "last_seen_ts": 1795998275.0,
         "sample_info": "Code: FRBF23",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "11FRBF60": {
         "store_key": null,
@@ -3828,11 +3828,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1443,
+        "seen_count": 1444,
         "first_seen_ts": 1795601779.0,
         "last_seen_ts": 1795997167.0,
         "sample_info": "Code: 11FRBF60",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "RSTRCW26": {
         "store_key": null,
@@ -3912,11 +3912,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 836,
+        "seen_count": 837,
         "first_seen_ts": 1795734142.0,
         "last_seen_ts": 1795997742.0,
         "sample_info": "Code: FRBF40",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "DEBF40": {
         "store_key": null,
@@ -4236,11 +4236,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 507,
+        "seen_count": 508,
         "first_seen_ts": 1795981234.0,
         "last_seen_ts": 1795981234.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "FR2026BF": {
         "store_key": null,
@@ -4272,11 +4272,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 150,
+        "seen_count": 151,
         "first_seen_ts": 1795974178.0,
         "last_seen_ts": 1796118848.0,
         "sample_info": "Code: CYBER",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "26CYBER200": {
         "store_key": null,
@@ -4284,11 +4284,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 264,
+        "seen_count": 265,
         "first_seen_ts": 1796051065.0,
         "last_seen_ts": 1796051065.0,
         "sample_info": "Code: 26CYBER200",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "26CYBER150": {
         "store_key": null,
@@ -4296,11 +4296,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 352,
+        "seen_count": 354,
         "first_seen_ts": 1796053588.0,
         "last_seen_ts": 1796084404.0,
         "sample_info": "Code: 26CYBER150",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "CHD26": {
         "store_key": null,
@@ -4308,11 +4308,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 235,
+        "seen_count": 236,
         "first_seen_ts": 1795979574.0,
         "last_seen_ts": 1795979574.0,
         "sample_info": "Code: CHD26",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "CYBERDEAL": {
         "store_key": null,
@@ -4320,11 +4320,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 107,
+        "seen_count": 108,
         "first_seen_ts": 1796021541.0,
         "last_seen_ts": 1796021541.0,
         "sample_info": "Code: CYBERDEAL",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       },
       "5SPAREN": {
         "store_key": null,
@@ -4332,11 +4332,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 2,
+        "seen_count": 3,
         "first_seen_ts": 1796139033.0,
         "last_seen_ts": 1796139033.0,
         "sample_info": "Code: 5SPAREN",
-        "updated_at": "2026-12-01 15:43:59"
+        "updated_at": "2026-12-01 15:49:26"
       }
     }
   }
