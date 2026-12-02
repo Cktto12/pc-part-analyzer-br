@@ -1,15 +1,55 @@
 {
   "ok": true,
   "region_id": "mx",
-  "scanned_at": "11:13:07",
-  "last_sitewise_test_at": "2026-12-02 11:13:07",
+  "scanned_at": "11:18:36",
+  "last_sitewise_test_at": "2026-12-02 11:18:39",
   "channels_scanned": [
     "promodescuentos_gpus",
     "promodescuentos_pc",
     "cyberpuerta_ofertas"
   ],
-  "matched_count": 0,
-  "matched_deals": [],
+  "matched_count": 1,
+  "matched_deals": [
+    {
+      "post_id": "pdmx/1215206",
+      "channel_id": "promodescuentos_pc",
+      "channel_name": "Promodescuentos PC",
+      "store_name": "AliExpress",
+      "post_url": "https://www.promodescuentos.com/share-deal/1215206",
+      "timestamp": "2026-11-30T20:24:30+00:00",
+      "title": "AliExpress: Memoria ram ddr4 2x16 gb 3200hz",
+      "head_text": "AliExpress: Memoria ram ddr4 2x16 gb 3200hz $2,711 MXN",
+      "raw_text": "AliExpress: Memoria ram ddr4 2x16 gb 3200hz - AliExpress - $2,711 MXN",
+      "price_brl": 2711,
+      "raw_price_brl": 2711,
+      "discount_applied": 0,
+      "coupon_code": "MXBF6",
+      "coupon_info": "Cupón MX: MXBF6",
+      "buy_url": "https://www.promodescuentos.com/share-deal/1215206",
+      "coupon_url": null,
+      "region_id": "mx",
+      "age_hours": 38.9,
+      "matched_kind": "ram",
+      "matched_slug": "ddr4-32gb-3200",
+      "matched_name": "DDR4 32 GB 3200 MT/s",
+      "hb_price_brl": 5440.0,
+      "savings_vs_hb_brl": 2729.0,
+      "item_specs": {
+        "memory_type": "DDR4",
+        "capacity_gb": 32,
+        "speed_mtps": 3200
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 2711,
+      "is_expired": true,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na AliExpress"
+    }
+  ],
   "best_by_slug": {},
   "smartphone_deals": [],
   "peripheral_deals": [],
@@ -84,13 +124,104 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1215611",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 8.1,
+      "age_hours": 8.2,
       "requires_coupon": false,
       "promo_price_brl": 19799,
       "deal_status": "expired",
       "stock_verified": false,
       "is_expired": true,
-      "deal_status_reason": "Oferta antiga (8.1h) sem confirmação de estoque ativo"
+      "deal_status_reason": "Oferta antiga (8.2h) sem confirmação de estoque ativo"
+    },
+    {
+      "post_id": "pdmx/1215348",
+      "channel_id": "promodescuentos_pc",
+      "channel_name": "Promodescuentos PC",
+      "store_name": "Amazon",
+      "post_url": "https://www.promodescuentos.com/share-deal/1215348",
+      "timestamp": "2026-12-01T04:13:16+00:00",
+      "title": "Amazon: Asus TUF A14 64gb 2tb Ryzen IA MAX",
+      "head_text": "Amazon: Asus TUF A14 64gb 2tb Ryzen IA MAX $33,619 MXN",
+      "raw_text": "Amazon: Asus TUF A14 64gb 2tb Ryzen IA MAX - Amazon - $33,619 MXN",
+      "price_brl": 33619,
+      "raw_price_brl": 33619,
+      "discount_applied": 0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.promodescuentos.com/share-deal/1215348",
+      "coupon_url": null,
+      "region_id": "mx",
+      "age_hours": 31.1,
+      "requires_coupon": false,
+      "promo_price_brl": 33619,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (31.1h) sem confirmação de estoque ativo"
+    },
+    {
+      "post_id": "pdmx/1215206",
+      "channel_id": "promodescuentos_pc",
+      "channel_name": "Promodescuentos PC",
+      "store_name": "AliExpress",
+      "post_url": "https://www.promodescuentos.com/share-deal/1215206",
+      "timestamp": "2026-11-30T20:24:30+00:00",
+      "title": "AliExpress: Memoria ram ddr4 2x16 gb 3200hz",
+      "head_text": "AliExpress: Memoria ram ddr4 2x16 gb 3200hz $2,711 MXN",
+      "raw_text": "AliExpress: Memoria ram ddr4 2x16 gb 3200hz - AliExpress - $2,711 MXN",
+      "price_brl": 2711,
+      "raw_price_brl": 2711,
+      "discount_applied": 0,
+      "coupon_code": "MXBF6",
+      "coupon_info": "Cupón MX: MXBF6",
+      "buy_url": "https://www.promodescuentos.com/share-deal/1215206",
+      "coupon_url": null,
+      "region_id": "mx",
+      "age_hours": 38.9,
+      "matched_kind": "ram",
+      "matched_slug": "ddr4-32gb-3200",
+      "matched_name": "DDR4 32 GB 3200 MT/s",
+      "hb_price_brl": 5440.0,
+      "savings_vs_hb_brl": 2729.0,
+      "item_specs": {
+        "memory_type": "DDR4",
+        "capacity_gb": 32,
+        "speed_mtps": 3200
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 2711,
+      "is_expired": true,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "pdmx/1215098",
+      "channel_id": "promodescuentos_pc",
+      "channel_name": "Promodescuentos PC",
+      "store_name": "Bodega Aurrera",
+      "post_url": "https://www.promodescuentos.com/share-deal/1215098",
+      "timestamp": "2026-11-30T16:10:21+00:00",
+      "title": "Bodega Aurrera: Consola Portatil LENOVO Legion GO S AMD Ryzen Z2 Go Radeon 16GB SSD 512GB Pantalla 8\" IPS 120Hz Glacier White",
+      "head_text": "Bodega Aurrera: Consola Portatil LENOVO Legion GO S AMD Ryzen Z2 Go Radeon 16GB SSD 512GB Pantalla 8\" IPS 120Hz Glacier White $9,515 MXN",
+      "raw_text": "Bodega Aurrera: Consola Portatil LENOVO Legion GO S AMD Ryzen Z2 Go Radeon 16GB SSD 512GB Pantalla 8\" IPS 120Hz Glacier White - Bodega Aurrera - $9,515 MXN",
+      "price_brl": 9515,
+      "raw_price_brl": 12439,
+      "discount_applied": 2924,
+      "coupon_code": "BB18CYBER",
+      "coupon_info": "Cupón MX: BB18CYBER",
+      "buy_url": "https://www.promodescuentos.com/share-deal/1215098",
+      "coupon_url": null,
+      "region_id": "mx",
+      "age_hours": 43.1,
+      "requires_coupon": true,
+      "promo_price_brl": 9515,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (43.1h) sem confirmação de estoque ativo"
     }
   ],
   "coupon_status": {
@@ -308,8 +439,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206600%20XT",
-        "tested_ts": 1796209672.4304247,
-        "updated_at": "2026-12-02 11:07:52"
+        "tested_ts": 1796210318.6232798,
+        "updated_at": "2026-12-02 11:18:38"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT": {
         "status": "untested",
@@ -320,8 +451,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT",
-        "tested_ts": 1796209673.0026722,
-        "updated_at": "2026-12-02 11:07:53"
+        "tested_ts": 1796210319.2157838,
+        "updated_at": "2026-12-02 11:18:39"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D": {
         "status": "untested",
@@ -332,8 +463,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D",
-        "tested_ts": 1796209673.5607343,
-        "updated_at": "2026-12-02 11:07:53"
+        "tested_ts": 1796210319.7974637,
+        "updated_at": "2026-12-02 11:18:39"
       },
       "pdmx/1214501": {
         "status": "expired",
@@ -432,7 +563,7 @@
         "updated_at": "2026-12-02 04:04:21"
       }
     },
-    "updated_at": "2026-12-02 11:07:53",
+    "updated_at": "2026-12-02 11:18:39",
     "group_coupons": {
       "SANTT526": {
         "store_key": "amazon",
@@ -500,11 +631,11 @@
         "channels": [
           "promodescuentos_pc"
         ],
-        "seen_count": 464,
+        "seen_count": 465,
         "first_seen_ts": 1796055021.0,
         "last_seen_ts": 1796055021.0,
         "sample_info": "Cupón MX: BB18CYBER",
-        "updated_at": "2026-12-02 11:07:51"
+        "updated_at": "2026-12-02 11:18:36"
       },
       "MXBF6": {
         "store_key": null,
@@ -512,11 +643,11 @@
         "channels": [
           "promodescuentos_pc"
         ],
-        "seen_count": 415,
+        "seen_count": 416,
         "first_seen_ts": 1796070270.0,
         "last_seen_ts": 1796070270.0,
         "sample_info": "Cupón MX: MXBF6",
-        "updated_at": "2026-12-02 11:07:51"
+        "updated_at": "2026-12-02 11:18:36"
       }
     }
   }
