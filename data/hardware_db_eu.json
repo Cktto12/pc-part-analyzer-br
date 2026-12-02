@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-02 20:08:43",
+  "updated_at": "2026-12-02 20:17:37",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -36515,7 +36515,7 @@
       "cb_score": 61,
       "specs": {
         "sensor_tier": "Óptico Escritório",
-        "dpi_max": 3200,
+        "dpi_max": 12000,
         "weight_g": 90,
         "polling_hz": 125,
         "buttons": 3,
@@ -47091,51 +47091,6 @@
         "cb_score": 72.2
       },
       {
-        "slug": "babylove-windeln-premium-gr-8-18-kg-monatspack-112-st",
-        "category_id": "diapers",
-        "name": "babylove Windeln Premium Gr. 8 (18+ kg) Monatspack, 112 St",
-        "brand": "babylove",
-        "price_brl": 21.45,
-        "regular_price_brl": 21.45,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "href": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "specs": {
-          "brand": "babylove",
-          "size": "Gr. 8",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 112,
-          "price_per_unit": 0.19,
-          "summary": "babylove • Gr. 8 • Tape (Classic) • 112 St • € 0.19/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-02",
-            "price": 21.45,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 19.3,
-          "min_all_time": 21.45,
-          "min_90d": 21.45,
-          "avg_30d": 21.45,
-          "avg_90d": 21.45,
-          "median_180d": 21.45,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 2.15,
-          "status": "normal"
-        },
-        "overall_score": 79.4,
-        "cb_score": 69.6
-      },
-      {
         "slug": "pampers-baby-dry-windeln-gr-2-4-8-kg-big-pack-98-st",
         "category_id": "diapers",
         "name": "Pampers baby-dry Windeln Gr. 2 (4-8 kg) Big Pack, 98 St",
@@ -47896,14 +47851,59 @@
         },
         "overall_score": 72.2,
         "cb_score": 63.9
+      },
+      {
+        "slug": "pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack-82-st",
+        "category_id": "diapers",
+        "name": "Pampers premium protection Windeln Gr. 2 (4-8 kg) Big Pack, 82 St",
+        "brand": "Pampers premium protection",
+        "price_brl": 19.95,
+        "regular_price_brl": 19.95,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "href": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "specs": {
+          "brand": "Pampers premium protection",
+          "size": "Gr. 2",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 82,
+          "price_per_unit": 0.24,
+          "summary": "Pampers premium protection • Gr. 2 • Tape (Classic) • 82 St • € 0.24/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-02",
+            "price": 19.95,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 17.95,
+          "min_all_time": 19.95,
+          "min_90d": 19.95,
+          "avg_30d": 19.95,
+          "avg_90d": 19.95,
+          "median_180d": 19.95,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 2.0,
+          "status": "normal"
+        },
+        "overall_score": 76.3,
+        "cb_score": 66.0
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "20:08:46",
-    "last_sitewise_test_at": "2026-12-02 20:08:46",
+    "scanned_at": "20:17:39",
+    "last_sitewise_test_at": "2026-12-02 20:17:40",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -47931,7 +47931,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.1,
+        "age_hours": 28.3,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -47972,7 +47972,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.4,
+        "age_hours": 22.5,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-flip8-256gb",
         "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -48010,7 +48010,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.3,
+        "age_hours": 28.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48048,7 +48048,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.8,
+        "age_hours": 28.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48086,7 +48086,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.2,
+        "age_hours": 34.3,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48124,7 +48124,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.7,
+        "age_hours": 34.8,
         "matched_kind": "smartphone",
         "matched_slug": "google-pixel-10-128gb",
         "matched_name": "Google Pixel 10 128GB",
@@ -48162,7 +48162,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.9,
+        "age_hours": 35.1,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48200,7 +48200,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.4,
+        "age_hours": 36.5,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48238,7 +48238,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.5,
+        "age_hours": 36.6,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s26-fe-128gb",
         "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -48276,7 +48276,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.8,
+        "age_hours": 36.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48314,7 +48314,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48352,7 +48352,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.7,
+        "age_hours": 43.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48393,7 +48393,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.1,
+        "age_hours": 8.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -48445,7 +48445,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.9,
+        "age_hours": 19.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -48550,7 +48550,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.4,
+        "age_hours": 2.5,
         "requires_coupon": false,
         "promo_price_brl": 69.9,
         "is_expired": false
@@ -48575,7 +48575,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.1,
+        "age_hours": 7.3,
         "requires_coupon": false,
         "promo_price_brl": 13.97,
         "is_expired": false
@@ -48600,7 +48600,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.1,
+        "age_hours": 8.2,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -48627,7 +48627,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 8.7,
+        "age_hours": 8.9,
         "requires_coupon": true,
         "promo_price_brl": 229.62,
         "is_expired": false
@@ -48652,7 +48652,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.1,
+        "age_hours": 13.3,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -48677,7 +48677,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.6,
+        "age_hours": 13.7,
         "requires_coupon": false,
         "promo_price_brl": 17.98,
         "is_expired": false
@@ -48702,7 +48702,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 14.0,
+        "age_hours": 14.2,
         "requires_coupon": false,
         "promo_price_brl": 1294.42,
         "is_expired": false
@@ -48727,7 +48727,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.9,
+        "age_hours": 19.0,
         "requires_coupon": false,
         "promo_price_brl": 139.99,
         "deal_status_reason": "Oferta antiga (6.3h) sem confirmação de estoque ativo na SharkNinja",
@@ -48754,7 +48754,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 22.1,
+        "age_hours": 22.3,
         "requires_coupon": true,
         "promo_price_brl": 307.99,
         "is_expired": false
@@ -48779,7 +48779,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.4,
+        "age_hours": 22.5,
         "requires_coupon": false,
         "promo_price_brl": 757.01,
         "deal_status_reason": "Oferta antiga (13.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -48806,7 +48806,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.5,
+        "age_hours": 24.6,
         "requires_coupon": false,
         "promo_price_brl": 279.0,
         "is_expired": false
@@ -48831,7 +48831,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.0,
+        "age_hours": 26.1,
         "requires_coupon": true,
         "promo_price_brl": 410.99,
         "is_expired": false
@@ -48856,7 +48856,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.1,
+        "age_hours": 28.3,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -48894,7 +48894,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.3,
+        "age_hours": 28.4,
         "requires_coupon": true,
         "promo_price_brl": 627.47,
         "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Back Market",
@@ -48921,7 +48921,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 28.6,
+        "age_hours": 28.8,
         "requires_coupon": true,
         "promo_price_brl": 795.62,
         "is_expired": false
@@ -48946,37 +48946,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.8,
+        "age_hours": 28.9,
         "requires_coupon": true,
         "promo_price_brl": 1012.7,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
         "is_expired": true,
         "coupon_status": "unverified"
-      },
-      {
-        "post_id": "mydealz_de/2886783",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Lenovo",
-        "post_url": "https://www.mydealz.de/share-deal/2886783",
-        "timestamp": "2026-12-01T09:54:08+00:00",
-        "title": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo)",
-        "head_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) 847.10 €",
-        "raw_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) - Lenovo - 847.10 €",
-        "price_brl": 847.1,
-        "raw_price_brl": 1273.01,
-        "discount_applied": 425.91,
-        "coupon_code": "CYBER",
-        "coupon_info": "Code: CYBER",
-        "buy_url": "https://www.mydealz.de/share-deal/2886783",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 34.2,
-        "requires_coupon": true,
-        "promo_price_brl": 847.1,
-        "is_expired": false
       },
       {
         "post_id": "dealabs_fr/3476046",
@@ -48998,12 +48973,37 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.2,
+        "age_hours": 34.3,
         "requires_coupon": false,
         "promo_price_brl": 749.0,
         "deal_status_reason": "Oferta antiga (20.9h) sem confirmação de estoque ativo na Sosh",
         "is_expired": true,
         "coupon_status": "none"
+      },
+      {
+        "post_id": "mydealz_de/2886783",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Lenovo",
+        "post_url": "https://www.mydealz.de/share-deal/2886783",
+        "timestamp": "2026-12-01T09:54:08+00:00",
+        "title": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo)",
+        "head_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) 847.10 €",
+        "raw_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) - Lenovo - 847.10 €",
+        "price_brl": 847.1,
+        "raw_price_brl": 1273.01,
+        "discount_applied": 425.91,
+        "coupon_code": "CYBER",
+        "coupon_info": "Code: CYBER",
+        "buy_url": "https://www.mydealz.de/share-deal/2886783",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 34.4,
+        "requires_coupon": true,
+        "promo_price_brl": 847.1,
+        "is_expired": false
       },
       {
         "post_id": "dealabs_fr/3476009",
@@ -49025,7 +49025,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.7,
+        "age_hours": 34.8,
         "requires_coupon": false,
         "promo_price_brl": 279.0,
         "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na RED by SFR",
@@ -49052,7 +49052,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.9,
+        "age_hours": 35.1,
         "requires_coupon": false,
         "promo_price_brl": 429.0,
         "deal_status_reason": "Oferta antiga (8.0h) sem confirmação de estoque ativo na Orange",
@@ -49079,7 +49079,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.1,
+        "age_hours": 35.3,
         "requires_coupon": false,
         "promo_price_brl": 238.99,
         "is_expired": false
@@ -49104,7 +49104,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.4,
+        "age_hours": 36.5,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "deal_status_reason": "Oferta antiga (12.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -49131,7 +49131,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.5,
+        "age_hours": 36.6,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -49158,7 +49158,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.8,
+        "age_hours": 36.9,
         "requires_coupon": false,
         "promo_price_brl": 349.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -49185,7 +49185,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.6,
         "requires_coupon": false,
         "promo_price_brl": 749.0,
         "deal_status_reason": "Oferta antiga (15.3h) sem confirmação de estoque ativo na Orange",
@@ -49212,7 +49212,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.7,
+        "age_hours": 43.9,
         "requires_coupon": false,
         "promo_price_brl": 549.0,
         "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na Orange",
@@ -51797,7 +51797,7 @@
           "updated_at": "2026-12-02 14:09:20"
         }
       },
-      "updated_at": "2026-12-02 20:08:46",
+      "updated_at": "2026-12-02 20:17:39",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -52309,11 +52309,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 423,
+          "seen_count": 424,
           "first_seen_ts": 1795974178.0,
           "last_seen_ts": 1796118848.0,
           "sample_info": "Code: CYBER",
-          "updated_at": "2026-12-02 20:08:46"
+          "updated_at": "2026-12-02 20:17:39"
         },
         "26CYBER200": {
           "store_key": null,
@@ -52369,11 +52369,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 619,
+          "seen_count": 622,
           "first_seen_ts": 1796139033.0,
           "last_seen_ts": 1796140336.0,
           "sample_info": "Code: 5SPAREN",
-          "updated_at": "2026-12-02 20:08:46"
+          "updated_at": "2026-12-02 20:17:39"
         },
         "ITS2026X390 + PREISOPTIMAL4": {
           "store_key": null,
@@ -52381,11 +52381,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 77,
+          "seen_count": 78,
           "first_seen_ts": 1796210631.0,
           "last_seen_ts": 1796210631.0,
           "sample_info": "Code: ITS2026X390 + PREISOPTIMAL4",
-          "updated_at": "2026-12-02 20:08:46"
+          "updated_at": "2026-12-02 20:17:39"
         },
         "PAYPAL150": {
           "store_key": null,
@@ -52393,11 +52393,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 91,
+          "seen_count": 93,
           "first_seen_ts": 1796162503.0,
           "last_seen_ts": 1796162503.0,
           "sample_info": "Code: PAYPAL150",
-          "updated_at": "2026-12-02 20:08:46"
+          "updated_at": "2026-12-02 20:17:39"
         }
       }
     }
