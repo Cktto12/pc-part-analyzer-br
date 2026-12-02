@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-02 09:49:50",
+  "updated_at": "2026-12-02 09:53:23",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -6853,6 +6853,44 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 48.56,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-ultra-9-285",
+      "name": "Core Ultra 9 285",
+      "tdp_w": 65,
+      "benchmark": 17062,
+      "price_brl": 619.0,
+      "regular_price_brl": 619.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1851",
+      "ddr": "DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-Ultra-9-285-Prozessor/html/product/100101093",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 619.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-Ultra-9-285-Prozessor/html/product/100101093",
+      "offer_title": "Intel® Core™ Ultra 9 285, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/3/9/Intel__Core__Ultra_9_285__Prozessor@@100101093.jpg",
+      "price_stats": {
+        "target_price": 569.48,
+        "min_all_time": 619.0,
+        "min_90d": 619.0,
+        "avg_30d": 619.0,
+        "avg_90d": 619.0,
+        "median_180d": 619.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 49.52,
         "status": "normal"
       }
     },
@@ -40701,7 +40739,7 @@
       "cb_score": 61,
       "specs": {
         "sensor_tier": "Óptico Escritório",
-        "dpi_max": 3200,
+        "dpi_max": 12000,
         "weight_g": 90,
         "polling_hz": 125,
         "buttons": 3,
@@ -51415,6 +51453,51 @@
         "cb_score": 72.2
       },
       {
+        "slug": "babylove-windeln-premium-gr-8-18-kg-monatspack-112-st",
+        "category_id": "diapers",
+        "name": "babylove Windeln Premium Gr. 8 (18+ kg) Monatspack, 112 St",
+        "brand": "babylove",
+        "price_brl": 21.45,
+        "regular_price_brl": 21.45,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "href": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "specs": {
+          "brand": "babylove",
+          "size": "Gr. 8",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 112,
+          "price_per_unit": 0.19,
+          "summary": "babylove • Gr. 8 • Tape (Classic) • 112 St • € 0.19/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-02",
+            "price": 21.45,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 19.3,
+          "min_all_time": 21.45,
+          "min_90d": 21.45,
+          "avg_30d": 21.45,
+          "avg_90d": 21.45,
+          "median_180d": 21.45,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 2.15,
+          "status": "normal"
+        },
+        "overall_score": 79.4,
+        "cb_score": 69.6
+      },
+      {
         "slug": "pampers-baby-dry-windeln-gr-2-4-8-kg-big-pack-98-st",
         "category_id": "diapers",
         "name": "Pampers baby-dry Windeln Gr. 2 (4-8 kg) Big Pack, 98 St",
@@ -52175,59 +52258,14 @@
         },
         "overall_score": 72.2,
         "cb_score": 63.9
-      },
-      {
-        "slug": "pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack-82-st",
-        "category_id": "diapers",
-        "name": "Pampers premium protection Windeln Gr. 2 (4-8 kg) Big Pack, 82 St",
-        "brand": "Pampers premium protection",
-        "price_brl": 19.95,
-        "regular_price_brl": 19.95,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "href": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "specs": {
-          "brand": "Pampers premium protection",
-          "size": "Gr. 2",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 82,
-          "price_per_unit": 0.24,
-          "summary": "Pampers premium protection • Gr. 2 • Tape (Classic) • 82 St • € 0.24/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-02",
-            "price": 19.95,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 17.95,
-          "min_all_time": 19.95,
-          "min_90d": 19.95,
-          "avg_30d": 19.95,
-          "avg_90d": 19.95,
-          "median_180d": 19.95,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 2.0,
-          "status": "normal"
-        },
-        "overall_score": 76.3,
-        "cb_score": 66.0
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "09:49:53",
-    "last_sitewise_test_at": "2026-12-02 09:49:53",
+    "scanned_at": "09:53:25",
+    "last_sitewise_test_at": "2026-12-02 09:53:25",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -52298,7 +52336,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.7,
+        "age_hours": 25.8,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -52374,7 +52412,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.8,
+        "age_hours": 17.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -52412,7 +52450,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 46.8,
+        "age_hours": 46.9,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -52572,7 +52610,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.6,
+        "age_hours": 24.7,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -52762,7 +52800,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.4,
+        "age_hours": 33.5,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -52800,7 +52838,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.5,
+        "age_hours": 33.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -52879,7 +52917,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.5,
+        "age_hours": 8.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -53009,7 +53047,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.8,
+        "age_hours": 2.9,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -53059,7 +53097,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.7,
+        "age_hours": 3.8,
         "requires_coupon": false,
         "promo_price_brl": 1294.42,
         "is_expired": false
@@ -53084,7 +53122,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.5,
+        "age_hours": 8.6,
         "requires_coupon": false,
         "promo_price_brl": 139.99,
         "deal_status_reason": "Oferta antiga (6.3h) sem confirmação de estoque ativo na SharkNinja",
@@ -53111,7 +53149,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.8,
+        "age_hours": 17.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -53149,7 +53187,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 18.3,
+        "age_hours": 18.4,
         "requires_coupon": true,
         "promo_price_brl": 795.62,
         "is_expired": false
@@ -53182,31 +53220,6 @@
         "coupon_status": "unverified"
       },
       {
-        "post_id": "mydealz_de/2886783",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Lenovo",
-        "post_url": "https://www.mydealz.de/share-deal/2886783",
-        "timestamp": "2026-12-01T09:54:08+00:00",
-        "title": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo)",
-        "head_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) 847.10 €",
-        "raw_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) - Lenovo - 847.10 €",
-        "price_brl": 847.1,
-        "raw_price_brl": 1273.01,
-        "discount_applied": 425.91,
-        "coupon_code": "CYBER",
-        "coupon_info": "Code: CYBER",
-        "buy_url": "https://www.mydealz.de/share-deal/2886783",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 23.9,
-        "requires_coupon": true,
-        "promo_price_brl": 847.1,
-        "is_expired": false
-      },
-      {
         "post_id": "dealabs_fr/3476046",
         "channel_id": "dealabs_fr",
         "channel_name": "Dealabs FR",
@@ -53232,6 +53245,31 @@
         "deal_status_reason": "Oferta antiga (20.9h) sem confirmação de estoque ativo na Sosh",
         "is_expired": true,
         "coupon_status": "none"
+      },
+      {
+        "post_id": "mydealz_de/2886783",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Lenovo",
+        "post_url": "https://www.mydealz.de/share-deal/2886783",
+        "timestamp": "2026-12-01T09:54:08+00:00",
+        "title": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo)",
+        "head_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) 847.10 €",
+        "raw_text": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo) - Lenovo - 847.10 €",
+        "price_brl": 847.1,
+        "raw_price_brl": 1273.01,
+        "discount_applied": 425.91,
+        "coupon_code": "CYBER",
+        "coupon_info": "Code: CYBER",
+        "buy_url": "https://www.mydealz.de/share-deal/2886783",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 24.0,
+        "requires_coupon": true,
+        "promo_price_brl": 847.1,
+        "is_expired": false
       },
       {
         "post_id": "dealabs_fr/3476009",
@@ -53280,7 +53318,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.6,
+        "age_hours": 24.7,
         "requires_coupon": false,
         "promo_price_brl": 429.0,
         "deal_status_reason": "Oferta antiga (8.0h) sem confirmação de estoque ativo na Orange",
@@ -53307,7 +53345,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.8,
+        "age_hours": 24.9,
         "requires_coupon": false,
         "promo_price_brl": 238.99,
         "is_expired": false
@@ -53332,7 +53370,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.7,
+        "age_hours": 25.8,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -53478,7 +53516,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.4,
+        "age_hours": 33.5,
         "requires_coupon": false,
         "promo_price_brl": 549.0,
         "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na Orange",
@@ -53505,7 +53543,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.5,
+        "age_hours": 33.6,
         "requires_coupon": true,
         "promo_price_brl": 429.0,
         "deal_status_reason": "Oferta antiga (6.5h) sem confirmação de estoque ativo na Orange",
@@ -53647,7 +53685,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.1,
+        "age_hours": 45.2,
         "requires_coupon": false,
         "promo_price_brl": 85.74,
         "is_expired": false
@@ -53697,7 +53735,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 46.8,
+        "age_hours": 46.9,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p-wifi-motherboard-amd-x870-socket-am5-ddr5",
         "matched_name": "ASUS Prime X870-P WiFi motherboard, AMD X870, Socket AM5, DDR5",
@@ -53783,7 +53821,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.8,
+        "age_hours": 47.9,
         "requires_coupon": false,
         "promo_price_brl": 499.0,
         "is_expired": false
@@ -56270,7 +56308,7 @@
           "updated_at": "2026-12-02 07:33:33"
         }
       },
-      "updated_at": "2026-12-02 09:49:53",
+      "updated_at": "2026-12-02 09:53:25",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -56818,11 +56856,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 332,
+          "seen_count": 333,
           "first_seen_ts": 1795974178.0,
           "last_seen_ts": 1796118848.0,
           "sample_info": "Code: CYBER",
-          "updated_at": "2026-12-02 09:49:53"
+          "updated_at": "2026-12-02 09:53:25"
         },
         "26CYBER200": {
           "store_key": null,
@@ -56830,11 +56868,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 446,
+          "seen_count": 447,
           "first_seen_ts": 1796051065.0,
           "last_seen_ts": 1796051065.0,
           "sample_info": "Code: 26CYBER200",
-          "updated_at": "2026-12-02 09:49:53"
+          "updated_at": "2026-12-02 09:53:25"
         },
         "26CYBER150": {
           "store_key": null,
@@ -56842,11 +56880,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 699,
+          "seen_count": 700,
           "first_seen_ts": 1796053588.0,
           "last_seen_ts": 1796084404.0,
           "sample_info": "Code: 26CYBER150",
-          "updated_at": "2026-12-02 09:49:53"
+          "updated_at": "2026-12-02 09:53:25"
         },
         "CHD26": {
           "store_key": null,
@@ -56878,11 +56916,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 365,
+          "seen_count": 367,
           "first_seen_ts": 1796139033.0,
           "last_seen_ts": 1796139033.0,
           "sample_info": "Code: 5SPAREN",
-          "updated_at": "2026-12-02 09:49:53"
+          "updated_at": "2026-12-02 09:53:25"
         }
       }
     }
