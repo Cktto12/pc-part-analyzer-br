@@ -7,8 +7,59 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-02 16:06:24",
+  "updated_at": "2026-12-02 16:13:36",
   "gpus": [
+    {
+      "slug": "arc-a380",
+      "name": "Arc A380",
+      "href": "https://www.caseking.de/en/asrock-arc-a380-challenger-itx-6gb-6144-mb-gddr6/GCAR-009.html",
+      "brand": "Intel",
+      "arch": "Alchemist",
+      "vram_gb": 6,
+      "memory_type": "GDDR6",
+      "bus_bits": 96,
+      "bandwidth_gbs": 186,
+      "fp16_tflops": 8.2,
+      "tdp_w": 75,
+      "price_brl": 239.0,
+      "regular_price_brl": 239.0,
+      "coupon_price_brl": null,
+      "installment_price_brl": 239.0,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/asrock-arc-a380-challenger-itx-6gb-6144-mb-gddr6/GCAR-009.html",
+      "offer_title": "ASRock Arc A380 Challenger ITX 6GB, 6144 MB GDDR6",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwcbff78ab/images/data/product/GCAR/GCAR-009/GCAR-009_6b09f755fe6fad4b43134894837000c5949aaa85.jpg?sw=500",
+      "hb_cb_score": 48,
+      "gaming_score": 806,
+      "ai_score": 533,
+      "local_inf_score": 588,
+      "software_score": 1852,
+      "llm_8b_tok_s": 11.5,
+      "llm_14b_tok_s": 0,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 219.88,
+        "min_all_time": 239.0,
+        "min_90d": 239.0,
+        "avg_30d": 239.0,
+        "avg_90d": 239.0,
+        "median_180d": 239.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 19.12,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 239.0,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
     {
       "slug": "rtx-3050-6gb",
       "name": "RTX 3050 6GB",
@@ -190,6 +241,108 @@
         {
           "date": "2026-12-02",
           "price": 347.87,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "arc-b570",
+      "name": "Arc B570",
+      "href": "https://www.caseking.de/en/asrock-arc-b570-challenger-10gb-oc-graphics-card-10240-mb-gddr6/GCAR-028.html",
+      "brand": "Intel",
+      "arch": "Battlemage",
+      "vram_gb": 10,
+      "memory_type": "GDDR6",
+      "bus_bits": 160,
+      "bandwidth_gbs": 380,
+      "fp16_tflops": 38.0,
+      "tdp_w": 150,
+      "price_brl": 349.9,
+      "regular_price_brl": 349.9,
+      "coupon_price_brl": null,
+      "installment_price_brl": 349.9,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/asrock-arc-b570-challenger-10gb-oc-graphics-card-10240-mb-gddr6/GCAR-028.html",
+      "offer_title": "ASRock Arc B570 Challenger 10GB OC Graphics Card, 10240 MB GDDR6",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwef6303ad/images/data/product/GCAR/GCAR-028/GCAR-028_f5e46139f67abdf6a71ca0ba2376ca9005e22e8d.jpg?sw=500",
+      "hb_cb_score": 89,
+      "gaming_score": 2645,
+      "ai_score": 2525,
+      "local_inf_score": 3117,
+      "software_score": 4267,
+      "llm_8b_tok_s": 44.2,
+      "llm_14b_tok_s": 19.4,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 321.91,
+        "min_all_time": 349.9,
+        "min_90d": 349.9,
+        "avg_30d": 349.9,
+        "avg_90d": 349.9,
+        "median_180d": 349.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 27.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 349.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "arc-b580",
+      "name": "Arc B580",
+      "href": "https://www.caseking.de/en/intel-arc-b580-limited-edition-graphics-card-12288-mb-gddr6/GCIT-003.html",
+      "brand": "Intel",
+      "arch": "Battlemage",
+      "vram_gb": 12,
+      "memory_type": "GDDR6",
+      "bus_bits": 192,
+      "bandwidth_gbs": 456,
+      "fp16_tflops": 46.0,
+      "tdp_w": 190,
+      "price_brl": 409.0,
+      "regular_price_brl": 409.0,
+      "coupon_price_brl": null,
+      "installment_price_brl": 409.0,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/intel-arc-b580-limited-edition-graphics-card-12288-mb-gddr6/GCIT-003.html",
+      "offer_title": "Intel Arc B580 Limited Edition Graphics Card, 12288 MB GDDR6",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwad1f62fa/images/data/product/GCIT/GCIT-003/GCIT-003_30a6c3c7a160382d0a76f1ca6cda8b7c5b97859a.jpg?sw=500",
+      "hb_cb_score": 100,
+      "gaming_score": 3062,
+      "ai_score": 3577,
+      "local_inf_score": 4440,
+      "software_score": 5075,
+      "llm_8b_tok_s": 54.1,
+      "llm_14b_tok_s": 31.4,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 376.28,
+        "min_all_time": 409.0,
+        "min_90d": 409.0,
+        "avg_30d": 409.0,
+        "avg_90d": 409.0,
+        "median_180d": 409.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 32.72,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 409.0,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -11634,6 +11787,114 @@
       ]
     },
     {
+      "slug": "v-color-skywalker-plus-rgb-ddr4-3200-ram-cl22-16-gb-dual-kit-black",
+      "name": "V-Color Skywalker Plus RGB DDR4-3200 RAM, CL22 - 16 GB Dual Kit, black",
+      "memory_type": "DDR4",
+      "capacity_gb": 16,
+      "speed_mtps": 3200,
+      "tdp_w": 8,
+      "price_brl": 159.9,
+      "regular_price_brl": 159.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-skywalker-plus-rgb-ddr4-3200-ram-cl22-16-gb-dual-kit-black/MEVC-050.html",
+      "href": "https://www.caseking.de/en/v-color-skywalker-plus-rgb-ddr4-3200-ram-cl22-16-gb-dual-kit-black/MEVC-050.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw344149ad/images/data/product/MEVC/MEVC-050/MEVC-050_06642d1b4ad3ac170ff48a34d1265b02bd3ba1c2.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 147.11,
+        "min_all_time": 159.9,
+        "min_90d": 159.9,
+        "avg_30d": 159.9,
+        "avg_90d": 159.9,
+        "median_180d": 159.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 12.79,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 159.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-prism-pro-rgb-ddr4-3200-ram-cl16-16-gb-dual-kit-black",
+      "name": "V-Color Prism Pro RGB DDR4-3200 RAM, CL16 - 16 GB Dual Kit, black",
+      "memory_type": "DDR4",
+      "capacity_gb": 16,
+      "speed_mtps": 3200,
+      "tdp_w": 8,
+      "price_brl": 169.9,
+      "regular_price_brl": 169.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-16-gb-dual-kit-black/MEVC-058.html",
+      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-16-gb-dual-kit-black/MEVC-058.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw8e3b33e6/images/data/product/MEVC/MEVC-058/MEVC-058_8449020f61b226410faaba30f44ec9ee8a125754.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 156.31,
+        "min_all_time": 169.9,
+        "min_90d": 169.9,
+        "avg_30d": 169.9,
+        "avg_90d": 169.9,
+        "median_180d": 169.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 13.59,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 169.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-prism-pro-rgb-ddr4-3600-ram-cl18-16-gb-dual-kit-black",
+      "name": "V-Color Prism Pro RGB DDR4-3600 RAM, CL18 - 16 GB Dual Kit, black",
+      "memory_type": "DDR4",
+      "capacity_gb": 16,
+      "speed_mtps": 3600,
+      "tdp_w": 8,
+      "price_brl": 179.9,
+      "regular_price_brl": 179.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3600-ram-cl18-16-gb-dual-kit-black/MEVC-059.html",
+      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3600-ram-cl18-16-gb-dual-kit-black/MEVC-059.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw44dae71b/images/data/product/MEVC/MEVC-059/MEVC-059_8449020f61b226410faaba30f44ec9ee8a125754.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 165.51,
+        "min_all_time": 179.9,
+        "min_90d": 179.9,
+        "avg_30d": 179.9,
+        "avg_90d": 179.9,
+        "median_180d": 179.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 14.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 179.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "g-skill-dimm-32-gb-ddr4-3200-2x-16-gb-dual-kit",
       "name": "G.Skill DIMM 32 GB DDR4-3200 (2x 16 GB) Dual-Kit",
       "memory_type": "DDR4",
@@ -11940,6 +12201,114 @@
       ]
     },
     {
+      "slug": "v-color-skywalker-plus-rgb-ddr4-3200-ram-cl22-32-gb-dual-kit-black",
+      "name": "V-Color Skywalker Plus RGB DDR4-3200 RAM, CL22 - 32 GB Dual Kit, black",
+      "memory_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mtps": 3200,
+      "tdp_w": 8,
+      "price_brl": 279.9,
+      "regular_price_brl": 279.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-skywalker-plus-rgb-ddr4-3200-ram-cl22-32-gb-dual-kit-black/MEVC-051.html",
+      "href": "https://www.caseking.de/en/v-color-skywalker-plus-rgb-ddr4-3200-ram-cl22-32-gb-dual-kit-black/MEVC-051.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw7a39d977/images/data/product/MEVC/MEVC-051/MEVC-051_06642d1b4ad3ac170ff48a34d1265b02bd3ba1c2.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 257.51,
+        "min_all_time": 279.9,
+        "min_90d": 279.9,
+        "avg_30d": 279.9,
+        "avg_90d": 279.9,
+        "median_180d": 279.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 22.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 279.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black",
+      "name": "V-Color Prism Pro RGB DDR4-3200 RAM, CL16 - 32 GB Dual Kit, black",
+      "memory_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mtps": 3200,
+      "tdp_w": 8,
+      "price_brl": 279.9,
+      "regular_price_brl": 279.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black/MEVC-060.html",
+      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-32-gb-dual-kit-black/MEVC-060.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwf3f091f0/images/data/product/MEVC/MEVC-060/MEVC-060_8449020f61b226410faaba30f44ec9ee8a125754.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 257.51,
+        "min_all_time": 279.9,
+        "min_90d": 279.9,
+        "avg_30d": 279.9,
+        "avg_90d": 279.9,
+        "median_180d": 279.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 22.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 279.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-prism-pro-rgb-ddr4-3600-ram-cl18-32-gb-dual-kit-black",
+      "name": "V-Color Prism Pro RGB DDR4-3600 RAM, CL18 - 32 GB Dual Kit, black",
+      "memory_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mtps": 3600,
+      "tdp_w": 8,
+      "price_brl": 289.9,
+      "regular_price_brl": 289.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3600-ram-cl18-32-gb-dual-kit-black/MEVC-061.html",
+      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3600-ram-cl18-32-gb-dual-kit-black/MEVC-061.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw6d674541/images/data/product/MEVC/MEVC-061/MEVC-061_8449020f61b226410faaba30f44ec9ee8a125754.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 266.71,
+        "min_all_time": 289.9,
+        "min_90d": 289.9,
+        "avg_30d": 289.9,
+        "avg_90d": 289.9,
+        "median_180d": 289.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 23.19,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 289.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "patriot-dimm-16-gb-ddr5-6000",
       "name": "Patriot DIMM 16 GB DDR5-6000",
       "memory_type": "DDR5",
@@ -12013,6 +12382,42 @@
           "date": "2026-12-02",
           "price": 293.0,
           "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-16-gb-dual-kit-2-x-8-gb-white",
+      "name": "V-Color Manta XSky RGB DDR5-6000 RAM, CL30, EXPO - 16 GB Dual Kit, 2 x 8 GB, white",
+      "memory_type": "DDR5",
+      "capacity_gb": 16,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 299.9,
+      "regular_price_brl": 299.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-16-gb-dual-kit-2-x-8-gb-white/MEVC-049.html",
+      "href": "https://www.caseking.de/en/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-16-gb-dual-kit-2-x-8-gb-white/MEVC-049.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw91668614/images/data/product/MEVC/MEVC-049/MEVC-049_5ee3117fc1adac0b73e976c07602a8a4b06b79fe.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 275.91,
+        "min_all_time": 299.9,
+        "min_90d": 299.9,
+        "avg_30d": 299.9,
+        "avg_90d": 299.9,
+        "median_180d": 299.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 23.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 299.9,
+          "store": "Caseking DE",
           "eu_live": true
         }
       ]
@@ -12918,6 +13323,258 @@
       ]
     },
     {
+      "slug": "v-color-prism-pro-rgb-ddr4-3200-ram-cl16-64-gb-dual-kit-silver",
+      "name": "V-Color Prism Pro RGB DDR4-3200 RAM, CL16 - 64 GB Dual Kit, silver",
+      "memory_type": "DDR4",
+      "capacity_gb": 64,
+      "speed_mtps": 3200,
+      "tdp_w": 8,
+      "price_brl": 529.9,
+      "regular_price_brl": 529.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-64-gb-dual-kit-silver/MEVC-062.html",
+      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3200-ram-cl16-64-gb-dual-kit-silver/MEVC-062.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwce0c72d2/images/data/product/MEVC/MEVC-062/MEVC-062_59cef11dfaffcbf2242ad471601b0804acf3972b.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 487.51,
+        "min_all_time": 529.9,
+        "min_90d": 529.9,
+        "avg_30d": 529.9,
+        "avg_90d": 529.9,
+        "median_180d": 529.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 42.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 529.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-prism-pro-rgb-ddr4-3600-ram-cl18-64-gb-dual-kit-silver",
+      "name": "V-Color Prism Pro RGB DDR4-3600 RAM, CL18 - 64 GB Dual Kit, silver",
+      "memory_type": "DDR4",
+      "capacity_gb": 64,
+      "speed_mtps": 3600,
+      "tdp_w": 8,
+      "price_brl": 549.9,
+      "regular_price_brl": 549.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3600-ram-cl18-64-gb-dual-kit-silver/MEVC-063.html",
+      "href": "https://www.caseking.de/en/v-color-prism-pro-rgb-ddr4-3600-ram-cl18-64-gb-dual-kit-silver/MEVC-063.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw3a28bd8e/images/data/product/MEVC/MEVC-063/MEVC-063_59cef11dfaffcbf2242ad471601b0804acf3972b.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 505.91,
+        "min_all_time": 549.9,
+        "min_90d": 549.9,
+        "avg_30d": 549.9,
+        "avg_90d": 549.9,
+        "median_180d": 549.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 43.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 549.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-manta-xsky-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black",
+      "name": "V-Color Manta XSky DDR5-6000 RAM, CL30, EXPO - 32 GB Dual-Kit, Black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 569.9,
+      "regular_price_brl": 569.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-manta-xsky-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black/MEVC-022.html",
+      "href": "https://www.caseking.de/en/v-color-manta-xsky-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black/MEVC-022.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwad13c528/images/data/product/MEVC/MEVC-022/MEVC-022_db64110de881284be1c2c5f66f1031097e1d17e8.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 524.31,
+        "min_all_time": 569.9,
+        "min_90d": 569.9,
+        "avg_30d": 569.9,
+        "avg_90d": 569.9,
+        "median_180d": 569.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 45.59,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 569.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "patriot-viper-venom-ddr5-6000-ram-cl36-xmp-3-0-and-expo-32gb-dual-kit-black",
+      "name": "Patriot Viper Venom DDR5-6000 RAM, CL36, XMP 3.0 and EXPO - 32GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 569.9,
+      "regular_price_brl": 569.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/patriot-viper-venom-ddr5-6000-ram-cl36-xmp-3.0-and-expo-32gb-dual-kit-black/MEPM-088.html",
+      "href": "https://www.caseking.de/en/patriot-viper-venom-ddr5-6000-ram-cl36-xmp-3.0-and-expo-32gb-dual-kit-black/MEPM-088.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw9e0d3178/images/data/product/MEPM/MEPM-088/MEPM-088_a52b58689fc4d0f2ed0979a47278497645a6b58d.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 524.31,
+        "min_all_time": 569.9,
+        "min_90d": 569.9,
+        "avg_30d": 569.9,
+        "avg_90d": 569.9,
+        "median_180d": 569.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 45.59,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 569.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-manta-xot1-oled-rgb-ddr5-6000-ram-cl30-expo-ull-32-gb-dual-kit-white",
+      "name": "V-Color Manta XOT1 OLED RGB DDR5-6000 RAM, CL30, EXPO ULL - 32 GB Dual Kit, white",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 579.9,
+      "regular_price_brl": 579.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-manta-xot1-oled-rgb-ddr5-6000-ram-cl30-expo-ull-32-gb-dual-kit-white/MEVC-055.html",
+      "href": "https://www.caseking.de/en/v-color-manta-xot1-oled-rgb-ddr5-6000-ram-cl30-expo-ull-32-gb-dual-kit-white/MEVC-055.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw0b1141f5/images/data/product/MEVC/MEVC-055/MEVC-055_b41b5aa5d1a8a8670aef9e709147e69ee0b45afd.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 533.51,
+        "min_all_time": 579.9,
+        "min_90d": 579.9,
+        "avg_30d": 579.9,
+        "avg_90d": 579.9,
+        "median_180d": 579.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 46.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 579.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-urbane-v-rgb-ddr5-6000-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV URBANE V RGB DDR5-6000 RAM, CL30, XMP 3.0 & EXPO - 32 GB Dual Kit, Black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 589.9,
+      "regular_price_brl": 589.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-058.html",
+      "href": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-058.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw3d4fdffb/images/data/product/MEKV/MEKV-058/MEKV-058_3fa0b5f1fea812546f52133a745d0ea262b83073.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 542.71,
+        "min_all_time": 589.9,
+        "min_90d": 589.9,
+        "avg_30d": 589.9,
+        "avg_90d": 589.9,
+        "median_180d": 589.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 47.19,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 589.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-urbane-v-rgb-ddr5-6000-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-white",
+      "name": "KLEVV URBANE V RGB DDR5-6000 RAM, CL30, XMP 3.0 & EXPO - 32 GB Dual Kit, white",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 589.9,
+      "regular_price_brl": 589.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-059.html",
+      "href": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-059.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw816c4670/images/data/product/MEKV/MEKV-059/MEKV-059_cacd5edc6040400c7eaf7e7ead112470eb45ce87.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 542.71,
+        "min_all_time": 589.9,
+        "min_90d": 589.9,
+        "avg_30d": 589.9,
+        "avg_90d": 589.9,
+        "median_180d": 589.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 47.19,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 589.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "corsair-dimm-32-gb-ddr5-6000-2x-16-gb-dual-kit",
       "name": "Corsair DIMM 32 GB DDR5-6000 (2x 16 GB) Dual-Kit",
       "memory_type": "DDR5",
@@ -13117,6 +13774,78 @@
           "date": "2026-12-02",
           "price": 595.0,
           "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-urbane-v-rgb-ddr5-6000-ram-cl28-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV URBANE V RGB DDR5-6000 RAM, CL28, XMP 3.0 & EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 599.9,
+      "regular_price_brl": 599.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-056.html",
+      "href": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-056.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwc69d6591/images/data/product/MEKV/MEKV-056/MEKV-056_3fa0b5f1fea812546f52133a745d0ea262b83073.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 551.91,
+        "min_all_time": 599.9,
+        "min_90d": 599.9,
+        "avg_30d": 599.9,
+        "avg_90d": 599.9,
+        "median_180d": 599.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 47.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 599.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black",
+      "name": "V-Color Manta XSky RGB DDR5-6000 RAM, CL30, EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 599.9,
+      "regular_price_brl": 599.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black/MEVC-002.html",
+      "href": "https://www.caseking.de/en/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black/MEVC-002.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw3d20a6c9/images/data/product/MEVC/MEVC-002/MEVC-002_1894a1b4697c4f17a7f54cee418236ba603089a5.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 551.91,
+        "min_all_time": 599.9,
+        "min_90d": 599.9,
+        "avg_30d": 599.9,
+        "avg_90d": 599.9,
+        "median_180d": 599.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 47.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 599.9,
+          "store": "Caseking DE",
           "eu_live": true
         }
       ]
@@ -13458,6 +14187,42 @@
       ]
     },
     {
+      "slug": "klevv-fit-v-ddr5-6000-ram-cl28-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV FIT V DDR5-6000 RAM, CL28, XMP 3.0 & EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 606.36,
+      "regular_price_brl": 606.36,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-fit-v-ddr5-6000-ram-cl28-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-051.html",
+      "href": "https://www.caseking.de/en/klevv-fit-v-ddr5-6000-ram-cl28-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-051.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw0395b1cf/images/data/product/MEKV/MEKV-051/MEKV-051_f62ca1ed4ca11ade8eee949759c2e2653982ed47.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 557.85,
+        "min_all_time": 606.36,
+        "min_90d": 606.36,
+        "avg_30d": 606.36,
+        "avg_90d": 606.36,
+        "median_180d": 606.36,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 48.51,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 606.36,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "klevv-fit-v-ddr5-6000-ram-cl28-xmp-3-0-expo-32-gb-dual-kit-white",
       "name": "KLEVV FIT V DDR5-6000 RAM, CL28, XMP 3.0 & EXPO - 32 GB Dual Kit, white",
       "memory_type": "DDR5",
@@ -13500,6 +14265,114 @@
         {
           "date": "2026-12-02",
           "price": 606.36,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-fit-v-ddr5-6000-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV FIT V DDR5-6000 RAM, CL30, XMP 3.0 & EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 606.48,
+      "regular_price_brl": 606.48,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-fit-v-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-053.html",
+      "href": "https://www.caseking.de/en/klevv-fit-v-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-053.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw7a50c701/images/data/product/MEKV/MEKV-053/MEKV-053_f62ca1ed4ca11ade8eee949759c2e2653982ed47.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 557.96,
+        "min_all_time": 606.48,
+        "min_90d": 606.48,
+        "avg_30d": 606.48,
+        "avg_90d": 606.48,
+        "median_180d": 606.48,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 48.52,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 606.48,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-cras-v-rgb-ddr5-6000-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV CRAS V RGB DDR5-6000 RAM, CL30, XMP 3.0, EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 615.77,
+      "regular_price_brl": 615.77,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6000-ram-cl30-xmp-3.0-expo-32-gb-dual-kit-black/MEKV-036.html",
+      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6000-ram-cl30-xmp-3.0-expo-32-gb-dual-kit-black/MEKV-036.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwcb63760b/images/data/product/MEKV/MEKV-036/MEKV-036_3cb5bd2238e98f0974c47e2133f5bcf4ff4aaf03.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 566.51,
+        "min_all_time": 615.77,
+        "min_90d": 615.77,
+        "avg_30d": 615.77,
+        "avg_90d": 615.77,
+        "median_180d": 615.77,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 49.26,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 615.77,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-fit-v-ddr5-6400-ram-cl30-xmp-expo-32-gb-dual-kit-black",
+      "name": "KLEVV FIT V DDR5-6400 RAM, CL30, XMP & EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6400,
+      "tdp_w": 8,
+      "price_brl": 616.37,
+      "regular_price_brl": 616.37,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-fit-v-ddr5-6400-ram-cl30-xmp-and-expo-32-gb-dual-kit-black/MEKV-054.html",
+      "href": "https://www.caseking.de/en/klevv-fit-v-ddr5-6400-ram-cl30-xmp-and-expo-32-gb-dual-kit-black/MEKV-054.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwe17a6470/images/data/product/MEKV/MEKV-054/MEKV-054_f62ca1ed4ca11ade8eee949759c2e2653982ed47.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 567.06,
+        "min_all_time": 616.37,
+        "min_90d": 616.37,
+        "avg_30d": 616.37,
+        "avg_90d": 616.37,
+        "median_180d": 616.37,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 49.31,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 616.37,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -13662,6 +14535,42 @@
       ]
     },
     {
+      "slug": "klevv-urbane-v-rgb-ddr5-6000-ram-cl28-xmp-3-0-expo-32-gb-dual-kit-white",
+      "name": "KLEVV URBANE V RGB DDR5-6000 RAM, CL28, XMP 3.0 & EXPO - 32 GB Dual Kit, white",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 624.33,
+      "regular_price_brl": 624.33,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-057.html",
+      "href": "https://www.caseking.de/en/klevv-urbane-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-057.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwe7ae6912/images/data/product/MEKV/MEKV-057/MEKV-057_cacd5edc6040400c7eaf7e7ead112470eb45ce87.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 574.38,
+        "min_all_time": 624.33,
+        "min_90d": 624.33,
+        "avg_30d": 624.33,
+        "avg_90d": 624.33,
+        "median_180d": 624.33,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 49.95,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 624.33,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "g-skill-dimm-32-gb-ddr5-6000-2x-16-gb-dual-kit",
       "name": "G.Skill DIMM 32 GB DDR5-6000 (2x 16 GB) Dual-Kit",
       "memory_type": "DDR5",
@@ -13735,6 +14644,78 @@
           "date": "2026-12-02",
           "price": 627.0,
           "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-cras-v-rgb-ddr5-6000-ram-cl28-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV CRAS V RGB DDR5-6000 RAM, CL28, XMP 3.0, EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 629.9,
+      "regular_price_brl": 629.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-expo-32-gb-dual-kit-black/MEKV-034.html",
+      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6000-ram-cl28-xmp-3.0-expo-32-gb-dual-kit-black/MEKV-034.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dweb03dd97/images/data/product/MEKV/MEKV-034/MEKV-034_3cb5bd2238e98f0974c47e2133f5bcf4ff4aaf03.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 579.51,
+        "min_all_time": 629.9,
+        "min_90d": 629.9,
+        "avg_30d": 629.9,
+        "avg_90d": 629.9,
+        "median_180d": 629.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 50.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 629.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-manta-xsky-rgb-ddr5-6000-ram-cl28-expo-32-gb-dual-kit-black",
+      "name": "V-Color Manta XSky RGB DDR5-6000 RAM, CL28, EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 629.9,
+      "regular_price_brl": 629.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-manta-xsky-rgb-ddr5-6000-ram-cl28-expo-32-gb-dual-kit-black/MEVC-011.html",
+      "href": "https://www.caseking.de/en/v-color-manta-xsky-rgb-ddr5-6000-ram-cl28-expo-32-gb-dual-kit-black/MEVC-011.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwe1effcaf/images/data/product/MEVC/MEVC-011/MEVC-011_900e4cbd61cb3a1bd73e1c16b91ae63eb9ac60a7.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 579.51,
+        "min_all_time": 629.9,
+        "min_90d": 629.9,
+        "avg_30d": 629.9,
+        "avg_90d": 629.9,
+        "median_180d": 629.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 50.39,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 629.9,
+          "store": "Caseking DE",
           "eu_live": true
         }
       ]
@@ -13866,6 +14847,78 @@
       ]
     },
     {
+      "slug": "klevv-cras-v-rgb-ddr5-6400-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-black",
+      "name": "KLEVV CRAS V RGB DDR5-6400 RAM, CL30, XMP 3.0, EXPO - 32 GB Dual Kit, black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6400,
+      "tdp_w": 8,
+      "price_brl": 638.74,
+      "regular_price_brl": 638.74,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6400-ram-cl30-xmp-3.0-expo-32-gb-dual-kit-black/MEKV-038.html",
+      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-6400-ram-cl30-xmp-3.0-expo-32-gb-dual-kit-black/MEKV-038.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw8b546ae6/images/data/product/MEKV/MEKV-038/MEKV-038_3cb5bd2238e98f0974c47e2133f5bcf4ff4aaf03.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 587.64,
+        "min_all_time": 638.74,
+        "min_90d": 638.74,
+        "avg_30d": 638.74,
+        "avg_90d": 638.74,
+        "median_180d": 638.74,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 51.1,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 638.74,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "v-color-manta-xot1-oled-rgb-ddr5-6000-ram-cl30-expo-ull-32-gb-dual-kit-black",
+      "name": "V-Color Manta XOT1 OLED RGB DDR5-6000 RAM, CL30, EXPO ULL - 32 GB Dual Kit, Black",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 649.9,
+      "regular_price_brl": 649.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/v-color-manta-xot1-oled-rgb-ddr5-6000-ram-cl30-expo-ull-32-gb-dual-kit-black/MEVC-054.html",
+      "href": "https://www.caseking.de/en/v-color-manta-xot1-oled-rgb-ddr5-6000-ram-cl30-expo-ull-32-gb-dual-kit-black/MEVC-054.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw81fcf9a0/images/data/product/MEVC/MEVC-054/MEVC-054_594211aef3dd3054f0c2149835bab0854f6efb3f.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 597.91,
+        "min_all_time": 649.9,
+        "min_90d": 649.9,
+        "avg_30d": 649.9,
+        "avg_90d": 649.9,
+        "median_180d": 649.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 51.99,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 649.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "v-color-manta-xfinity-argb-ddr5-6400-ram-cl32-xmp-expo-32-gb-dual-kit-black",
       "name": "V-Color Manta XFinity+ aRGB DDR5-6400 RAM, CL32, XMP/EXPO - 32 GB Dual Kit, black",
       "memory_type": "DDR5",
@@ -13914,6 +14967,42 @@
         {
           "date": "2026-12-02",
           "price": 649.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "klevv-cras-v-rgb-expo-ddr5-6000-ram-cl30-xmp-3-0-expo-32-gb-dual-kit-white",
+      "name": "KLEVV CRAS V RGB EXPO DDR5-6000 RAM, CL30, XMP 3.0 & EXPO - 32 GB Dual Kit, White",
+      "memory_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mtps": 6000,
+      "tdp_w": 8,
+      "price_brl": 665.53,
+      "regular_price_brl": 665.53,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-047.html",
+      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-expo-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-047.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwe0d96dd2/images/data/product/MEKV/MEKV-047/MEKV-047_f5ca4884b042a9d89c9b9123ffaf8624ddf113fb.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 612.29,
+        "min_all_time": 665.53,
+        "min_90d": 665.53,
+        "avg_30d": 665.53,
+        "avg_90d": 665.53,
+        "median_180d": 665.53,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 53.24,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 665.53,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -14035,294 +15124,6 @@
           "date": "2026-12-02",
           "price": 676.6,
           "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3-0-expo-32-gb-dual-kit-black",
-      "name": "KLEVV CRAS V RGB DDR5-7200 RAM, CL34, XMP 3.0 & EXPO - 32 GB Dual Kit, black",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 7200,
-      "tdp_w": 8,
-      "price_brl": 677.84,
-      "regular_price_brl": 677.84,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-041.html",
-      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3.0-and-expo-32-gb-dual-kit-black/MEKV-041.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw354329bb/images/data/product/MEKV/MEKV-041/MEKV-041_3cb5bd2238e98f0974c47e2133f5bcf4ff4aaf03.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 623.61,
-        "min_all_time": 677.84,
-        "min_90d": 677.84,
-        "avg_30d": 677.84,
-        "avg_90d": 677.84,
-        "median_180d": 677.84,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 54.23,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 677.84,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3-0-expo-32-gb-dual-kit-white",
-      "name": "KLEVV CRAS V RGB DDR5-7200 RAM, CL34, XMP 3.0 & EXPO - 32 GB Dual Kit, white",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 7200,
-      "tdp_w": 8,
-      "price_brl": 677.84,
-      "regular_price_brl": 677.84,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-042.html",
-      "href": "https://www.caseking.de/en/klevv-cras-v-rgb-ddr5-7200-ram-cl34-xmp-3.0-and-expo-32-gb-dual-kit-white/MEKV-042.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw440f3036/images/data/product/MEKV/MEKV-042/MEKV-042_f5ca4884b042a9d89c9b9123ffaf8624ddf113fb.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 623.61,
-        "min_all_time": 677.84,
-        "min_90d": 677.84,
-        "avg_30d": 677.84,
-        "avg_90d": 677.84,
-        "median_180d": 677.84,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 54.23,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 677.84,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "v-color-manta-xfinity-argb-ddr5-8000-ram-cl40-expo-32-gb-dual-kit-black",
-      "name": "V-Color Manta XFinity+ aRGB DDR5-8000 RAM, CL40, EXPO - 32 GB Dual Kit, black",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 8000,
-      "tdp_w": 8,
-      "price_brl": 699.9,
-      "regular_price_brl": 699.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/v-color-manta-xfinity-argb-ddr5-8000-ram-cl40-expo-32-gb-dual-kit-black/MEVC-019.html",
-      "href": "https://www.caseking.de/en/v-color-manta-xfinity-argb-ddr5-8000-ram-cl40-expo-32-gb-dual-kit-black/MEVC-019.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw5c21b75d/images/data/product/MEVC/MEVC-019/MEVC-019_4757369cb1df1db7398d6773af880b19e226aec7.png?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 643.91,
-        "min_all_time": 699.9,
-        "min_90d": 699.9,
-        "avg_30d": 699.9,
-        "avg_90d": 699.9,
-        "median_180d": 699.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 55.99,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 699.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "v-color-manta-xfinity-argb-ddr5-6400-ram-cl32-xmp-expo-32-gb-dual-kit-white",
-      "name": "V-Color Manta XFinity+ aRGB DDR5-6400 RAM, CL32, XMP/EXPO - 32 GB Dual Kit, white",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 6400,
-      "tdp_w": 8,
-      "price_brl": 749.9,
-      "regular_price_brl": 749.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/v-color-manta-xfinity-argb-ddr5-6400-ram-cl32-xmp-expo-32-gb-dual-kit-white/MEVC-016.html",
-      "href": "https://www.caseking.de/en/v-color-manta-xfinity-argb-ddr5-6400-ram-cl32-xmp-expo-32-gb-dual-kit-white/MEVC-016.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwbd9d94b0/images/data/product/MEVC/MEVC-016/MEVC-016_5d34abb342cf3a592e76bf5ce0fc334387871515.png?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 689.91,
-        "min_all_time": 749.9,
-        "min_90d": 749.9,
-        "avg_30d": 749.9,
-        "avg_90d": 749.9,
-        "median_180d": 749.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 59.99,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 749.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "adata-dimm-32-gb-ddr5-8000-2x-16-gb-dual-kit",
-      "name": "ADATA DIMM 32 GB DDR5-8000 (2x 16 GB) Dual-Kit",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 8000,
-      "tdp_w": 8,
-      "price_brl": 970.0,
-      "regular_price_brl": 970.0,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/XPG/DIMM-32-GB-DDR5-8000-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/100028613",
-      "href": "https://www.alternate.de/XPG/DIMM-32-GB-DDR5-8000-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/100028613",
-      "image": "https://www.alternate.de/p/200x200/3/1/ADATA_DIMM_32_GB_DDR5_8000__2x_16_GB__Dual_Kit__Arbeitsspeicher@@100028613.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 892.4,
-        "min_all_time": 970.0,
-        "min_90d": 970.0,
-        "avg_30d": 970.0,
-        "avg_90d": 970.0,
-        "median_180d": 970.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 77.6,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 970.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3-0-48gb-dual-kit-silver",
-      "name": "Patriot Viper Gaming RGB XTREME 5 DDR5-6000 RAM, CL 30, Intel XMP 3.0 - 48GB Dual Kit, silver",
-      "memory_type": "DDR5",
-      "capacity_gb": 48,
-      "speed_mtps": 6000,
-      "tdp_w": 8,
-      "price_brl": 1136.29,
-      "regular_price_brl": 1136.29,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silver/MEPM-115.html",
-      "href": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silver/MEPM-115.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw1faeab39/images/data/product/MEPM/MEPM-115/MEPM-115_08290cb2c97c6072c955080c724844a44e07cd2b.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 1045.39,
-        "min_all_time": 1136.29,
-        "min_90d": 1136.29,
-        "avg_30d": 1136.29,
-        "avg_90d": 1136.29,
-        "median_180d": 1136.29,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 90.9,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 1136.29,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "g-skill-dimm-64-gb-ddr5-5200-2x-32-gb-dual-kit",
-      "name": "G.Skill DIMM 64 GB DDR5-5200 (2x 32 GB) Dual-Kit",
-      "memory_type": "DDR5",
-      "capacity_gb": 64,
-      "speed_mtps": 5200,
-      "tdp_w": 8,
-      "price_brl": 1150.0,
-      "regular_price_brl": 1150.0,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/G-Skill/DIMM-64-GB-DDR5-5200-2x-32-GB-Dual-Kit-Arbeitsspeicher/html/product/100109256",
-      "href": "https://www.alternate.de/G-Skill/DIMM-64-GB-DDR5-5200-2x-32-GB-Dual-Kit-Arbeitsspeicher/html/product/100109256",
-      "image": "https://www.alternate.de/p/200x200/6/5/G_Skill_DIMM_64_GB_DDR5_5200__2x_32_GB__Dual_Kit__Arbeitsspeicher@@100109256.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 1058.0,
-        "min_all_time": 1150.0,
-        "min_90d": 1150.0,
-        "avg_30d": 1150.0,
-        "avg_90d": 1150.0,
-        "median_180d": 1150.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 92.0,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 1150.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "g-skill-dimm-32-gb-ddr5-7200-2x-16-gb-dual-kit",
-      "name": "G.Skill DIMM 32 GB DDR5-7200 (2x 16 GB) Dual-Kit",
-      "memory_type": "DDR5",
-      "capacity_gb": 32,
-      "speed_mtps": 7200,
-      "tdp_w": 8,
-      "price_brl": 1173.0,
-      "regular_price_brl": 1173.0,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/G-Skill/DIMM-32-GB-DDR5-7200-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/1875401",
-      "href": "https://www.alternate.de/G-Skill/DIMM-32-GB-DDR5-7200-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/1875401",
-      "image": "https://www.alternate.de/p/200x200/1/0/G_Skill_DIMM_32_GB_DDR5_7200__2x_16_GB__Dual_Kit__Arbeitsspeicher@@1875401_1.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 1079.16,
-        "min_all_time": 1173.0,
-        "min_90d": 1173.0,
-        "avg_30d": 1173.0,
-        "avg_90d": 1173.0,
-        "median_180d": 1173.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 93.84,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 1173.0,
-          "store": "Alternate DE",
           "eu_live": true
         }
       ]
@@ -47137,8 +47938,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "16:06:27",
-    "last_sitewise_test_at": "2026-12-02 16:06:27",
+    "scanned_at": "16:13:39",
+    "last_sitewise_test_at": "2026-12-02 16:13:39",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -47166,7 +47967,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.1,
+        "age_hours": 24.2,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -47207,7 +48008,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.1,
+        "age_hours": 6.2,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s26-fe-128gb",
         "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -47245,7 +48046,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.3,
+        "age_hours": 18.5,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-flip8-256gb",
         "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -47283,7 +48084,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.2,
+        "age_hours": 24.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47321,7 +48122,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.7,
+        "age_hours": 24.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47359,7 +48160,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.1,
+        "age_hours": 30.3,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47397,7 +48198,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.6,
+        "age_hours": 30.8,
         "matched_kind": "smartphone",
         "matched_slug": "google-pixel-10-128gb",
         "matched_name": "Google Pixel 10 128GB",
@@ -47435,7 +48236,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.9,
+        "age_hours": 31.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47450,44 +48251,6 @@
         "requires_coupon": false,
         "promo_price_brl": 429.0,
         "deal_status_reason": "Oferta antiga (8.0h) sem confirmação de estoque ativo na Orange",
-        "is_expired": true,
-        "coupon_status": "none"
-      },
-      {
-        "post_id": "dealabs_fr/3475891",
-        "channel_id": "dealabs_fr",
-        "channel_name": "Dealabs FR",
-        "store_name": "Amazon BR",
-        "post_url": "https://www.dealabs.com/share-deal/3475891",
-        "timestamp": "2026-12-01T07:45:58+00:00",
-        "title": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go",
-        "head_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go 299.00 €",
-        "raw_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go - Amazon - 299.00 €",
-        "price_brl": 299.0,
-        "raw_price_brl": 334.47,
-        "discount_applied": 35.47,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.dealabs.com/share-deal/3475891",
-        "coupon_url": null,
-        "deal_status": "expired",
-        "stock_verified": false,
-        "region_id": "eu",
-        "age_hours": 32.3,
-        "matched_kind": "smartphone",
-        "matched_slug": null,
-        "matched_name": null,
-        "brand": "",
-        "hb_price_brl": 0.0,
-        "savings_vs_hb_brl": 0.0,
-        "item_specs": {
-          "brand": "",
-          "ram_gb": 0,
-          "storage_gb": 0
-        },
-        "requires_coupon": false,
-        "promo_price_brl": 299.0,
-        "deal_status_reason": "Oferta antiga (12.1h) sem confirmação de estoque ativo na Amazon BR",
         "is_expired": true,
         "coupon_status": "none"
       },
@@ -47511,7 +48274,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.4,
+        "age_hours": 32.5,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s26-fe-128gb",
         "matched_name": "Samsung Galaxy S26 FE 128GB",
@@ -47526,6 +48289,44 @@
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
+        "is_expired": true,
+        "coupon_status": "none"
+      },
+      {
+        "post_id": "dealabs_fr/3475891",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.dealabs.com/share-deal/3475891",
+        "timestamp": "2026-12-01T07:45:58+00:00",
+        "title": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go",
+        "head_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go 299.00 €",
+        "raw_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go - Amazon - 299.00 €",
+        "price_brl": 299.0,
+        "raw_price_brl": 334.47,
+        "discount_applied": 35.47,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3475891",
+        "coupon_url": null,
+        "deal_status": "expired",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 32.5,
+        "matched_kind": "smartphone",
+        "matched_slug": null,
+        "matched_name": null,
+        "brand": "",
+        "hb_price_brl": 0.0,
+        "savings_vs_hb_brl": 0.0,
+        "item_specs": {
+          "brand": "",
+          "ram_gb": 0,
+          "storage_gb": 0
+        },
+        "requires_coupon": false,
+        "promo_price_brl": 299.0,
+        "deal_status_reason": "Oferta antiga (12.1h) sem confirmação de estoque ativo na Amazon BR",
         "is_expired": true,
         "coupon_status": "none"
       },
@@ -47549,7 +48350,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.7,
+        "age_hours": 32.8,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47587,7 +48388,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.4,
+        "age_hours": 39.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47625,7 +48426,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.8,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47666,7 +48467,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47718,7 +48519,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.8,
+        "age_hours": 14.9,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -47823,7 +48624,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.1,
+        "age_hours": 3.2,
         "requires_coupon": false,
         "promo_price_brl": 13.97,
         "is_expired": false
@@ -47848,7 +48649,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.1,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -47875,7 +48676,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.7,
+        "age_hours": 4.8,
         "requires_coupon": true,
         "promo_price_brl": 229.62,
         "is_expired": false
@@ -47900,7 +48701,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.1,
+        "age_hours": 6.2,
         "requires_coupon": false,
         "promo_price_brl": 439.0,
         "deal_status_reason": "Oferta antiga (4.2h) sem confirmação de estoque ativo na Amazon BR",
@@ -47927,7 +48728,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.1,
+        "age_hours": 9.2,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -47952,7 +48753,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.5,
+        "age_hours": 9.7,
         "requires_coupon": false,
         "promo_price_brl": 17.98,
         "is_expired": false
@@ -47977,7 +48778,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 10.0,
+        "age_hours": 10.1,
         "requires_coupon": false,
         "promo_price_brl": 1294.42,
         "is_expired": false
@@ -48002,7 +48803,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.8,
+        "age_hours": 14.9,
         "requires_coupon": false,
         "promo_price_brl": 139.99,
         "deal_status_reason": "Oferta antiga (6.3h) sem confirmação de estoque ativo na SharkNinja",
@@ -48029,7 +48830,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 18.1,
+        "age_hours": 18.2,
         "requires_coupon": true,
         "promo_price_brl": 307.99,
         "is_expired": false
@@ -48054,7 +48855,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.3,
+        "age_hours": 18.5,
         "requires_coupon": false,
         "promo_price_brl": 757.01,
         "deal_status_reason": "Oferta antiga (13.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -48081,7 +48882,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.1,
+        "age_hours": 24.2,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -48119,7 +48920,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.2,
+        "age_hours": 24.4,
         "requires_coupon": true,
         "promo_price_brl": 627.47,
         "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Back Market",
@@ -48146,7 +48947,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.6,
+        "age_hours": 24.7,
         "requires_coupon": true,
         "promo_price_brl": 795.62,
         "is_expired": false
@@ -48171,39 +48972,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.7,
+        "age_hours": 24.9,
         "requires_coupon": true,
         "promo_price_brl": 1012.7,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
         "is_expired": true,
         "coupon_status": "unverified"
-      },
-      {
-        "post_id": "dealabs_fr/3476046",
-        "channel_id": "dealabs_fr",
-        "channel_name": "Dealabs FR",
-        "store_name": "Sosh",
-        "post_url": "https://www.dealabs.com/share-deal/3476046",
-        "timestamp": "2026-12-01T09:58:37+00:00",
-        "title": "[Client Sosh] Smartphone 6.8\" Google Pixel 11 Pro XL 5G+ 256 Go (via 200€ d'odr et 250€ bonus de reprise)",
-        "head_text": "[Client Sosh] Smartphone 6.8\" Google Pixel 11 Pro XL 5G+ 256 Go (via 200€ d'odr et 250€ bonus de reprise) 749.00 €",
-        "raw_text": "[Client Sosh] Smartphone 6.8\" Google Pixel 11 Pro XL 5G+ 256 Go (via 200€ d'odr et 250€ bonus de reprise) - Sosh - 749.00 €",
-        "price_brl": 749.0,
-        "raw_price_brl": 749.0,
-        "discount_applied": 0.0,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.dealabs.com/share-deal/3476046",
-        "coupon_url": null,
-        "deal_status": "expired",
-        "stock_verified": false,
-        "region_id": "eu",
-        "age_hours": 30.1,
-        "requires_coupon": false,
-        "promo_price_brl": 749.0,
-        "deal_status_reason": "Oferta antiga (20.9h) sem confirmação de estoque ativo na Sosh",
-        "is_expired": true,
-        "coupon_status": "none"
       },
       {
         "post_id": "mydealz_de/2886783",
@@ -48225,10 +48999,37 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 30.2,
+        "age_hours": 30.3,
         "requires_coupon": true,
         "promo_price_brl": 847.1,
         "is_expired": false
+      },
+      {
+        "post_id": "dealabs_fr/3476046",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Sosh",
+        "post_url": "https://www.dealabs.com/share-deal/3476046",
+        "timestamp": "2026-12-01T09:58:37+00:00",
+        "title": "[Client Sosh] Smartphone 6.8\" Google Pixel 11 Pro XL 5G+ 256 Go (via 200€ d'odr et 250€ bonus de reprise)",
+        "head_text": "[Client Sosh] Smartphone 6.8\" Google Pixel 11 Pro XL 5G+ 256 Go (via 200€ d'odr et 250€ bonus de reprise) 749.00 €",
+        "raw_text": "[Client Sosh] Smartphone 6.8\" Google Pixel 11 Pro XL 5G+ 256 Go (via 200€ d'odr et 250€ bonus de reprise) - Sosh - 749.00 €",
+        "price_brl": 749.0,
+        "raw_price_brl": 749.0,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3476046",
+        "coupon_url": null,
+        "deal_status": "expired",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 30.3,
+        "requires_coupon": false,
+        "promo_price_brl": 749.0,
+        "deal_status_reason": "Oferta antiga (20.9h) sem confirmação de estoque ativo na Sosh",
+        "is_expired": true,
+        "coupon_status": "none"
       },
       {
         "post_id": "dealabs_fr/3476009",
@@ -48250,7 +49051,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.6,
+        "age_hours": 30.8,
         "requires_coupon": false,
         "promo_price_brl": 279.0,
         "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na RED by SFR",
@@ -48277,7 +49078,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.9,
+        "age_hours": 31.0,
         "requires_coupon": false,
         "promo_price_brl": 429.0,
         "deal_status_reason": "Oferta antiga (8.0h) sem confirmação de estoque ativo na Orange",
@@ -48304,37 +49105,10 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.1,
+        "age_hours": 31.2,
         "requires_coupon": false,
         "promo_price_brl": 238.99,
         "is_expired": false
-      },
-      {
-        "post_id": "dealabs_fr/3475891",
-        "channel_id": "dealabs_fr",
-        "channel_name": "Dealabs FR",
-        "store_name": "Amazon BR",
-        "post_url": "https://www.dealabs.com/share-deal/3475891",
-        "timestamp": "2026-12-01T07:45:58+00:00",
-        "title": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go",
-        "head_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go 299.00 €",
-        "raw_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go - Amazon - 299.00 €",
-        "price_brl": 299.0,
-        "raw_price_brl": 334.47,
-        "discount_applied": 35.47,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.dealabs.com/share-deal/3475891",
-        "coupon_url": null,
-        "deal_status": "expired",
-        "stock_verified": false,
-        "region_id": "eu",
-        "age_hours": 32.3,
-        "requires_coupon": false,
-        "promo_price_brl": 299.0,
-        "deal_status_reason": "Oferta antiga (12.1h) sem confirmação de estoque ativo na Amazon BR",
-        "is_expired": true,
-        "coupon_status": "none"
       },
       {
         "post_id": "dealabs_fr/3475879",
@@ -48356,10 +49130,37 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.4,
+        "age_hours": 32.5,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
+        "is_expired": true,
+        "coupon_status": "none"
+      },
+      {
+        "post_id": "dealabs_fr/3475891",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.dealabs.com/share-deal/3475891",
+        "timestamp": "2026-12-01T07:45:58+00:00",
+        "title": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go",
+        "head_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go 299.00 €",
+        "raw_text": "Smartphone 6,77\" Nothing Phone (4b) - RAM 8 Go, 128 Go - Amazon - 299.00 €",
+        "price_brl": 299.0,
+        "raw_price_brl": 334.47,
+        "discount_applied": 35.47,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3475891",
+        "coupon_url": null,
+        "deal_status": "expired",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 32.5,
+        "requires_coupon": false,
+        "promo_price_brl": 299.0,
+        "deal_status_reason": "Oferta antiga (12.1h) sem confirmação de estoque ativo na Amazon BR",
         "is_expired": true,
         "coupon_status": "none"
       },
@@ -48383,7 +49184,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.7,
+        "age_hours": 32.8,
         "requires_coupon": false,
         "promo_price_brl": 349.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -48410,7 +49211,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.4,
+        "age_hours": 39.6,
         "requires_coupon": false,
         "promo_price_brl": 749.0,
         "deal_status_reason": "Oferta antiga (15.3h) sem confirmação de estoque ativo na Orange",
@@ -48437,7 +49238,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.8,
         "requires_coupon": false,
         "promo_price_brl": 549.0,
         "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na Orange",
@@ -48464,7 +49265,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.2,
+        "age_hours": 47.4,
         "requires_coupon": false,
         "promo_price_brl": 779.0,
         "is_expired": false
@@ -51047,7 +51848,7 @@
           "updated_at": "2026-12-02 14:09:20"
         }
       },
-      "updated_at": "2026-12-02 16:06:27",
+      "updated_at": "2026-12-02 16:13:39",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -51571,11 +52372,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 389,
+          "seen_count": 390,
           "first_seen_ts": 1795974178.0,
           "last_seen_ts": 1796118848.0,
           "sample_info": "Code: CYBER",
-          "updated_at": "2026-12-02 16:06:27"
+          "updated_at": "2026-12-02 16:13:39"
         },
         "26CYBER200": {
           "store_key": null,
@@ -51631,11 +52432,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 517,
+          "seen_count": 520,
           "first_seen_ts": 1796139033.0,
           "last_seen_ts": 1796140336.0,
           "sample_info": "Code: 5SPAREN",
-          "updated_at": "2026-12-02 16:06:27"
+          "updated_at": "2026-12-02 16:13:39"
         },
         "ITS2026X390 + PREISOPTIMAL4": {
           "store_key": null,
@@ -51643,11 +52444,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 43,
+          "seen_count": 44,
           "first_seen_ts": 1796210631.0,
           "last_seen_ts": 1796210631.0,
           "sample_info": "Code: ITS2026X390 + PREISOPTIMAL4",
-          "updated_at": "2026-12-02 16:06:27"
+          "updated_at": "2026-12-02 16:13:39"
         },
         "PAYPAL150": {
           "store_key": null,
@@ -51655,11 +52456,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 40,
+          "seen_count": 41,
           "first_seen_ts": 1796162503.0,
           "last_seen_ts": 1796162503.0,
           "sample_info": "Code: PAYPAL150",
-          "updated_at": "2026-12-02 16:06:27"
+          "updated_at": "2026-12-02 16:13:39"
         }
       }
     }
