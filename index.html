@@ -4066,6 +4066,9 @@
             </span>
           </div>
           <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="openExportSectionFromConfig()" class="ui-btn ui-btn--sm" title="Exportar base completa de uma categoria (CSV ou TXT) para análise por IA">
+              📥 Exportar Base (IA)
+            </button>
             <button type="button" onclick="openPromoPreferencesFromConfig()" class="ui-btn ui-btn--sm" title="Abrir configuração de categorias e especificações das promoções">
               🎯 Filtros de Promoções
             </button>
@@ -4678,6 +4681,56 @@
             </div>
           </div>
         </details>
+
+        <!-- 7. EXPORTAR BASE DE DADOS & PROMOÇÕES PARA IA (CSV / TXT) -->
+        <details id="cfg-section-export" class="ui-details" open>
+          <summary class="ui-details-summary">
+            <span>7. Exportar Base de Dados &amp; Promoções (CSV / TXT para IA)</span>
+            <span class="text-xs text-slate-400 ml-auto mr-2 hidden sm:inline">Planilha CSV completa ou dossiê TXT estruturado de 1 categoria</span>
+          </summary>
+          <div class="ui-details-body space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+                <label for="cfg-export-category" class="text-xs font-bold text-slate-200 block">Categoria para Exportar:</label>
+                <select id="cfg-export-category" onchange="onExportCategoryChanged(this.value)" class="w-full bg-slate-900 text-sky-300 font-bold text-xs border border-slate-700 rounded-lg p-2.5 focus:outline-none cursor-pointer">
+                  <option value="gpu" class="bg-slate-900 text-white font-medium">Placas de Vídeo (GPUs)</option>
+                </select>
+                <p class="text-[11px] text-slate-400 leading-relaxed">
+                  Inclui todos os produtos da categoria, especificações técnicas completas, pontuações contextuais &amp; Custo-Benefício, análise Black Friday, histórico de preços e todas as promoções/cupons ativos.
+                </p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2.5 flex flex-col justify-center">
+                <span class="text-xs font-bold text-slate-200 block">Opções de Conteúdo (IA):</span>
+                <label class="flex items-start gap-2.5 text-xs text-slate-300 cursor-pointer select-none">
+                  <input type="checkbox" id="cfg-export-include-daily" onchange="refreshConfigExportUI(false)" class="mt-0.5 rounded border-slate-600 bg-slate-900 text-sky-500 focus:ring-sky-500" />
+                  <span>Incluir série diária completa de histórico <span class="text-slate-400">(todos os pontos; aumenta tamanho do arquivo)</span></span>
+                </label>
+                <label class="flex items-start gap-2.5 text-xs text-slate-300 cursor-pointer select-none">
+                  <input type="checkbox" id="cfg-export-include-expired" onchange="refreshConfigExportUI(false)" class="mt-0.5 rounded border-slate-600 bg-slate-900 text-sky-500 focus:ring-sky-500" />
+                  <span>Incluir promoções expiradas/esgotadas recentes do radar <span class="text-slate-400">(padrão: apenas ativas)</span></span>
+                </label>
+              </div>
+            </div>
+
+            <div id="cfg-export-preview" class="p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-300">
+              Carregando estatísticas da categoria...
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" id="btn-cfg-export-csv" onclick="exportCategoryDatabase('csv')" class="ui-btn ui-btn--primary">
+                ⬇️ Exportar CSV (Planilha / IA)
+              </button>
+              <button type="button" id="btn-cfg-export-txt" onclick="exportCategoryDatabase('txt')" class="ui-btn ui-btn--good">
+                ⬇️ Exportar TXT (Dossiê Completo p/ IA)
+              </button>
+              <button type="button" id="btn-cfg-copy-txt" onclick="copyCategoryExportTXT()" class="ui-btn">
+                📋 Copiar TXT p/ IA
+              </button>
+            </div>
+
+            <div id="cfg-export-status" class="text-xs text-slate-400 min-h-[1.25rem]"></div>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -4715,12 +4768,12 @@
   <!-- Floating Deal Notification Toast Container (max 1 compact toast at a time) -->
   <div id="promo-toast-container" class="ui-toast-host" aria-live="polite"></div>
 
-  <script src="app.js?v=20261130-1"></script>
-  <script src="app_features.js?v=20261130-1"></script>
-  <script src="laptop_mode.js?v=20261130-1"></script>
-  <script src="smartphone_mode.js?v=20261130-1"></script>
-  <script src="peripherals_mode.js?v=20261130-1"></script>
-  <script src="misc_mode.js?v=20261130-1"></script>
+  <script src="app.js?v=20261202-1"></script>
+  <script src="app_features.js?v=20261202-1"></script>
+  <script src="laptop_mode.js?v=20261202-1"></script>
+  <script src="smartphone_mode.js?v=20261202-1"></script>
+  <script src="peripherals_mode.js?v=20261202-1"></script>
+  <script src="misc_mode.js?v=20261202-1"></script>
   <script src="styles/combo.js?v=20261119-3"></script>
   <script src="mobile_mode.js?v=20261124-2"></script>
 </body>

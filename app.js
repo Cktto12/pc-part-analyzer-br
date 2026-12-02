@@ -6262,6 +6262,9 @@ function renderConfigTab() {
 
   // 10. Sync Market UI
   if (typeof updateMarketConfigUI === 'function') updateMarketConfigUI();
+
+  // 11. Sync Category AI Export UI (CSV / TXT)
+  if (typeof refreshConfigExportUI === 'function') refreshConfigExportUI(true);
 }
 
 function onCfgPartSelect(part, slug) {

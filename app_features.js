@@ -11717,3 +11717,1352 @@ function renderBFPromosCardsTab() {
   }).join('');
 }
 window.renderBFPromosCardsTab = renderBFPromosCardsTab;
+
+
+// ============================================================================
+// CATEGORY DATABASE & PROMOS EXPORT ENGINE (CSV / TXT FOR AI ANALYSIS)
+// Exports 1 full category with specs, scores, BF metrics, history & active promos
+// ============================================================================
+let _exportCategoryUserPinned = false;
+
+function _exportEscHtml(v) {
+  return String(v == null ? '' : v)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function _exportCsvCell(val) {
+  if (val === null || val === undefined) return '';
+  if (typeof val === 'boolean') return val ? 'true' : 'false';
+  let s = Array.isArray(val) ? val.join(' | ') : String(val);
+  if (/[",\r\n]/.test(s)) {
+    s = `"${s.replace(/"/g, '""')}"`;
+  }
+  return s;
+}
+
+function _exportRound(val, digits = 2) {
+  const n = Number(val);
+  if (!Number.isFinite(n)) return '';
+  const f = Math.pow(10, digits);
+  return Math.round(n * f) / f;
+}
+
+function _exportCurrencySym() {
+  const reg = (typeof getActiveRegionId === 'function') ? getActiveRegionId() : 'br';
+  if (typeof STATE !== 'undefined' && STATE?.market?.monetary?.currency_symbol) {
+    return STATE.market.monetary.currency_symbol;
+  }
+  return reg === 'eu' ? '€' : (reg === 'mx' ? '$' : 'R$');
+}
+
+function _exportFmtMoney(val, digits = 2) {
+  const n = Number(val);
+  if (!Number.isFinite(n) || n <= 0) return 'N/D';
+  const sym = _exportCurrencySym();
+  const reg = (typeof getActiveRegionId === 'function') ? getActiveRegionId() : 'br';
+  if (reg === 'eu') {
+    const numStr = digits === 0
+      ? Math.round(n).toLocaleString('de-DE')
+      : n.toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+    return `${numStr} ${sym}`;
+  }
+  const numStr = digits === 0
+    ? Math.round(n).toLocaleString('pt-BR')
+    : n.toLocaleString('pt-BR', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  return `${sym} ${numStr}`;
+}
+
+function _exportMedian(arr) {
+  const nums = (arr || []).map(Number).filter(n => Number.isFinite(n)).sort((a, b) => a - b);
+  if (!nums.length) return null;
+  const mid = Math.floor(nums.length / 2);
+  return nums.length % 2 !== 0 ? nums[mid] : (nums[mid - 1] + nums[mid]) / 2;
+}
+
+function _exportQuantile(sortedNums, q) {
+  if (!sortedNums.length) return null;
+  const pos = (sortedNums.length - 1) * q;
+  const lo = Math.floor(pos);
+  const hi = Math.ceil(pos);
+  if (lo === hi) return sortedNums[lo];
+  return sortedNums[lo] + (sortedNums[hi] - sortedNums[lo]) * (pos - lo);
+}
+
+/**
+ * Returns ordered descriptors for all exportable catalog categories.
+ * Includes built-in hardware/device categories and any custom misc categories.
+ */
+function getExportCategoryDefinitions() {
+  const db = (typeof DB !== 'undefined' && DB) ? DB : {};
+  const mc = (db.misc_catalog && typeof db.misc_catalog === 'object') ? db.misc_catalog : {};
+  const defs = [
+    { key: 'gpu', label: 'Placas de Vídeo (GPUs)', kind: 'gpu', bfKind: 'gpu', getItems: () => Array.isArray(db.gpus) ? db.gpus : [] },
+    { key: 'cpu', label: 'Processadores (CPUs)', kind: 'cpu', bfKind: 'cpu', getItems: () => Array.isArray(db.cpus) ? db.cpus : [] },
+    { key: 'ram', label: 'Memórias RAM', kind: 'ram', bfKind: null, getItems: () => Array.isArray(db.rams) ? db.rams : [] },
+    { key: 'mobo', label: 'Placas-Mãe (Motherboards)', kind: 'mobo', bfKind: null, getItems: () => Array.isArray(db.motherboards) ? db.motherboards : [] },
+    { key: 'psu', label: 'Fontes de Alimentação (PSUs)', kind: 'psu', bfKind: null, getItems: () => Array.isArray(db.psus) ? db.psus : [] },
+    { key: 'laptop', label: 'Notebooks', kind: 'laptop', bfKind: 'laptop', getItems: () => Array.isArray(db.laptops) ? db.laptops : [] },
+    { key: 'smartphone', label: 'Celulares / Smartphones', kind: 'smartphone', bfKind: 'smartphone', getItems: () => Array.isArray(db.smartphones) ? db.smartphones : [] },
+    { key: 'peripheral', label: 'Periféricos (Mouse / Teclado / Headset)', kind: 'peripheral', bfKind: 'peripheral', getItems: () => Array.isArray(db.peripherals) ? db.peripherals : [] },
+    { key: 'air_fryer', label: 'Air Fryers (Diversos)', kind: 'air_fryer', bfKind: 'air_fryer', miscCatId: 'air_fryer', getItems: () => Array.isArray(mc.air_fryer) ? mc.air_fryer : [] },
+    { key: 'diapers', label: 'Fraldas Infantis (Diversos)', kind: 'diapers', bfKind: 'diapers', miscCatId: 'diapers', getItems: () => Array.isArray(mc.diapers) ? mc.diapers : [] }
+  ];
+
+  const knownKeys = new Set(defs.map(d => d.key));
+  const miscCfgCats = (typeof loadMiscConfigState === 'function' && loadMiscConfigState()?.categories) || [];
+  const labelById = {};
+  miscCfgCats.forEach(c => {
+    if (c && c.id) labelById[c.id] = c.name || c.id;
+  });
+
+  const extraMiscKeys = new Set(Object.keys(mc));
+  const srcPromos = (typeof PROMO_STATE !== 'undefined' && PROMO_STATE?.lastData) || db.live_promos || {};
+  (srcPromos.misc_deals || []).forEach(md => {
+    const cid = String(md?.misc_category || '').trim();
+    if (cid) extraMiscKeys.add(cid);
+  });
+
+  extraMiscKeys.forEach(cid => {
+    if (!knownKeys.has(cid)) {
+      knownKeys.add(cid);
+      const niceLabel = labelById[cid] || cid.replace(/[_-]+/g, ' ').replace(/\b\w/g, ch => ch.toUpperCase());
+      defs.push({
+        key: cid,
+        label: `${niceLabel} (Diversos Personalizado)`,
+        kind: cid,
+        bfKind: cid,
+        miscCatId: cid,
+        getItems: () => Array.isArray(mc[cid]) ? mc[cid] : []
+      });
+    }
+  });
+
+  return defs;
+}
+window.getExportCategoryDefinitions = getExportCategoryDefinitions;
+
+function _resolveDefaultExportCategoryKey() {
+  const ctx = (typeof STATE !== 'undefined' && STATE?.context) ? STATE.context : 'gpu';
+  if (ctx === 'peripherals') return 'peripheral';
+  if (ctx === 'misc') {
+    const activeMisc = (typeof _miscActiveCatId === 'string' && _miscActiveCatId) ? _miscActiveCatId : 'air_fryer';
+    return activeMisc;
+  }
+  const valid = new Set(getExportCategoryDefinitions().map(d => d.key));
+  return valid.has(ctx) ? ctx : 'gpu';
+}
+
+function _exportDealMatchesCategory(deal, catKey) {
+  if (!deal) return false;
+  const mk = String(deal.matched_kind || '').toLowerCase();
+  const mc = String(deal.misc_category || '').toLowerCase();
+  const ck = String(catKey || '').toLowerCase();
+  if (ck === 'peripheral' || ck === 'peripherals') {
+    return mk === 'peripheral' || mk === 'peripherals' || Boolean(deal.peripheral_kind);
+  }
+  if (ck === 'air_fryer' || ck === 'diapers') {
+    return mc === ck || mk === ck;
+  }
+  if (['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone'].includes(ck)) {
+    return mk === ck;
+  }
+  // Custom misc category
+  return mc === ck || mk === ck;
+}
+
+function _exportClassifyDeal(origDeal) {
+  const d = (typeof _applyCouponAndExpiryOverlay === 'function')
+    ? _applyCouponAndExpiryOverlay({ ...origDeal })
+    : { ...origDeal };
+
+  const activeReg = (typeof getActiveRegionId === 'function') ? getActiveRegionId() : 'br';
+  const dealsMap = (PROMO_STATE?.couponStatus && PROMO_STATE.couponStatus.deals) || {};
+  const couponsMap = (PROMO_STATE?.couponStatus && PROMO_STATE.couponStatus.coupons) || {};
+  const pId = d.post_id || '';
+  const pIdLower = pId.toLowerCase();
+  const buyUrl = d.buy_url || '';
+  const dStat = dealsMap[pId] || dealsMap[pIdLower] || (buyUrl ? dealsMap[buyUrl] : null);
+  const cCode = String(d.coupon_code || '').trim().toUpperCase();
+  const cStat = cCode ? couponsMap[cCode] : null;
+
+  const tsMs = d.timestamp ? Date.parse(d.timestamp) : NaN;
+  const ageHrs = !isNaN(tsMs)
+    ? Math.max(0, Math.round(((Date.now() - tsMs) / 3600000) * 10) / 10)
+    : (typeof d.age_hours === 'number' ? Math.round(d.age_hours * 10) / 10 : 999);
+  d.age_hours = ageHrs;
+
+  let isExpiredOrDead = false;
+  if (activeReg !== 'eu' && !d._isStoreDirect && ageHrs > 48) isExpiredOrDead = true;
+  if (!d._isStoreDirect && !d.timestamp && typeof origDeal.age_hours !== 'number') isExpiredOrDead = true;
+  if (d.is_expired || d.is_coupon_expired) isExpiredOrDead = true;
+  if (['expired', 'out_of_stock', 'mismatch'].includes(d.deal_status)) isExpiredOrDead = true;
+  if (dStat && ['expired', 'out_of_stock', 'mismatch'].includes(dStat.status)) isExpiredOrDead = true;
+  if (cStat && cStat.status === 'expired') isExpiredOrDead = true;
+
+  d._exportIsActive = !isExpiredOrDead;
+  return d;
+}
+
+function _collectCategoryPromosForExport(catKey, catalogSlugs = new Set()) {
+  const db = (typeof DB !== 'undefined' && DB) ? DB : {};
+  const src = (typeof PROMO_STATE !== 'undefined' && PROMO_STATE?.lastData) ? PROMO_STATE.lastData : (db.live_promos || null);
+  const empty = { activeDeals: [], expiredDeals: [], dealsBySlug: {}, unmatchedActiveDeals: [], unmatchedExpiredDeals: [], promoSourceScannedAt: '' };
+  if (!src || typeof src !== 'object') return empty;
+
+  const activeReg = (typeof getActiveRegionId === 'function') ? getActiveRegionId() : 'br';
+  const lastDataReg = src.region_id ? String(src.region_id).toLowerCase() : activeReg;
+  if (lastDataReg !== activeReg) return empty;
+
+  const brChannels = new Set(['ofertasadrenaline', 'peperaiohardware', 'iskandarsouza', 'benchpromos', 'kabumofertas', 'nerdofertas', 'ofertastechbr']);
+  const ck = String(catKey || '').toLowerCase();
+
+  const candidateLists = [];
+  if (Array.isArray(src.matched_deals)) candidateLists.push(src.matched_deals);
+  if (ck === 'smartphone' && Array.isArray(src.smartphone_deals)) candidateLists.push(src.smartphone_deals);
+  if ((ck === 'peripheral' || ck === 'peripherals') && Array.isArray(src.peripheral_deals)) candidateLists.push(src.peripheral_deals);
+  if ((ck === 'air_fryer' || ck === 'diapers' || !['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone', 'peripheral'].includes(ck)) && Array.isArray(src.misc_deals)) {
+    candidateLists.push(src.misc_deals);
+  }
+
+  const seenUids = new Set();
+  const rawDeals = [];
+  candidateLists.forEach(arr => {
+    arr.forEach(raw => {
+      if (!raw || !_exportDealMatchesCategory(raw, ck)) return;
+      const dReg = String(raw.region_id || lastDataReg).toLowerCase();
+      if (dReg !== activeReg) return;
+      const urlLow = String(raw.buy_url || raw.post_url || '').toLowerCase();
+      if (activeReg !== 'br' && (brChannels.has(String(raw.channel_id || '').toLowerCase()) || /\.br\b|t\.me\/(?:peperaio|ofertasadrenaline|iskandar|kabum|benchpromos|nerdofertas|ofertastechbr)/i.test(urlLow))) {
+        return;
+      }
+      if (activeReg === 'eu' && /\.mx\b|cyberpuerta|ddtech|promodescuentos/i.test(urlLow)) return;
+
+      const uid = raw.post_id || raw.buy_url || `${raw.matched_slug || ''}_${raw.price_brl || ''}_${raw.title || ''}`;
+      if (seenUids.has(uid)) return;
+      seenUids.add(uid);
+      rawDeals.push(_exportClassifyDeal(raw));
+    });
+  });
+
+  const tierRank = d => (d.deal_status === 'active' && d.stock_verified) ? 0 : (d.deal_status === 'unverified_coupon' ? 1 : (d.deal_status === 'untested' ? 2 : 3));
+  const sortDeals = (a, b) => (tierRank(a) - tierRank(b)) || ((Number(a.price_brl) || 999999) - (Number(b.price_brl) || 999999)) || ((a.age_hours || 999) - (b.age_hours || 999));
+
+  const activeDeals = rawDeals.filter(d => d._exportIsActive).sort(sortDeals);
+  const expiredDeals = rawDeals.filter(d => !d._exportIsActive).sort((a, b) => (a.age_hours || 999) - (b.age_hours || 999));
+
+  const dealsBySlug = {};
+  const unmatchedActiveDeals = [];
+  activeDeals.forEach(d => {
+    const sl = String(d.matched_slug || '').trim();
+    if (sl && catalogSlugs.has(sl)) {
+      if (!dealsBySlug[sl]) dealsBySlug[sl] = { active: [], expired: [] };
+      dealsBySlug[sl].active.push(d);
+    } else {
+      unmatchedActiveDeals.push(d);
+    }
+  });
+
+  const unmatchedExpiredDeals = [];
+  expiredDeals.forEach(d => {
+    const sl = String(d.matched_slug || '').trim();
+    if (sl && catalogSlugs.has(sl)) {
+      if (!dealsBySlug[sl]) dealsBySlug[sl] = { active: [], expired: [] };
+      dealsBySlug[sl].expired.push(d);
+    } else {
+      unmatchedExpiredDeals.push(d);
+    }
+  });
+
+  return {
+    activeDeals,
+    expiredDeals,
+    dealsBySlug,
+    unmatchedActiveDeals,
+    unmatchedExpiredDeals,
+    promoSourceScannedAt: src.scanned_at || ''
+  };
+}
+
+function _exportNormalizeHistory(rawHist) {
+  if (!Array.isArray(rawHist)) return [];
+  const out = [];
+  rawHist.forEach(pt => {
+    let dt = '';
+    let pr = NaN;
+    let st = '';
+    if (Array.isArray(pt) && pt.length >= 2) {
+      dt = String(pt[0] || '').slice(0, 10);
+      pr = Number(pt[1]);
+    } else if (pt && typeof pt === 'object') {
+      dt = String(pt.date || '').slice(0, 10);
+      pr = Number(pt.price);
+      st = String(pt.store || '');
+    }
+    if (dt && Number.isFinite(pr) && pr > 0) {
+      out.push({ date: dt, price: pr, store: st });
+    }
+  });
+  out.sort((a, b) => a.date.localeCompare(b.date));
+  return out;
+}
+
+function _exportSummarizeHistory(item, bfKind, curPrice, familyMedianDisc = 0.10) {
+  const hist = _exportNormalizeHistory(item?.history);
+  const ps = (item && item.price_stats && typeof item.price_stats === 'object') ? item.price_stats : {};
+
+  const prices = hist.map(h => h.price);
+  const allMin = ps.min_all_time ?? (prices.length ? Math.round(Math.min(...prices) * 100) / 100 : '');
+
+  const lastDate = hist.length ? hist[hist.length - 1].date : '';
+  const firstDate = hist.length ? hist[0].date : '';
+
+  const cutoffMs = (days) => {
+    const refStr = lastDate || (typeof bfToday === 'function' ? bfToday() : new Date().toISOString().slice(0, 10));
+    const refMs = Date.parse(`${refStr}T00:00:00Z`);
+    return isNaN(refMs) ? (Date.now() - days * 86400000) : (refMs - days * 86400000);
+  };
+  const winPrices = (days) => {
+    const cMs = cutoffMs(days);
+    return hist.filter(h => Date.parse(`${h.date}T00:00:00Z`) >= cMs).map(h => h.price);
+  };
+
+  const p30 = winPrices(30);
+  const p90 = winPrices(90);
+  const p180 = winPrices(180);
+
+  const avgOf = arr => arr.length ? Math.round((arr.reduce((a, b) => a + b, 0) / arr.length) * 100) / 100 : '';
+  const min90 = ps.min_90d ?? (p90.length ? Math.round(Math.min(...p90) * 100) / 100 : (prices.length ? Math.round(Math.min(...prices) * 100) / 100 : ''));
+  const avg30 = ps.avg_30d ?? avgOf(p30);
+  const avg90 = ps.avg_90d ?? avgOf(p90);
+  const med180 = ps.median_180d ?? (p180.length ? Math.round(_exportMedian(p180) * 100) / 100 : (prices.length ? Math.round(_exportMedian(prices) * 100) / 100 : ''));
+  const targetPrice = ps.target_price ?? (Number.isFinite(Number(min90)) && Number(min90) > 0 ? min90 : '');
+
+  const refCur = Number(curPrice || item?.price_brl || 0);
+  const vsAvg90Pct = ps.vs_avg_90d_pct ?? (refCur > 0 && Number(avg90) > 0 ? Math.round(((refCur / Number(avg90)) - 1) * 1000) / 10 : '');
+  const vsMin90Pct = ps.vs_min_90d_pct ?? (refCur > 0 && Number(min90) > 0 ? Math.round(((refCur / Number(min90)) - 1) * 1000) / 10 : '');
+
+  // Monthly aggregation YYYY-MM: min/avg/max
+  const buckets = new Map();
+  hist.forEach(h => {
+    const ym = h.date.slice(0, 7);
+    if (!buckets.has(ym)) buckets.set(ym, []);
+    buckets.get(ym).push(h.price);
+  });
+  const monthlyParts = [];
+  buckets.forEach((vals, ym) => {
+    const mn = Math.round(Math.min(...vals));
+    const av = Math.round(vals.reduce((a, b) => a + b, 0) / vals.length);
+    const mx = Math.round(Math.max(...vals));
+    monthlyParts.push(`${ym}:${mn}/${av}/${mx}`);
+  });
+
+  // BF analysis when supported and history is available
+  let bfLow = '';
+  let bfHigh = '';
+  let bfVerdict = '';
+  let preBfInflPct = '';
+  let yoyPct = '';
+  const canBf = bfKind && hist.length >= 3 && typeof bfAnalyzeItem === 'function' && typeof bfExpectedRange === 'function';
+  if (canBf) {
+    try {
+      const bfSt = bfAnalyzeItem({ ...item, history: hist }, bfKind);
+      if (bfSt) {
+        const bfR = bfExpectedRange(bfSt, familyMedianDisc);
+        bfLow = bfR.low || '';
+        bfHigh = bfR.high || '';
+        if (bfSt.preBfInflationPct != null) preBfInflPct = Math.round(bfSt.preBfInflationPct * 10) / 10;
+        if (bfSt.yoyPct != null) yoyPct = Math.round(bfSt.yoyPct * 10) / 10;
+        if (refCur > 0 && bfLow) {
+          if (refCur <= bfLow) bfVerdict = 'Abaixo/No Piso BF';
+          else if (refCur <= bfR.mid) bfVerdict = 'Faixa BF Ideal';
+          else if (refCur <= bfHigh) bfVerdict = 'No Teto BF';
+          else if (bfR.mid > 0) bfVerdict = `${Math.round(((refCur / bfR.mid) - 1) * 100)}% acima BF`;
+        }
+      }
+    } catch (_) { /* ignore BF fallback */ }
+  }
+
+  return {
+    hist,
+    count: hist.length,
+    firstDate,
+    lastDate,
+    minAllTime: allMin,
+    min90d: min90,
+    avg30d: avg30,
+    avg90d: avg90,
+    median180d: med180,
+    targetPrice,
+    vsAvg90dPct: vsAvg90Pct,
+    vsMin90dPct: vsMin90Pct,
+    bfExpectedLow: bfLow,
+    bfExpectedHigh: bfHigh,
+    bfVerdict,
+    preBfInflationPct: preBfInflPct,
+    yoyPct,
+    monthlySummary: monthlyParts.join('; '),
+    dailySeries: hist.map(h => `${h.date}:${Math.round(h.price)}`).join(';')
+  };
+}
+
+function _exportInferBrand(item, catKey) {
+  if (!item) return '';
+  if (item.brand) return String(item.brand);
+  if (item.specs && item.specs.brand) return String(item.specs.brand);
+  const n = String(item.name || '');
+  if (catKey === 'cpu') {
+    if (/\b(ryzen|athlon|threadripper|epyc)\b/i.test(n)) return 'AMD';
+    if (/\b(intel|core|xeon|pentium|celeron|ultra)\b/i.test(n)) return 'Intel';
+  }
+  return '';
+}
+
+function _exportExtractCategorySpecs(item, catKey) {
+  const specs = {};
+  const s = (item && item.specs && typeof item.specs === 'object') ? item.specs : {};
+  switch (catKey) {
+    case 'gpu':
+      return {
+        arch: item.arch || '',
+        vram_gb: item.vram_gb ?? '',
+        memory_type: item.memory_type || '',
+        bus_bits: item.bus_bits ?? '',
+        bandwidth_gbs: item.bandwidth_gbs ?? '',
+        tdp_w: item.tdp_w ?? '',
+        fp16_tflops: item.fp16_tflops ?? '',
+        gaming_score: item.gaming_score ?? '',
+        ai_score: item.ai_score ?? '',
+        local_inf_score: item.local_inf_score ?? '',
+        effective_ai_score: item._effectiveAI !== undefined ? Math.round(item._effectiveAI) : '',
+        software_score: item.software_score ?? '',
+        llm_8b_tok_s: item.llm_8b_tok_s ?? '',
+        llm_14b_tok_s: item.llm_14b_tok_s ?? '',
+        llm_32b_tok_s: item.llm_32b_tok_s ?? '',
+        psu_upgrade_cost_brl: item._psuUpgradeCost ?? 0,
+        offer_title: item.offer_title || ''
+      };
+    case 'cpu': {
+      const cs = item._specs || (typeof getCpuSpecs === 'function' ? getCpuSpecs(item) : {});
+      return {
+        socket: item.socket || cs.socket || '',
+        ddr: item.ddr || cs.ddr || '',
+        is_xeon: Boolean(item.is_xeon),
+        tdp_w: item.tdp_w ?? cs.tdp ?? '',
+        benchmark: item.benchmark ?? cs.multiBench ?? '',
+        single_core_factor: item.single_core_factor ?? '',
+        cores: cs.cores ?? '',
+        threads: cs.threads ?? '',
+        p_cores: cs.pCores ?? '',
+        e_cores: cs.eCores ?? '',
+        l3_cache_mb: cs.l3CacheMB ?? '',
+        arch_name: cs.archName || '',
+        node_nm: cs.nodeNm || '',
+        gaming_score: item._gamingScore !== undefined ? _exportRound(item._gamingScore, 1) : '',
+        workstation_score: item._workstationScore !== undefined ? _exportRound(item._workstationScore, 1) : '',
+        ai_score: item._aiScore !== undefined ? _exportRound(item._aiScore, 1) : ''
+      };
+    }
+    case 'ram': {
+      const cap = Number(item.capacity_gb || 0);
+      const pr = Number(item.price_brl || 0);
+      return {
+        memory_type: item.memory_type || '',
+        capacity_gb: item.capacity_gb ?? '',
+        speed_mtps: item.speed_mtps ?? '',
+        tdp_w: item.tdp_w ?? '',
+        price_per_gb: (cap > 0 && pr > 0) ? _exportRound(pr / cap, 2) : ''
+      };
+    }
+    case 'mobo':
+      return {
+        socket: item.socket || '',
+        memory_type: item.memory_type || '',
+        tdp_w: item.tdp_w ?? ''
+      };
+    case 'psu': {
+      const w = Number(item.watts || 0);
+      const pr = Number(item.price_brl || 0);
+      return {
+        watts: item.watts ?? '',
+        modularity: item.modularity || '',
+        certs: Array.isArray(item.certs) ? item.certs.join(' | ') : (item.certs || ''),
+        price_per_100w: (w > 0 && pr > 0) ? _exportRound((pr / w) * 100, 2) : ''
+      };
+    }
+    case 'laptop':
+      return {
+        line: item.line || '',
+        category: item.category || '',
+        os: item.os || '',
+        cpu_name: item.cpu_name || '',
+        cpu_arch: item.cpu_arch || '',
+        cpu_cores: item.cpu_cores ?? '',
+        cpu_threads: item.cpu_threads ?? '',
+        cpu_boost_ghz: item.cpu_boost_ghz ?? '',
+        cpu_cache_mb: item.cpu_cache_mb ?? '',
+        cpu_tdp_w: item.cpu_tdp_w ?? '',
+        cpu_single_score: item.cpu_single_score ?? '',
+        cpu_multi_score: item.cpu_multi_score ?? '',
+        gpu_name: item.gpu_name || '',
+        gpu_brand: item.gpu_brand || '',
+        gpu_arch: item.gpu_arch || '',
+        gpu_is_dedicated: item.gpu_is_dedicated ?? '',
+        gpu_vram_gb: item.gpu_vram_gb ?? '',
+        gpu_tgp_w: item.gpu_tgp_w ?? '',
+        gpu_bw_gbs: item.gpu_bw_gbs ?? '',
+        gpu_fp16_tflops: item.gpu_fp16_tflops ?? '',
+        is_apple_unified: item.is_apple_unified ?? '',
+        has_npu: item.has_npu ?? '',
+        ram_gb: item.ram_gb ?? '',
+        ram_max_gb: item.ram_max_gb ?? '',
+        ram_type: item.ram_type || '',
+        ram_slots: item.ram_slots ?? '',
+        ram_soldered: item.ram_soldered ?? '',
+        storage_gb: item.storage_gb ?? '',
+        storage_type: item.storage_type || '',
+        extra_m2_slots: item.extra_m2_slots ?? '',
+        screen_inches: item.screen_inches ?? '',
+        screen_res: item.screen_res || '',
+        panel_type: item.panel_type || '',
+        screen_hz: item.screen_hz ?? '',
+        brightness_nits: item.brightness_nits ?? '',
+        srgb_pct: item.srgb_pct ?? '',
+        battery_wh: item.battery_wh ?? '',
+        battery_hours_light: item.battery_hours_light ?? '',
+        battery_hours_heavy: item.battery_hours_heavy ?? '',
+        charger_w: item.charger_w ?? '',
+        weight_kg: item.weight_kg ?? '',
+        thickness_mm: item.thickness_mm ?? '',
+        width_mm: item.width_mm ?? '',
+        depth_mm: item.depth_mm ?? '',
+        wifi_spec: item.wifi_spec || '',
+        usb_count: item.usb_count ?? '',
+        usb_c_pd: item.usb_c_pd ?? '',
+        keyboard_layout: item.keyboard_layout || '',
+        keyboard_backlit: item.keyboard_backlit ?? '',
+        keyboard_numpad: item.keyboard_numpad ?? '',
+        gaming_score: item.gaming_score ?? '',
+        workstation_score: item.workstation_score ?? '',
+        workstation_render_score: item.workstation_render_score ?? '',
+        workstation_editing_score: item.workstation_editing_score ?? '',
+        workstation_compile_score: item.workstation_compile_score ?? '',
+        ai_score: item.ai_score ?? '',
+        local_inf_score: item.local_inf_score ?? '',
+        software_score: item.software_score ?? '',
+        display_score: item.display_score ?? '',
+        battery_score: item.battery_score ?? '',
+        portability_score: item.portability_score ?? '',
+        connectivity_score: item.connectivity_score ?? '',
+        upgradeability_score: item.upgradeability_score ?? '',
+        llm_8b_tok_s: item.llm_8b_tok_s ?? '',
+        llm_14b_tok_s: item.llm_14b_tok_s ?? '',
+        llm_32b_tok_s: item.llm_32b_tok_s ?? '',
+        overall_versus_score: item._overallVersusScore ?? '',
+        installments: item.installments || '',
+        offer_title: item.offer_title || ''
+      };
+    case 'smartphone':
+      return {
+        line: item.line || '',
+        category: item.category || '',
+        os: item.os || '',
+        os_updates_years: item.os_updates_years ?? '',
+        soc_name: item.soc_name || '',
+        soc_arch: item.soc_arch || '',
+        soc_nm: item.soc_nm ?? '',
+        soc_antutu: item.soc_antutu ?? '',
+        soc_single_score: item.soc_single_score ?? '',
+        soc_gpu_score: item.soc_gpu_score ?? '',
+        soc_multi_score: item.soc_multi_score ?? '',
+        soc_npu_tops: item.soc_npu_tops ?? '',
+        soc_sustained_pct: item.soc_sustained_pct ?? '',
+        ram_gb: item.ram_gb ?? '',
+        storage_gb: item.storage_gb ?? '',
+        storage_type: item.storage_type || '',
+        screen_type: item.screen_type || '',
+        screen_inches: item.screen_inches ?? '',
+        screen_res: item.screen_res || '',
+        screen_hz: item.screen_hz ?? '',
+        brightness_nits: item.brightness_nits ?? '',
+        is_oled: item.is_oled ?? '',
+        is_ltpo: item.is_ltpo ?? '',
+        cam_main_mp: item.cam_main_mp ?? '',
+        cam_ultrawide_mp: item.cam_ultrawide_mp ?? '',
+        cam_zoom_optical: item.cam_zoom_optical ?? '',
+        cam_front_mp: item.cam_front_mp ?? '',
+        cam_ois: item.cam_ois ?? '',
+        cam_video_max: item.cam_video_max || '',
+        battery_mah: item.battery_mah ?? '',
+        battery_hours_sot: item.battery_hours_sot ?? '',
+        charge_w: item.charge_w ?? '',
+        charge_0_100_min: item.charge_0_100_min ?? '',
+        wireless_charge_w: item.wireless_charge_w ?? '',
+        has_5g: item.has_5g ?? '',
+        has_nfc: item.has_nfc ?? '',
+        has_esim: item.has_esim ?? '',
+        has_microsd: item.has_microsd ?? '',
+        ip_rating: item.ip_rating || '',
+        perf_score: item.perf_score ?? '',
+        camera_score: item.camera_score ?? '',
+        display_score: item.display_score ?? '',
+        battery_score: item.battery_score ?? '',
+        connectivity_score: item.connectivity_score ?? '',
+        longevity_score: item.longevity_score ?? '',
+        num_parcels: item.num_parcels ?? '',
+        total_parceled_brl: item.total_parceled_brl ?? ''
+      };
+    case 'peripheral':
+      return {
+        kind: item.kind || '',
+        is_gamer: item.is_gamer ?? '',
+        is_wireless: item.is_wireless ?? '',
+        perf_score: item.perf_score ?? '',
+        build_score: item.build_score ?? '',
+        feature_score: item.feature_score ?? '',
+        connection: s.connection || '',
+        sensor_tier: s.sensor_tier || '',
+        dpi_max: s.dpi_max ?? '',
+        polling_hz: s.polling_hz ?? '',
+        weight_g: s.weight_g ?? '',
+        buttons: s.buttons ?? '',
+        form_factor: s.form_factor || '',
+        layout: s.layout || '',
+        switch_type: s.switch_type || '',
+        hot_swap: s.hot_swap ?? '',
+        driver_mm: s.driver_mm ?? '',
+        mic_type: s.mic_type || '',
+        has_anc: s.has_anc ?? '',
+        has_surround: s.has_surround ?? '',
+        rgb: s.rgb ?? '',
+        summary: s.summary || ''
+      };
+    case 'air_fryer':
+      return {
+        liters: s.liters ?? '',
+        watts: s.watts ?? '',
+        price_per_liter: s.price_per_liter ?? '',
+        is_oven: s.is_oven ?? '',
+        is_digital: s.is_digital ?? '',
+        summary: s.summary || ''
+      };
+    case 'diapers':
+      return {
+        size: s.size || '',
+        style: s.style || '',
+        units: s.units ?? '',
+        price_per_unit: s.price_per_unit ?? '',
+        is_pants: s.is_pants ?? '',
+        summary: s.summary || ''
+      };
+    default:
+      Object.keys(s).forEach(k => {
+        if (k !== 'brand') specs[k] = s[k];
+      });
+      return specs;
+  }
+}
+
+function _exportFormatPromoLine(d) {
+  if (!d) return '';
+  const sym = _exportCurrencySym();
+  const pr = Number(d.price_brl || 0) > 0 ? `${sym} ${Number(d.price_brl).toFixed(2)}` : 'Preço N/D';
+  const coup = d.coupon_code ? `Cupom ${d.coupon_code}` : (d.coupon_info || 'Sem cupom');
+  const stLabel = d.deal_status === 'active' && d.stock_verified
+    ? 'verificada'
+    : (d.deal_status || 'não testada');
+  const store = d.store_name || (d.channel_id ? `@${d.channel_id}` : 'Loja');
+  const age = (typeof d.age_hours === 'number' && d.age_hours < 900) ? `há ${d.age_hours}h` : '';
+  return [pr, coup, store, stLabel, age].filter(Boolean).join(' | ');
+}
+
+/**
+ * Builds the complete structured dataset for 1 category, combining:
+ * - Enriched contextual & cost-benefit scores
+ * - Current catalog, regular, installment, and verified/flash prices
+ * - Matched active promos, best group coupon promos, and unmatched category promos
+ * - Historical price statistics, monthly curve summaries, optional daily curve, and BF metrics
+ */
+function buildCategoryExportDataset(catKey, opts = {}) {
+  const defs = getExportCategoryDefinitions();
+  const def = defs.find(d => d.key === catKey) || defs[0];
+  const resolvedKey = def.key;
+  const includeDailyHistory = Boolean(opts.includeDailyHistory);
+  const includeExpired = Boolean(opts.includeExpired);
+
+  // Ensure contextual scores & live promo overlays are fresh even before visiting other tabs
+  try {
+    if (resolvedKey === 'gpu' && typeof enrichGPUsWithContextualMetrics === 'function') enrichGPUsWithContextualMetrics();
+    else if (resolvedKey === 'cpu' && typeof enrichCPUsWithContextualMetrics === 'function') enrichCPUsWithContextualMetrics();
+    else if (resolvedKey === 'laptop' && typeof enrichLaptopsWithContextualMetrics === 'function') enrichLaptopsWithContextualMetrics();
+    else if (resolvedKey === 'smartphone' && typeof enrichSmartphonesWithContextualMetrics === 'function') enrichSmartphonesWithContextualMetrics();
+  } catch (_) {}
+
+  const db = (typeof DB !== 'undefined' && DB) ? DB : {};
+  const promoSrc = (typeof PROMO_STATE !== 'undefined' && PROMO_STATE?.lastData) ? PROMO_STATE.lastData : (db.live_promos || null);
+  let promoMaps = { bestVerified: {}, bestCoupon: {} };
+  if (promoSrc && typeof rebuildBestPromoMaps === 'function') {
+    try { promoMaps = rebuildBestPromoMaps(promoSrc) || promoMaps; } catch (_) {}
+  }
+
+  const rawItems = (def.getItems() || []).filter(Boolean);
+  const catalogSlugs = new Set(rawItems.map(it => String(it.slug || '').trim()).filter(Boolean));
+  const promosInfo = _collectCategoryPromosForExport(resolvedKey, catalogSlugs);
+
+  // Estimate family median BF discount so BF expected range mirrors the BF tab
+  const curYear = parseInt((typeof bfToday === 'function' ? bfToday() : new Date().toISOString().slice(0, 10)).slice(0, 4), 10);
+  let familyMedianDisc = 0.10;
+  if (def.bfKind && typeof bfAnalyzeItem === 'function') {
+    const sampleDiscs = [];
+    rawItems.slice(0, 20).forEach(it => {
+      const nh = _exportNormalizeHistory(it.history);
+      if (nh.length < 10) return;
+      try {
+        const st = bfAnalyzeItem({ ...it, history: nh }, def.bfKind);
+        const dc = st?.years?.[curYear - 1]?.discount;
+        if (dc != null && Number.isFinite(dc)) sampleDiscs.push(dc);
+      } catch (_) {}
+    });
+    familyMedianDisc = _exportMedian(sampleDiscs) || 0.10;
+  }
+
+  const specKeySet = new Set();
+  const products = rawItems.map(item => {
+    const slug = String(item.slug || '');
+    const slugDeals = promosInfo.dealsBySlug[slug] || { active: [], expired: [] };
+    const verifiedFlash = item._flashPromo || promoMaps.bestVerified?.[slug] || slugDeals.active.find(d => d.deal_status === 'active' && d.stock_verified) || null;
+    const bestGroupPromo = slugDeals.active[0] || item._couponPromo || promoMaps.bestCoupon?.[slug] || null;
+
+    const catalogBasePrice = Number(item._hbPrice !== undefined ? item._hbPrice : item.price_brl) || 0;
+    const bestPromoPrice = bestGroupPromo ? (Number(bestGroupPromo.price_brl) || 0) : 0;
+    const verifiedFlashPrice = verifiedFlash ? (Number(verifiedFlash.price_brl) || 0) : 0;
+    const currentEffectivePrice = (verifiedFlashPrice > 0 && (catalogBasePrice <= 0 || verifiedFlashPrice < catalogBasePrice))
+      ? verifiedFlashPrice
+      : (catalogBasePrice > 0 ? catalogBasePrice : (Number(item.price_brl) || 0));
+
+    const savingsVsCatalogBrl = (catalogBasePrice > 0 && bestPromoPrice > 0 && bestPromoPrice < catalogBasePrice)
+      ? Math.round((catalogBasePrice - bestPromoPrice) * 100) / 100
+      : 0;
+    const savingsVsCatalogPct = (catalogBasePrice > 0 && savingsVsCatalogBrl > 0)
+      ? Math.round((savingsVsCatalogBrl / catalogBasePrice) * 1000) / 10
+      : 0;
+
+    const histSummary = _exportSummarizeHistory(item, def.bfKind, currentEffectivePrice, familyMedianDisc);
+    const specs = _exportExtractCategorySpecs(item, resolvedKey);
+    Object.keys(specs).forEach(k => specKeySet.add(k));
+
+    const cbRaw = item._myCBScore ?? item.cb_score ?? item.hb_cb_score ?? '';
+    const cbNum = cbRaw !== '' && Number.isFinite(Number(cbRaw)) ? Math.round(Number(cbRaw) * 10) / 10 : '';
+    const compRaw = item._compositeScore ?? item.overall_score ?? item.benchmark ?? '';
+    const compNum = compRaw !== '' && Number.isFinite(Number(compRaw)) ? Math.round(Number(compRaw) * 10) / 10 : '';
+
+    return {
+      record_type: 'catalog_product',
+      category: resolvedKey,
+      slug,
+      name: item.name || slug,
+      brand: _exportInferBrand(item, resolvedKey),
+      current_price_brl: currentEffectivePrice || '',
+      catalog_base_price_brl: catalogBasePrice || '',
+      regular_price_brl: item.regular_price_brl || '',
+      installment_price_brl: item.installment_price_brl || item.total_parceled_brl || '',
+      store_name: item.store_name || item._hbStore || '',
+      catalog_coupon: item.coupon || item._hbCoupon || '',
+      catalog_coupon_price_brl: item.coupon_price_brl || '',
+      catalog_coupon_label: item.coupon_label || '',
+      active_flash_promo_price_brl: verifiedFlash ? (verifiedFlash.price_brl || '') : '',
+      active_flash_promo_coupon: verifiedFlash ? (verifiedFlash.coupon_code || verifiedFlash.coupon_info || '') : '',
+      active_flash_promo_store: verifiedFlash ? (verifiedFlash.store_name || '') : '',
+      active_group_promo_price_brl: bestGroupPromo ? (bestGroupPromo.price_brl || '') : '',
+      active_group_promo_coupon: bestGroupPromo ? (bestGroupPromo.coupon_code || bestGroupPromo.coupon_info || '') : '',
+      active_group_promo_status: bestGroupPromo ? (bestGroupPromo.deal_status || '') : '',
+      active_group_promo_store: bestGroupPromo ? (bestGroupPromo.store_name || '') : '',
+      active_group_promo_age_h: bestGroupPromo && typeof bestGroupPromo.age_hours === 'number' ? bestGroupPromo.age_hours : '',
+      best_promo_savings_brl: savingsVsCatalogBrl || '',
+      best_promo_savings_pct: savingsVsCatalogPct || '',
+      active_promos_count: slugDeals.active.length,
+      all_active_promos_summary: slugDeals.active.map(_exportFormatPromoLine).join(' || '),
+      composite_score: compNum,
+      cb_score_0_100: cbNum,
+      dominated_by: item._dominatedBy || '',
+      hist_points_count: histSummary.count,
+      hist_first_date: histSummary.firstDate,
+      hist_last_date: histSummary.lastDate,
+      min_all_time_brl: histSummary.minAllTime,
+      min_90d_brl: histSummary.min90d,
+      avg_30d_brl: histSummary.avg30d,
+      avg_90d_brl: histSummary.avg90d,
+      median_180d_brl: histSummary.median180d,
+      target_price_brl: histSummary.targetPrice,
+      vs_avg_90d_pct: histSummary.vsAvg90dPct,
+      vs_min_90d_pct: histSummary.vsMin90dPct,
+      bf_expected_low_brl: histSummary.bfExpectedLow,
+      bf_expected_high_brl: histSummary.bfExpectedHigh,
+      bf_verdict: histSummary.bfVerdict,
+      pre_bf_inflation_pct: histSummary.preBfInflationPct,
+      yoy_pct: histSummary.yoyPct,
+      price_history_monthly_summary: histSummary.monthlySummary,
+      price_history_daily: includeDailyHistory ? histSummary.dailySeries : '',
+      offer_url: item.offer_url || item._hbUrl || '',
+      best_promo_url: (verifiedFlash && (verifiedFlash.buy_url || verifiedFlash.post_url)) || (bestGroupPromo && (bestGroupPromo.buy_url || bestGroupPromo.post_url)) || '',
+      _specs: specs,
+      _activeDeals: slugDeals.active,
+      _expiredDeals: slugDeals.expired,
+      _recentHistoryTail: histSummary.hist.slice(-10)
+    };
+  });
+
+  // Sort catalog products by CB score desc, then price asc
+  products.sort((a, b) => {
+    const cbA = Number(a.cb_score_0_100 || -1);
+    const cbB = Number(b.cb_score_0_100 || -1);
+    if (cbB !== cbA) return cbB - cbA;
+    const pA = Number(a.current_price_brl || 9999999);
+    const pB = Number(b.current_price_brl || 9999999);
+    return pA - pB;
+  });
+
+  // Summary statistics
+  const validPrices = products.map(p => Number(p.current_price_brl)).filter(n => Number.isFinite(n) && n > 0).sort((a, b) => a - b);
+  const priceStatsSummary = {
+    countWithPrice: validPrices.length,
+    min: validPrices.length ? validPrices[0] : null,
+    p25: _exportQuantile(validPrices, 0.25),
+    median: _exportQuantile(validPrices, 0.50),
+    avg: validPrices.length ? (validPrices.reduce((a, b) => a + b, 0) / validPrices.length) : null,
+    p75: _exportQuantile(validPrices, 0.75),
+    max: validPrices.length ? validPrices[validPrices.length - 1] : null
+  };
+
+  const withHistoryCount = products.filter(p => p.hist_points_count > 0).length;
+  const totalHistoryPoints = products.reduce((acc, p) => acc + (p.hist_points_count || 0), 0);
+
+  return {
+    category: resolvedKey,
+    categoryLabel: def.label,
+    exportedAtIso: new Date().toISOString(),
+    exportedAtLocal: new Date().toLocaleString('pt-BR'),
+    regionId: (typeof getActiveRegionId === 'function') ? getActiveRegionId() : 'br',
+    currencySymbol: _exportCurrencySym(),
+    dbUpdatedAt: db.updated_at || '',
+    promoScannedAt: promosInfo.promoSourceScannedAt || '',
+    specKeys: Array.from(specKeySet),
+    products,
+    activeDeals: promosInfo.activeDeals,
+    expiredDeals: includeExpired ? promosInfo.expiredDeals : [],
+    allExpiredDealsCount: promosInfo.expiredDeals.length,
+    unmatchedActiveDeals: promosInfo.unmatchedActiveDeals,
+    unmatchedExpiredDeals: includeExpired ? promosInfo.unmatchedExpiredDeals : [],
+    priceStatsSummary,
+    withHistoryCount,
+    totalHistoryPoints,
+    includeDailyHistory,
+    includeExpired
+  };
+}
+window.buildCategoryExportDataset = buildCategoryExportDataset;
+
+function _exportBuildFilename(ds, ext) {
+  const d = new Date();
+  const pad = n => String(n).padStart(2, '0');
+  const stamp = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}`;
+  const reg = String(ds.regionId || 'br').replace(/[^a-z0-9_-]/gi, '');
+  const cat = String(ds.category || 'db').replace(/[^a-z0-9_-]/gi, '');
+  return `gca_${reg}_${cat}_${stamp}.${ext}`;
+}
+
+/**
+ * Generates an RFC-4180 UTF-8 (with BOM) CSV containing every product in the category,
+ * all specs, scores, historical stats, monthly trajectory, active promos, plus unmatched
+ * active promos for that category.
+ */
+function generateCategoryExportCSV(catKey, opts = {}) {
+  const ds = buildCategoryExportDataset(catKey, opts);
+
+  const coreCols = [
+    'record_type',
+    'category',
+    'slug',
+    'name',
+    'brand',
+    'current_price_brl',
+    'catalog_base_price_brl',
+    'regular_price_brl',
+    'installment_price_brl',
+    'store_name',
+    'catalog_coupon',
+    'catalog_coupon_price_brl',
+    'catalog_coupon_label',
+    'active_flash_promo_price_brl',
+    'active_flash_promo_coupon',
+    'active_flash_promo_store',
+    'active_group_promo_price_brl',
+    'active_group_promo_coupon',
+    'active_group_promo_status',
+    'active_group_promo_store',
+    'active_group_promo_age_h',
+    'best_promo_savings_brl',
+    'best_promo_savings_pct',
+    'active_promos_count',
+    'all_active_promos_summary',
+    'composite_score',
+    'cb_score_0_100',
+    'dominated_by',
+    'hist_points_count',
+    'hist_first_date',
+    'hist_last_date',
+    'min_all_time_brl',
+    'min_90d_brl',
+    'avg_30d_brl',
+    'avg_90d_brl',
+    'median_180d_brl',
+    'target_price_brl',
+    'vs_avg_90d_pct',
+    'vs_min_90d_pct',
+    'bf_expected_low_brl',
+    'bf_expected_high_brl',
+    'bf_verdict',
+    'pre_bf_inflation_pct',
+    'yoy_pct',
+    'price_history_monthly_summary'
+  ];
+  if (ds.includeDailyHistory) coreCols.push('price_history_daily');
+  coreCols.push('offer_url', 'best_promo_url');
+
+  const specCols = ds.specKeys.map(k => `spec_${k}`);
+  const allCols = [...coreCols, ...specCols];
+
+  const rows = [allCols.map(_exportCsvCell).join(',')];
+
+  ds.products.forEach(p => {
+    const baseVals = coreCols.map(c => p[c]);
+    const specVals = ds.specKeys.map(k => (p._specs && p._specs[k] !== undefined) ? p._specs[k] : '');
+    rows.push([...baseVals, ...specVals].map(_exportCsvCell).join(','));
+  });
+
+  const extraPromos = [
+    ...ds.unmatchedActiveDeals.map(d => ({ deal: d, type: 'unmatched_live_promo' })),
+    ...(ds.includeExpired ? ds.unmatchedExpiredDeals.map(d => ({ deal: d, type: 'unmatched_expired_promo' })) : [])
+  ];
+
+  extraPromos.forEach(({ deal, type }) => {
+    const promoRow = {
+      record_type: type,
+      category: ds.category,
+      slug: deal.matched_slug || deal.post_id || '',
+      name: deal.title || deal.matched_name || 'Oferta Telegram',
+      brand: deal.brand || '',
+      current_price_brl: deal.price_brl || '',
+      catalog_base_price_brl: deal.hb_price_brl || '',
+      regular_price_brl: deal.raw_price_brl || '',
+      installment_price_brl: '',
+      store_name: deal.store_name || (deal.channel_id ? `@${deal.channel_id}` : ''),
+      catalog_coupon: deal.coupon_code || '',
+      catalog_coupon_price_brl: deal.promo_price_brl || '',
+      catalog_coupon_label: deal.coupon_info || '',
+      active_flash_promo_price_brl: (deal.deal_status === 'active' && deal.stock_verified) ? (deal.price_brl || '') : '',
+      active_flash_promo_coupon: (deal.deal_status === 'active' && deal.stock_verified) ? (deal.coupon_code || '') : '',
+      active_flash_promo_store: (deal.deal_status === 'active' && deal.stock_verified) ? (deal.store_name || '') : '',
+      active_group_promo_price_brl: deal.price_brl || '',
+      active_group_promo_coupon: deal.coupon_code || deal.coupon_info || '',
+      active_group_promo_status: deal.deal_status || '',
+      active_group_promo_store: deal.store_name || (deal.channel_id ? `@${deal.channel_id}` : ''),
+      active_group_promo_age_h: typeof deal.age_hours === 'number' ? deal.age_hours : '',
+      best_promo_savings_brl: deal.savings_vs_hb_brl || '',
+      best_promo_savings_pct: '',
+      active_promos_count: type === 'unmatched_live_promo' ? 1 : 0,
+      all_active_promos_summary: _exportFormatPromoLine(deal),
+      composite_score: '',
+      cb_score_0_100: '',
+      dominated_by: deal.deal_status_reason || '',
+      hist_points_count: 0,
+      hist_first_date: '',
+      hist_last_date: '',
+      min_all_time_brl: '',
+      min_90d_brl: '',
+      avg_30d_brl: '',
+      avg_90d_brl: '',
+      median_180d_brl: '',
+      target_price_brl: '',
+      vs_avg_90d_pct: '',
+      vs_min_90d_pct: '',
+      bf_expected_low_brl: '',
+      bf_expected_high_brl: '',
+      bf_verdict: '',
+      pre_bf_inflation_pct: '',
+      yoy_pct: '',
+      price_history_monthly_summary: '',
+      price_history_daily: '',
+      offer_url: deal.post_url || '',
+      best_promo_url: deal.buy_url || deal.post_url || ''
+    };
+    const dealSpecs = (deal.item_specs && typeof deal.item_specs === 'object')
+      ? deal.item_specs
+      : ((deal.misc_specs && typeof deal.misc_specs === 'object') ? deal.misc_specs : {});
+    const baseVals = coreCols.map(c => promoRow[c]);
+    const specVals = ds.specKeys.map(k => dealSpecs[k] !== undefined ? dealSpecs[k] : '');
+    rows.push([...baseVals, ...specVals].map(_exportCsvCell).join(','));
+  });
+
+  const content = '\uFEFF' + rows.join('\r\n');
+  const filename = _exportBuildFilename(ds, 'csv');
+  return {
+    filename,
+    content,
+    dataset: ds,
+    stats: {
+      columnsCount: allCols.length,
+      productRows: ds.products.length,
+      extraPromoRows: extraPromos.length,
+      totalDataRows: ds.products.length + extraPromos.length,
+      activeDealsCount: ds.activeDeals.length,
+      bytes: new Blob([content]).size
+    }
+  };
+}
+window.generateCategoryExportCSV = generateCategoryExportCSV;
+
+/**
+ * Generates a structured, self-contained Markdown-style .txt dossier ideal for LLMs.
+ */
+function generateCategoryExportTXT(catKey, opts = {}) {
+  const ds = buildCategoryExportDataset(catKey, opts);
+  const st = (typeof STATE !== 'undefined' && STATE) ? STATE : {};
+  const lines = [];
+
+  lines.push(`# HARDWARE ANALYZER — DADOS COMPLETOS PARA ANÁLISE POR IA`);
+  lines.push(`Categoria: ${ds.categoryLabel} (${ds.category})`);
+  lines.push(`Gerado em: ${ds.exportedAtLocal} (${ds.exportedAtIso})`);
+  lines.push(`Mercado / Moeda: ${ds.regionId.toUpperCase()} (${ds.currencySymbol})`);
+  if (ds.dbUpdatedAt) lines.push(`Última atualização do catálogo (DB): ${ds.dbUpdatedAt}`);
+  if (ds.promoScannedAt) lines.push(`Última varredura do Radar de Promoções: ${ds.promoScannedAt}`);
+  lines.push('');
+
+  lines.push(`## 0. CONTEXTO DO USUÁRIO & GLOSSÁRIO PARA IA`);
+  lines.push(`- Monitor configurado: ${st.monitorRes || '1440p'} @ ${st.monitorMaxFps || 144} Hz | Modo Upscaling: ${st.dlssMode || 'perceived'}`);
+  lines.push(`- Pesos de Uso: Gaming ${st.wGaming ?? 30}% | Workstation ${st.wWorkstation ?? 35}% | IA Local ${st.wAI ?? 20}% | Engenharia/Soft ${st.wSoft ?? 15}%`);
+  if (st.refPC?.gpu?.name || st.refPC?.cpu?.name) {
+    lines.push(`- PC de Referência: GPU=${st.refPC?.gpu?.name || 'N/D'} | CPU=${st.refPC?.cpu?.name || 'N/D'} | PSU=${st.refPC?.psu?.watts || 'N/D'}W`);
+  }
+  lines.push(`- Glossário: "CB (0-100)" = índice relativo Custo-Benefício Pareto na categoria (100 = líder); "dominated_by" = outro item oferece >=+8% score por <=+3% preço; "stock_verified=true" = estoque/preço revalidado na loja; "Alvo BF" = faixa esperada de Black Friday calculada sobre histórico multi-anos.`);
+  lines.push('');
+
+  lines.push(`## 1. RESUMO ESTATÍSTICO DA CATEGORIA`);
+  const ps = ds.priceStatsSummary;
+  lines.push(`- Total de produtos no catálogo: ${ds.products.length}`);
+  lines.push(`- Produtos com histórico de preços: ${ds.withHistoryCount} (${ds.totalHistoryPoints} pontos totais)`);
+  lines.push(`- Promoções/cupons ativos encontrados no radar: ${ds.activeDeals.length} (${ds.unmatchedActiveDeals.length} extras fora do catálogo fixo)`);
+  if (ps.countWithPrice > 0) {
+    lines.push(`- Distribuição de preços (${ps.countWithPrice} itens): Mín ${ _exportFmtMoney(ps.min) } | P25 ${ _exportFmtMoney(ps.p25) } | Mediana ${ _exportFmtMoney(ps.median) } | Média ${ _exportFmtMoney(ps.avg) } | P75 ${ _exportFmtMoney(ps.p75) } | Máx ${ _exportFmtMoney(ps.max) }`);
+  }
+  lines.push('');
+
+  const topCb = ds.products.filter(p => p.cb_score_0_100 !== '').slice(0, 10);
+  if (topCb.length) {
+    lines.push(`### Top 10 Custo-Benefício (CB) na Categoria:`);
+    topCb.forEach((p, idx) => {
+      const dom = p.dominated_by ? ` [dominado por ${p.dominated_by}]` : '';
+      const avgInfo = p.vs_avg_90d_pct !== '' ? ` | vs média 90d: ${p.vs_avg_90d_pct > 0 ? '+' : ''}${p.vs_avg_90d_pct}%` : '';
+      const coupInfo = p.active_group_promo_coupon ? ` | cupom: ${p.active_group_promo_coupon}` : (p.catalog_coupon ? ` | cupom: ${p.catalog_coupon}` : '');
+      lines.push(`${idx + 1}. ${p.name} (${p.slug}) — CB ${p.cb_score_0_100}/100 | Score ${p.composite_score || 'N/D'} | ${_exportFmtMoney(p.current_price_brl)}${avgInfo}${coupInfo}${dom}`);
+    });
+    lines.push('');
+  }
+
+  const bestDealsByHist = ds.products
+    .filter(p => p.vs_avg_90d_pct !== '' && Number(p.vs_avg_90d_pct) <= -5)
+    .sort((a, b) => Number(a.vs_avg_90d_pct) - Number(b.vs_avg_90d_pct))
+    .slice(0, 10);
+  if (bestDealsByHist.length) {
+    lines.push(`### Melhores Oportunidades Atuais vs Média 90d:`);
+    bestDealsByHist.forEach((p, idx) => {
+      lines.push(`${idx + 1}. ${p.name} — Hoje ${_exportFmtMoney(p.current_price_brl)} (${p.vs_avg_90d_pct}% vs média 90d de ${_exportFmtMoney(p.avg_90d_brl)}; mín histórica ${_exportFmtMoney(p.min_all_time_brl)})`);
+    });
+    lines.push('');
+  }
+
+  lines.push(`## 2. CATÁLOGO COMPLETO DE PRODUTOS (${ds.products.length} itens)`);
+  lines.push('');
+  ds.products.forEach((p, idx) => {
+    lines.push(`### [${idx + 1}] ${p.name} (slug: ${p.slug})`);
+    const scoreBits = [];
+    if (p.cb_score_0_100 !== '') scoreBits.push(`CB=${p.cb_score_0_100}/100`);
+    if (p.composite_score !== '') scoreBits.push(`CompositeScore=${p.composite_score}`);
+    if (p.dominated_by) scoreBits.push(`DominadoPor="${p.dominated_by}"`);
+    if (p.brand) scoreBits.push(`Marca=${p.brand}`);
+    if (scoreBits.length) lines.push(`- Identidade/Scores: ${scoreBits.join(' | ')}`);
+
+    const priceBits = [
+      `Preço Atual=${_exportFmtMoney(p.current_price_brl)}`,
+      `Base Catálogo=${_exportFmtMoney(p.catalog_base_price_brl)}`
+    ];
+    if (p.regular_price_brl) priceBits.push(`De/Regular=${_exportFmtMoney(p.regular_price_brl)}`);
+    if (p.installment_price_brl) priceBits.push(`Parcelado=${_exportFmtMoney(p.installment_price_brl)}`);
+    if (p.store_name) priceBits.push(`Loja=${p.store_name}`);
+    if (p.catalog_coupon) priceBits.push(`Cupom Catálogo=${p.catalog_coupon}${p.catalog_coupon_price_brl ? ` (${_exportFmtMoney(p.catalog_coupon_price_brl)})` : ''}`);
+    lines.push(`- Preços: ${priceBits.join(' | ')}`);
+
+    if (p.hist_points_count > 0 || p.min_all_time_brl || p.avg_90d_brl) {
+      const hBits = [
+        `Pontos=${p.hist_points_count} (${p.hist_first_date || '?'}..${p.hist_last_date || '?'})`,
+        `MínHist=${_exportFmtMoney(p.min_all_time_brl)}`,
+        `Mín90d=${_exportFmtMoney(p.min_90d_brl)}`,
+        `Méd30d=${_exportFmtMoney(p.avg_30d_brl)}`,
+        `Méd90d=${_exportFmtMoney(p.avg_90d_brl)}`,
+        `Med180d=${_exportFmtMoney(p.median_180d_brl)}`,
+        `Alvo=${_exportFmtMoney(p.target_price_brl)}`
+      ];
+      if (p.vs_avg_90d_pct !== '') hBits.push(`vsMéd90d=${p.vs_avg_90d_pct > 0 ? '+' : ''}${p.vs_avg_90d_pct}%`);
+      if (p.bf_expected_low_brl || p.bf_expected_high_brl) {
+        hBits.push(`FaixaBF=${_exportFmtMoney(p.bf_expected_low_brl, 0)}..${_exportFmtMoney(p.bf_expected_high_brl, 0)} (${p.bf_verdict || 'N/D'})`);
+      }
+      if (p.pre_bf_inflation_pct !== '') hBits.push(`InflaçãoPréBF=${p.pre_bf_inflation_pct}%`);
+      if (p.yoy_pct !== '') hBits.push(`YoY=${p.yoy_pct > 0 ? '+' : ''}${p.yoy_pct}%`);
+      lines.push(`- Histórico/BF: ${hBits.join(' | ')}`);
+    } else {
+      lines.push(`- Histórico/BF: Sem série histórica registrada no catálogo`);
+    }
+
+    const specPairs = [];
+    Object.entries(p._specs || {}).forEach(([k, v]) => {
+      if (v !== '' && v !== null && v !== undefined) {
+        specPairs.push(`${k}=${Array.isArray(v) ? v.join('|') : v}`);
+      }
+    });
+    if (specPairs.length) {
+      lines.push(`- Especificações: ${specPairs.join(' | ')}`);
+    }
+
+    if (p.price_history_monthly_summary) {
+      lines.push(`- Série Mensal (YYYY-MM: min/avg/max): ${p.price_history_monthly_summary}`);
+    }
+    if (ds.includeDailyHistory && p.price_history_daily) {
+      lines.push(`- Série Diária Completa (YYYY-MM-DD:preço): ${p.price_history_daily}`);
+    } else if (p._recentHistoryTail && p._recentHistoryTail.length) {
+      lines.push(`- Últimos ${p._recentHistoryTail.length} pontos: ${p._recentHistoryTail.map(h => `${h.date}:${Math.round(h.price)}`).join(', ')}`);
+    }
+
+    if (p._activeDeals && p._activeDeals.length) {
+      lines.push(`- Promoções/Cupons Ativos Vinculados (${p._activeDeals.length}):`);
+      p._activeDeals.forEach((d, di) => {
+        lines.push(`  * [Promo ${di + 1}] ${_exportFormatPromoLine(d)} | Título: "${d.title || ''}" | MotivoStatus: "${d.deal_status_reason || d.coupon_status_reason || 'ativo'}" | BuyURL: ${d.buy_url || d.post_url || 'N/D'}`);
+      });
+    }
+    if (p.offer_url) {
+      lines.push(`- URL Catálogo: ${p.offer_url}`);
+    }
+    lines.push('');
+  });
+
+  lines.push(`## 3. TODAS AS PROMOÇÕES & CUPONS ATIVOS DA CATEGORIA (${ds.activeDeals.length} ofertas)`);
+  if (!ds.activeDeals.length) {
+    lines.push(`Nenhuma promoção ativa encontrada no radar para esta categoria no momento.`);
+  } else {
+    ds.activeDeals.forEach((d, idx) => {
+      const coupStr = d.coupon_code
+        ? `${d.coupon_code} (${d.coupon_status || 'não verificado'}${d.coupon_status_reason ? ': ' + d.coupon_status_reason : ''})`
+        : (d.coupon_info || 'Sem cupom');
+      const refStr = d.hb_price_brl > 0
+        ? ` | RefCatálogo=${_exportFmtMoney(d.hb_price_brl)} (economia ${_exportFmtMoney(Math.max(0, d.hb_price_brl - (d.price_brl || 0)))})`
+        : '';
+      const specText = (d.item_specs && typeof d.item_specs === 'object' && Object.keys(d.item_specs).length)
+        ? ` | Specs=${JSON.stringify(d.item_specs)}`
+        : ((d.misc_specs && typeof d.misc_specs === 'object' && Object.keys(d.misc_specs).length) ? ` | Specs=${JSON.stringify(d.misc_specs)}` : '');
+      lines.push(`${idx + 1}. [${d.matched_slug ? 'Catalog: ' + d.matched_slug : 'Extra Categoria'}] ${d.title || d.matched_name || 'Oferta'}`);
+      lines.push(`   Preço=${_exportFmtMoney(d.price_brl)}${refStr} | Cupom=${coupStr} | Status=${d.deal_status || 'N/D'} (stock_verified=${Boolean(d.stock_verified)})`);
+      lines.push(`   Loja=${d.store_name || 'N/D'} | Canal=@${d.channel_id || 'N/D'} | Idade=${d.age_hours}h${specText}`);
+      lines.push(`   BuyURL=${d.buy_url || 'N/D'} | PostURL=${d.post_url || 'N/D'}`);
+    });
+  }
+  lines.push('');
+
+  if (ds.includeExpired && ds.expiredDeals.length) {
+    lines.push(`## 4. PROMOÇÕES EXPIRADAS / ESGOTADAS RECENTES (${ds.expiredDeals.length})`);
+    ds.expiredDeals.forEach((d, idx) => {
+      lines.push(`${idx + 1}. [${d.deal_status || 'expired'}] ${d.title || ''} | ${_exportFmtMoney(d.price_brl)} | Cupom=${d.coupon_code || 'N/D'} | Loja=${d.store_name || 'N/D'} | Motivo=${d.deal_status_reason || d.coupon_status_reason || 'expirada'} | Há ${d.age_hours}h`);
+    });
+    lines.push('');
+  }
+
+  const content = lines.join('\n');
+  const filename = _exportBuildFilename(ds, 'txt');
+  return {
+    filename,
+    content,
+    dataset: ds,
+    stats: {
+      productCount: ds.products.length,
+      activeDealsCount: ds.activeDeals.length,
+      bytes: new Blob([content]).size
+    }
+  };
+}
+window.generateCategoryExportTXT = generateCategoryExportTXT;
+
+function onExportCategoryChanged(val) {
+  _exportCategoryUserPinned = true;
+  refreshConfigExportUI(false);
+}
+window.onExportCategoryChanged = onExportCategoryChanged;
+
+function refreshConfigExportUI(syncToContext = false) {
+  const sel = document.getElementById('cfg-export-category');
+  const preview = document.getElementById('cfg-export-preview');
+  if (!sel) return;
+
+  const defs = getExportCategoryDefinitions();
+  const prevVal = sel.value;
+  let targetKey = prevVal;
+  if (syncToContext && !_exportCategoryUserPinned) {
+    targetKey = _resolveDefaultExportCategoryKey();
+  } else if (!targetKey || !defs.some(d => d.key === targetKey)) {
+    targetKey = _resolveDefaultExportCategoryKey();
+  }
+
+  sel.innerHTML = defs.map(d => {
+    const items = d.getItems() || [];
+    const slugs = new Set(items.map(it => it?.slug).filter(Boolean));
+    const pInfo = _collectCategoryPromosForExport(d.key, slugs);
+    const label = `${d.label} — ${items.length} itens | ${pInfo.activeDeals.length} promos ativas`;
+    return `<option value="${_exportEscHtml(d.key)}" class="bg-slate-900 text-white font-medium"${d.key === targetKey ? ' selected' : ''}>${_exportEscHtml(label)}</option>`;
+  }).join('');
+  sel.value = targetKey;
+
+  if (preview) {
+    const includeDaily = Boolean(document.getElementById('cfg-export-include-daily')?.checked);
+    const includeExpired = Boolean(document.getElementById('cfg-export-include-expired')?.checked);
+    const ds = buildCategoryExportDataset(targetKey, { includeDailyHistory: includeDaily, includeExpired });
+    const ps = ds.priceStatsSummary;
+    const rangeStr = ps.countWithPrice > 0
+      ? `${_exportFmtMoney(ps.min, 0)} – ${_exportFmtMoney(ps.max, 0)}`
+      : 'N/D';
+    preview.innerHTML = `
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 ui-mono">
+        <div class="ui-kpi !p-2">
+          <span class="ui-kpi-label">Produtos</span>
+          <span class="text-sm font-bold text-sky-300">${ds.products.length}</span>
+        </div>
+        <div class="ui-kpi !p-2">
+          <span class="ui-kpi-label">Promos Ativas</span>
+          <span class="text-sm font-bold text-emerald-300">${ds.activeDeals.length}${ds.unmatchedActiveDeals.length ? ` (+${ds.unmatchedActiveDeals.length} extras)` : ''}</span>
+        </div>
+        <div class="ui-kpi !p-2">
+          <span class="ui-kpi-label">Com Histórico</span>
+          <span class="text-sm font-bold text-amber-300">${ds.withHistoryCount}/${ds.products.length} (${ds.totalHistoryPoints} pts)</span>
+        </div>
+        <div class="ui-kpi !p-2">
+          <span class="ui-kpi-label">Faixa de Preço</span>
+          <span class="text-xs font-bold text-slate-200">${_exportEscHtml(rangeStr)}</span>
+        </div>
+      </div>
+      <div class="text-[11px] text-slate-400 mt-2">
+        Categoria selecionada: <strong class="text-slate-200">${_exportEscHtml(ds.categoryLabel)}</strong> • ${ds.specKeys.length} colunas técnicas específicas incluídas automaticamente${includeExpired && ds.allExpiredDealsCount ? ` • +${ds.allExpiredDealsCount} expiradas` : ''}.
+      </div>
+    `;
+  }
+}
+window.refreshConfigExportUI = refreshConfigExportUI;
+
+function _setConfigExportStatus(html, tone = 'info') {
+  const el = document.getElementById('cfg-export-status');
+  if (!el) return;
+  const cls = tone === 'good'
+    ? 'text-xs text-emerald-300 font-medium min-h-[1.25rem]'
+    : (tone === 'warn' ? 'text-xs text-amber-300 font-medium min-h-[1.25rem]' : 'text-xs text-slate-300 min-h-[1.25rem]');
+  el.className = cls;
+  el.innerHTML = html;
+}
+
+function exportCategoryDatabase(format = 'csv') {
+  const sel = document.getElementById('cfg-export-category');
+  const catKey = (sel && sel.value) || _resolveDefaultExportCategoryKey();
+  const includeDailyHistory = Boolean(document.getElementById('cfg-export-include-daily')?.checked);
+  const includeExpired = Boolean(document.getElementById('cfg-export-include-expired')?.checked);
+  const opts = { includeDailyHistory, includeExpired };
+
+  const res = format === 'txt'
+    ? generateCategoryExportTXT(catKey, opts)
+    : generateCategoryExportCSV(catKey, opts);
+
+  const mime = format === 'txt' ? 'text/plain;charset=utf-8' : 'text/csv;charset=utf-8';
+  const blob = new Blob([res.content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = res.filename;
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => {
+    try { document.body.removeChild(a); } catch (_) {}
+    try { URL.revokeObjectURL(url); } catch (_) {}
+  }, 500);
+
+  const kb = (blob.size / 1024).toFixed(1);
+  const countStr = format === 'csv'
+    ? `${res.stats.productRows} produtos${res.stats.extraPromoRows ? ` + ${res.stats.extraPromoRows} promos extras` : ''}, ${res.stats.columnsCount} colunas`
+    : `${res.stats.productCount} produtos, ${res.stats.activeDealsCount} promos ativas`;
+  _setConfigExportStatus(
+    `✅ Arquivo <code>${_exportEscHtml(res.filename)}</code> gerado (${countStr}, ${kb} KB).`,
+    'good'
+  );
+  return res;
+}
+window.exportCategoryDatabase = exportCategoryDatabase;
+
+async function copyCategoryExportTXT() {
+  const sel = document.getElementById('cfg-export-category');
+  const catKey = (sel && sel.value) || _resolveDefaultExportCategoryKey();
+  const includeDailyHistory = Boolean(document.getElementById('cfg-export-include-daily')?.checked);
+  const includeExpired = Boolean(document.getElementById('cfg-export-include-expired')?.checked);
+  const res = generateCategoryExportTXT(catKey, { includeDailyHistory, includeExpired });
+
+  let copied = false;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      await navigator.clipboard.writeText(res.content);
+      copied = true;
+    } catch (_) {}
+  }
+  if (!copied) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = res.content;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      copied = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (_) {}
+  }
+  const kb = (res.stats.bytes / 1024).toFixed(1);
+  if (copied) {
+    _setConfigExportStatus(
+      `📋 Dossiê TXT de <strong>${_exportEscHtml(res.dataset.categoryLabel)}</strong> (${res.stats.productCount} produtos, ${res.stats.activeDealsCount} promos, ${kb} KB) copiado para a área de transferência!`,
+      'good'
+    );
+  } else {
+    _setConfigExportStatus(
+      `⚠️ Navegador bloqueou cópia automática — use o botão <strong>Exportar TXT</strong> (${kb} KB).`,
+      'warn'
+    );
+  }
+  return res;
+}
+window.copyCategoryExportTXT = copyCategoryExportTXT;
+
+function openExportSectionFromConfig() {
+  const sec = document.getElementById('cfg-section-export');
+  if (sec) {
+    sec.open = true;
+    refreshConfigExportUI(false);
+    sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const sel = document.getElementById('cfg-export-category');
+    if (sel) setTimeout(() => sel.focus({ preventScroll: true }), 150);
+  }
+}
+window.openExportSectionFromConfig = openExportSectionFromConfig;
