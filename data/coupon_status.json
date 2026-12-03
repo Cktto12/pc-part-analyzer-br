@@ -493,7 +493,7 @@
       "reason": "Grupo/Canal @nerdofertas avisou: 'Esgotou! 👇 Mandem print do que compraram  https://ofertou.ai/bxNPB-Magalu\nEsgoto...'",
       "source": "channel_report",
       "reported_ts": 1796258194.0,
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "J36OP4HF2FKOA6": {
       "status": "expired",
@@ -593,14 +593,14 @@
       "reason": "Post tachado (riscado) como encerrado/esgotado no canal",
       "source": "channel_report",
       "tested_ts": 1796159542.0,
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "nerdofertas/158302": {
       "status": "out_of_stock",
       "reason": "Post editado para Esgotado / Acabou",
       "source": "channel_report",
       "tested_ts": 1796258194.0,
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "peperaiohardware/127844": {
       "status": "expired",
@@ -707,8 +707,8 @@
       "coupon_status": "none",
       "store_name": "Gigantec",
       "final_url": "https://www.gigantec.com.br/processador-amd-ryzen-9-7950x3d-am5-4-2ghz-5-7ghz-max-turbo-144mb-com-video-s-cooler-100-100000908wof.html",
-      "tested_ts": 1796314461.5050437,
-      "updated_at": "2026-12-03 16:14:21"
+      "tested_ts": 1796315077.8540912,
+      "updated_at": "2026-12-03 16:24:37"
     },
     "ofertasadrenaline/61754": {
       "status": "untested",
@@ -14539,16 +14539,16 @@
       "updated_at": "2026-12-01 16:17:37"
     },
     "https://meli.la/2SFWaqM": {
-      "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 899.00 (sem cupom). Valor de R$ 728.00 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "status": "expired",
+      "reason": "Cupom CASAMELI expirado/inativo na Mercado Livre — preço atual em estoque sem cupom: R$ 899.00",
       "source": "live_test",
       "live_price": 899.0,
       "stock_verified": true,
-      "coupon_status": "unverified",
+      "coupon_status": "expired",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/peperaiopeperaio?matt_word=acelera&matt_tool=16873625&forceInApp=true&ref=BF5zMH0iq2NFQrPngVFvJKFzclSNqIDeO02s0QezQN6XJVsgoyDuKYv3cUB9VGj82CzXawNWn0bEn5GnSx6nWq1i2VM6iBnpzz79hNpMk55Ekt%2BBOkdPQQq6AEo6EorhlFnjnqXNCYzExbQB5fZ%2BjdyKh2FRYlup9uxU7sJM0ELyHc1FCzUFsBZHuV6gJcdYC1eVerQM%2BgxPnPbBZWOscXv4k301bzXfYkfrespTyt6l%2Ffht0xutKyfs61P9Ob27g8msmg%3D%3D",
-      "tested_ts": 1796314126.530725,
-      "updated_at": "2026-12-03 16:08:46"
+      "tested_ts": 1796315075.351709,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "OfertasDosPequenos/28394": {
       "status": "unverified_coupon",
@@ -16483,16 +16483,16 @@
       "updated_at": "2026-12-01 13:13:28"
     },
     "https://link.amazon/B0bhXmby5": {
-      "status": "unverified_coupon",
-      "reason": "Em estoque na Amazon BR por R$ 19.79 (sem cupom). Valor de R$ 18.99 depende do cupom/app aplicar no carrinho",
+      "status": "untested",
+      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente (proteção anti-bot da loja — confira no link)",
       "source": "live_test",
-      "live_price": 19.79,
-      "stock_verified": true,
+      "live_price": null,
+      "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B099KXW911?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-08f19b25743a11c4&btn_type=ss&btn_ref=srctok-08f19b25743a11c4",
-      "tested_ts": 1796313507.0922594,
-      "updated_at": "2026-12-03 15:58:27"
+      "final_url": "https://www.amazon.com.br/dp/B099KXW911?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-50a8ce304db7a411&btn_type=ss&btn_ref=srctok-50a8ce304db7a411",
+      "tested_ts": 1796315074.7011046,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "OfertasDosPequenos/28376": {
       "status": "untested",
@@ -16850,9 +16850,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-46aa40a36a0e304a&btn_type=ss&btn_ref=srctok-46aa40a36a0e304a",
-      "tested_ts": 1796314122.8016758,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-77c6aa8397f3fb5c&btn_type=ss&btn_ref=srctok-77c6aa8397f3fb5c",
+      "tested_ts": 1796315073.0259387,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "superofertasbr/28135": {
       "status": "active",
@@ -16946,9 +16946,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-6c23f50126cee66b&btn_type=ss&btn_ref=srctok-6c23f50126cee66b",
-      "tested_ts": 1796314125.143012,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-593faa70ed52d597&btn_type=ss&btn_ref=srctok-593faa70ed52d597",
+      "tested_ts": 1796315074.5910554,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "superofertasbr/28067": {
       "status": "untested",
@@ -27813,40 +27813,40 @@
       "updated_at": "2026-12-03 15:23:08"
     },
     "nerdofertas/158325": {
-      "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 2,404.00 (sem cupom). Valor de R$ 2,269.00 depende do cupom CASAMELI aplicar no carrinho (visto 1418x nos grupos)",
+      "status": "expired",
+      "reason": "Cupom CASAMELI expirado/inativo na Mercado Livre — preço atual em estoque sem cupom: R$ 2,404.00",
       "source": "live_test",
       "live_price": 2404.0,
       "stock_verified": true,
-      "coupon_status": "unverified",
+      "coupon_status": "expired",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/nerdofertas?matt_word=nerd&matt_tool=55107392&forceInApp=true&ref=BDeCLeUM7D%2B1Se5ul1lHbR%2FAOodXvyxk4FXQDYV0oh5hcWoARuuVsKTaWBBM8aRtxNOu6mhcawKqCbLIONUF1pW1dzFnhqKt2rpIYF7hRC0mF%2FEqRXXNsHnMvvl3ANI4U7C0rIoC4kZOZJ4GmXR5C9gMmaB0XK%2FpiT9yeQ3DUINnTokSfzUMUXWXaxi7Xp5VopeG%2BhqCaUOW26hyJJmaIoKOhCfgVWvDutu2a1r91pAFhN8wufU177bgCDTr1POpYx1w",
-      "tested_ts": 1796313507.6997843,
-      "updated_at": "2026-12-03 15:58:27"
+      "tested_ts": 1796315075.4562695,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "https://meli.la/2PwAWWf": {
-      "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 2,404.00 (sem cupom). Valor de R$ 2,269.00 depende do cupom CASAMELI aplicar no carrinho (visto 1418x nos grupos)",
+      "status": "expired",
+      "reason": "Cupom CASAMELI expirado/inativo na Mercado Livre — preço atual em estoque sem cupom: R$ 2,404.00",
       "source": "live_test",
       "live_price": 2404.0,
       "stock_verified": true,
-      "coupon_status": "unverified",
+      "coupon_status": "expired",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/nerdofertas?matt_word=nerd&matt_tool=55107392&forceInApp=true&ref=BDeCLeUM7D%2B1Se5ul1lHbR%2FAOodXvyxk4FXQDYV0oh5hcWoARuuVsKTaWBBM8aRtxNOu6mhcawKqCbLIONUF1pW1dzFnhqKt2rpIYF7hRC0mF%2FEqRXXNsHnMvvl3ANI4U7C0rIoC4kZOZJ4GmXR5C9gMmaB0XK%2FpiT9yeQ3DUINnTokSfzUMUXWXaxi7Xp5VopeG%2BhqCaUOW26hyJJmaIoKOhCfgVWvDutu2a1r91pAFhN8wufU177bgCDTr1POpYx1w",
-      "tested_ts": 1796313507.6997843,
-      "updated_at": "2026-12-03 15:58:27"
+      "tested_ts": 1796315075.4562695,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "peperaiohardware/127866": {
-      "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 899.00 (sem cupom). Valor de R$ 728.00 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "status": "expired",
+      "reason": "Cupom CASAMELI expirado/inativo na Mercado Livre — preço atual em estoque sem cupom: R$ 899.00",
       "source": "live_test",
       "live_price": 899.0,
       "stock_verified": true,
-      "coupon_status": "unverified",
+      "coupon_status": "expired",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/peperaiopeperaio?matt_word=acelera&matt_tool=16873625&forceInApp=true&ref=BF5zMH0iq2NFQrPngVFvJKFzclSNqIDeO02s0QezQN6XJVsgoyDuKYv3cUB9VGj82CzXawNWn0bEn5GnSx6nWq1i2VM6iBnpzz79hNpMk55Ekt%2BBOkdPQQq6AEo6EorhlFnjnqXNCYzExbQB5fZ%2BjdyKh2FRYlup9uxU7sJM0ELyHc1FCzUFsBZHuV6gJcdYC1eVerQM%2BgxPnPbBZWOscXv4k301bzXfYkfrespTyt6l%2Ffht0xutKyfs61P9Ob27g8msmg%3D%3D",
-      "tested_ts": 1796314126.530725,
-      "updated_at": "2026-12-03 16:08:46"
+      "tested_ts": 1796315075.351709,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "IskandarSouza/202878": {
       "status": "out_of_stock",
@@ -28089,64 +28089,64 @@
       "updated_at": "2026-12-03 15:58:27"
     },
     "pechinchou/243785": {
-      "status": "untested",
-      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente (proteção anti-bot da loja — confira no link)",
+      "status": "expired",
+      "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
       "final_url": "https://www.amazon.com.br/dp/B0DJFSKVZ5?tag=parceiropechi-20",
-      "tested_ts": 1796314121.2553399,
-      "updated_at": "2026-12-03 16:08:41"
+      "tested_ts": 1796315072.5915549,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://pechin.co/102214": {
-      "status": "untested",
-      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente (proteção anti-bot da loja — confira no link)",
+      "status": "expired",
+      "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
       "final_url": "https://www.amazon.com.br/dp/B0DJFSKVZ5?tag=parceiropechi-20",
-      "tested_ts": 1796314121.2553399,
-      "updated_at": "2026-12-03 16:08:41"
+      "tested_ts": 1796315072.5915549,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "BenchPromos/29753": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 272.00 (sem cupom). Valor de R$ 244.80 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 272.00 (sem cupom). Valor de R$ 244.80 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 272.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/benchpromos?matt_word=benchpromos&matt_tool=82989599&forceInApp=true&ref=BMmexV44fXTxhEsbFAEQmXj2ZV1DLiD8K2eDxeLp%2BtMoXQqV6UdFsUBRXPydGYIOBTGLTU1ofQpbK433aggMj84JUHh3ZSfNYBd%2B1LJF4Duz8MOPitPv720b%2Bo5pM6MSztIsRj8pkrY9v6YAtPq5lQNs0XtnUSZpO%2F4NOQMnLMpKJertYV4xOrtH8peUSg%2B%2F3JaVHgsm0u8CsBp85LJ5A2JPWJDUXqpWh63h%2FpaoirAkVygUEUWVnyRJgQXkbMgxLyAFPn%2FXtJVkBpFEfNgk7L4GRv6rYxlqjW9MJZ1jiI0%2Bo5aYsnDs3Y9OgSJCvcNMtePOjp39E8knoCKlVjEA",
-      "tested_ts": 1796314127.8093827,
-      "updated_at": "2026-12-03 16:08:47"
+      "tested_ts": 1796315076.2598677,
+      "updated_at": "2026-12-03 16:24:36"
     },
     "benchpromos/29753": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 272.00 (sem cupom). Valor de R$ 244.80 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 272.00 (sem cupom). Valor de R$ 244.80 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 272.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/benchpromos?matt_word=benchpromos&matt_tool=82989599&forceInApp=true&ref=BMmexV44fXTxhEsbFAEQmXj2ZV1DLiD8K2eDxeLp%2BtMoXQqV6UdFsUBRXPydGYIOBTGLTU1ofQpbK433aggMj84JUHh3ZSfNYBd%2B1LJF4Duz8MOPitPv720b%2Bo5pM6MSztIsRj8pkrY9v6YAtPq5lQNs0XtnUSZpO%2F4NOQMnLMpKJertYV4xOrtH8peUSg%2B%2F3JaVHgsm0u8CsBp85LJ5A2JPWJDUXqpWh63h%2FpaoirAkVygUEUWVnyRJgQXkbMgxLyAFPn%2FXtJVkBpFEfNgk7L4GRv6rYxlqjW9MJZ1jiI0%2Bo5aYsnDs3Y9OgSJCvcNMtePOjp39E8knoCKlVjEA",
-      "tested_ts": 1796314127.8093827,
-      "updated_at": "2026-12-03 16:08:47"
+      "tested_ts": 1796315076.2598677,
+      "updated_at": "2026-12-03 16:24:36"
     },
     "https://benchpromos.com.br/promocao/teclado-magnetico-com-fio-dareu-cool68-ice-black/cmx7ktaft02wnpi0743h0azsp": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 272.00 (sem cupom). Valor de R$ 244.80 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 272.00 (sem cupom). Valor de R$ 244.80 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 272.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/benchpromos?matt_word=benchpromos&matt_tool=82989599&forceInApp=true&ref=BMmexV44fXTxhEsbFAEQmXj2ZV1DLiD8K2eDxeLp%2BtMoXQqV6UdFsUBRXPydGYIOBTGLTU1ofQpbK433aggMj84JUHh3ZSfNYBd%2B1LJF4Duz8MOPitPv720b%2Bo5pM6MSztIsRj8pkrY9v6YAtPq5lQNs0XtnUSZpO%2F4NOQMnLMpKJertYV4xOrtH8peUSg%2B%2F3JaVHgsm0u8CsBp85LJ5A2JPWJDUXqpWh63h%2FpaoirAkVygUEUWVnyRJgQXkbMgxLyAFPn%2FXtJVkBpFEfNgk7L4GRv6rYxlqjW9MJZ1jiI0%2Bo5aYsnDs3Y9OgSJCvcNMtePOjp39E8knoCKlVjEA",
-      "tested_ts": 1796314127.8093827,
-      "updated_at": "2026-12-03 16:08:47"
+      "tested_ts": 1796315076.2598677,
+      "updated_at": "2026-12-03 16:24:36"
     },
     "peperaiohardware/127878": {
       "status": "untested",
@@ -28156,9 +28156,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012962466182&aff_fcid=60213b069cbd43dbb8dcd937bc2f6244-1796314121195-08628-_c2viNdZX&aff_fsk=_c2viNdZX&aff_platform=api-new-link-generate&sk=_c2viNdZX&aff_trace_key=60213b069cbd43dbb8dcd937bc2f6244-1796314121195-08628-_c2viNdZX&terminal_id=ea2aa76533f74949b56288b79fa9f45d",
-      "tested_ts": 1796314122.2172437,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012962466182&aff_fcid=c0fcf0bdd30c4ee393c7bba7bdc90f9f-1796315072281-00766-_c2viNdZX&aff_fsk=_c2viNdZX&aff_platform=api-new-link-generate&sk=_c2viNdZX&aff_trace_key=c0fcf0bdd30c4ee393c7bba7bdc90f9f-1796315072281-00766-_c2viNdZX&terminal_id=4cd7276e64da45819a7110baf774cb00",
+      "tested_ts": 1796315072.6882286,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://a.aliexpress.com/_c2viNdZX": {
       "status": "untested",
@@ -28168,9 +28168,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012962466182&aff_fcid=60213b069cbd43dbb8dcd937bc2f6244-1796314121195-08628-_c2viNdZX&aff_fsk=_c2viNdZX&aff_platform=api-new-link-generate&sk=_c2viNdZX&aff_trace_key=60213b069cbd43dbb8dcd937bc2f6244-1796314121195-08628-_c2viNdZX&terminal_id=ea2aa76533f74949b56288b79fa9f45d",
-      "tested_ts": 1796314122.2172437,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012962466182&aff_fcid=c0fcf0bdd30c4ee393c7bba7bdc90f9f-1796315072281-00766-_c2viNdZX&aff_fsk=_c2viNdZX&aff_platform=api-new-link-generate&sk=_c2viNdZX&aff_trace_key=c0fcf0bdd30c4ee393c7bba7bdc90f9f-1796315072281-00766-_c2viNdZX&terminal_id=4cd7276e64da45819a7110baf774cb00",
+      "tested_ts": 1796315072.6882286,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "escolhasegura/26392": {
       "status": "untested",
@@ -28180,9 +28180,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
-      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fsmartphone-motorola-edge-70-fusion-5g-256gb-12gb-ram-camera-50mp-sony-lytia-710-tela-15k-extreme-amoled-144hz-grafite%2Fp%2FMLB74346730%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=da2ac35a-1250-4508-a694-68366cd30adb",
-      "tested_ts": 1796314126.3285935,
-      "updated_at": "2026-12-03 16:08:46"
+      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fsmartphone-motorola-edge-70-fusion-5g-256gb-12gb-ram-camera-50mp-sony-lytia-710-tela-15k-extreme-amoled-144hz-grafite%2Fp%2FMLB74346730%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=88c769db-3ca6-4a57-a08a-6409f8ac4dba",
+      "tested_ts": 1796315075.016969,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "https://gl7u.short.gy/jQAWtN": {
       "status": "untested",
@@ -28192,9 +28192,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
-      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fsmartphone-motorola-edge-70-fusion-5g-256gb-12gb-ram-camera-50mp-sony-lytia-710-tela-15k-extreme-amoled-144hz-grafite%2Fp%2FMLB74346730%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=da2ac35a-1250-4508-a694-68366cd30adb",
-      "tested_ts": 1796314126.3285935,
-      "updated_at": "2026-12-03 16:08:46"
+      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fsmartphone-motorola-edge-70-fusion-5g-256gb-12gb-ram-camera-50mp-sony-lytia-710-tela-15k-extreme-amoled-144hz-grafite%2Fp%2FMLB74346730%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=88c769db-3ca6-4a57-a08a-6409f8ac4dba",
+      "tested_ts": 1796315075.016969,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "peperaiohardware/127880": {
       "status": "untested",
@@ -28204,9 +28204,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005005875379717&aff_fcid=e358dcdfe33041ce9a5a51f1e88016d7-1796314121188-00056-_c3zGsstj&aff_fsk=_c3zGsstj&aff_platform=api-new-link-generate&sk=_c3zGsstj&aff_trace_key=e358dcdfe33041ce9a5a51f1e88016d7-1796314121188-00056-_c3zGsstj&terminal_id=4fd94c5536b24bcfb2badf0455f1c5eb",
-      "tested_ts": 1796314122.5952392,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005005875379717&aff_fcid=d01ab89915ad4a0e871250461493f4c1-1796315071896-07322-_c3zGsstj&aff_fsk=_c3zGsstj&aff_platform=api-new-link-generate&sk=_c3zGsstj&aff_trace_key=d01ab89915ad4a0e871250461493f4c1-1796315071896-07322-_c3zGsstj&terminal_id=8a483af68b42458584218cbb7f9857f8",
+      "tested_ts": 1796315072.3915954,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://a.aliexpress.com/_c3zGsstj": {
       "status": "untested",
@@ -28216,9 +28216,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005005875379717&aff_fcid=e358dcdfe33041ce9a5a51f1e88016d7-1796314121188-00056-_c3zGsstj&aff_fsk=_c3zGsstj&aff_platform=api-new-link-generate&sk=_c3zGsstj&aff_trace_key=e358dcdfe33041ce9a5a51f1e88016d7-1796314121188-00056-_c3zGsstj&terminal_id=4fd94c5536b24bcfb2badf0455f1c5eb",
-      "tested_ts": 1796314122.5952392,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005005875379717&aff_fcid=d01ab89915ad4a0e871250461493f4c1-1796315071896-07322-_c3zGsstj&aff_fsk=_c3zGsstj&aff_platform=api-new-link-generate&sk=_c3zGsstj&aff_trace_key=d01ab89915ad4a0e871250461493f4c1-1796315071896-07322-_c3zGsstj&terminal_id=8a483af68b42458584218cbb7f9857f8",
+      "tested_ts": 1796315072.3915954,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "ofertasadrenaline/61799": {
       "status": "untested",
@@ -28228,9 +28228,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0CP6CVJSG?th=1&linkCode=sl2&tag=grupoferta-20&linkId=3eef2e8c07d2421706bc365ecd395d66&ref_=as_li_ss_tl&ascsubtag=srctok-2d7e44e429528530&btn_type=ss&btn_ref=srctok-2d7e44e429528530",
-      "tested_ts": 1796314121.4485369,
-      "updated_at": "2026-12-03 16:08:41"
+      "final_url": "https://www.amazon.com.br/dp/B0CP6CVJSG?th=1&linkCode=sl2&tag=grupoferta-20&linkId=3eef2e8c07d2421706bc365ecd395d66&ref_=as_li_ss_tl&ascsubtag=srctok-517373cadc825d44&btn_type=ss&btn_ref=srctok-517373cadc825d44",
+      "tested_ts": 1796315071.9494827,
+      "updated_at": "2026-12-03 16:24:31"
     },
     "https://link.amazon/B0e9HXBqB": {
       "status": "untested",
@@ -28240,9 +28240,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0CP6CVJSG?th=1&linkCode=sl2&tag=grupoferta-20&linkId=3eef2e8c07d2421706bc365ecd395d66&ref_=as_li_ss_tl&ascsubtag=srctok-2d7e44e429528530&btn_type=ss&btn_ref=srctok-2d7e44e429528530",
-      "tested_ts": 1796314121.4485369,
-      "updated_at": "2026-12-03 16:08:41"
+      "final_url": "https://www.amazon.com.br/dp/B0CP6CVJSG?th=1&linkCode=sl2&tag=grupoferta-20&linkId=3eef2e8c07d2421706bc365ecd395d66&ref_=as_li_ss_tl&ascsubtag=srctok-517373cadc825d44&btn_type=ss&btn_ref=srctok-517373cadc825d44",
+      "tested_ts": 1796315071.9494827,
+      "updated_at": "2026-12-03 16:24:31"
     },
     "ofertasadrenaline/61798": {
       "status": "untested",
@@ -28252,9 +28252,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Shopee",
-      "final_url": "https://shopee.com.br/Placa-M%C3%A3e-ASUS-TUF-Gaming-B650m-e-WIFI-AMD-AM5-DDR5-Preto-i.1930141978.58270058889?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTExQAAAAz9zwqWGsvajvKmta0kFnNSSUiqK9Y4yY0abD5h8wDchcGEjbsek2Zj-iXE4zAQ4MhZHFVNxSFCQjxBOsOnM6HWOyXJNmdTZEAVvu4UFNLSUTnibqTnYzR3_OmyQyI5BHK-g4In9ALaer_d943wwr_39bH9FiohhX1-M9TAl770yIn_qxpQ5FZbTi4KlrK0BE7CQkCqEorTI07rSmrVLmSriIn1lf9TkU5bQnXntGdO8lDFd3cNc84-ls58XornWJHA&mmp_pid=an_18329640336&uls_trackid=579drkrf00gr&utm_campaign=id_5mXmHWRTKZl&utm_content=----&utm_medium=affiliates&utm_source=an_18329640336&utm_term=fxytooaexum1",
-      "tested_ts": 1796314121.1936827,
-      "updated_at": "2026-12-03 16:08:41"
+      "final_url": "https://shopee.com.br/Placa-M%C3%A3e-ASUS-TUF-Gaming-B650m-e-WIFI-AMD-AM5-DDR5-Preto-i.1930141978.58270058889?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTExQAAAAwkVVtPHKRto_gxVO_HSeT_o8mokMXodBOLOAAw_s1j_g6cuZI8EHPmuE4CI30J11xpWFROqDaBvSHHvqTu9mZFfpXvP_royDOR7Ki8U2rd7PFg9cBuBaivIHFkBWuo5QubfZLNIQdCZ3HK6sGwSiQAgQDYiQKRcvKYD4W4IkPc7pL6phqXVPEzZgF7zUCemLLbQ5xSLjXu3ttD2qgup-FD79UqGc8DkjqKsJqE2hsu8fbi6CDnlyyDfexEIMHZb3ia&mmp_pid=an_18329640336&uls_trackid=579duhmc01gq&utm_campaign=id_5mXmHWRTKZl&utm_content=----&utm_medium=affiliates&utm_source=an_18329640336&utm_term=fxyvwki5ksyy",
+      "tested_ts": 1796315072.2128928,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://s.shopee.com.br/9pgMyptR8x": {
       "status": "untested",
@@ -28264,9 +28264,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Shopee",
-      "final_url": "https://shopee.com.br/Placa-M%C3%A3e-ASUS-TUF-Gaming-B650m-e-WIFI-AMD-AM5-DDR5-Preto-i.1930141978.58270058889?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTExQAAAAz9zwqWGsvajvKmta0kFnNSSUiqK9Y4yY0abD5h8wDchcGEjbsek2Zj-iXE4zAQ4MhZHFVNxSFCQjxBOsOnM6HWOyXJNmdTZEAVvu4UFNLSUTnibqTnYzR3_OmyQyI5BHK-g4In9ALaer_d943wwr_39bH9FiohhX1-M9TAl770yIn_qxpQ5FZbTi4KlrK0BE7CQkCqEorTI07rSmrVLmSriIn1lf9TkU5bQnXntGdO8lDFd3cNc84-ls58XornWJHA&mmp_pid=an_18329640336&uls_trackid=579drkrf00gr&utm_campaign=id_5mXmHWRTKZl&utm_content=----&utm_medium=affiliates&utm_source=an_18329640336&utm_term=fxytooaexum1",
-      "tested_ts": 1796314121.1936827,
-      "updated_at": "2026-12-03 16:08:41"
+      "final_url": "https://shopee.com.br/Placa-M%C3%A3e-ASUS-TUF-Gaming-B650m-e-WIFI-AMD-AM5-DDR5-Preto-i.1930141978.58270058889?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTExQAAAAwkVVtPHKRto_gxVO_HSeT_o8mokMXodBOLOAAw_s1j_g6cuZI8EHPmuE4CI30J11xpWFROqDaBvSHHvqTu9mZFfpXvP_royDOR7Ki8U2rd7PFg9cBuBaivIHFkBWuo5QubfZLNIQdCZ3HK6sGwSiQAgQDYiQKRcvKYD4W4IkPc7pL6phqXVPEzZgF7zUCemLLbQ5xSLjXu3ttD2qgup-FD79UqGc8DkjqKsJqE2hsu8fbi6CDnlyyDfexEIMHZb3ia&mmp_pid=an_18329640336&uls_trackid=579duhmc01gq&utm_campaign=id_5mXmHWRTKZl&utm_content=----&utm_medium=affiliates&utm_source=an_18329640336&utm_term=fxyvwki5ksyy",
+      "tested_ts": 1796315072.2128928,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "escolhasegura/26394": {
       "status": "untested",
@@ -28276,9 +28276,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
-      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fnotebook-acer-aspire-go-15-ag15-51p-59sm-intel-core-i5-120u-8gb-ram-256gb-ssd-linux-153-ips-wuxga-1920-x-1200%2Fp%2FMLB78838496%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=c5013046-f980-4f19-acf0-79a9b876b01b",
-      "tested_ts": 1796314121.5841603,
-      "updated_at": "2026-12-03 16:08:41"
+      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fnotebook-acer-aspire-go-15-ag15-51p-59sm-intel-core-i5-120u-8gb-ram-256gb-ssd-linux-153-ips-wuxga-1920-x-1200%2Fp%2FMLB78838496%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=88176b7c-91ab-4cc2-bebf-b31d040020b8",
+      "tested_ts": 1796315072.0985966,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://gl7u.short.gy/rFknWB": {
       "status": "untested",
@@ -28288,45 +28288,45 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
-      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fnotebook-acer-aspire-go-15-ag15-51p-59sm-intel-core-i5-120u-8gb-ram-256gb-ssd-linux-153-ips-wuxga-1920-x-1200%2Fp%2FMLB78838496%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=c5013046-f980-4f19-acf0-79a9b876b01b",
-      "tested_ts": 1796314121.5841603,
-      "updated_at": "2026-12-03 16:08:41"
+      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fnotebook-acer-aspire-go-15-ag15-51p-59sm-intel-core-i5-120u-8gb-ram-256gb-ssd-linux-153-ips-wuxga-1920-x-1200%2Fp%2FMLB78838496%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=88176b7c-91ab-4cc2-bebf-b31d040020b8",
+      "tested_ts": 1796315072.0985966,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "BenchPromos/29754": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 274.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/benchpromos?matt_word=benchpromos&matt_tool=82989599&forceInApp=true&ref=BCXwWfRbQNZpxcRhHOC3wP8yD32ziSraORbbAWyRg9RY2tIwPfoL96l%2FNnK2FMoIlsrvlr%2BdvhZMc%2BTv5IxhAxAcjHA3tDnyhCm7GTY0K%2Bp1J0GR%2Fh6yf5GN9xHym6J0kAB1X%2FKi2OgQYozH4KzZGvrV%2FrLjrTPY9J%2BQ%2FYUH9gM0nXzHo8qaYZQVaCKUfNhOas8N%2BVptZEMGjTP%2FoOhXn5erz6CZp8NpLNZlA%2FbF4KbGM%2FKlUUgjEwMwo38JdGQbEQy9T2whPjTsAVgQ6b4UiYAUHVjFMzq07y%2BM5WMWAavIFTGKm6irzVkdNOrPgnTKRBb%2F%2BhTL4wQJ8DAdiWlI",
-      "tested_ts": 1796314127.6583865,
-      "updated_at": "2026-12-03 16:08:47"
+      "tested_ts": 1796315076.1126945,
+      "updated_at": "2026-12-03 16:24:36"
     },
     "benchpromos/29754": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 274.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/benchpromos?matt_word=benchpromos&matt_tool=82989599&forceInApp=true&ref=BCXwWfRbQNZpxcRhHOC3wP8yD32ziSraORbbAWyRg9RY2tIwPfoL96l%2FNnK2FMoIlsrvlr%2BdvhZMc%2BTv5IxhAxAcjHA3tDnyhCm7GTY0K%2Bp1J0GR%2Fh6yf5GN9xHym6J0kAB1X%2FKi2OgQYozH4KzZGvrV%2FrLjrTPY9J%2BQ%2FYUH9gM0nXzHo8qaYZQVaCKUfNhOas8N%2BVptZEMGjTP%2FoOhXn5erz6CZp8NpLNZlA%2FbF4KbGM%2FKlUUgjEwMwo38JdGQbEQy9T2whPjTsAVgQ6b4UiYAUHVjFMzq07y%2BM5WMWAavIFTGKm6irzVkdNOrPgnTKRBb%2F%2BhTL4wQJ8DAdiWlI",
-      "tested_ts": 1796314127.6583865,
-      "updated_at": "2026-12-03 16:08:47"
+      "tested_ts": 1796315076.1126945,
+      "updated_at": "2026-12-03 16:24:36"
     },
     "https://benchpromos.com.br/promocao/teclado-mecanico-sem-fio-dareu-flex-75--preto/cmx7louvx02r4mx07jn2dl9l1": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 274.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/benchpromos?matt_word=benchpromos&matt_tool=82989599&forceInApp=true&ref=BCXwWfRbQNZpxcRhHOC3wP8yD32ziSraORbbAWyRg9RY2tIwPfoL96l%2FNnK2FMoIlsrvlr%2BdvhZMc%2BTv5IxhAxAcjHA3tDnyhCm7GTY0K%2Bp1J0GR%2Fh6yf5GN9xHym6J0kAB1X%2FKi2OgQYozH4KzZGvrV%2FrLjrTPY9J%2BQ%2FYUH9gM0nXzHo8qaYZQVaCKUfNhOas8N%2BVptZEMGjTP%2FoOhXn5erz6CZp8NpLNZlA%2FbF4KbGM%2FKlUUgjEwMwo38JdGQbEQy9T2whPjTsAVgQ6b4UiYAUHVjFMzq07y%2BM5WMWAavIFTGKm6irzVkdNOrPgnTKRBb%2F%2BhTL4wQJ8DAdiWlI",
-      "tested_ts": 1796314127.6583865,
-      "updated_at": "2026-12-03 16:08:47"
+      "tested_ts": 1796315076.1126945,
+      "updated_at": "2026-12-03 16:24:36"
     },
     "ofertasadrenaline/61801": {
       "status": "untested",
@@ -28336,9 +28336,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/HyperX-Cloud-III-multiplataforma-Bluetooth/dp/B0F6NZWPTC?pf_rd_p=95e374b6-a20d-4ef9-ae70-0ff869b58dd7&pf_rd_r=A14EWPV5S0TDZDCG45N3&sr=1-14-34509819-f199-4e14-8c5b-965f632f96f6&ufe=app_do%3Aamzn1.fos.38059ce3-943c-48af-9fc9-22d85542b02c&th=1&ascsubtag=srctok-0c6a01d76ea51b93&btn_type=ss&btn_ref=srctok-3c18f2889e04025b&linkCode=sl2&tag=matheusx-20&linkId=25bc57f1ab32ede7877142705c855c23&ref_=as_li_ss_tl",
-      "tested_ts": 1796314125.2766986,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/HyperX-Cloud-III-multiplataforma-Bluetooth/dp/B0F6NZWPTC?pf_rd_p=95e374b6-a20d-4ef9-ae70-0ff869b58dd7&pf_rd_r=A14EWPV5S0TDZDCG45N3&sr=1-14-34509819-f199-4e14-8c5b-965f632f96f6&ufe=app_do%3Aamzn1.fos.38059ce3-943c-48af-9fc9-22d85542b02c&th=1&ascsubtag=srctok-0c6a01d76ea51b93&btn_type=ss&btn_ref=srctok-7ad19d89aa8df5c1&linkCode=sl2&tag=matheusx-20&linkId=25bc57f1ab32ede7877142705c855c23&ref_=as_li_ss_tl",
+      "tested_ts": 1796315074.771104,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "https://link.amazon/B04FncQUX": {
       "status": "untested",
@@ -28348,9 +28348,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/HyperX-Cloud-III-multiplataforma-Bluetooth/dp/B0F6NZWPTC?pf_rd_p=95e374b6-a20d-4ef9-ae70-0ff869b58dd7&pf_rd_r=A14EWPV5S0TDZDCG45N3&sr=1-14-34509819-f199-4e14-8c5b-965f632f96f6&ufe=app_do%3Aamzn1.fos.38059ce3-943c-48af-9fc9-22d85542b02c&th=1&ascsubtag=srctok-0c6a01d76ea51b93&btn_type=ss&btn_ref=srctok-3c18f2889e04025b&linkCode=sl2&tag=matheusx-20&linkId=25bc57f1ab32ede7877142705c855c23&ref_=as_li_ss_tl",
-      "tested_ts": 1796314125.2766986,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/HyperX-Cloud-III-multiplataforma-Bluetooth/dp/B0F6NZWPTC?pf_rd_p=95e374b6-a20d-4ef9-ae70-0ff869b58dd7&pf_rd_r=A14EWPV5S0TDZDCG45N3&sr=1-14-34509819-f199-4e14-8c5b-965f632f96f6&ufe=app_do%3Aamzn1.fos.38059ce3-943c-48af-9fc9-22d85542b02c&th=1&ascsubtag=srctok-0c6a01d76ea51b93&btn_type=ss&btn_ref=srctok-7ad19d89aa8df5c1&linkCode=sl2&tag=matheusx-20&linkId=25bc57f1ab32ede7877142705c855c23&ref_=as_li_ss_tl",
+      "tested_ts": 1796315074.771104,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "OfertasDosPequenos/28517": {
       "status": "untested",
@@ -28389,28 +28389,28 @@
       "updated_at": "2026-12-03 14:49:25"
     },
     "OfertasDosPequenos/28516": {
-      "status": "unverified_coupon",
-      "reason": "Em estoque na Amazon BR por R$ 19.79 (sem cupom). Valor de R$ 18.99 depende do cupom/app aplicar no carrinho",
+      "status": "untested",
+      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente (proteção anti-bot da loja — confira no link)",
       "source": "live_test",
-      "live_price": 19.79,
-      "stock_verified": true,
+      "live_price": null,
+      "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B099KXW911?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-08f19b25743a11c4&btn_type=ss&btn_ref=srctok-08f19b25743a11c4",
-      "tested_ts": 1796313507.0922594,
-      "updated_at": "2026-12-03 15:58:27"
+      "final_url": "https://www.amazon.com.br/dp/B099KXW911?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-50a8ce304db7a411&btn_type=ss&btn_ref=srctok-50a8ce304db7a411",
+      "tested_ts": 1796315074.7011046,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "ofertasdospequenos/28516": {
-      "status": "unverified_coupon",
-      "reason": "Em estoque na Amazon BR por R$ 19.79 (sem cupom). Valor de R$ 18.99 depende do cupom/app aplicar no carrinho",
+      "status": "untested",
+      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente (proteção anti-bot da loja — confira no link)",
       "source": "live_test",
-      "live_price": 19.79,
-      "stock_verified": true,
+      "live_price": null,
+      "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B099KXW911?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-08f19b25743a11c4&btn_type=ss&btn_ref=srctok-08f19b25743a11c4",
-      "tested_ts": 1796313507.0922594,
-      "updated_at": "2026-12-03 15:58:27"
+      "final_url": "https://www.amazon.com.br/dp/B099KXW911?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-50a8ce304db7a411&btn_type=ss&btn_ref=srctok-50a8ce304db7a411",
+      "tested_ts": 1796315074.7011046,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "paraseubaby/20086": {
       "status": "untested",
@@ -28456,9 +28456,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-6c23f50126cee66b&btn_type=ss&btn_ref=srctok-6c23f50126cee66b",
-      "tested_ts": 1796314125.143012,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-593faa70ed52d597&btn_type=ss&btn_ref=srctok-593faa70ed52d597",
+      "tested_ts": 1796315074.5910554,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "OfertasDosPequenos/28518": {
       "status": "untested",
@@ -28468,9 +28468,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-46aa40a36a0e304a&btn_type=ss&btn_ref=srctok-46aa40a36a0e304a",
-      "tested_ts": 1796314122.8016758,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-77c6aa8397f3fb5c&btn_type=ss&btn_ref=srctok-77c6aa8397f3fb5c",
+      "tested_ts": 1796315073.0259387,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "ofertasdospequenos/28518": {
       "status": "untested",
@@ -28480,9 +28480,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-46aa40a36a0e304a&btn_type=ss&btn_ref=srctok-46aa40a36a0e304a",
-      "tested_ts": 1796314122.8016758,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://www.amazon.com.br/dp/B0DF9RCVYY?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-77c6aa8397f3fb5c&btn_type=ss&btn_ref=srctok-77c6aa8397f3fb5c",
+      "tested_ts": 1796315073.0259387,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "IskandarSouza/202894": {
       "status": "untested",
@@ -28492,9 +28492,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=1ffec9fae86248a492ceeea29184c7ce&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808576014861.html%3FsourceType%3D620%26channel%3Dcoin%26improveDiscount%3DY%26BuyNow%3Dtrue%26utm%3Diskandarsouzo_sophie%26aff_fcid%3Dba098ea189fd44ee969a5db55c243855-1796314121195-02175-_c4mmIlVX%26tt%3DAPI%26aff_fsk%3D_c4mmIlVX%26aff_platform%3Dapi-new-link-generate%26sk%3D_c4mmIlVX%26aff_trace_key%3Dba098ea189fd44ee969a5db55c243855-1796314121195-02175-_c4mmIlVX%26terminal_id%3D6a609125fcf440a9b1aedbc5e0417840%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1996052586207041.1796314125191",
-      "tested_ts": 1796314125.5285344,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=4a78f26504df4f7d90e4dc12c3dbd84c&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808576014861.html%3FsourceType%3D620%26channel%3Dcoin%26improveDiscount%3DY%26BuyNow%3Dtrue%26utm%3Diskandarsouzo_sophie%26aff_fcid%3D6bedee99956d4a7f81739d02e626f435-1796315071861-02458-_c4mmIlVX%26tt%3DAPI%26aff_fsk%3D_c4mmIlVX%26aff_platform%3Dapi-new-link-generate%26sk%3D_c4mmIlVX%26aff_trace_key%3D6bedee99956d4a7f81739d02e626f435-1796315071861-02458-_c4mmIlVX%26terminal_id%3De91b9aabc7eb49408b3676db8eff2c51%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.519419186177252.1796315074991",
+      "tested_ts": 1796315075.1116219,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "iskandarsouza/202894": {
       "status": "untested",
@@ -28504,9 +28504,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=1ffec9fae86248a492ceeea29184c7ce&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808576014861.html%3FsourceType%3D620%26channel%3Dcoin%26improveDiscount%3DY%26BuyNow%3Dtrue%26utm%3Diskandarsouzo_sophie%26aff_fcid%3Dba098ea189fd44ee969a5db55c243855-1796314121195-02175-_c4mmIlVX%26tt%3DAPI%26aff_fsk%3D_c4mmIlVX%26aff_platform%3Dapi-new-link-generate%26sk%3D_c4mmIlVX%26aff_trace_key%3Dba098ea189fd44ee969a5db55c243855-1796314121195-02175-_c4mmIlVX%26terminal_id%3D6a609125fcf440a9b1aedbc5e0417840%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1996052586207041.1796314125191",
-      "tested_ts": 1796314125.5285344,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=4a78f26504df4f7d90e4dc12c3dbd84c&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808576014861.html%3FsourceType%3D620%26channel%3Dcoin%26improveDiscount%3DY%26BuyNow%3Dtrue%26utm%3Diskandarsouzo_sophie%26aff_fcid%3D6bedee99956d4a7f81739d02e626f435-1796315071861-02458-_c4mmIlVX%26tt%3DAPI%26aff_fsk%3D_c4mmIlVX%26aff_platform%3Dapi-new-link-generate%26sk%3D_c4mmIlVX%26aff_trace_key%3D6bedee99956d4a7f81739d02e626f435-1796315071861-02458-_c4mmIlVX%26terminal_id%3De91b9aabc7eb49408b3676db8eff2c51%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.519419186177252.1796315074991",
+      "tested_ts": 1796315075.1116219,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "https://a.aliexpress.com/_c4mmIlVX": {
       "status": "untested",
@@ -28516,9 +28516,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=1ffec9fae86248a492ceeea29184c7ce&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808576014861.html%3FsourceType%3D620%26channel%3Dcoin%26improveDiscount%3DY%26BuyNow%3Dtrue%26utm%3Diskandarsouzo_sophie%26aff_fcid%3Dba098ea189fd44ee969a5db55c243855-1796314121195-02175-_c4mmIlVX%26tt%3DAPI%26aff_fsk%3D_c4mmIlVX%26aff_platform%3Dapi-new-link-generate%26sk%3D_c4mmIlVX%26aff_trace_key%3Dba098ea189fd44ee969a5db55c243855-1796314121195-02175-_c4mmIlVX%26terminal_id%3D6a609125fcf440a9b1aedbc5e0417840%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1996052586207041.1796314125191",
-      "tested_ts": 1796314125.5285344,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=4a78f26504df4f7d90e4dc12c3dbd84c&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808576014861.html%3FsourceType%3D620%26channel%3Dcoin%26improveDiscount%3DY%26BuyNow%3Dtrue%26utm%3Diskandarsouzo_sophie%26aff_fcid%3D6bedee99956d4a7f81739d02e626f435-1796315071861-02458-_c4mmIlVX%26tt%3DAPI%26aff_fsk%3D_c4mmIlVX%26aff_platform%3Dapi-new-link-generate%26sk%3D_c4mmIlVX%26aff_trace_key%3D6bedee99956d4a7f81739d02e626f435-1796315071861-02458-_c4mmIlVX%26terminal_id%3De91b9aabc7eb49408b3676db8eff2c51%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.519419186177252.1796315074991",
+      "tested_ts": 1796315075.1116219,
+      "updated_at": "2026-12-03 16:24:35"
     },
     "superofertasbr/31740": {
       "status": "untested",
@@ -28552,9 +28552,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-319d62de24ba822b&btn_type=ss&btn_ref=srctok-319d62de24ba822b",
-      "tested_ts": 1796314125.21389,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-032013e1b58d4c63&btn_type=ss&btn_ref=srctok-032013e1b58d4c63",
+      "tested_ts": 1796315074.132486,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "https://link.amazon/B0cOGT98A": {
       "status": "untested",
@@ -28564,9 +28564,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-319d62de24ba822b&btn_type=ss&btn_ref=srctok-319d62de24ba822b",
-      "tested_ts": 1796314125.21389,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-032013e1b58d4c63&btn_type=ss&btn_ref=srctok-032013e1b58d4c63",
+      "tested_ts": 1796315074.132486,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "OfertasDosPequenos/28520": {
       "status": "untested",
@@ -28576,9 +28576,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-22adb9a291a2c201&btn_type=ss&btn_ref=srctok-22adb9a291a2c201",
-      "tested_ts": 1796314125.3367784,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-03bec347ad33c837&btn_type=ss&btn_ref=srctok-03bec347ad33c837",
+      "tested_ts": 1796315073.8617067,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "ofertasdospequenos/28520": {
       "status": "untested",
@@ -28588,9 +28588,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-22adb9a291a2c201&btn_type=ss&btn_ref=srctok-22adb9a291a2c201",
-      "tested_ts": 1796314125.3367784,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-03bec347ad33c837&btn_type=ss&btn_ref=srctok-03bec347ad33c837",
+      "tested_ts": 1796315073.8617067,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "https://link.amazon/B0amL9gvt": {
       "status": "untested",
@@ -28600,9 +28600,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-22adb9a291a2c201&btn_type=ss&btn_ref=srctok-22adb9a291a2c201",
-      "tested_ts": 1796314125.3367784,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-03bec347ad33c837&btn_type=ss&btn_ref=srctok-03bec347ad33c837",
+      "tested_ts": 1796315073.8617067,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "OfertasDosPequenos/28521": {
       "status": "expired",
@@ -28636,9 +28636,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-2dd2519ad6a14fa9&btn_type=ss&btn_ref=srctok-2dd2519ad6a14fa9",
-      "tested_ts": 1796314123.1123703,
-      "updated_at": "2026-12-03 16:08:43"
+      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-36ef5d806500a15a&btn_type=ss&btn_ref=srctok-36ef5d806500a15a",
+      "tested_ts": 1796315073.7871785,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "paraseubaby/20090": {
       "status": "untested",
@@ -28648,9 +28648,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-2d294d3f6dcb7de9&btn_type=ss&btn_ref=srctok-2d294d3f6dcb7de9",
-      "tested_ts": 1796314124.9770734,
-      "updated_at": "2026-12-03 16:08:44"
+      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-327f7409ad5ba9f1&btn_type=ss&btn_ref=srctok-327f7409ad5ba9f1",
+      "tested_ts": 1796315074.473785,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "https://link.amazon/B06hw0EfO": {
       "status": "untested",
@@ -28660,9 +28660,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-2d294d3f6dcb7de9&btn_type=ss&btn_ref=srctok-2d294d3f6dcb7de9",
-      "tested_ts": 1796314124.9770734,
-      "updated_at": "2026-12-03 16:08:44"
+      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-327f7409ad5ba9f1&btn_type=ss&btn_ref=srctok-327f7409ad5ba9f1",
+      "tested_ts": 1796315074.473785,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "pelandobr/104163": {
       "status": "untested",
@@ -28673,8 +28673,8 @@
       "coupon_status": "none",
       "store_name": "Mercado Livre",
       "final_url": "https://www.pelando.com.br/d/smartphone-samsung-galaxy-s26-cor-e-memoria-8706?utm_campaign=organico&utm_source=social&utm_medium=telegram&aff_id=pwpp",
-      "tested_ts": 1796314123.2902985,
-      "updated_at": "2026-12-03 16:08:43"
+      "tested_ts": 1796315074.3703146,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "https://pelando.promo/dgXkM": {
       "status": "untested",
@@ -28685,8 +28685,8 @@
       "coupon_status": "none",
       "store_name": "Mercado Livre",
       "final_url": "https://www.pelando.com.br/d/smartphone-samsung-galaxy-s26-cor-e-memoria-8706?utm_campaign=organico&utm_source=social&utm_medium=telegram&aff_id=pwpp",
-      "tested_ts": 1796314123.2902985,
-      "updated_at": "2026-12-03 16:08:43"
+      "tested_ts": 1796315074.3703146,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "OfertasDosPequenos/28523": {
       "status": "untested",
@@ -28696,9 +28696,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-7a5d65844873c2cf&btn_type=ss&btn_ref=srctok-7a5d65844873c2cf",
-      "tested_ts": 1796314124.8798006,
-      "updated_at": "2026-12-03 16:08:44"
+      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-1a0d37a8d529b58f&btn_type=ss&btn_ref=srctok-1a0d37a8d529b58f",
+      "tested_ts": 1796315073.4633298,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "ofertasdospequenos/28523": {
       "status": "untested",
@@ -28708,9 +28708,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-7a5d65844873c2cf&btn_type=ss&btn_ref=srctok-7a5d65844873c2cf",
-      "tested_ts": 1796314124.8798006,
-      "updated_at": "2026-12-03 16:08:44"
+      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-1a0d37a8d529b58f&btn_type=ss&btn_ref=srctok-1a0d37a8d529b58f",
+      "tested_ts": 1796315073.4633298,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "https://link.amazon/B04hrom5Q": {
       "status": "untested",
@@ -28720,9 +28720,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-7a5d65844873c2cf&btn_type=ss&btn_ref=srctok-7a5d65844873c2cf",
-      "tested_ts": 1796314124.8798006,
-      "updated_at": "2026-12-03 16:08:44"
+      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-1a0d37a8d529b58f&btn_type=ss&btn_ref=srctok-1a0d37a8d529b58f",
+      "tested_ts": 1796315073.4633298,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "paraseubaby/20093": {
       "status": "untested",
@@ -28732,9 +28732,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-0a801496922870f2&btn_type=ss&btn_ref=srctok-0a801496922870f2",
-      "tested_ts": 1796314125.3997562,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-6381aa35665a28ef&btn_type=ss&btn_ref=srctok-6381aa35665a28ef",
+      "tested_ts": 1796315073.5721972,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "https://link.amazon/B0dVUgS6z": {
       "status": "untested",
@@ -28744,33 +28744,33 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-0a801496922870f2&btn_type=ss&btn_ref=srctok-0a801496922870f2",
-      "tested_ts": 1796314125.3997562,
-      "updated_at": "2026-12-03 16:08:45"
+      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=promodacla002-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-6381aa35665a28ef&btn_type=ss&btn_ref=srctok-6381aa35665a28ef",
+      "tested_ts": 1796315073.5721972,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "ofertasadrenaline/61809": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 274.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/adrenamc?matt_word=matheus&matt_tool=28215718&forceInApp=true&ref=BJLzPfWI7mhamknWpZkZ7bP3SHEuWoFA8g6ORrGbPf6LSRazqSMUgsMlIIJFToJmvtquFAM5wew5cPXyHHCuUBPkI9tByWrCjRbRkrDYOwIn7FArBUq0T8BZBxrwlVlNcz6sxEaNq2iLqBcOTiCKfGZA0BtxincgyG6mYOgl58HuS%2F0c4LaoDZzw0Mcys404XOd5JMnxXHhVikYwU2meaHS3bQxl2qL5LcSIW%2BPTl2xuh04NJSRqmxCvLWkpwdelE1KRANSmiWXUw70kVEbbU04qeXe5wMfxDzbkgBbg%2BtnM%2Fuw6V9X6bNfBGUtXaoi4IulN4DyLtNobCxnEL2SE",
-      "tested_ts": 1796314121.8613718,
-      "updated_at": "2026-12-03 16:08:41"
+      "tested_ts": 1796315072.5277803,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://meli.la/1YAmn4w": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1507x nos grupos)",
+      "reason": "Em estoque na Mercado Livre por R$ 274.00 (sem cupom). Valor de R$ 237.49 depende do cupom CASAMELI aplicar no carrinho (visto 1592x nos grupos)",
       "source": "live_test",
       "live_price": 274.0,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
       "final_url": "https://www.mercadolivre.com.br/social/adrenamc?matt_word=matheus&matt_tool=28215718&forceInApp=true&ref=BJLzPfWI7mhamknWpZkZ7bP3SHEuWoFA8g6ORrGbPf6LSRazqSMUgsMlIIJFToJmvtquFAM5wew5cPXyHHCuUBPkI9tByWrCjRbRkrDYOwIn7FArBUq0T8BZBxrwlVlNcz6sxEaNq2iLqBcOTiCKfGZA0BtxincgyG6mYOgl58HuS%2F0c4LaoDZzw0Mcys404XOd5JMnxXHhVikYwU2meaHS3bQxl2qL5LcSIW%2BPTl2xuh04NJSRqmxCvLWkpwdelE1KRANSmiWXUw70kVEbbU04qeXe5wMfxDzbkgBbg%2BtnM%2Fuw6V9X6bNfBGUtXaoi4IulN4DyLtNobCxnEL2SE",
-      "tested_ts": 1796314121.8613718,
-      "updated_at": "2026-12-03 16:08:41"
+      "tested_ts": 1796315072.5277803,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "BenchPromos/29756": {
       "status": "untested",
@@ -28781,8 +28781,8 @@
       "coupon_status": "none",
       "store_name": "Pichau",
       "final_url": "https://www.pichau.com.br/teclado-mecanico-gamer-pichau-sonne-rgb-switch-gateron-vermelho-marrom-pg-snm-rgb01",
-      "tested_ts": 1796314122.1310759,
-      "updated_at": "2026-12-03 16:08:42"
+      "tested_ts": 1796315072.8419487,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "benchpromos/29756": {
       "status": "untested",
@@ -28793,8 +28793,8 @@
       "coupon_status": "none",
       "store_name": "Pichau",
       "final_url": "https://www.pichau.com.br/teclado-mecanico-gamer-pichau-sonne-rgb-switch-gateron-vermelho-marrom-pg-snm-rgb01",
-      "tested_ts": 1796314122.1310759,
-      "updated_at": "2026-12-03 16:08:42"
+      "tested_ts": 1796315072.8419487,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://benchpromos.com.br/promocao/teclado-mecanico-com-fio-pichau-sonne-marrom/cmx7novkb02quo30708lhscfh": {
       "status": "untested",
@@ -28805,8 +28805,8 @@
       "coupon_status": "none",
       "store_name": "Pichau",
       "final_url": "https://www.pichau.com.br/teclado-mecanico-gamer-pichau-sonne-rgb-switch-gateron-vermelho-marrom-pg-snm-rgb01",
-      "tested_ts": 1796314122.1310759,
-      "updated_at": "2026-12-03 16:08:42"
+      "tested_ts": 1796315072.8419487,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "superofertasbr/31877": {
       "status": "untested",
@@ -28816,9 +28816,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-2dd2519ad6a14fa9&btn_type=ss&btn_ref=srctok-2dd2519ad6a14fa9",
-      "tested_ts": 1796314123.1123703,
-      "updated_at": "2026-12-03 16:08:43"
+      "final_url": "https://www.amazon.com.br/dp/B0FBC2GVT1?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-36ef5d806500a15a&btn_type=ss&btn_ref=srctok-36ef5d806500a15a",
+      "tested_ts": 1796315073.7871785,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "escolhasegura/26402": {
       "status": "untested",
@@ -28828,9 +28828,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Mercado Livre",
-      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fsmartphone-motorola-edge-70-fusion-5g-256gb-12gb-ram-camera-50mp-sony-lytia-710-tela-15k-extreme-amoled-144hz-grafite%2Fp%2FMLB74346730%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=c7f7558c-486b-4383-80eb-7bb507f04347",
-      "tested_ts": 1796314123.2241251,
-      "updated_at": "2026-12-03 16:08:43"
+      "final_url": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2Fsmartphone-motorola-edge-70-fusion-5g-256gb-12gb-ram-camera-50mp-sony-lytia-710-tela-15k-extreme-amoled-144hz-grafite%2Fp%2FMLB74346730%3Fmatt_tool%3D43837864%26forceInApp%3Dtrue&tid=14ba3399-4658-4696-ae53-3e2cfac3e437",
+      "tested_ts": 1796315073.9954057,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "pelandobr/104168": {
       "status": "untested",
@@ -28841,8 +28841,8 @@
       "coupon_status": "none",
       "store_name": "Amazon BR",
       "final_url": "https://www.pelando.com.br/d/prime-smartphone-motorola-moto-g17-256gb-4gb-ram-50mp-fcc3?utm_campaign=organico&utm_source=social&utm_medium=telegram&aff_id=pwpp",
-      "tested_ts": 1796314122.0495672,
-      "updated_at": "2026-12-03 16:08:42"
+      "tested_ts": 1796315074.223122,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "https://pelando.promo/ZOzl8": {
       "status": "untested",
@@ -28853,8 +28853,8 @@
       "coupon_status": "none",
       "store_name": "Amazon BR",
       "final_url": "https://www.pelando.com.br/d/prime-smartphone-motorola-moto-g17-256gb-4gb-ram-50mp-fcc3?utm_campaign=organico&utm_source=social&utm_medium=telegram&aff_id=pwpp",
-      "tested_ts": 1796314122.0495672,
-      "updated_at": "2026-12-03 16:08:42"
+      "tested_ts": 1796315074.223122,
+      "updated_at": "2026-12-03 16:24:34"
     },
     "superofertasbr/31973": {
       "status": "untested",
@@ -28864,9 +28864,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-462c6558e18a0d9e&btn_type=ss&btn_ref=srctok-462c6558e18a0d9e",
-      "tested_ts": 1796314121.3697424,
-      "updated_at": "2026-12-03 16:08:41"
+      "final_url": "https://www.amazon.com.br/dp/B095R95SNW?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&th=1&ascsubtag=srctok-07ba99c18b68a961&btn_type=ss&btn_ref=srctok-07ba99c18b68a961",
+      "tested_ts": 1796315072.9079177,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "superofertasbr/31997": {
       "status": "untested",
@@ -28876,9 +28876,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-31562a74d10ca2f1&btn_type=ss&btn_ref=srctok-31562a74d10ca2f1",
-      "tested_ts": 1796314123.0298526,
-      "updated_at": "2026-12-03 16:08:43"
+      "final_url": "https://www.amazon.com.br/dp/B0BQ42779Q?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&m=A1ZZFT5FULY4LN&ascsubtag=srctok-24699a1964d82e39&btn_type=ss&btn_ref=srctok-24699a1964d82e39",
+      "tested_ts": 1796315073.2292545,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "superofertasbr/31996": {
       "status": "unverified_coupon",
@@ -28984,9 +28984,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012078317441&aff_fcid=5c3bbfe38efe41afb52e3d9edb84c88e-1796314121669-03125-_c3o4fFbT&aff_fsk=_c3o4fFbT&aff_platform=api-new-link-generate&sk=_c3o4fFbT&aff_trace_key=5c3bbfe38efe41afb52e3d9edb84c88e-1796314121669-03125-_c3o4fFbT&terminal_id=0e747f25cc3047a6a463d0e37057ca20",
-      "tested_ts": 1796314122.4028525,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012078317441&aff_fcid=6052445133fe41d0a3f9730cbe7c51c0-1796315072874-06786-_c3o4fFbT&aff_fsk=_c3o4fFbT&aff_platform=api-new-link-generate&sk=_c3o4fFbT&aff_trace_key=6052445133fe41d0a3f9730cbe7c51c0-1796315072874-06786-_c3o4fFbT&terminal_id=ba14b28775ff463688822acd17641dba",
+      "tested_ts": 1796315073.1212084,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "https://a.aliexpress.com/_c3o4fFbT": {
       "status": "untested",
@@ -28996,9 +28996,9 @@
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "E-commerce BR",
-      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012078317441&aff_fcid=5c3bbfe38efe41afb52e3d9edb84c88e-1796314121669-03125-_c3o4fFbT&aff_fsk=_c3o4fFbT&aff_platform=api-new-link-generate&sk=_c3o4fFbT&aff_trace_key=5c3bbfe38efe41afb52e3d9edb84c88e-1796314121669-03125-_c3o4fFbT&terminal_id=0e747f25cc3047a6a463d0e37057ca20",
-      "tested_ts": 1796314122.4028525,
-      "updated_at": "2026-12-03 16:08:42"
+      "final_url": "https://m.aliexpress.com/p/coin-index/index.html?utm=aceleraafiliado&_immersiveMode=true&from=syicon&productIds=1005012078317441&aff_fcid=6052445133fe41d0a3f9730cbe7c51c0-1796315072874-06786-_c3o4fFbT&aff_fsk=_c3o4fFbT&aff_platform=api-new-link-generate&sk=_c3o4fFbT&aff_trace_key=6052445133fe41d0a3f9730cbe7c51c0-1796315072874-06786-_c3o4fFbT&terminal_id=ba14b28775ff463688822acd17641dba",
+      "tested_ts": 1796315073.1212084,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "superofertasbr/32031": {
       "status": "active",
@@ -29104,9 +29104,9 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0H2JSCX82?linkCode=sl2&tag=matheusx-20&linkId=66f78478c88d9a06bac97f05666157de&ref_=as_li_ss_tl&ascsubtag=srctok-43c25df2a158d1a2&btn_type=ss&btn_ref=srctok-43c25df2a158d1a2",
-      "tested_ts": 1796314459.0711632,
-      "updated_at": "2026-12-03 16:14:19"
+      "final_url": "https://www.amazon.com.br/dp/B0H2JSCX82?linkCode=sl2&tag=matheusx-20&linkId=66f78478c88d9a06bac97f05666157de&ref_=as_li_ss_tl&ascsubtag=srctok-30e6e6d4ae319e71&btn_type=ss&btn_ref=srctok-30e6e6d4ae319e71",
+      "tested_ts": 1796315072.0189445,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "https://link.amazon/B0blcMRjm": {
       "status": "untested",
@@ -29116,36 +29116,60 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.amazon.com.br/dp/B0H2JSCX82?linkCode=sl2&tag=matheusx-20&linkId=66f78478c88d9a06bac97f05666157de&ref_=as_li_ss_tl&ascsubtag=srctok-43c25df2a158d1a2&btn_type=ss&btn_ref=srctok-43c25df2a158d1a2",
-      "tested_ts": 1796314459.0711632,
-      "updated_at": "2026-12-03 16:14:19"
+      "final_url": "https://www.amazon.com.br/dp/B0H2JSCX82?linkCode=sl2&tag=matheusx-20&linkId=66f78478c88d9a06bac97f05666157de&ref_=as_li_ss_tl&ascsubtag=srctok-30e6e6d4ae319e71&btn_type=ss&btn_ref=srctok-30e6e6d4ae319e71",
+      "tested_ts": 1796315072.0189445,
+      "updated_at": "2026-12-03 16:24:32"
     },
     "ofertasadrenaline/61817": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na KaBuM! por R$ 99.99 (sem cupom). Valor de R$ 95.00 depende do cupom ESQUENTA aplicar no carrinho (visto 1289x nos grupos)",
+      "reason": "Em estoque na KaBuM! por R$ 99.99 (sem cupom). Valor de R$ 95.00 depende do cupom ESQUENTA aplicar no carrinho (visto 1302x nos grupos)",
       "source": "live_test",
       "live_price": 99.99,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "KaBuM!",
-      "final_url": "https://www.kabum.com.br/produto/1021206/mouse-gamer-sem-fio-havit-houyi-m4-pro-x-sensor-paw3311-22000-dpi-com-dock-de-carregamento-preto?aw_affid=689417&sv1=affiliate&sv_campaign_id=689417&awc=17729_1796314459_15b119e69da64b76272f8d727b504645&utm_source=AWIN&utm_medium=AFILIADOS&utm_content=grupo-ofertas&utm_term=689417&sv1=affiliate&sv_campaign_id=689417",
-      "tested_ts": 1796314460.2434967,
-      "updated_at": "2026-12-03 16:14:20"
+      "final_url": "https://www.kabum.com.br/produto/1021206/mouse-gamer-sem-fio-havit-houyi-m4-pro-x-sensor-paw3311-22000-dpi-com-dock-de-carregamento-preto?aw_affid=689417&sv1=affiliate&sv_campaign_id=689417&awc=17729_1796315072_836d4e6aab754cc5073f3b2c77c13135&utm_source=AWIN&utm_medium=AFILIADOS&utm_content=grupo-ofertas&utm_term=689417&sv1=affiliate&sv_campaign_id=689417",
+      "tested_ts": 1796315073.6689363,
+      "updated_at": "2026-12-03 16:24:33"
     },
     "https://curt.link/MwyLk": {
       "status": "unverified_coupon",
-      "reason": "Em estoque na KaBuM! por R$ 99.99 (sem cupom). Valor de R$ 95.00 depende do cupom ESQUENTA aplicar no carrinho (visto 1289x nos grupos)",
+      "reason": "Em estoque na KaBuM! por R$ 99.99 (sem cupom). Valor de R$ 95.00 depende do cupom ESQUENTA aplicar no carrinho (visto 1302x nos grupos)",
       "source": "live_test",
       "live_price": 99.99,
       "stock_verified": true,
       "coupon_status": "unverified",
       "store_name": "KaBuM!",
-      "final_url": "https://www.kabum.com.br/produto/1021206/mouse-gamer-sem-fio-havit-houyi-m4-pro-x-sensor-paw3311-22000-dpi-com-dock-de-carregamento-preto?aw_affid=689417&sv1=affiliate&sv_campaign_id=689417&awc=17729_1796314459_15b119e69da64b76272f8d727b504645&utm_source=AWIN&utm_medium=AFILIADOS&utm_content=grupo-ofertas&utm_term=689417&sv1=affiliate&sv_campaign_id=689417",
-      "tested_ts": 1796314460.2434967,
-      "updated_at": "2026-12-03 16:14:20"
+      "final_url": "https://www.kabum.com.br/produto/1021206/mouse-gamer-sem-fio-havit-houyi-m4-pro-x-sensor-paw3311-22000-dpi-com-dock-de-carregamento-preto?aw_affid=689417&sv1=affiliate&sv_campaign_id=689417&awc=17729_1796315072_836d4e6aab754cc5073f3b2c77c13135&utm_source=AWIN&utm_medium=AFILIADOS&utm_content=grupo-ofertas&utm_term=689417&sv1=affiliate&sv_campaign_id=689417",
+      "tested_ts": 1796315073.6689363,
+      "updated_at": "2026-12-03 16:24:33"
+    },
+    "superofertasbr/32097": {
+      "status": "unverified_coupon",
+      "reason": "Em estoque na Mercado Livre por R$ 1,011.00 (sem cupom). Valor de R$ 909.00 depende do cupom 1XMELI aplicar no carrinho (visto 6x nos grupos)",
+      "source": "live_test",
+      "live_price": 1011.0,
+      "stock_verified": true,
+      "coupon_status": "unverified",
+      "store_name": "Mercado Livre",
+      "final_url": "https://www.mercadolivre.com.br/social/nerdofertas?matt_word=nerd&matt_tool=55107392&forceInApp=true&ref=BLWKJZme1NGeBetvFboh%2Fd9yMZHHR4tESYIpYB2naufGpgXmKyrigKlWgELCmYR82eMg6XNik0n0TpkKN84pT3nOa8a2YL9NkyFBsDChynSTYXGY0PLiQ%2BzN9fW%2BTjJ%2BDTwaB9U3zr9NEAmYcsZugVcTSfmtvU2nkx6GpVnNjiTjqxgMWBgq5keg%2FWrYZp8EM5e%2BpL7w5Z90lgm8rp0HSpcVbp%2BXJ3%2Fmv7tXJNR5OZiUHnJ7wYsgBcDDcdxOboCg9VBJfQ%3D%3D",
+      "tested_ts": 1796315073.3877845,
+      "updated_at": "2026-12-03 16:24:33"
+    },
+    "https://meli.la/1tKCphT": {
+      "status": "unverified_coupon",
+      "reason": "Em estoque na Mercado Livre por R$ 1,011.00 (sem cupom). Valor de R$ 909.00 depende do cupom 1XMELI aplicar no carrinho (visto 6x nos grupos)",
+      "source": "live_test",
+      "live_price": 1011.0,
+      "stock_verified": true,
+      "coupon_status": "unverified",
+      "store_name": "Mercado Livre",
+      "final_url": "https://www.mercadolivre.com.br/social/nerdofertas?matt_word=nerd&matt_tool=55107392&forceInApp=true&ref=BLWKJZme1NGeBetvFboh%2Fd9yMZHHR4tESYIpYB2naufGpgXmKyrigKlWgELCmYR82eMg6XNik0n0TpkKN84pT3nOa8a2YL9NkyFBsDChynSTYXGY0PLiQ%2BzN9fW%2BTjJ%2BDTwaB9U3zr9NEAmYcsZugVcTSfmtvU2nkx6GpVnNjiTjqxgMWBgq5keg%2FWrYZp8EM5e%2BpL7w5Z90lgm8rp0HSpcVbp%2BXJ3%2Fmv7tXJNR5OZiUHnJ7wYsgBcDDcdxOboCg9VBJfQ%3D%3D",
+      "tested_ts": 1796315073.3877845,
+      "updated_at": "2026-12-03 16:24:33"
     }
   },
-  "updated_at": "2026-12-03 16:14:21",
+  "updated_at": "2026-12-03 16:24:37",
   "group_coupons": {
     "ZAFADINHO13": {
       "store_key": "kabum",
@@ -29211,11 +29235,11 @@
         "iskandarsouza",
         "ofertasadrenaline"
       ],
-      "seen_count": 6602,
+      "seen_count": 6603,
       "first_seen_ts": 1795697680.0,
       "last_seen_ts": 1796304446.0,
       "sample_info": "➡ Cupom: IMPERDIVEL30",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "25IMPERDIVEL": {
       "store_key": "amazon",
@@ -29230,11 +29254,11 @@
         "benchpromos",
         "ofertasadrenaline"
       ],
-      "seen_count": 43222,
+      "seen_count": 43232,
       "first_seen_ts": 1795697729.0,
       "last_seen_ts": 1796302495.0,
       "sample_info": "Use o cupom 25IMPERDIVEL",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MODOCASA": {
       "store_key": "mercado-livre",
@@ -29399,11 +29423,11 @@
         "peperaiohardware",
         "promobebe"
       ],
-      "seen_count": 15266,
+      "seen_count": 15273,
       "first_seen_ts": 1795695910.0,
       "last_seen_ts": 1796303463.0,
       "sample_info": "Com cupom 15IMPERDIVEL + R$100 OFF da finalização!",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SAMSUNG100": {
       "store_key": "amazon",
@@ -29417,11 +29441,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 2445,
+      "seen_count": 2449,
       "first_seen_ts": 1795695910.0,
       "last_seen_ts": 1796213390.0,
       "sample_info": "➡ Cupom: SAMSUNG100",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "ENERGIAMELI": {
       "store_key": "mercado-livre",
@@ -29500,11 +29524,11 @@
         "nerdofertas",
         "pechinchou"
       ],
-      "seen_count": 21863,
+      "seen_count": 21865,
       "first_seen_ts": 1795683799.0,
       "last_seen_ts": 1796263136.0,
       "sample_info": "R$ 333 com cupom: BLACKAE3 ou IFPGOPQQ + 124 Moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SAMSUNG200": {
       "store_key": "amazon",
@@ -29516,11 +29540,11 @@
         "peperaiohardware",
         "promobebe"
       ],
-      "seen_count": 4237,
+      "seen_count": 4241,
       "first_seen_ts": 1795665410.0,
       "last_seen_ts": 1796302130.0,
       "sample_info": "Com cupom SAMSUNG200",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "BLACK100OFF": {
       "store_key": "amazon",
@@ -29580,11 +29604,11 @@
         "pechinchou",
         "promobebe"
       ],
-      "seen_count": 6575,
+      "seen_count": 6577,
       "first_seen_ts": 1795660511.0,
       "last_seen_ts": 1796143061.0,
       "sample_info": "Cupom: BLACKAFF22 ou BLACK800 + 786 Moedas no app",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "BLACKAE4": {
       "store_key": null,
@@ -29599,11 +29623,11 @@
         "ofertasadrenaline",
         "escolhasegura"
       ],
-      "seen_count": 23443,
+      "seen_count": 23452,
       "first_seen_ts": 1795658496.0,
       "last_seen_ts": 1796311480.0,
       "sample_info": "Use cupom: BLACKAE4 ou AFFBF04",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "BLACKAE8": {
       "store_key": null,
@@ -29617,11 +29641,11 @@
         "pechinchou",
         "escolhasegura"
       ],
-      "seen_count": 7519,
+      "seen_count": 7523,
       "first_seen_ts": 1795658419.0,
       "last_seen_ts": 1796242776.0,
       "sample_info": "Use o cupom BLACKAE8",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "AFFBF07": {
       "store_key": null,
@@ -29693,11 +29717,11 @@
         "escolhasegura",
         "peperaiohardware"
       ],
-      "seen_count": 4228,
+      "seen_count": 4230,
       "first_seen_ts": 1795658436.0,
       "last_seen_ts": 1796310623.0,
       "sample_info": "Cupom: BLACKAE9 ou CYBERAE4 + 4.642 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFPL2JRQ": {
       "store_key": null,
@@ -29734,11 +29758,11 @@
         "escolhasegura",
         "pechinchou"
       ],
-      "seen_count": 3411,
+      "seen_count": 3412,
       "first_seen_ts": 1795658472.0,
       "last_seen_ts": 1796243224.0,
       "sample_info": "➡ Cupom: AFFBF08",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFPQ6FX6": {
       "store_key": null,
@@ -29749,11 +29773,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 1400,
+      "seen_count": 1402,
       "first_seen_ts": 1795658472.0,
       "last_seen_ts": 1796309579.0,
       "sample_info": "Cupom: IFP958TE ou IFPQ6FX6 + 765 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFP958TE": {
       "store_key": null,
@@ -29764,11 +29788,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 1400,
+      "seen_count": 1402,
       "first_seen_ts": 1795658472.0,
       "last_seen_ts": 1796309579.0,
       "sample_info": "Cupom: IFP958TE ou IFPQ6FX6 + 765 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "AFFBF01": {
       "store_key": null,
@@ -29779,11 +29803,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 6944,
+      "seen_count": 6948,
       "first_seen_ts": 1795658518.0,
       "last_seen_ts": 1796305671.0,
       "sample_info": "Cupom: AFFBF01 ou BLACKAE1 + 117 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "BLACKAE1": {
       "store_key": null,
@@ -29795,11 +29819,11 @@
         "promobebe",
         "benchpromos"
       ],
-      "seen_count": 7004,
+      "seen_count": 7010,
       "first_seen_ts": 1795658518.0,
       "last_seen_ts": 1796305671.0,
       "sample_info": "Cupom: AFFBF01 ou BLACKAE1 + 117 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "DRAMOFF11": {
       "store_key": "kabum",
@@ -29825,11 +29849,11 @@
         "peperaiohardware",
         "escolhasegura"
       ],
-      "seen_count": 10078,
+      "seen_count": 10081,
       "first_seen_ts": 1795657569.0,
       "last_seen_ts": 1796261661.0,
       "sample_info": "Cupom: IFP035Z3 ou IFPI4EKE ou AFFBF03 + 289 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFP035Z3": {
       "store_key": null,
@@ -29840,11 +29864,11 @@
         "peperaiohardware",
         "promobebe"
       ],
-      "seen_count": 9998,
+      "seen_count": 10001,
       "first_seen_ts": 1795657569.0,
       "last_seen_ts": 1796261661.0,
       "sample_info": "Cupom: IFP035Z3 ou IFPI4EKE ou AFFBF03 + 289 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "AFFBF03": {
       "store_key": null,
@@ -29857,11 +29881,11 @@
         "promobebe",
         "benchpromos"
       ],
-      "seen_count": 28280,
+      "seen_count": 28301,
       "first_seen_ts": 1795657569.0,
       "last_seen_ts": 1796311194.0,
       "sample_info": "Cupom: AFFBF03",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "BLACKAE6": {
       "store_key": null,
@@ -29875,11 +29899,11 @@
         "promobebe",
         "escolhasegura"
       ],
-      "seen_count": 18833,
+      "seen_count": 18851,
       "first_seen_ts": 1795656172.0,
       "last_seen_ts": 1796312298.0,
       "sample_info": "Cupom: BLACKAE6 + 757 Moedas no app",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFPO1VTG": {
       "store_key": null,
@@ -29889,11 +29913,11 @@
         "peperaiohardware",
         "ofertasadrenaline"
       ],
-      "seen_count": 4739,
+      "seen_count": 4752,
       "first_seen_ts": 1795655479.0,
       "last_seen_ts": 1796305153.0,
       "sample_info": "Cupom: AEBRGHA + IFPO1VTG ou IFPRSIT5 ou AFFBF02 ou BLACKAE2 + 48 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFPRSIT5": {
       "store_key": null,
@@ -29903,11 +29927,11 @@
         "peperaiohardware",
         "ofertasadrenaline"
       ],
-      "seen_count": 4835,
+      "seen_count": 4848,
       "first_seen_ts": 1795655479.0,
       "last_seen_ts": 1796305153.0,
       "sample_info": "Cupom: AEBRGHA + IFPO1VTG ou IFPRSIT5 ou AFFBF02 ou BLACKAE2 + 48 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "57XLIBRETXB": {
       "store_key": null,
@@ -29918,11 +29942,11 @@
         "promobebe",
         "ofertasadrenaline"
       ],
-      "seen_count": 4584,
+      "seen_count": 4589,
       "first_seen_ts": 1795647666.0,
       "last_seen_ts": 1796268528.0,
       "sample_info": "Cupom: LIBRETX57XB ou 57XLIBRETXB + BLACKAE6 ou IFP2B7VN ou IFPWJTZS + 2.259 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "LIBRETX57XB": {
       "store_key": null,
@@ -29931,11 +29955,11 @@
         "iskandarsouza",
         "peperaiohardware"
       ],
-      "seen_count": 4066,
+      "seen_count": 4071,
       "first_seen_ts": 1795647666.0,
       "last_seen_ts": 1796268528.0,
       "sample_info": "Cupom: LIBRETX57XB ou 57XLIBRETXB + BLACKAE6 ou IFP2B7VN ou IFPWJTZS + 2.259 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFP2B7VN": {
       "store_key": null,
@@ -29944,11 +29968,11 @@
         "iskandarsouza",
         "peperaiohardware"
       ],
-      "seen_count": 6584,
+      "seen_count": 6588,
       "first_seen_ts": 1795647666.0,
       "last_seen_ts": 1796312298.0,
       "sample_info": "Cupom: LIBRETX57XB ou 57XLIBRETXB + BLACKAE6 ou IFP2B7VN ou IFPWJTZS + 2.259 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFPWJTZS": {
       "store_key": null,
@@ -29957,11 +29981,11 @@
         "iskandarsouza",
         "peperaiohardware"
       ],
-      "seen_count": 6584,
+      "seen_count": 6588,
       "first_seen_ts": 1795647666.0,
       "last_seen_ts": 1796312298.0,
       "sample_info": "Cupom: LIBRETX57XB ou 57XLIBRETXB + BLACKAE6 ou IFP2B7VN ou IFPWJTZS + 2.259 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "AFFBF04": {
       "store_key": null,
@@ -29973,11 +29997,11 @@
         "ofertasadrenaline",
         "nerdofertas"
       ],
-      "seen_count": 17324,
+      "seen_count": 17332,
       "first_seen_ts": 1795645986.0,
       "last_seen_ts": 1796311480.0,
       "sample_info": "Use cupom: BLACKAE4 ou AFFBF04",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CUPOMAMAZON": {
       "store_key": "amazon",
@@ -30020,11 +30044,11 @@
         "iskandarsouza",
         "promobebe"
       ],
-      "seen_count": 7027,
+      "seen_count": 7030,
       "first_seen_ts": 1795644158.0,
       "last_seen_ts": 1796263366.0,
       "sample_info": "🔖 Cupom: AFFBF03 ou IFP73LOS + Cupom da loja + 355 Moedas",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFPGOPQQ": {
       "store_key": null,
@@ -30034,11 +30058,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 4675,
+      "seen_count": 4676,
       "first_seen_ts": 1795644183.0,
       "last_seen_ts": 1796263136.0,
       "sample_info": "R$ 333 com cupom: BLACKAE3 ou IFPGOPQQ + 124 Moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "KORUJAO": {
       "store_key": "kabum",
@@ -30050,11 +30074,11 @@
         "benchpromos",
         "promobebe"
       ],
-      "seen_count": 11092,
+      "seen_count": 11114,
       "first_seen_ts": 1795639707.0,
       "last_seen_ts": 1796264359.0,
       "sample_info": "Cupom: KORUJAO",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SAMSUNG10OFF": {
       "store_key": "mercado-livre",
@@ -30334,11 +30358,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 12241,
+      "seen_count": 12250,
       "first_seen_ts": 1795698299.0,
       "last_seen_ts": 1796268223.0,
       "sample_info": "R$ 694 com cupom: 56XLIBRETXB ou LIBRETX56XB + BLACKAE5 + Moedas no App",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "IFPPYFIO": {
       "store_key": null,
@@ -30377,28 +30401,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 1939,
+      "seen_count": 1941,
       "first_seen_ts": 1795698548.0,
       "last_seen_ts": 1796312298.0,
       "sample_info": "Cupom: HB1001 + AFFBF05 ou BLACKAE6 ou IFPWJTZS ou IFP2B7VN + 431 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
-    },
-    "WATCH300": {
-      "store_key": "amazon",
-      "store_name": "Amazon BR",
-      "channels": [
-        "benchpromos",
-        "ofertasadrenaline",
-        "peperaiohardware",
-        "iskandarsouza",
-        "pechinchou",
-        "escolhasegura"
-      ],
-      "seen_count": 1818,
-      "first_seen_ts": 1795698701.0,
-      "last_seen_ts": 1795710030.0,
-      "sample_info": "Cupom: WATCH300",
-      "updated_at": "2026-11-27 21:57:26"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "NOVO": {
       "store_key": "mercado-livre",
@@ -30406,11 +30413,11 @@
       "channels": [
         "pechinchou"
       ],
-      "seen_count": 1068,
+      "seen_count": 1069,
       "first_seen_ts": 1795699954.0,
       "last_seen_ts": 1796300471.0,
       "sample_info": "VOLTOUU COM CUPOM NOVO 🏃 GRANDONAAAA DA DAKO! 🔥5 Litros 🫰",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "X3DBLACK": {
       "store_key": "kabum",
@@ -30463,22 +30470,6 @@
       "sample_info": "➡️ Kit Principia para Rotina de Skincare Pele Sensível com Protetor Solar FPS 60  ✅ R$ 54,50 😱😱 🏷 Cupom: SUPEROFERTA + B",
       "updated_at": "2026-11-28 14:17:18"
     },
-    "MAISDESCONTODEZ": {
-      "store_key": "mercado-livre",
-      "store_name": "Mercado Livre",
-      "channels": [
-        "ofertasdospequenos",
-        "peperaiohardware",
-        "babyofertas",
-        "pechinchou",
-        "ofertasadrenaline"
-      ],
-      "seen_count": 364,
-      "first_seen_ts": 1795703503.0,
-      "last_seen_ts": 1795709783.0,
-      "sample_info": "Listão de Cupons no Mercado Livre",
-      "updated_at": "2026-11-26 17:22:14"
-    },
     "BLACKAE2": {
       "store_key": null,
       "store_name": "E-commerce BR",
@@ -30491,11 +30482,11 @@
         "pechinchou",
         "ofertasadrenaline"
       ],
-      "seen_count": 22623,
+      "seen_count": 22636,
       "first_seen_ts": 1795703975.0,
       "last_seen_ts": 1796311194.0,
       "sample_info": "Cupom: AEBRGHA + IFPO1VTG ou IFPRSIT5 ou AFFBF02 ou BLACKAE2 + 48 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "AFFBF02": {
       "store_key": null,
@@ -30506,11 +30497,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 6621,
+      "seen_count": 6628,
       "first_seen_ts": 1795703975.0,
       "last_seen_ts": 1796305153.0,
       "sample_info": "Cupom: AEBRGHA + IFPO1VTG ou IFPRSIT5 ou AFFBF02 ou BLACKAE2 + 48 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "KT0020": {
       "store_key": null,
@@ -31030,11 +31021,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 59,
+      "seen_count": 61,
       "first_seen_ts": 1795715250.0,
       "last_seen_ts": 1796309765.0,
       "sample_info": "⭐ Cupom SURPRESA no Mercado Livre HOJE, confira os horários na foto!  - Já se prepare e use nosso BOT de Alertas  @AquiS",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "C0MEC0UBFNASH010": {
       "store_key": "shopee",
@@ -33494,11 +33485,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 31,
+      "seen_count": 32,
       "first_seen_ts": 1795733007.0,
       "last_seen_ts": 1796301783.0,
       "sample_info": "Cupom: PECHINCHA ou DESCONTODOML30 ou DESCONTEI30 ou ESQUENTA",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "PAGUEMENOS": {
       "store_key": "mercado-livre",
@@ -34137,11 +34128,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 29,
+      "seen_count": 30,
       "first_seen_ts": 1795734098.0,
       "last_seen_ts": 1796303240.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "HABIBI30": {
       "store_key": "mercado-livre",
@@ -35445,11 +35436,11 @@
         "peperaiohardware",
         "ofertasadrenaline"
       ],
-      "seen_count": 6357,
+      "seen_count": 6366,
       "first_seen_ts": 1795739141.0,
       "last_seen_ts": 1796268223.0,
       "sample_info": "R$ 694 com cupom: 56XLIBRETXB ou LIBRETX56XB + BLACKAE5 + Moedas no App",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "AMOMELI25": {
       "store_key": "mercado-livre",
@@ -35748,11 +35739,11 @@
         "nerdofertas",
         "escolhasegura"
       ],
-      "seen_count": 14353,
+      "seen_count": 14363,
       "first_seen_ts": 1795740078.0,
       "last_seen_ts": 1796307168.0,
       "sample_info": "Cupom: BLACKAE12 ou BLACK800",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "HEADSHOT": {
       "store_key": "kabum",
@@ -35804,11 +35795,11 @@
         "ofertasadrenaline",
         "nerdofertas"
       ],
-      "seen_count": 1289,
+      "seen_count": 1302,
       "first_seen_ts": 1795740219.0,
       "last_seen_ts": 1796312705.0,
       "sample_info": "Cupom: ESQUENTA",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "VEMCOMPRAR": {
       "store_key": "mercado-livre",
@@ -36222,11 +36213,11 @@
         "peperaiohardware",
         "pechinchou"
       ],
-      "seen_count": 2255,
+      "seen_count": 2256,
       "first_seen_ts": 1795743602.0,
       "last_seen_ts": 1796242776.0,
       "sample_info": "Cupom: BLACKAFF11 ou BLACKAE8 + 747 Moedas no app",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "BLACKACER12": {
       "store_key": null,
@@ -37127,11 +37118,11 @@
         "promobebe",
         "iskandarsouza"
       ],
-      "seen_count": 2522,
+      "seen_count": 2524,
       "first_seen_ts": 1795755890.0,
       "last_seen_ts": 1796307044.0,
       "sample_info": "Cupom: BLACK800 ou BLACKAE12 ou BLACKAE11 + 757 Moedas no app",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "TECH500": {
       "store_key": "amazon",
@@ -39315,11 +39306,11 @@
         "ofertasadrenaline",
         "promobebe"
       ],
-      "seen_count": 1878,
+      "seen_count": 1879,
       "first_seen_ts": 1795802781.0,
       "last_seen_ts": 1796261991.0,
       "sample_info": "➡ Cupom: DESCONTABF300",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "OLEDBOMDMAIS": {
       "store_key": "kabum",
@@ -39381,11 +39372,11 @@
         "peperaiohardware",
         "iskandarsouza"
       ],
-      "seen_count": 1397,
+      "seen_count": 1402,
       "first_seen_ts": 1795803571.0,
       "last_seen_ts": 1796305153.0,
       "sample_info": "Cupom: AEBRGHA + IFPO1VTG ou IFPRSIT5 ou AFFBF02 ou BLACKAE2 + 48 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SALDOMPAGORA": {
       "store_key": "mercado-livre",
@@ -40702,11 +40693,11 @@
         "iskandarsouza",
         "escolhasegura"
       ],
-      "seen_count": 3467,
+      "seen_count": 3470,
       "first_seen_ts": 1795818492.0,
       "last_seen_ts": 1796225476.0,
       "sample_info": "Use o cupom MAGALU200",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MAGALU300": {
       "store_key": "magazine-luiza",
@@ -40718,11 +40709,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 644,
+      "seen_count": 646,
       "first_seen_ts": 1795818642.0,
       "last_seen_ts": 1796234641.0,
       "sample_info": "Cupom: MAGALU300",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "ELUX150": {
       "store_key": null,
@@ -40968,11 +40959,11 @@
       "channels": [
         "peperaiohardware"
       ],
-      "seen_count": 948,
+      "seen_count": 949,
       "first_seen_ts": 1795822981.0,
       "last_seen_ts": 1796169259.0,
       "sample_info": "R$ 199 com cupom: AFFBF03 + TAC75HE + Moedas no App",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SONHOBLACK": {
       "store_key": "amazon",
@@ -41263,11 +41254,11 @@
         "iskandarsouza",
         "peperaiohardware"
       ],
-      "seen_count": 682,
+      "seen_count": 684,
       "first_seen_ts": 1795830131.0,
       "last_seen_ts": 1796312298.0,
       "sample_info": "Cupom: HB1001 + AFFBF05 ou BLACKAE6 ou IFPWJTZS ou IFP2B7VN + 431 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SUPER": {
       "store_key": "mercado-livre",
@@ -41800,11 +41791,11 @@
         "pechinchou",
         "ofertasadrenaline"
       ],
-      "seen_count": 8803,
+      "seen_count": 8814,
       "first_seen_ts": 1795881541.0,
       "last_seen_ts": 1796307243.0,
       "sample_info": "Cupom: BLACKAE12 ou BLACK800",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MODA1611": {
       "store_key": "mercado-livre",
@@ -41984,11 +41975,11 @@
         "peperaiohardware",
         "ofertasadrenaline"
       ],
-      "seen_count": 2220,
+      "seen_count": 2225,
       "first_seen_ts": 1795887381.0,
       "last_seen_ts": 1796226044.0,
       "sample_info": "R$ 694 com cupom: 56XLIBRETXB ou LIBRETX56XB + BLACKAE5 + Moedas no App",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MINITCL": {
       "store_key": "kabum",
@@ -42469,11 +42460,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 31,
+      "seen_count": 32,
       "first_seen_ts": 1795902972.0,
       "last_seen_ts": 1796301783.0,
       "sample_info": "Cupom: PECHINCHA ou DESCONTODOML30 ou DESCONTEI30 ou ESQUENTA",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SONHOSABADO": {
       "store_key": "amazon",
@@ -42625,11 +42616,11 @@
         "benchpromos",
         "pechinchou"
       ],
-      "seen_count": 1334,
+      "seen_count": 1335,
       "first_seen_ts": 1795915607.0,
       "last_seen_ts": 1796213018.0,
       "sample_info": "➡ Cupom: WATCHES100",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CASA": {
       "store_key": "mercado-livre",
@@ -44462,11 +44453,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 2065,
+      "seen_count": 2074,
       "first_seen_ts": 1796091324.0,
       "last_seen_ts": 1796312728.0,
       "sample_info": "💰 Valor: R$ 876 + 218 Moedas",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "NETAC02": {
       "store_key": null,
@@ -44518,11 +44509,11 @@
         "escolhasegura",
         "ofertasadrenaline"
       ],
-      "seen_count": 7034,
+      "seen_count": 7036,
       "first_seen_ts": 1796126965.0,
       "last_seen_ts": 1796156098.0,
       "sample_info": "Use o cupom HOMETECH",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MODODIVA": {
       "store_key": "mercado-livre",
@@ -44641,11 +44632,11 @@
         "pechinchou",
         "ofertasadrenaline"
       ],
-      "seen_count": 1466,
+      "seen_count": 1467,
       "first_seen_ts": 1796130994.0,
       "last_seen_ts": 1796163685.0,
       "sample_info": "R$ 149 no PIX com cupom: NATAL30 no app",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "OBRAPRO": {
       "store_key": "mercado-livre",
@@ -44743,11 +44734,11 @@
         "ofertasadrenaline",
         "pechinchou"
       ],
-      "seen_count": 1165,
+      "seen_count": 1167,
       "first_seen_ts": 1796143818.0,
       "last_seen_ts": 1796179462.0,
       "sample_info": "Com cupom CASAINTELIGENTE",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "JBL25": {
       "store_key": "kabum",
@@ -44887,11 +44878,11 @@
         "pechinchou",
         "escolhasegura"
       ],
-      "seen_count": 7178,
+      "seen_count": 7187,
       "first_seen_ts": 1796180563.0,
       "last_seen_ts": 1796262293.0,
-      "sample_info": "Cupom: 3SQU3NT41212",
-      "updated_at": "2026-12-03 16:14:18"
+      "sample_info": "Cupom:3SQU3NT41212",
+      "updated_at": "2026-12-03 16:24:30"
     },
     "LOGITECHG20": {
       "store_key": "mercado-livre",
@@ -44904,11 +44895,11 @@
         "benchpromos",
         "ofertasadrenaline"
       ],
-      "seen_count": 2521,
+      "seen_count": 2529,
       "first_seen_ts": 1796184718.0,
       "last_seen_ts": 1796217595.0,
       "sample_info": "🪙 Cupom: LOGITECHG20",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "40N0C4RR1NH0": {
       "store_key": "shopee",
@@ -44923,11 +44914,11 @@
         "pechinchou",
         "escolhasegura"
       ],
-      "seen_count": 2557,
+      "seen_count": 2564,
       "first_seen_ts": 1796212829.0,
       "last_seen_ts": 1796262633.0,
       "sample_info": "🪙 Cupom: 40N0C4RR1NH0",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CASAELUZ": {
       "store_key": "mercado-livre",
@@ -44941,11 +44932,11 @@
         "pechinchou",
         "escolhasegura"
       ],
-      "seen_count": 4011,
+      "seen_count": 4024,
       "first_seen_ts": 1796212905.0,
       "last_seen_ts": 1796241316.0,
       "sample_info": "Cupom: CASAELUZ",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "UPGRADEHOME": {
       "store_key": "mercado-livre",
@@ -44957,11 +44948,11 @@
         "pechinchou",
         "promobebe"
       ],
-      "seen_count": 324,
+      "seen_count": 325,
       "first_seen_ts": 1796212905.0,
       "last_seen_ts": 1796258756.0,
       "sample_info": "➡ Cupom: UPGRADEHOME",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SANDISK15OFF": {
       "store_key": "kabum",
@@ -45007,11 +44998,11 @@
         "escolhasegura",
         "iskandarsouza"
       ],
-      "seen_count": 1187,
+      "seen_count": 1193,
       "first_seen_ts": 1796215063.0,
       "last_seen_ts": 1796268528.0,
-      "sample_info": "Cupom: LIBRETX57XB ou 57XLIBRETXB + BLACKAE6 ou CYBERAE1 + 2.262 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "sample_info": "Cupom: LIBRETX55X3D + BLACKAE6 ou CYBERAE1 + 2.298 moedas no APP",
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CYBERAE2": {
       "store_key": null,
@@ -45038,11 +45029,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 248,
+      "seen_count": 249,
       "first_seen_ts": 1796215063.0,
       "last_seen_ts": 1796242687.0,
       "sample_info": "Cupom: BLACKAE8 ou CYBERAE3 + 799 Moedas no app",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CYBERAE4": {
       "store_key": null,
@@ -45052,11 +45043,11 @@
         "escolhasegura",
         "iskandarsouza"
       ],
-      "seen_count": 56,
+      "seen_count": 58,
       "first_seen_ts": 1796215063.0,
       "last_seen_ts": 1796310623.0,
       "sample_info": "Cupom: BLACKAE9 ou CYBERAE4 + 4.642 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CYBERAE5": {
       "store_key": null,
@@ -45208,11 +45199,11 @@
         "peperaiohardware",
         "iskandarsouza"
       ],
-      "seen_count": 576,
+      "seen_count": 579,
       "first_seen_ts": 1796221605.0,
       "last_seen_ts": 1796268447.0,
       "sample_info": "Cupom: LIBRETX55X3D + BLACKAE6 ou CYBERAE1 + 2.298 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "LIBRETXNVME": {
       "store_key": null,
@@ -45221,11 +45212,11 @@
         "peperaiohardware",
         "iskandarsouza"
       ],
-      "seen_count": 152,
+      "seen_count": 154,
       "first_seen_ts": 1796221854.0,
       "last_seen_ts": 1796312728.0,
       "sample_info": "Cupom: LIBRETXNVME + BLACK155 + 1.500 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "AOPLFFKWFJIOQWFN": {
       "store_key": "mercado-livre",
@@ -45246,11 +45237,11 @@
       "channels": [
         "benchpromos"
       ],
-      "seen_count": 222,
+      "seen_count": 223,
       "first_seen_ts": 1796224673.0,
       "last_seen_ts": 1796224673.0,
       "sample_info": "Cupom: A5US",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MELIGARNIER": {
       "store_key": "mercado-livre",
@@ -45277,11 +45268,11 @@
         "iskandarsouza",
         "escolhasegura"
       ],
-      "seen_count": 3260,
+      "seen_count": 3269,
       "first_seen_ts": 1796227277.0,
       "last_seen_ts": 1796238838.0,
-      "sample_info": "R$ 578 com cupom: 70D3D3SC0NT0",
-      "updated_at": "2026-12-03 16:14:18"
+      "sample_info": "R$ 448 com cupom: 70D3D3SC0NT0",
+      "updated_at": "2026-12-03 16:24:30"
     },
     "PRESENTES20": {
       "store_key": null,
@@ -45341,11 +45332,11 @@
         "peperaiohardware",
         "iskandarsouza"
       ],
-      "seen_count": 528,
+      "seen_count": 531,
       "first_seen_ts": 1796231258.0,
       "last_seen_ts": 1796268293.0,
       "sample_info": "Cupom: 97XXLIBRETX + BLACKAE6 + 2.261 moedas no APP",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "ISKANDAR1": {
       "store_key": null,
@@ -45487,11 +45478,11 @@
         "ofertasadrenaline",
         "pechinchou"
       ],
-      "seen_count": 1954,
+      "seen_count": 1962,
       "first_seen_ts": 1796238346.0,
       "last_seen_ts": 1796252771.0,
       "sample_info": "Cupom: TECHMELI",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "ULT1M0D0D14": {
       "store_key": "shopee",
@@ -45605,11 +45596,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 1073,
+      "seen_count": 1077,
       "first_seen_ts": 1796257488.0,
       "last_seen_ts": 1796258241.0,
       "sample_info": "Cupom: CUPOMMAGALU99",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "KR0864": {
       "store_key": null,
@@ -45695,11 +45686,11 @@
         "escolhasegura",
         "ofertasadrenaline"
       ],
-      "seen_count": 91,
+      "seen_count": 93,
       "first_seen_ts": 1796299247.0,
       "last_seen_ts": 1796308260.0,
       "sample_info": "Use o cupom IKMELI",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MELIMX": {
       "store_key": "mercado-livre",
@@ -45713,11 +45704,11 @@
         "ofertasdospequenos",
         "babyofertas"
       ],
-      "seen_count": 175,
+      "seen_count": 179,
       "first_seen_ts": 1796299247.0,
       "last_seen_ts": 1796308883.0,
-      "sample_info": "Use o cupom MELIMX",
-      "updated_at": "2026-12-03 16:14:18"
+      "sample_info": "LISTÃO DE CUPONS NO MERCADO LIVRE",
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CASAMELI": {
       "store_key": "mercado-livre",
@@ -45732,11 +45723,11 @@
         "escolhasegura",
         "benchpromos"
       ],
-      "seen_count": 1550,
+      "seen_count": 1592,
       "first_seen_ts": 1796299339.0,
       "last_seen_ts": 1796312939.0,
       "sample_info": "➡ Cupom: CASAMELI",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CONECTAMELI": {
       "store_key": "mercado-livre",
@@ -45747,11 +45738,11 @@
         "ofertasadrenaline",
         "promobebe"
       ],
-      "seen_count": 89,
+      "seen_count": 91,
       "first_seen_ts": 1796299339.0,
       "last_seen_ts": 1796310791.0,
       "sample_info": "LISTÃO DE CUPONS NO MERCADO LIVRE",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "FARMOU": {
       "store_key": "kabum",
@@ -45771,11 +45762,11 @@
       "channels": [
         "nerdofertas"
       ],
-      "seen_count": 30,
+      "seen_count": 31,
       "first_seen_ts": 1796301783.0,
       "last_seen_ts": 1796301783.0,
       "sample_info": "Cupom: PECHINCHA ou DESCONTODOML30 ou DESCONTEI30 ou ESQUENTA",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "CUPOMDIAFERRO": {
       "store_key": "magazine-luiza",
@@ -45785,11 +45776,11 @@
         "promobebe",
         "pechinchou"
       ],
-      "seen_count": 42,
+      "seen_count": 43,
       "first_seen_ts": 1796302717.0,
       "last_seen_ts": 1796303091.0,
       "sample_info": "Cupom: CUPOMDIAFERRO",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MAC5OFF": {
       "store_key": "kabum",
@@ -45797,11 +45788,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 27,
+      "seen_count": 28,
       "first_seen_ts": 1796303573.0,
       "last_seen_ts": 1796303573.0,
       "sample_info": "✨ Novo cupom Kabum ✨",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "DESCONTODOML22": {
       "store_key": "mercado-livre",
@@ -45810,11 +45801,11 @@
         "peperaiohardware",
         "ofertasadrenaline"
       ],
-      "seen_count": 45,
+      "seen_count": 47,
       "first_seen_ts": 1796304745.0,
       "last_seen_ts": 1796305659.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "OFFPRAVC30": {
       "store_key": "mercado-livre",
@@ -45822,11 +45813,11 @@
       "channels": [
         "peperaiohardware"
       ],
-      "seen_count": 24,
+      "seen_count": 25,
       "first_seen_ts": 1796304745.0,
       "last_seen_ts": 1796304745.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "PEGAESSA30": {
       "store_key": "mercado-livre",
@@ -45834,11 +45825,11 @@
       "channels": [
         "peperaiohardware"
       ],
-      "seen_count": 24,
+      "seen_count": 25,
       "first_seen_ts": 1796304745.0,
       "last_seen_ts": 1796304745.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "SOECONOMIA25": {
       "store_key": "mercado-livre",
@@ -45847,11 +45838,11 @@
         "peperaiohardware",
         "pechinchou"
       ],
-      "seen_count": 35,
+      "seen_count": 37,
       "first_seen_ts": 1796304745.0,
       "last_seen_ts": 1796309459.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "MELIMAYBELLINE": {
       "store_key": "mercado-livre",
@@ -45859,11 +45850,11 @@
       "channels": [
         "peperaiohardware"
       ],
-      "seen_count": 11,
+      "seen_count": 12,
       "first_seen_ts": 1796309576.0,
       "last_seen_ts": 1796309576.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "V1NH010OFF": {
       "store_key": "shopee",
@@ -45874,11 +45865,11 @@
         "babyofertas",
         "promobebe"
       ],
-      "seen_count": 31,
+      "seen_count": 34,
       "first_seen_ts": 1796310024.0,
       "last_seen_ts": 1796310594.0,
       "sample_info": "Cupom Shopee !",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "EEMELI": {
       "store_key": "mercado-livre",
@@ -45890,23 +45881,36 @@
         "promobebe",
         "pechinchou"
       ],
-      "seen_count": 38,
+      "seen_count": 42,
       "first_seen_ts": 1796310033.0,
       "last_seen_ts": 1796312299.0,
       "sample_info": "NOVO CUPOM NO MERCADO LIVRE",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
     },
     "1XMELI": {
       "store_key": "mercado-livre",
       "store_name": "Mercado Livre",
       "channels": [
-        "peperaiohardware"
+        "peperaiohardware",
+        "promobebe"
       ],
-      "seen_count": 3,
+      "seen_count": 6,
       "first_seen_ts": 1796313643.0,
-      "last_seen_ts": 1796313643.0,
+      "last_seen_ts": 1796314857.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-03 16:14:18"
+      "updated_at": "2026-12-03 16:24:30"
+    },
+    "MERCADO10": {
+      "store_key": null,
+      "store_name": "E-commerce BR",
+      "channels": [
+        "pechinchou"
+      ],
+      "seen_count": 1,
+      "first_seen_ts": 1796314869.0,
+      "last_seen_ts": 1796314869.0,
+      "sample_info": "➡ Cupom: MERCADO10",
+      "updated_at": "2026-12-03 16:24:30"
     }
   }
 }
