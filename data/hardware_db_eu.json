@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-03 22:13:54",
+  "updated_at": "2026-12-03 22:19:13",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -47586,15 +47586,54 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "22:13:56",
-    "last_sitewise_test_at": "2026-12-03 22:13:56",
+    "scanned_at": "22:19:15",
+    "last_sitewise_test_at": "2026-12-03 22:19:16",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
       "chollometro_es"
     ],
-    "matched_count": 1,
+    "matched_count": 2,
     "matched_deals": [
+      {
+        "post_id": "mydealz_de/2888724",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.mydealz.de/share-deal/2888724",
+        "timestamp": "2026-12-03T22:17:31+00:00",
+        "title": "Lenovo LOQ 17 Gaming-Laptop 83JH00FMGE | i7-14700HX | RTX 5060 (115 W) | 17,3\" FHD 165 Hz | 16 GB DDR5 | 1 TB SSD | Windows 11 | Amazon",
+        "head_text": "Lenovo LOQ 17 Gaming-Laptop 83JH00FMGE | i7-14700HX | RTX 5060 (115 W) | 17,3\" FHD 165 Hz | 16 GB DDR5 | 1 TB SSD | Windows 11 | Amazon 1,285.54 €",
+        "raw_text": "Lenovo LOQ 17 Gaming-Laptop 83JH00FMGE | i7-14700HX | RTX 5060 (115 W) | 17,3\" FHD 165 Hz | 16 GB DDR5 | 1 TB SSD | Windows 11 | Amazon - Amazon - 1,285.54 €",
+        "price_brl": 1285.54,
+        "raw_price_brl": 1599.0,
+        "discount_applied": 313.46,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2888724",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "laptop",
+        "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
+        "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
+        "hb_price_brl": 1579.0,
+        "savings_vs_hb_brl": 293.46,
+        "item_specs": {
+          "brand": "Lenovo",
+          "ram_gb": 16,
+          "gpu_is_dedicated": true
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": true,
+        "promo_price_brl": 1285.54,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "unverified",
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      },
       {
         "post_id": "dealabs_fr/3477903",
         "channel_id": "dealabs_fr",
@@ -47615,7 +47654,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.6,
+        "age_hours": 6.7,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -47656,7 +47695,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.3,
+        "age_hours": 7.4,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s25-128gb",
         "matched_name": "Samsung Galaxy S25 128GB",
@@ -47694,7 +47733,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.9,
+        "age_hours": 14.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47770,7 +47809,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.8,
+        "age_hours": 32.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47808,7 +47847,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.9,
+        "age_hours": 33.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47849,7 +47888,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.1,
+        "age_hours": 34.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -47935,6 +47974,45 @@
     ],
     "recent_feed": [
       {
+        "post_id": "mydealz_de/2888724",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.mydealz.de/share-deal/2888724",
+        "timestamp": "2026-12-03T22:17:31+00:00",
+        "title": "Lenovo LOQ 17 Gaming-Laptop 83JH00FMGE | i7-14700HX | RTX 5060 (115 W) | 17,3\" FHD 165 Hz | 16 GB DDR5 | 1 TB SSD | Windows 11 | Amazon",
+        "head_text": "Lenovo LOQ 17 Gaming-Laptop 83JH00FMGE | i7-14700HX | RTX 5060 (115 W) | 17,3\" FHD 165 Hz | 16 GB DDR5 | 1 TB SSD | Windows 11 | Amazon 1,285.54 €",
+        "raw_text": "Lenovo LOQ 17 Gaming-Laptop 83JH00FMGE | i7-14700HX | RTX 5060 (115 W) | 17,3\" FHD 165 Hz | 16 GB DDR5 | 1 TB SSD | Windows 11 | Amazon - Amazon - 1,285.54 €",
+        "price_brl": 1285.54,
+        "raw_price_brl": 1599.0,
+        "discount_applied": 313.46,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2888724",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "laptop",
+        "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
+        "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
+        "hb_price_brl": 1579.0,
+        "savings_vs_hb_brl": 293.46,
+        "item_specs": {
+          "brand": "Lenovo",
+          "ram_gb": 16,
+          "gpu_is_dedicated": true
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": true,
+        "promo_price_brl": 1285.54,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "unverified",
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      },
+      {
         "post_id": "dealabs_fr/3477903",
         "channel_id": "dealabs_fr",
         "channel_name": "Dealabs FR",
@@ -47954,7 +48032,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.6,
+        "age_hours": 6.7,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -47992,7 +48070,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.3,
+        "age_hours": 7.4,
         "requires_coupon": false,
         "promo_price_brl": 533.45,
         "deal_status_reason": "Oferta antiga (5.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -48019,7 +48097,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.6,
+        "age_hours": 7.7,
         "requires_coupon": false,
         "promo_price_brl": 914.74,
         "is_expired": false
@@ -48044,7 +48122,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 8.4,
+        "age_hours": 8.5,
         "requires_coupon": false,
         "promo_price_brl": 529.0,
         "is_expired": false
@@ -48069,7 +48147,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.0,
+        "age_hours": 11.1,
         "requires_coupon": false,
         "promo_price_brl": 268.9,
         "is_expired": false
@@ -48094,7 +48172,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.1,
+        "age_hours": 11.2,
         "requires_coupon": true,
         "promo_price_brl": 201.6,
         "is_expired": false
@@ -48119,7 +48197,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 12.6,
+        "age_hours": 12.7,
         "requires_coupon": false,
         "promo_price_brl": 180.0,
         "is_expired": false
@@ -48144,7 +48222,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 12.9,
+        "age_hours": 13.0,
         "requires_coupon": false,
         "promo_price_brl": 17.88,
         "is_expired": false
@@ -48169,7 +48247,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.9,
+        "age_hours": 14.0,
         "requires_coupon": false,
         "promo_price_brl": 479.0,
         "deal_status_reason": "Oferta antiga (11.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -48196,7 +48274,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 14.5,
+        "age_hours": 14.6,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "is_expired": false
@@ -48221,7 +48299,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.8,
+        "age_hours": 16.9,
         "requires_coupon": false,
         "promo_price_brl": 139.0,
         "is_expired": false
@@ -48273,7 +48351,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.6,
+        "age_hours": 23.7,
         "requires_coupon": false,
         "promo_price_brl": 885.74,
         "is_expired": false
@@ -48298,7 +48376,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.1,
+        "age_hours": 25.2,
         "requires_coupon": false,
         "promo_price_brl": 250.8,
         "is_expired": false
@@ -48323,7 +48401,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.9,
+        "age_hours": 27.0,
         "requires_coupon": false,
         "promo_price_brl": 599.4,
         "is_expired": false
@@ -48373,7 +48451,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.8,
+        "age_hours": 32.9,
         "requires_coupon": false,
         "promo_price_brl": 179.0,
         "deal_status_reason": "Oferta antiga (26.9h) sem confirmação de estoque ativo na RED by SFR",
@@ -48400,7 +48478,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 32.9,
+        "age_hours": 33.0,
         "requires_coupon": false,
         "promo_price_brl": 1099.0,
         "deal_status_reason": "Oferta antiga (25.7h) sem confirmação de estoque ativo na RED by SFR",
@@ -48427,7 +48505,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 33.2,
+        "age_hours": 33.3,
         "requires_coupon": false,
         "promo_price_brl": 13.97,
         "is_expired": false
@@ -48452,7 +48530,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.1,
+        "age_hours": 34.2,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -48479,7 +48557,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 34.8,
+        "age_hours": 34.9,
         "requires_coupon": true,
         "promo_price_brl": 229.62,
         "is_expired": false
@@ -48504,7 +48582,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.2,
+        "age_hours": 39.3,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -48529,7 +48607,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.8,
         "requires_coupon": false,
         "promo_price_brl": 17.98,
         "is_expired": false
@@ -48554,7 +48632,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 40.1,
+        "age_hours": 40.2,
         "requires_coupon": false,
         "promo_price_brl": 1294.42,
         "is_expired": false
@@ -51423,9 +51501,33 @@
           "final_url": "https://www.dealabs.com/bons-plans/samsung-galaxy-s25-galaxy-ai-sans-contrat-android-12-go-de-ram-256-go-50-mp-4-couleurs-au-choix-3477879",
           "tested_ts": 1796328017.0403829,
           "updated_at": "2026-12-03 20:00:17"
+        },
+        "mydealz_de/2888724": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "unverified",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.mydealz.de/deals/lenovo-loq-17-gaming-laptop-i7-14700hx-rtx-5060-115-w-173-fhd-165-hz-16-gb-ddr5-1-tb-ssd-windows-11-amazon-2888724",
+          "tested_ts": 1796336356.679349,
+          "updated_at": "2026-12-03 22:19:16"
+        },
+        "https://www.mydealz.de/share-deal/2888724": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "unverified",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.mydealz.de/deals/lenovo-loq-17-gaming-laptop-i7-14700hx-rtx-5060-115-w-173-fhd-165-hz-16-gb-ddr5-1-tb-ssd-windows-11-amazon-2888724",
+          "tested_ts": 1796336356.679349,
+          "updated_at": "2026-12-03 22:19:16"
         }
       },
-      "updated_at": "2026-12-03 22:13:56",
+      "updated_at": "2026-12-03 22:19:16",
       "group_coupons": {
         "BLACKFRIDAY1": {
           "store_key": null,
@@ -51529,11 +51631,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 399,
+          "seen_count": 400,
           "first_seen_ts": 1795735148.0,
           "last_seen_ts": 1796296179.0,
           "sample_info": "Code: DEBF40",
-          "updated_at": "2026-12-03 22:13:56"
+          "updated_at": "2026-12-03 22:19:15"
         },
         "FRBF60": {
           "store_key": null,
@@ -51937,11 +52039,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 304,
+          "seen_count": 305,
           "first_seen_ts": 1796210631.0,
           "last_seen_ts": 1796210631.0,
           "sample_info": "Code: ITS2026X390 + PREISOPTIMAL4",
-          "updated_at": "2026-12-03 22:13:56"
+          "updated_at": "2026-12-03 22:19:15"
         },
         "PAYPAL150": {
           "store_key": null,
