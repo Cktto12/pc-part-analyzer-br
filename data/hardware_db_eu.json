@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-03 18:39:30",
+  "updated_at": "2026-12-03 18:45:32",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -8803,6 +8803,42 @@
       ]
     },
     {
+      "slug": "gigabyte-b850-gaming-wifi6-motherboard-socket-am5-lga-1718-amd-b850-atx-ddr5",
+      "name": "GIGABYTE B850 Gaming WiFi6 Motherboard, Socket AM5 (LGA 1718), AMD B850, ATX, DDR5",
+      "brand": "Gigabyte",
+      "socket": "AM5",
+      "memory_type": "DDR5",
+      "tdp_w": 40,
+      "price_brl": 159.9,
+      "regular_price_brl": 159.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/gigabyte-b850-gaming-wifi6-motherboard-socket-am5-lga-1718-amd-b850-atx-ddr5/MBGB-654.html",
+      "href": "https://www.caseking.de/en/gigabyte-b850-gaming-wifi6-motherboard-socket-am5-lga-1718-amd-b850-atx-ddr5/MBGB-654.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwf6179647/images/data/product/MBGB/MBGB-654/MBGB-654_2bdab5c4452f91db677d1df8bbd48e6bf89e202d.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 147.11,
+        "min_all_time": 159.9,
+        "min_90d": 159.9,
+        "avg_30d": 159.9,
+        "avg_90d": 159.9,
+        "median_180d": 159.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 12.79,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 159.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "asus-rog-strix-b550-a-gaming-amd-b550-motherboard-socket-am4",
       "name": "ASUS ROG STRIX B550-A Gaming, AMD B550 Motherboard - Socket AM4",
       "brand": "ASUS",
@@ -11749,42 +11785,6 @@
         {
           "date": "2026-12-03",
           "price": 261.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "asus-tuf-gaming-b850-btf-wifi-w",
-      "name": "ASUS TUF GAMING B850-BTF WIFI W",
-      "brand": "ASUS",
-      "socket": "AM5",
-      "memory_type": "DDR5",
-      "tdp_w": 40,
-      "price_brl": 264.0,
-      "regular_price_brl": 359.0,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/ASUS/TUF-GAMING-B850-BTF-WIFI-W-Mainboard/html/product/100127329",
-      "href": "https://www.alternate.de/ASUS/TUF-GAMING-B850-BTF-WIFI-W-Mainboard/html/product/100127329",
-      "image": "https://www.alternate.de/p/200x200/9/2/ASUS_TUF_GAMING_B850_BTF_WIFI_W__Mainboard@@100127329.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 242.88,
-        "min_all_time": 264.0,
-        "min_90d": 264.0,
-        "avg_30d": 264.0,
-        "avg_90d": 264.0,
-        "median_180d": 264.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 21.12,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-03",
-          "price": 264.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -47836,8 +47836,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "18:39:33",
-    "last_sitewise_test_at": "2026-12-03 18:39:33",
+    "scanned_at": "18:45:34",
+    "last_sitewise_test_at": "2026-12-03 18:45:36",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -47862,10 +47862,10 @@
         "coupon_info": null,
         "buy_url": "https://www.dealabs.com/share-deal/3477903",
         "coupon_url": null,
-        "deal_status": "untested",
+        "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.0,
+        "age_hours": 3.1,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -47878,10 +47878,10 @@
         "is_conditional_voucher": false,
         "requires_coupon": false,
         "promo_price_brl": 1007.39,
-        "is_expired": false,
+        "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+        "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR"
       }
     ],
     "best_by_slug": {},
@@ -47906,7 +47906,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.1,
+        "age_hours": 14.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47944,7 +47944,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.5,
+        "age_hours": 18.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -47982,7 +47982,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.3,
+        "age_hours": 29.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48020,7 +48020,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.4,
+        "age_hours": 29.5,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48058,7 +48058,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.9,
+        "age_hours": 45.0,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-flip8-256gb",
         "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -48099,7 +48099,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.6,
+        "age_hours": 30.7,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -48201,10 +48201,10 @@
         "coupon_info": null,
         "buy_url": "https://www.dealabs.com/share-deal/3477903",
         "coupon_url": null,
-        "deal_status": "untested",
+        "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.0,
+        "age_hours": 3.1,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -48217,10 +48217,10 @@
         "is_conditional_voucher": false,
         "requires_coupon": false,
         "promo_price_brl": 1007.39,
-        "is_expired": false,
+        "is_expired": true,
         "is_coupon_expired": false,
         "coupon_status": "none",
-        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+        "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR"
       },
       {
         "post_id": "dealabs_fr/3477868",
@@ -48242,7 +48242,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.1,
         "requires_coupon": false,
         "promo_price_brl": 914.74,
         "is_expired": false
@@ -48267,7 +48267,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.5,
+        "age_hours": 7.6,
         "requires_coupon": true,
         "promo_price_brl": 201.6,
         "is_expired": false
@@ -48292,7 +48292,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.0,
+        "age_hours": 9.1,
         "requires_coupon": false,
         "promo_price_brl": 180.0,
         "is_expired": false
@@ -48317,7 +48317,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.3,
+        "age_hours": 9.4,
         "requires_coupon": false,
         "promo_price_brl": 17.88,
         "is_expired": false
@@ -48342,7 +48342,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.0,
+        "age_hours": 11.1,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "is_expired": false
@@ -48367,7 +48367,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.2,
+        "age_hours": 13.3,
         "requires_coupon": false,
         "promo_price_brl": 139.0,
         "is_expired": false
@@ -48392,7 +48392,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.1,
+        "age_hours": 14.2,
         "requires_coupon": false,
         "promo_price_brl": 599.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Orange",
@@ -48419,7 +48419,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 18.5,
+        "age_hours": 18.6,
         "requires_coupon": false,
         "promo_price_brl": 928.75,
         "deal_status_reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Berlet",
@@ -48446,7 +48446,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.1,
+        "age_hours": 20.2,
         "requires_coupon": false,
         "promo_price_brl": 885.74,
         "is_expired": false
@@ -48471,7 +48471,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.6,
+        "age_hours": 21.7,
         "requires_coupon": false,
         "promo_price_brl": 250.8,
         "is_expired": false
@@ -48496,7 +48496,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.4,
+        "age_hours": 23.5,
         "requires_coupon": false,
         "promo_price_brl": 599.4,
         "is_expired": false
@@ -48521,7 +48521,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.9,
+        "age_hours": 25.0,
         "requires_coupon": false,
         "promo_price_brl": 69.9,
         "is_expired": false
@@ -48546,7 +48546,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.3,
+        "age_hours": 29.4,
         "requires_coupon": false,
         "promo_price_brl": 179.0,
         "deal_status_reason": "Oferta antiga (26.9h) sem confirmação de estoque ativo na RED by SFR",
@@ -48573,7 +48573,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.4,
+        "age_hours": 29.5,
         "requires_coupon": false,
         "promo_price_brl": 1099.0,
         "deal_status_reason": "Oferta antiga (25.7h) sem confirmação de estoque ativo na RED by SFR",
@@ -48600,7 +48600,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 29.7,
+        "age_hours": 29.8,
         "requires_coupon": false,
         "promo_price_brl": 13.97,
         "is_expired": false
@@ -48625,7 +48625,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.6,
+        "age_hours": 30.7,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -48652,7 +48652,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.3,
+        "age_hours": 31.4,
         "requires_coupon": true,
         "promo_price_brl": 229.62,
         "is_expired": false
@@ -48677,7 +48677,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.6,
+        "age_hours": 35.7,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -48702,7 +48702,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 36.1,
+        "age_hours": 36.2,
         "requires_coupon": false,
         "promo_price_brl": 17.98,
         "is_expired": false
@@ -48727,7 +48727,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 36.5,
+        "age_hours": 36.6,
         "requires_coupon": false,
         "promo_price_brl": 1294.42,
         "is_expired": false
@@ -48752,7 +48752,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.6,
+        "age_hours": 44.7,
         "requires_coupon": true,
         "promo_price_brl": 307.99,
         "is_expired": false
@@ -48777,7 +48777,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.9,
+        "age_hours": 45.0,
         "requires_coupon": false,
         "promo_price_brl": 757.01,
         "deal_status_reason": "Oferta antiga (13.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -48804,7 +48804,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.0,
+        "age_hours": 47.1,
         "requires_coupon": false,
         "promo_price_brl": 279.0,
         "is_expired": false
@@ -51555,28 +51555,28 @@
           "updated_at": "2026-12-03 15:00:21"
         },
         "dealabs_fr/3477903": {
-          "status": "untested",
-          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "status": "expired",
+          "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-gaming-fan-white-triple-edition-with-16gb-gddr6-3477903",
-          "tested_ts": 1796322620.458503,
-          "updated_at": "2026-12-03 18:30:20"
+          "tested_ts": 1796323536.1915362,
+          "updated_at": "2026-12-03 18:45:36"
         },
         "https://www.dealabs.com/share-deal/3477903": {
-          "status": "untested",
-          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "status": "expired",
+          "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
           "source": "live_test",
           "live_price": null,
           "stock_verified": false,
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-gaming-fan-white-triple-edition-with-16gb-gddr6-3477903",
-          "tested_ts": 1796322620.458503,
-          "updated_at": "2026-12-03 18:30:20"
+          "tested_ts": 1796323536.1915362,
+          "updated_at": "2026-12-03 18:45:36"
         },
         "dealabs_fr/3477079": {
           "status": "expired",
@@ -51627,7 +51627,7 @@
           "updated_at": "2026-12-03 18:20:19"
         }
       },
-      "updated_at": "2026-12-03 18:39:33",
+      "updated_at": "2026-12-03 18:45:36",
       "group_coupons": {
         "BLACKFRIDAY1": {
           "store_key": null,
@@ -51731,11 +51731,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 370,
+          "seen_count": 371,
           "first_seen_ts": 1795735148.0,
           "last_seen_ts": 1796296179.0,
           "sample_info": "Code: DEBF40",
-          "updated_at": "2026-12-03 18:39:33"
+          "updated_at": "2026-12-03 18:45:34"
         },
         "FRBF60": {
           "store_key": null,
@@ -52139,11 +52139,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 275,
+          "seen_count": 276,
           "first_seen_ts": 1796210631.0,
           "last_seen_ts": 1796210631.0,
           "sample_info": "Code: ITS2026X390 + PREISOPTIMAL4",
-          "updated_at": "2026-12-03 18:39:33"
+          "updated_at": "2026-12-03 18:45:34"
         },
         "PAYPAL150": {
           "store_key": null,
@@ -52151,11 +52151,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 483,
+          "seen_count": 484,
           "first_seen_ts": 1796162503.0,
           "last_seen_ts": 1796162503.0,
           "sample_info": "Code: PAYPAL150",
-          "updated_at": "2026-12-03 18:39:33"
+          "updated_at": "2026-12-03 18:45:34"
         },
         "FRBF03": {
           "store_key": null,
