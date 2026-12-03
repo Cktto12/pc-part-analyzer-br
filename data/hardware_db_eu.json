@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-03 09:40:01",
+  "updated_at": "2026-12-03 09:45:05",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -4755,6 +4755,44 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 22.08,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-i5-14600",
+      "name": "Core i5 14600",
+      "tdp_w": 65,
+      "benchmark": 9998,
+      "price_brl": 280.0,
+      "regular_price_brl": 280.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-i5-14600-Prozessor/html/product/100030183",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 280.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-i5-14600-Prozessor/html/product/100030183",
+      "offer_title": "Intel® Core™ i5-14600, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/3/8/Intel__Core__i5_14600__Prozessor@@100030183.jpg",
+      "price_stats": {
+        "target_price": 257.6,
+        "min_all_time": 280.0,
+        "min_90d": 280.0,
+        "avg_30d": 280.0,
+        "avg_90d": 280.0,
+        "median_180d": 280.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 22.4,
         "status": "normal"
       }
     },
@@ -50395,51 +50433,6 @@
         "cb_score": 72.2
       },
       {
-        "slug": "babylove-windeln-premium-gr-8-18-kg-monatspack-112-st",
-        "category_id": "diapers",
-        "name": "babylove Windeln Premium Gr. 8 (18+ kg) Monatspack, 112 St",
-        "brand": "babylove",
-        "price_brl": 21.45,
-        "regular_price_brl": 21.45,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "href": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
-        "specs": {
-          "brand": "babylove",
-          "size": "Gr. 8",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 112,
-          "price_per_unit": 0.19,
-          "summary": "babylove • Gr. 8 • Tape (Classic) • 112 St • € 0.19/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-03",
-            "price": 21.45,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 19.3,
-          "min_all_time": 21.45,
-          "min_90d": 21.45,
-          "avg_30d": 21.45,
-          "avg_90d": 21.45,
-          "median_180d": 21.45,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 2.15,
-          "status": "normal"
-        },
-        "overall_score": 79.4,
-        "cb_score": 69.6
-      },
-      {
         "slug": "pampers-baby-dry-windeln-gr-2-4-8-kg-big-pack-98-st",
         "category_id": "diapers",
         "name": "Pampers baby-dry Windeln Gr. 2 (4-8 kg) Big Pack, 98 St",
@@ -51176,14 +51169,59 @@
         },
         "overall_score": 72.2,
         "cb_score": 63.9
+      },
+      {
+        "slug": "pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack-82-st",
+        "category_id": "diapers",
+        "name": "Pampers premium protection Windeln Gr. 2 (4-8 kg) Big Pack, 82 St",
+        "brand": "Pampers premium protection",
+        "price_brl": 19.95,
+        "regular_price_brl": 19.95,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "href": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
+        "specs": {
+          "brand": "Pampers premium protection",
+          "size": "Gr. 2",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 82,
+          "price_per_unit": 0.24,
+          "summary": "Pampers premium protection • Gr. 2 • Tape (Classic) • 82 St • € 0.24/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "price": 19.95,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 17.95,
+          "min_all_time": 19.95,
+          "min_90d": 19.95,
+          "avg_30d": 19.95,
+          "avg_90d": 19.95,
+          "median_180d": 19.95,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 2.0,
+          "status": "normal"
+        },
+        "overall_score": 76.3,
+        "cb_score": 66.0
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "09:40:04",
-    "last_sitewise_test_at": "2026-12-03 09:40:06",
+    "scanned_at": "09:45:08",
+    "last_sitewise_test_at": "2026-12-03 09:45:08",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -51211,7 +51249,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.6,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51249,7 +51287,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.7,
+        "age_hours": 41.8,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -51290,7 +51328,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.1,
+        "age_hours": 5.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51328,7 +51366,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.9,
+        "age_hours": 36.0,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-flip8-256gb",
         "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -51366,7 +51404,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.8,
+        "age_hours": 41.9,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51404,7 +51442,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.3,
+        "age_hours": 42.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51445,7 +51483,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.6,
+        "age_hours": 21.7,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -51575,7 +51613,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.3,
+        "age_hours": 0.4,
         "requires_coupon": false,
         "promo_price_brl": 17.88,
         "is_expired": false
@@ -51600,7 +51638,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.4,
+        "age_hours": 0.5,
         "requires_coupon": true,
         "promo_price_brl": 301.18,
         "is_expired": false
@@ -51625,7 +51663,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.6,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51688,7 +51726,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.2,
+        "age_hours": 4.3,
         "requires_coupon": false,
         "promo_price_brl": 139.0,
         "is_expired": false
@@ -51713,7 +51751,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.1,
+        "age_hours": 5.2,
         "requires_coupon": false,
         "promo_price_brl": 599.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Orange",
@@ -51740,7 +51778,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.1,
+        "age_hours": 11.2,
         "requires_coupon": false,
         "promo_price_brl": 885.74,
         "is_expired": false
@@ -51765,7 +51803,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 12.6,
+        "age_hours": 12.7,
         "requires_coupon": false,
         "promo_price_brl": 250.8,
         "is_expired": false
@@ -51790,7 +51828,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 14.4,
+        "age_hours": 14.5,
         "requires_coupon": false,
         "promo_price_brl": 599.4,
         "is_expired": false
@@ -51815,7 +51853,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.9,
+        "age_hours": 16.0,
         "requires_coupon": false,
         "promo_price_brl": 69.9,
         "is_expired": false
@@ -51865,7 +51903,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.6,
+        "age_hours": 21.7,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -51892,7 +51930,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 22.3,
+        "age_hours": 22.4,
         "requires_coupon": true,
         "promo_price_brl": 229.62,
         "is_expired": false
@@ -51917,7 +51955,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.6,
+        "age_hours": 26.7,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -51942,7 +51980,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.1,
+        "age_hours": 27.2,
         "requires_coupon": false,
         "promo_price_brl": 17.98,
         "is_expired": false
@@ -51992,7 +52030,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.6,
+        "age_hours": 35.7,
         "requires_coupon": true,
         "promo_price_brl": 307.99,
         "is_expired": false
@@ -52017,7 +52055,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.9,
+        "age_hours": 36.0,
         "requires_coupon": false,
         "promo_price_brl": 757.01,
         "deal_status_reason": "Oferta antiga (13.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -52044,7 +52082,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 38.0,
+        "age_hours": 38.1,
         "requires_coupon": false,
         "promo_price_brl": 279.0,
         "is_expired": false
@@ -52069,7 +52107,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.5,
+        "age_hours": 39.6,
         "requires_coupon": true,
         "promo_price_brl": 410.99,
         "is_expired": false
@@ -52094,7 +52132,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.7,
+        "age_hours": 41.8,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -52132,7 +52170,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.8,
+        "age_hours": 41.9,
         "requires_coupon": true,
         "promo_price_brl": 627.47,
         "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Back Market",
@@ -52184,7 +52222,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.3,
+        "age_hours": 42.4,
         "requires_coupon": true,
         "promo_price_brl": 1012.7,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
@@ -52211,7 +52249,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.6,
+        "age_hours": 43.7,
         "requires_coupon": true,
         "promo_price_brl": 16.8,
         "is_expired": false
@@ -52236,7 +52274,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.8,
+        "age_hours": 47.9,
         "requires_coupon": true,
         "promo_price_brl": 847.1,
         "is_expired": false
@@ -54903,7 +54941,7 @@
           "updated_at": "2026-12-03 09:40:06"
         }
       },
-      "updated_at": "2026-12-03 09:40:06",
+      "updated_at": "2026-12-03 09:45:08",
       "group_coupons": {
         "AFBF26": {
           "store_key": null,
@@ -55091,11 +55129,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 262,
+          "seen_count": 263,
           "first_seen_ts": 1795738089.0,
           "last_seen_ts": 1796289205.0,
           "sample_info": "Code: DEBF60",
-          "updated_at": "2026-12-03 09:40:04"
+          "updated_at": "2026-12-03 09:45:08"
         },
         "DEBF40 + PAYPAL + ZAHLUNG IN USD": {
           "store_key": null,
@@ -55403,11 +55441,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 546,
+          "seen_count": 547,
           "first_seen_ts": 1795974178.0,
           "last_seen_ts": 1796118848.0,
           "sample_info": "Code: CYBER",
-          "updated_at": "2026-12-03 09:40:04"
+          "updated_at": "2026-12-03 09:45:08"
         },
         "26CYBER200": {
           "store_key": null,
@@ -55463,11 +55501,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 988,
+          "seen_count": 991,
           "first_seen_ts": 1796139033.0,
           "last_seen_ts": 1796140336.0,
           "sample_info": "Code: 5SPAREN",
-          "updated_at": "2026-12-03 09:40:04"
+          "updated_at": "2026-12-03 09:45:08"
         },
         "ITS2026X390 + PREISOPTIMAL4": {
           "store_key": null,
@@ -55475,11 +55513,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 200,
+          "seen_count": 201,
           "first_seen_ts": 1796210631.0,
           "last_seen_ts": 1796210631.0,
           "sample_info": "Code: ITS2026X390 + PREISOPTIMAL4",
-          "updated_at": "2026-12-03 09:40:04"
+          "updated_at": "2026-12-03 09:45:08"
         },
         "PAYPAL150": {
           "store_key": null,
@@ -55487,11 +55525,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 337,
+          "seen_count": 339,
           "first_seen_ts": 1796162503.0,
           "last_seen_ts": 1796162503.0,
           "sample_info": "Code: PAYPAL150",
-          "updated_at": "2026-12-03 09:40:04"
+          "updated_at": "2026-12-03 09:45:08"
         },
         "FRBF03": {
           "store_key": null,
@@ -55499,11 +55537,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 31,
+          "seen_count": 32,
           "first_seen_ts": 1796133816.0,
           "last_seen_ts": 1796133816.0,
           "sample_info": "Code: FRBF03",
-          "updated_at": "2026-12-03 09:40:04"
+          "updated_at": "2026-12-03 09:45:08"
         }
       }
     }
