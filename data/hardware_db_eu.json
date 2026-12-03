@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-03 15:30:20",
+  "updated_at": "2026-12-03 15:40:28",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -9481,42 +9481,6 @@
       ]
     },
     {
-      "slug": "msi-b760-gaming-plus-wifi-ddr4",
-      "name": "MSI B760 GAMING PLUS WIFI DDR4",
-      "brand": "MSI",
-      "socket": "LGA1700",
-      "memory_type": "DDR4",
-      "tdp_w": 40,
-      "price_brl": 173.9,
-      "regular_price_brl": 173.9,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/MSI/B760-GAMING-PLUS-WIFI-DDR4-Mainboard/html/product/100076463",
-      "href": "https://www.alternate.de/MSI/B760-GAMING-PLUS-WIFI-DDR4-Mainboard/html/product/100076463",
-      "image": "https://www.alternate.de/p/200x200/3/6/MSI_B760_GAMING_PLUS_WIFI_DDR4__Mainboard@@100076463.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 159.99,
-        "min_all_time": 173.9,
-        "min_90d": 173.9,
-        "avg_30d": 173.9,
-        "avg_90d": 173.9,
-        "median_180d": 173.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 13.91,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-03",
-          "price": 173.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
       "slug": "gigabyte-b850m-gaming-x-wifi6e-motherboard-socket-am5-amd-b850-matx-ddr5",
       "name": "GIGABYTE B850M Gaming X WiFi6E Motherboard, socket AM5, AMD B850, mATX, DDR5",
       "brand": "Gigabyte",
@@ -11833,6 +11797,42 @@
         {
           "date": "2026-12-03",
           "price": 261.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "asus-tuf-gaming-b850-btf-wifi-w",
+      "name": "ASUS TUF GAMING B850-BTF WIFI W",
+      "brand": "ASUS",
+      "socket": "AM5",
+      "memory_type": "DDR5",
+      "tdp_w": 40,
+      "price_brl": 264.0,
+      "regular_price_brl": 359.0,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ASUS/TUF-GAMING-B850-BTF-WIFI-W-Mainboard/html/product/100127329",
+      "href": "https://www.alternate.de/ASUS/TUF-GAMING-B850-BTF-WIFI-W-Mainboard/html/product/100127329",
+      "image": "https://www.alternate.de/p/200x200/9/2/ASUS_TUF_GAMING_B850_BTF_WIFI_W__Mainboard@@100127329.jpg",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 242.88,
+        "min_all_time": 264.0,
+        "min_90d": 264.0,
+        "avg_30d": 264.0,
+        "avg_90d": 264.0,
+        "median_180d": 264.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 21.12,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 264.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -48180,15 +48180,53 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "15:30:23",
-    "last_sitewise_test_at": "2026-12-03 15:30:23",
+    "scanned_at": "15:40:31",
+    "last_sitewise_test_at": "2026-12-03 15:40:32",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
       "chollometro_es"
     ],
-    "matched_count": 1,
+    "matched_count": 2,
     "matched_deals": [
+      {
+        "post_id": "dealabs_fr/3477903",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.dealabs.com/share-deal/3477903",
+        "timestamp": "2026-12-03T15:37:44+00:00",
+        "title": "Carte graphique XFX Swift AMD Radeon RX 9070XT - Gaming Fan, White, Triple Edition with 16GB GDDR6 (vendeur tiers)",
+        "head_text": "Carte graphique XFX Swift AMD Radeon RX 9070XT - Gaming Fan, White, Triple Edition with 16GB GDDR6 (vendeur tiers) 1,007.39 €",
+        "raw_text": "Carte graphique XFX Swift AMD Radeon RX 9070XT - Gaming Fan, White, Triple Edition with 16GB GDDR6 (vendeur tiers) - Amazon.de - 1,007.39 €",
+        "price_brl": 1007.39,
+        "raw_price_brl": 1007.39,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3477903",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "gpu",
+        "matched_slug": "rx-9070-xt",
+        "matched_name": "RX 9070 XT",
+        "hb_price_brl": 899.0,
+        "savings_vs_hb_brl": -108.39,
+        "item_specs": {
+          "brand": "AMD",
+          "vram_gb": 16
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": false,
+        "promo_price_brl": 1007.39,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "none",
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      },
       {
         "post_id": "dealabs_fr/3476350",
         "channel_id": "dealabs_fr",
@@ -48209,7 +48247,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.5,
+        "age_hours": 47.7,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -48250,7 +48288,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.9,
+        "age_hours": 11.1,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48288,7 +48326,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.2,
+        "age_hours": 26.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48326,7 +48364,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.7,
+        "age_hours": 41.9,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-flip8-256gb",
         "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -48364,7 +48402,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.6,
+        "age_hours": 47.8,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -48405,7 +48443,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 27.4,
+        "age_hours": 27.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -48491,6 +48529,44 @@
     ],
     "recent_feed": [
       {
+        "post_id": "dealabs_fr/3477903",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.dealabs.com/share-deal/3477903",
+        "timestamp": "2026-12-03T15:37:44+00:00",
+        "title": "Carte graphique XFX Swift AMD Radeon RX 9070XT - Gaming Fan, White, Triple Edition with 16GB GDDR6 (vendeur tiers)",
+        "head_text": "Carte graphique XFX Swift AMD Radeon RX 9070XT - Gaming Fan, White, Triple Edition with 16GB GDDR6 (vendeur tiers) 1,007.39 €",
+        "raw_text": "Carte graphique XFX Swift AMD Radeon RX 9070XT - Gaming Fan, White, Triple Edition with 16GB GDDR6 (vendeur tiers) - Amazon.de - 1,007.39 €",
+        "price_brl": 1007.39,
+        "raw_price_brl": 1007.39,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3477903",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "gpu",
+        "matched_slug": "rx-9070-xt",
+        "matched_name": "RX 9070 XT",
+        "hb_price_brl": 899.0,
+        "savings_vs_hb_brl": -108.39,
+        "item_specs": {
+          "brand": "AMD",
+          "vram_gb": 16
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": false,
+        "promo_price_brl": 1007.39,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "none",
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      },
+      {
         "post_id": "dealabs_fr/3477868",
         "channel_id": "dealabs_fr",
         "channel_name": "Dealabs FR",
@@ -48510,34 +48586,9 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.9,
+        "age_hours": 1.0,
         "requires_coupon": false,
         "promo_price_brl": 914.74,
-        "is_expired": false
-      },
-      {
-        "post_id": "mydealz_de/2888336",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Alternate",
-        "post_url": "https://www.mydealz.de/share-deal/2888336",
-        "timestamp": "2026-12-03T11:23:46+00:00",
-        "title": "Alternate + WERO, APNX DELUXE G1 750 ATX 3.1 Netzteil, 750W, 80 PLUS Gold, 12V-2x6",
-        "head_text": "Alternate + WERO, APNX DELUXE G1 750 ATX 3.1 Netzteil, 750W, 80 PLUS Gold, 12V-2x6 27.89 €",
-        "raw_text": "Alternate + WERO, APNX DELUXE G1 750 ATX 3.1 Netzteil, 750W, 80 PLUS Gold, 12V-2x6 - Alternate - 27.89 €",
-        "price_brl": 27.89,
-        "raw_price_brl": 81.95,
-        "discount_applied": 54.06,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2888336",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 4.1,
-        "requires_coupon": false,
-        "promo_price_brl": 27.89,
         "is_expired": false
       },
       {
@@ -48560,7 +48611,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.3,
+        "age_hours": 4.5,
         "requires_coupon": true,
         "promo_price_brl": 201.6,
         "is_expired": false
@@ -48585,7 +48636,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.9,
+        "age_hours": 6.0,
         "requires_coupon": false,
         "promo_price_brl": 180.0,
         "is_expired": false
@@ -48610,7 +48661,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.2,
+        "age_hours": 6.3,
         "requires_coupon": false,
         "promo_price_brl": 17.88,
         "is_expired": false
@@ -48635,7 +48686,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.3,
+        "age_hours": 6.5,
         "requires_coupon": true,
         "promo_price_brl": 301.18,
         "is_expired": false
@@ -48660,7 +48711,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.8,
+        "age_hours": 8.0,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "is_expired": false
@@ -48685,7 +48736,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 10.0,
+        "age_hours": 10.2,
         "requires_coupon": false,
         "promo_price_brl": 139.0,
         "is_expired": false
@@ -48710,7 +48761,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.9,
+        "age_hours": 11.1,
         "requires_coupon": false,
         "promo_price_brl": 599.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Orange",
@@ -48737,7 +48788,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.9,
+        "age_hours": 17.1,
         "requires_coupon": false,
         "promo_price_brl": 885.74,
         "is_expired": false
@@ -48762,7 +48813,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 18.4,
+        "age_hours": 18.6,
         "requires_coupon": false,
         "promo_price_brl": 250.8,
         "is_expired": false
@@ -48787,7 +48838,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.2,
+        "age_hours": 20.4,
         "requires_coupon": false,
         "promo_price_brl": 599.4,
         "is_expired": false
@@ -48812,7 +48863,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.7,
+        "age_hours": 21.9,
         "requires_coupon": false,
         "promo_price_brl": 69.9,
         "is_expired": false
@@ -48837,7 +48888,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.2,
+        "age_hours": 26.4,
         "requires_coupon": false,
         "promo_price_brl": 1099.0,
         "deal_status_reason": "Oferta antiga (25.7h) sem confirmação de estoque ativo na RED by SFR",
@@ -48864,7 +48915,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.5,
+        "age_hours": 26.7,
         "requires_coupon": false,
         "promo_price_brl": 13.97,
         "is_expired": false
@@ -48889,7 +48940,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 27.4,
+        "age_hours": 27.6,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -48916,7 +48967,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 28.1,
+        "age_hours": 28.3,
         "requires_coupon": true,
         "promo_price_brl": 229.62,
         "is_expired": false
@@ -48941,7 +48992,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.5,
+        "age_hours": 32.7,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -48966,7 +49017,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.9,
+        "age_hours": 33.1,
         "requires_coupon": false,
         "promo_price_brl": 17.98,
         "is_expired": false
@@ -48991,7 +49042,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 33.4,
+        "age_hours": 33.6,
         "requires_coupon": false,
         "promo_price_brl": 1294.42,
         "is_expired": false
@@ -49016,7 +49067,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 41.5,
+        "age_hours": 41.6,
         "requires_coupon": true,
         "promo_price_brl": 307.99,
         "is_expired": false
@@ -49041,7 +49092,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.7,
+        "age_hours": 41.9,
         "requires_coupon": false,
         "promo_price_brl": 757.01,
         "deal_status_reason": "Oferta antiga (13.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -49068,7 +49119,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.9,
+        "age_hours": 44.0,
         "requires_coupon": false,
         "promo_price_brl": 279.0,
         "is_expired": false
@@ -49093,7 +49144,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.3,
+        "age_hours": 45.5,
         "requires_coupon": true,
         "promo_price_brl": 410.99,
         "is_expired": false
@@ -49118,7 +49169,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.5,
+        "age_hours": 47.7,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -49156,37 +49207,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.6,
+        "age_hours": 47.8,
         "requires_coupon": true,
         "promo_price_brl": 627.47,
         "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Back Market",
         "is_expired": true,
         "coupon_status": "unverified"
-      },
-      {
-        "post_id": "mydealz_de/2866429",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Back Market",
-        "post_url": "https://www.mydealz.de/share-deal/2866429",
-        "timestamp": "2026-12-01T15:30:33+00:00",
-        "title": "Apple iPhone Air Wolkenweiß/ Lichtgold • 1000 GB • eSim - Zustand: Premium + 12 Monate Garantie",
-        "head_text": "Apple iPhone Air Wolkenweiß/ Lichtgold • 1000 GB • eSim - Zustand: Premium + 12 Monate Garantie 795.62 €",
-        "raw_text": "Apple iPhone Air Wolkenweiß/ Lichtgold • 1000 GB • eSim - Zustand: Premium + 12 Monate Garantie - Back Market - 795.62 €",
-        "price_brl": 795.62,
-        "raw_price_brl": 795.62,
-        "discount_applied": 0.0,
-        "coupon_code": "5SPAREN",
-        "coupon_info": "Code: 5SPAREN",
-        "buy_url": "https://www.mydealz.de/share-deal/2866429",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 48.0,
-        "requires_coupon": true,
-        "promo_price_brl": 795.62,
-        "is_expired": false
       }
     ],
     "coupon_status": {
@@ -51932,9 +51958,33 @@
           "final_url": "https://www.dealabs.com/bons-plans/client-red-smartphone-pliable-8-google-pixel-11-pro-fold-256-go-via-300eur-odr-google-100eur-odr-red-sur-facture-et-200eur-bonus-reprise-3477076",
           "tested_ts": 1796310021.0989287,
           "updated_at": "2026-12-03 15:00:21"
+        },
+        "dealabs_fr/3477903": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-gaming-fan-white-triple-edition-with-16gb-gddr6-3477903",
+          "tested_ts": 1796312432.8100839,
+          "updated_at": "2026-12-03 15:40:32"
+        },
+        "https://www.dealabs.com/share-deal/3477903": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-gaming-fan-white-triple-edition-with-16gb-gddr6-3477903",
+          "tested_ts": 1796312432.8100839,
+          "updated_at": "2026-12-03 15:40:32"
         }
       },
-      "updated_at": "2026-12-03 15:30:23",
+      "updated_at": "2026-12-03 15:40:32",
       "group_coupons": {
         "BLACKFRIDAY1": {
           "store_key": null,
@@ -52074,11 +52124,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 347,
+          "seen_count": 348,
           "first_seen_ts": 1795735148.0,
           "last_seen_ts": 1796296179.0,
           "sample_info": "Code: DEBF40",
-          "updated_at": "2026-12-03 15:30:23"
+          "updated_at": "2026-12-03 15:40:31"
         },
         "FRBF60": {
           "store_key": null,
@@ -52110,11 +52160,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 314,
+          "seen_count": 315,
           "first_seen_ts": 1795738089.0,
           "last_seen_ts": 1796289205.0,
           "sample_info": "Code: DEBF60",
-          "updated_at": "2026-12-03 15:30:23"
+          "updated_at": "2026-12-03 15:40:31"
         },
         "DEBF40 + PAYPAL + ZAHLUNG IN USD": {
           "store_key": null,
@@ -52470,11 +52520,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 1142,
+          "seen_count": 1143,
           "first_seen_ts": 1796139033.0,
           "last_seen_ts": 1796140336.0,
           "sample_info": "Code: 5SPAREN",
-          "updated_at": "2026-12-03 15:30:23"
+          "updated_at": "2026-12-03 15:40:31"
         },
         "ITS2026X390 + PREISOPTIMAL4": {
           "store_key": null,
@@ -52482,11 +52532,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 252,
+          "seen_count": 253,
           "first_seen_ts": 1796210631.0,
           "last_seen_ts": 1796210631.0,
           "sample_info": "Code: ITS2026X390 + PREISOPTIMAL4",
-          "updated_at": "2026-12-03 15:30:23"
+          "updated_at": "2026-12-03 15:40:31"
         },
         "PAYPAL150": {
           "store_key": null,
@@ -52494,11 +52544,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 441,
+          "seen_count": 443,
           "first_seen_ts": 1796162503.0,
           "last_seen_ts": 1796162503.0,
           "sample_info": "Code: PAYPAL150",
-          "updated_at": "2026-12-03 15:30:23"
+          "updated_at": "2026-12-03 15:40:31"
         },
         "FRBF03": {
           "store_key": null,
