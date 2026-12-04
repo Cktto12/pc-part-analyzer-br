@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-04 06:29:03",
+  "updated_at": "2026-12-04 06:35:45",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -43512,8 +43512,8 @@
       "is_gamer": false,
       "price_brl": 46.99,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Sharkoon/SKILLER-SGK50-S2-Gaming-Tastatur/html/product/100038627",
-      "image_url": "https://www.alternate.de/p/200x200/7/2/Sharkoon_SKILLER_SGK50_S2__Gaming_Tastatur@@100038627.jpg",
+      "offer_url": "https://www.alternate.de/Sharkoon/SKILLER-SGK50-S2-Gaming-Tastatur/html/product/100038630",
+      "image_url": "https://www.alternate.de/p/200x200/0/3/Sharkoon_SKILLER_SGK50_S2__Gaming_Tastatur@@100038630.jpg",
       "perf_score": 48,
       "build_score": 56,
       "feature_score": 42,
@@ -43549,8 +43549,8 @@
         }
       ],
       "regular_price_brl": 89.9,
-      "href": "https://www.alternate.de/Sharkoon/SKILLER-SGK50-S2-Gaming-Tastatur/html/product/100038627",
-      "image": "https://www.alternate.de/p/200x200/7/2/Sharkoon_SKILLER_SGK50_S2__Gaming_Tastatur@@100038627.jpg",
+      "href": "https://www.alternate.de/Sharkoon/SKILLER-SGK50-S2-Gaming-Tastatur/html/product/100038630",
+      "image": "https://www.alternate.de/p/200x200/0/3/Sharkoon_SKILLER_SGK50_S2__Gaming_Tastatur@@100038630.jpg",
       "coupon": null,
       "coupon_label": null
     },
@@ -43630,25 +43630,25 @@
       "kind": "keyboard",
       "name": "Sharkoon PureWriter W65",
       "brand": "Sharkoon",
-      "is_wireless": false,
+      "is_wireless": true,
       "is_gamer": false,
       "price_brl": 49.99,
       "store_name": "Alternate DE",
       "offer_url": "https://www.alternate.de/Sharkoon/PureWriter-W65-Tastatur/html/product/100007676",
       "image_url": "https://www.alternate.de/p/200x200/6/7/Sharkoon_PureWriter_W65__Tastatur@@100007676.jpg",
-      "perf_score": 48,
-      "build_score": 56,
-      "feature_score": 42,
-      "overall_score": 49,
-      "cb_score": 48,
+      "perf_score": 96,
+      "build_score": 88,
+      "feature_score": 88,
+      "overall_score": 92,
+      "cb_score": 90,
       "specs": {
-        "switch_type": "Membrana / Chiclet",
-        "layout": "QWERTZ (DE)",
-        "form_factor": "Full-Size (100%)",
-        "hot_swap": false,
+        "switch_type": "Magnético (Hall Effect)",
+        "layout": "ANSI (US)",
+        "form_factor": "TKL (80%)",
+        "hot_swap": true,
         "rgb": true,
-        "connection": "Com fio USB",
-        "summary": "Membrana / Chiclet • Full-Size (100%) • QWERTZ (DE) • USB"
+        "connection": "Sem fio 2.4GHz / BT",
+        "summary": "Magnético (Hall Effect) • TKL (80%) • ANSI (US) • Sem fio"
       },
       "price_stats": {
         "target_price": 44.99,
@@ -50291,6 +50291,51 @@
         "cb_score": 72.2
       },
       {
+        "slug": "babylove-windeln-premium-gr-8-18-kg-monatspack-112-st",
+        "category_id": "diapers",
+        "name": "babylove Windeln Premium Gr. 8 (18+ kg) Monatspack, 112 St",
+        "brand": "babylove",
+        "price_brl": 21.45,
+        "regular_price_brl": 21.45,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "href": "https://www.dm.de/p/d/3171330/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1792412789/assets/pas/images/331baf3b-3d02-41a8-a2e2-690bfb31fc61/babylove-windeln-premium-gr-8-18-kg-monatspack",
+        "specs": {
+          "brand": "babylove",
+          "size": "Gr. 8",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 112,
+          "price_per_unit": 0.19,
+          "summary": "babylove • Gr. 8 • Tape (Classic) • 112 St • € 0.19/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-04",
+            "price": 21.45,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 19.3,
+          "min_all_time": 21.45,
+          "min_90d": 21.45,
+          "avg_30d": 21.45,
+          "avg_90d": 21.45,
+          "median_180d": 21.45,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 2.15,
+          "status": "normal"
+        },
+        "overall_score": 79.4,
+        "cb_score": 69.6
+      },
+      {
         "slug": "pampers-baby-dry-windeln-gr-2-4-8-kg-big-pack-98-st",
         "category_id": "diapers",
         "name": "Pampers baby-dry Windeln Gr. 2 (4-8 kg) Big Pack, 98 St",
@@ -51087,59 +51132,14 @@
         },
         "overall_score": 72.2,
         "cb_score": 63.9
-      },
-      {
-        "slug": "pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack-82-st",
-        "category_id": "diapers",
-        "name": "Pampers premium protection Windeln Gr. 2 (4-8 kg) Big Pack, 82 St",
-        "brand": "Pampers premium protection",
-        "price_brl": 19.95,
-        "regular_price_brl": 19.95,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "href": "https://www.dm.de/p/d/3117569/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765273502/assets/pas/images/8bb1d2e3-ea9c-464f-b371-cd0bbb735f5e/pampers-premium-protection-windeln-gr-2-4-8-kg-big-pack",
-        "specs": {
-          "brand": "Pampers premium protection",
-          "size": "Gr. 2",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 82,
-          "price_per_unit": 0.24,
-          "summary": "Pampers premium protection • Gr. 2 • Tape (Classic) • 82 St • € 0.24/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-04",
-            "price": 19.95,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 17.95,
-          "min_all_time": 19.95,
-          "min_90d": 19.95,
-          "avg_30d": 19.95,
-          "avg_90d": 19.95,
-          "median_180d": 19.95,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 2.0,
-          "status": "normal"
-        },
-        "overall_score": 76.3,
-        "cb_score": 66.0
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "06:29:06",
-    "last_sitewise_test_at": "2026-12-04 06:29:06",
+    "scanned_at": "06:35:48",
+    "last_sitewise_test_at": "2026-12-04 06:35:50",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -51167,7 +51167,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.2,
+        "age_hours": 2.3,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51205,7 +51205,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.2,
+        "age_hours": 8.3,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
         "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -51244,7 +51244,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.9,
+        "age_hours": 15.0,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51285,7 +51285,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.6,
+        "age_hours": 15.7,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-s25-128gb",
         "matched_name": "Samsung Galaxy S25 128GB",
@@ -51323,7 +51323,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.2,
+        "age_hours": 22.3,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51361,7 +51361,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.9,
+        "age_hours": 26.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51399,7 +51399,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.3,
+        "age_hours": 30.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51437,7 +51437,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.1,
+        "age_hours": 41.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51475,7 +51475,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.2,
+        "age_hours": 41.3,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -51516,7 +51516,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.4,
+        "age_hours": 42.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -51621,7 +51621,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.2,
+        "age_hours": 2.3,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51659,7 +51659,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.3,
+        "age_hours": 4.4,
         "requires_coupon": false,
         "promo_price_brl": 69.0,
         "is_expired": false
@@ -51684,7 +51684,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.2,
+        "age_hours": 8.3,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
         "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -51723,7 +51723,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.7,
+        "age_hours": 9.8,
         "requires_coupon": false,
         "promo_price_brl": 349.0,
         "is_expired": false
@@ -51748,7 +51748,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.9,
+        "age_hours": 15.0,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-xt",
         "matched_name": "RX 9070 XT",
@@ -51786,7 +51786,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.6,
+        "age_hours": 15.7,
         "requires_coupon": false,
         "promo_price_brl": 533.45,
         "deal_status_reason": "Oferta antiga (5.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -51813,7 +51813,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.6,
+        "age_hours": 16.8,
         "requires_coupon": false,
         "promo_price_brl": 529.0,
         "is_expired": false
@@ -51838,7 +51838,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 19.3,
+        "age_hours": 19.4,
         "requires_coupon": true,
         "promo_price_brl": 201.6,
         "is_expired": false
@@ -51863,7 +51863,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.8,
+        "age_hours": 20.9,
         "requires_coupon": false,
         "promo_price_brl": 180.0,
         "is_expired": false
@@ -51888,7 +51888,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.2,
+        "age_hours": 21.3,
         "requires_coupon": false,
         "promo_price_brl": 17.88,
         "is_expired": false
@@ -51913,7 +51913,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.2,
+        "age_hours": 22.3,
         "requires_coupon": false,
         "promo_price_brl": 479.0,
         "deal_status_reason": "Oferta antiga (11.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -51940,7 +51940,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 22.8,
+        "age_hours": 22.9,
         "requires_coupon": false,
         "promo_price_brl": 299.0,
         "is_expired": false
@@ -51965,7 +51965,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.0,
+        "age_hours": 25.1,
         "requires_coupon": false,
         "promo_price_brl": 139.0,
         "is_expired": false
@@ -51990,7 +51990,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.9,
+        "age_hours": 26.0,
         "requires_coupon": false,
         "promo_price_brl": 599.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Orange",
@@ -52017,7 +52017,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.3,
+        "age_hours": 30.4,
         "requires_coupon": false,
         "promo_price_brl": 928.75,
         "deal_status_reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Berlet",
@@ -52044,7 +52044,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.9,
+        "age_hours": 32.0,
         "requires_coupon": false,
         "promo_price_brl": 885.74,
         "is_expired": false
@@ -52069,7 +52069,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 33.4,
+        "age_hours": 33.5,
         "requires_coupon": false,
         "promo_price_brl": 250.8,
         "is_expired": false
@@ -52094,7 +52094,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 36.7,
+        "age_hours": 36.8,
         "requires_coupon": false,
         "promo_price_brl": 69.9,
         "is_expired": false
@@ -52119,7 +52119,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.1,
+        "age_hours": 41.2,
         "requires_coupon": false,
         "promo_price_brl": 179.0,
         "deal_status_reason": "Oferta antiga (26.9h) sem confirmação de estoque ativo na RED by SFR",
@@ -52146,7 +52146,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.2,
+        "age_hours": 41.3,
         "requires_coupon": false,
         "promo_price_brl": 1099.0,
         "deal_status_reason": "Oferta antiga (25.7h) sem confirmação de estoque ativo na RED by SFR",
@@ -52173,7 +52173,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 41.5,
+        "age_hours": 41.6,
         "requires_coupon": false,
         "promo_price_brl": 13.97,
         "is_expired": false
@@ -52198,7 +52198,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.4,
+        "age_hours": 42.5,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -52225,7 +52225,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.1,
+        "age_hours": 43.2,
         "requires_coupon": true,
         "promo_price_brl": 229.62,
         "is_expired": false
@@ -52250,7 +52250,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.5,
+        "age_hours": 45.6,
         "requires_coupon": true,
         "promo_price_brl": 384.1,
         "is_expired": false
@@ -52275,7 +52275,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.5,
+        "age_hours": 47.6,
         "requires_coupon": false,
         "promo_price_brl": 2399.0,
         "is_expired": false
@@ -52300,7 +52300,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.9,
+        "age_hours": 48.0,
         "requires_coupon": false,
         "promo_price_brl": 17.98,
         "is_expired": false
@@ -55203,8 +55203,8 @@
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/rx9070xt-sapphire-pulse-3478226",
-          "tested_ts": 1796365172.1146848,
-          "updated_at": "2026-12-04 06:19:32"
+          "tested_ts": 1796366150.1287627,
+          "updated_at": "2026-12-04 06:35:50"
         },
         "https://www.dealabs.com/share-deal/3478226": {
           "status": "untested",
@@ -55215,11 +55215,11 @@
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/rx9070xt-sapphire-pulse-3478226",
-          "tested_ts": 1796365172.1146848,
-          "updated_at": "2026-12-04 06:19:32"
+          "tested_ts": 1796366150.1287627,
+          "updated_at": "2026-12-04 06:35:50"
         }
       },
-      "updated_at": "2026-12-04 06:29:06",
+      "updated_at": "2026-12-04 06:35:50",
       "group_coupons": {
         "BLACKFRIDAY1": {
           "store_key": null,
@@ -55299,11 +55299,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 470,
+          "seen_count": 471,
           "first_seen_ts": 1795735148.0,
           "last_seen_ts": 1796296179.0,
           "sample_info": "Code: DEBF40",
-          "updated_at": "2026-12-04 06:29:06"
+          "updated_at": "2026-12-04 06:35:48"
         },
         "FRBF60": {
           "store_key": null,
@@ -55671,11 +55671,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 375,
+          "seen_count": 376,
           "first_seen_ts": 1796210631.0,
           "last_seen_ts": 1796210631.0,
           "sample_info": "Code: ITS2026X390 + PREISOPTIMAL4",
-          "updated_at": "2026-12-04 06:29:06"
+          "updated_at": "2026-12-04 06:35:48"
         },
         "PAYPAL150": {
           "store_key": null,
@@ -55707,11 +55707,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 2,
+          "seen_count": 3,
           "first_seen_ts": 1796201864.0,
           "last_seen_ts": 1796201864.0,
           "sample_info": "Code: 10% kwk",
-          "updated_at": "2026-12-04 06:29:06"
+          "updated_at": "2026-12-04 06:35:48"
         }
       }
     }
