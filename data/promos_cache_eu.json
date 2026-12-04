@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "21:25:02",
-  "last_sitewise_test_at": "2026-12-04 21:25:02",
+  "scanned_at": "21:30:34",
+  "last_sitewise_test_at": "2026-12-04 21:30:36",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 10,
+  "matched_count": 11,
   "matched_deals": [
     {
       "post_id": "dealabs_fr/3478802",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.7,
+      "age_hours": 0.8,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -47,6 +47,45 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+    },
+    {
+      "post_id": "dealabs_fr/3478826",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Topachat",
+      "post_url": "https://www.dealabs.com/share-deal/3478826",
+      "timestamp": "2026-12-04T21:29:10+00:00",
+      "title": "Amd ryzen 5 5600 et ventilateur",
+      "head_text": "Amd ryzen 5 5600 et ventilateur 122.99 €",
+      "raw_text": "Amd ryzen 5 5600 et ventilateur - Topachat - 122.99 €",
+      "price_brl": 122.99,
+      "raw_price_brl": 169.0,
+      "discount_applied": 46.01,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3478826",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-5-5600",
+      "matched_name": "Ryzen 5 5600",
+      "hb_price_brl": 139.9,
+      "savings_vs_hb_brl": 16.91,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM4",
+        "ddr": "DDR4"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 122.99,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na Topachat não pôde ser confirmado automaticamente"
     },
     {
       "post_id": "mydealz_de/2888724",
@@ -68,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.1,
+      "age_hours": 23.2,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -107,7 +146,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.0,
+      "age_hours": 7.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -146,7 +185,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.2,
+      "age_hours": 6.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -224,7 +263,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.4,
+      "age_hours": 10.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -263,7 +302,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.0,
+      "age_hours": 9.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -340,7 +379,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.8,
+      "age_hours": 29.9,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -378,7 +417,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.1,
+      "age_hours": 17.2,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -419,7 +458,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.7,
+      "age_hours": 6.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -457,7 +496,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.3,
+      "age_hours": 10.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -495,7 +534,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.3,
+      "age_hours": 22.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -510,6 +549,44 @@
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "deal_status_reason": "Oferta antiga (17.4h) sem confirmação de estoque ativo na Sosh",
+      "is_expired": true,
+      "coupon_status": "none"
+    },
+    {
+      "post_id": "dealabs_fr/3478159",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Sosh",
+      "post_url": "https://www.dealabs.com/share-deal/3478159",
+      "timestamp": "2026-12-03T22:49:35+00:00",
+      "title": "[Client Sosh] Smartphone 6,3\" Google Pixel 11 - 256 Go (via 100€ d'ODR Google + 100€ de bonus reprise)",
+      "head_text": "[Client Sosh] Smartphone 6,3\" Google Pixel 11 - 256 Go (via 100€ d'ODR Google + 100€ de bonus reprise) 479.00 €",
+      "raw_text": "[Client Sosh] Smartphone 6,3\" Google Pixel 11 - 256 Go (via 100€ d'ODR Google + 100€ de bonus reprise) - Sosh - 479.00 €",
+      "price_brl": 479.0,
+      "raw_price_brl": 479.0,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3478159",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 22.7,
+      "matched_kind": "smartphone",
+      "matched_slug": null,
+      "matched_name": null,
+      "brand": "Google",
+      "hb_price_brl": 0.0,
+      "savings_vs_hb_brl": 0.0,
+      "item_specs": {
+        "brand": "Google",
+        "ram_gb": 0,
+        "storage_gb": 0
+      },
+      "requires_coupon": false,
+      "promo_price_brl": 479.0,
+      "deal_status_reason": "Oferta antiga (20.9h) sem confirmação de estoque ativo na Sosh",
       "is_expired": true,
       "coupon_status": "none"
     },
@@ -533,7 +610,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.0,
+      "age_hours": 25.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -571,7 +648,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.1,
+      "age_hours": 37.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -609,7 +686,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.8,
+      "age_hours": 40.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -647,7 +724,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.2,
+      "age_hours": 45.3,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -688,7 +765,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.5,
+      "age_hours": 2.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -740,7 +817,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.1,
+      "age_hours": 11.2,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -826,6 +903,45 @@
   ],
   "recent_feed": [
     {
+      "post_id": "dealabs_fr/3478826",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Topachat",
+      "post_url": "https://www.dealabs.com/share-deal/3478826",
+      "timestamp": "2026-12-04T21:29:10+00:00",
+      "title": "Amd ryzen 5 5600 et ventilateur",
+      "head_text": "Amd ryzen 5 5600 et ventilateur 122.99 €",
+      "raw_text": "Amd ryzen 5 5600 et ventilateur - Topachat - 122.99 €",
+      "price_brl": 122.99,
+      "raw_price_brl": 169.0,
+      "discount_applied": 46.01,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3478826",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-5-5600",
+      "matched_name": "Ryzen 5 5600",
+      "hb_price_brl": 139.9,
+      "savings_vs_hb_brl": 16.91,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM4",
+        "ddr": "DDR4"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 122.99,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na Topachat não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "mydealz_de/2889333",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -845,7 +961,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "requires_coupon": false,
       "promo_price_brl": 750.0,
       "is_expired": false
@@ -870,7 +986,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.7,
+      "age_hours": 0.8,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -908,7 +1024,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.5,
+      "age_hours": 2.6,
       "requires_coupon": false,
       "promo_price_brl": 39.99,
       "deal_status_reason": "Estoque/preço na Magasins U não pôde ser confirmado automaticamente",
@@ -973,7 +1089,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.2,
+      "age_hours": 5.3,
       "requires_coupon": false,
       "promo_price_brl": 5999.0,
       "is_expired": false
@@ -998,7 +1114,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.5,
+      "age_hours": 5.6,
       "requires_coupon": false,
       "promo_price_brl": 1039.8,
       "is_expired": false
@@ -1048,7 +1164,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.2,
+      "age_hours": 6.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1087,7 +1203,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.7,
+      "age_hours": 6.8,
       "requires_coupon": true,
       "promo_price_brl": 208.57,
       "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na AliExpress",
@@ -1114,7 +1230,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.0,
+      "age_hours": 7.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1192,7 +1308,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.1,
+      "age_hours": 8.2,
       "requires_coupon": true,
       "promo_price_brl": 104.72,
       "is_expired": false
@@ -1217,7 +1333,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.0,
+      "age_hours": 9.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1256,7 +1372,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.3,
+      "age_hours": 10.4,
       "requires_coupon": false,
       "promo_price_brl": 815.41,
       "deal_status_reason": "Oferta antiga (4.4h) sem confirmação de estoque ativo na Amazon BR",
@@ -1283,7 +1399,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.4,
+      "age_hours": 10.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -1322,7 +1438,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.1,
+      "age_hours": 11.2,
       "requires_coupon": true,
       "promo_price_brl": 10.0,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Cdiscount",
@@ -1349,7 +1465,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.9,
+      "age_hours": 14.0,
       "requires_coupon": false,
       "promo_price_brl": 9.99,
       "is_expired": false
@@ -1374,7 +1490,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.1,
+      "age_hours": 17.2,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1412,10 +1528,37 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.3,
+      "age_hours": 22.4,
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "deal_status_reason": "Oferta antiga (17.4h) sem confirmação de estoque ativo na Sosh",
+      "is_expired": true,
+      "coupon_status": "none"
+    },
+    {
+      "post_id": "dealabs_fr/3478159",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Sosh",
+      "post_url": "https://www.dealabs.com/share-deal/3478159",
+      "timestamp": "2026-12-03T22:49:35+00:00",
+      "title": "[Client Sosh] Smartphone 6,3\" Google Pixel 11 - 256 Go (via 100€ d'ODR Google + 100€ de bonus reprise)",
+      "head_text": "[Client Sosh] Smartphone 6,3\" Google Pixel 11 - 256 Go (via 100€ d'ODR Google + 100€ de bonus reprise) 479.00 €",
+      "raw_text": "[Client Sosh] Smartphone 6,3\" Google Pixel 11 - 256 Go (via 100€ d'ODR Google + 100€ de bonus reprise) - Sosh - 479.00 €",
+      "price_brl": 479.0,
+      "raw_price_brl": 479.0,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3478159",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 22.7,
+      "requires_coupon": false,
+      "promo_price_brl": 479.0,
+      "deal_status_reason": "Oferta antiga (20.9h) sem confirmação de estoque ativo na Sosh",
       "is_expired": true,
       "coupon_status": "none"
     },
@@ -1439,7 +1582,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.1,
+      "age_hours": 23.2,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -1478,7 +1621,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.0,
+      "age_hours": 25.1,
       "requires_coupon": false,
       "promo_price_brl": 868.0,
       "deal_status_reason": "Oferta antiga (11.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -1505,7 +1648,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.9,
+      "age_hours": 28.0,
       "requires_coupon": true,
       "promo_price_brl": 349.0,
       "is_expired": false
@@ -1530,7 +1673,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.8,
+      "age_hours": 29.9,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1568,7 +1711,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.1,
+      "age_hours": 30.2,
       "requires_coupon": false,
       "promo_price_brl": 348.18,
       "is_expired": false
@@ -1593,34 +1736,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.6,
+      "age_hours": 31.7,
       "requires_coupon": false,
       "promo_price_brl": 529.0,
-      "is_expired": false
-    },
-    {
-      "post_id": "dealabs_fr/3477724",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Boulanger",
-      "post_url": "https://www.dealabs.com/share-deal/3477724",
-      "timestamp": "2026-12-03T11:13:36+00:00",
-      "title": "Montre Connectée Google Pixel Watch 5 - 45mm (Via 100€ d'ODR)",
-      "head_text": "Montre Connectée Google Pixel Watch 5 - 45mm (Via 100€ d'ODR) 268.90 €",
-      "raw_text": "Montre Connectée Google Pixel Watch 5 - 45mm (Via 100€ d'ODR) - Boulanger - 268.90 €",
-      "price_brl": 268.9,
-      "raw_price_brl": 268.9,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3477724",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 34.2,
-      "requires_coupon": false,
-      "promo_price_brl": 268.9,
       "is_expired": false
     },
     {
@@ -1649,6 +1767,31 @@
       "is_expired": false
     },
     {
+      "post_id": "dealabs_fr/3477724",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Boulanger",
+      "post_url": "https://www.dealabs.com/share-deal/3477724",
+      "timestamp": "2026-12-03T11:13:36+00:00",
+      "title": "Montre Connectée Google Pixel Watch 5 - 45mm (Via 100€ d'ODR)",
+      "head_text": "Montre Connectée Google Pixel Watch 5 - 45mm (Via 100€ d'ODR) 268.90 €",
+      "raw_text": "Montre Connectée Google Pixel Watch 5 - 45mm (Via 100€ d'ODR) - Boulanger - 268.90 €",
+      "price_brl": 268.9,
+      "raw_price_brl": 268.9,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3477724",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 34.3,
+      "requires_coupon": false,
+      "promo_price_brl": 268.9,
+      "is_expired": false
+    },
+    {
       "post_id": "mydealz_de/2888191",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -1668,7 +1811,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.8,
+      "age_hours": 35.9,
       "requires_coupon": false,
       "promo_price_brl": 180.0,
       "is_expired": false
@@ -1693,7 +1836,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.1,
+      "age_hours": 36.2,
       "requires_coupon": false,
       "promo_price_brl": 17.88,
       "is_expired": false
@@ -1718,7 +1861,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.1,
+      "age_hours": 37.2,
       "requires_coupon": false,
       "promo_price_brl": 479.0,
       "deal_status_reason": "Oferta antiga (11.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -1745,7 +1888,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.7,
+      "age_hours": 37.8,
       "requires_coupon": false,
       "promo_price_brl": 299.0,
       "is_expired": false
@@ -1795,7 +1938,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.8,
+      "age_hours": 40.9,
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Orange",
@@ -1822,7 +1965,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.2,
+      "age_hours": 45.3,
       "requires_coupon": false,
       "promo_price_brl": 928.75,
       "deal_status_reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Berlet",
@@ -1849,7 +1992,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.8,
+      "age_hours": 46.9,
       "requires_coupon": false,
       "promo_price_brl": 885.74,
       "is_expired": false
@@ -5112,8 +5255,8 @@
         "coupon_status": "none",
         "store_name": "Magasins U",
         "final_url": "https://www.dealabs.com/bons-plans/airfryer-9l-tristar-fr-9404su-a-fenetre-3478746",
-        "tested_ts": 1796418964.6181014,
-        "updated_at": "2026-12-04 21:16:04"
+        "tested_ts": 1796419836.567487,
+        "updated_at": "2026-12-04 21:30:36"
       },
       "https://www.dealabs.com/share-deal/3478746": {
         "status": "untested",
@@ -5124,8 +5267,8 @@
         "coupon_status": "none",
         "store_name": "Magasins U",
         "final_url": "https://www.dealabs.com/bons-plans/airfryer-9l-tristar-fr-9404su-a-fenetre-3478746",
-        "tested_ts": 1796418964.6181014,
-        "updated_at": "2026-12-04 21:16:04"
+        "tested_ts": 1796419836.567487,
+        "updated_at": "2026-12-04 21:30:36"
       },
       "dealabs_fr/3478159": {
         "status": "expired",
@@ -5184,8 +5327,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-3478802",
-        "tested_ts": 1796418964.4672308,
-        "updated_at": "2026-12-04 21:16:04"
+        "tested_ts": 1796419835.773102,
+        "updated_at": "2026-12-04 21:30:35"
       },
       "https://www.dealabs.com/share-deal/3478802": {
         "status": "untested",
@@ -5196,11 +5339,35 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-3478802",
-        "tested_ts": 1796418964.4672308,
-        "updated_at": "2026-12-04 21:16:04"
+        "tested_ts": 1796419835.773102,
+        "updated_at": "2026-12-04 21:30:35"
+      },
+      "dealabs_fr/3478826": {
+        "status": "untested",
+        "reason": "Estoque/preço na Topachat não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Topachat",
+        "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-5-5600-et-ventilateur-3478826",
+        "tested_ts": 1796419835.8467867,
+        "updated_at": "2026-12-04 21:30:35"
+      },
+      "https://www.dealabs.com/share-deal/3478826": {
+        "status": "untested",
+        "reason": "Estoque/preço na Topachat não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Topachat",
+        "final_url": "https://www.dealabs.com/bons-plans/amd-ryzen-5-5600-et-ventilateur-3478826",
+        "tested_ts": 1796419835.8467867,
+        "updated_at": "2026-12-04 21:30:35"
       }
     },
-    "updated_at": "2026-12-04 21:25:02",
+    "updated_at": "2026-12-04 21:30:36",
     "group_coupons": {
       "BLACKFRIDAY1": {
         "store_key": null,
@@ -5256,11 +5423,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 593,
+        "seen_count": 594,
         "first_seen_ts": 1795735148.0,
         "last_seen_ts": 1796296179.0,
         "sample_info": "Code: DEBF40",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "DEBF60": {
         "store_key": null,
@@ -5496,11 +5663,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 630,
+        "seen_count": 631,
         "first_seen_ts": 1796162503.0,
         "last_seen_ts": 1796318901.0,
         "sample_info": "Code: PAYPAL150",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "FRBF03": {
         "store_key": null,
@@ -5532,11 +5699,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 91,
+        "seen_count": 92,
         "first_seen_ts": 1796379495.0,
         "last_seen_ts": 1796379495.0,
         "sample_info": "Code: BEBE49",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "12CSFR15": {
         "store_key": null,
@@ -5544,11 +5711,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 135,
+        "seen_count": 137,
         "first_seen_ts": 1796382007.0,
         "last_seen_ts": 1796391942.0,
         "sample_info": "Code: 12CSFR15",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "MYDEALZ39": {
         "store_key": null,
@@ -5556,11 +5723,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 73,
+        "seen_count": 74,
         "first_seen_ts": 1796386934.0,
         "last_seen_ts": 1796386934.0,
         "sample_info": "Code: MYDEALZ39",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "MYDEALZ10": {
         "store_key": null,
@@ -5568,11 +5735,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 65,
+        "seen_count": 66,
         "first_seen_ts": 1796390329.0,
         "last_seen_ts": 1796390329.0,
         "sample_info": "Code: MYDEALZ10",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "12CSFR25": {
         "store_key": null,
@@ -5580,11 +5747,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 65,
+        "seen_count": 67,
         "first_seen_ts": 1796394372.0,
         "last_seen_ts": 1796395285.0,
         "sample_info": "Code: 12CSFR25",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "12CSFR39": {
         "store_key": null,
@@ -5592,11 +5759,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 49,
+        "seen_count": 50,
         "first_seen_ts": 1796397300.0,
         "last_seen_ts": 1796397300.0,
         "sample_info": "Code: 12CSFR39",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       },
       "25DES299": {
         "store_key": null,
@@ -5604,11 +5771,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 40,
+        "seen_count": 41,
         "first_seen_ts": 1796401678.0,
         "last_seen_ts": 1796401678.0,
         "sample_info": "Code: 25DES299",
-        "updated_at": "2026-12-04 21:25:02"
+        "updated_at": "2026-12-04 21:30:34"
       }
     }
   }
