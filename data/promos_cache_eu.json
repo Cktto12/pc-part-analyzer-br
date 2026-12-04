@@ -1,15 +1,53 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "20:35:35",
-  "last_sitewise_test_at": "2026-12-04 20:35:35",
+  "scanned_at": "20:45:46",
+  "last_sitewise_test_at": "2026-12-04 20:45:48",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 9,
+  "matched_count": 10,
   "matched_deals": [
+    {
+      "post_id": "dealabs_fr/3478802",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3478802",
+      "timestamp": "2026-12-04T20:44:19+00:00",
+      "title": "Carte graphique XFX Swift AMD Radeon RX 9060 XT OC Triple Fan 16GB",
+      "head_text": "Carte graphique XFX Swift AMD Radeon RX 9060 XT OC Triple Fan 16GB 629.99 €",
+      "raw_text": "Carte graphique XFX Swift AMD Radeon RX 9060 XT OC Triple Fan 16GB - Amazon.it - 629.99 €",
+      "price_brl": 629.99,
+      "raw_price_brl": 629.99,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3478802",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9060-xt-16gb",
+      "matched_name": "RX 9060 XT 16GB",
+      "hb_price_brl": 814.0,
+      "savings_vs_hb_brl": 184.01,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 629.99,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "mydealz_de/2888724",
       "channel_id": "mydealz_de",
@@ -30,7 +68,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.3,
+      "age_hours": 22.5,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -69,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.2,
+      "age_hours": 6.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -108,7 +146,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.3,
+      "age_hours": 5.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -147,7 +185,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.8,
+      "age_hours": 7.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -186,7 +224,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.6,
+      "age_hours": 9.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -225,7 +263,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.2,
+      "age_hours": 8.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -264,7 +302,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 4.1,
+      "age_hours": 4.3,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -302,7 +340,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.0,
+      "age_hours": 29.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -340,7 +378,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.3,
+      "age_hours": 16.4,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -381,7 +419,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.9,
+      "age_hours": 6.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -419,7 +457,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.4,
+      "age_hours": 9.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -457,7 +495,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.5,
+      "age_hours": 21.7,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -495,7 +533,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.2,
+      "age_hours": 24.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -533,7 +571,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.3,
+      "age_hours": 36.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -571,7 +609,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.0,
+      "age_hours": 40.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -609,7 +647,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.4,
+      "age_hours": 44.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -650,7 +688,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.7,
+      "age_hours": 1.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -702,7 +740,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.3,
+      "age_hours": 10.5,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -788,6 +826,44 @@
   ],
   "recent_feed": [
     {
+      "post_id": "dealabs_fr/3478802",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3478802",
+      "timestamp": "2026-12-04T20:44:19+00:00",
+      "title": "Carte graphique XFX Swift AMD Radeon RX 9060 XT OC Triple Fan 16GB",
+      "head_text": "Carte graphique XFX Swift AMD Radeon RX 9060 XT OC Triple Fan 16GB 629.99 €",
+      "raw_text": "Carte graphique XFX Swift AMD Radeon RX 9060 XT OC Triple Fan 16GB - Amazon.it - 629.99 €",
+      "price_brl": 629.99,
+      "raw_price_brl": 629.99,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3478802",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9060-xt-16gb",
+      "matched_name": "RX 9060 XT 16GB",
+      "hb_price_brl": 814.0,
+      "savings_vs_hb_brl": 184.01,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 629.99,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "dealabs_fr/3478746",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -807,7 +883,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.7,
+      "age_hours": 1.9,
       "requires_coupon": false,
       "promo_price_brl": 39.99,
       "deal_status_reason": "Estoque/preço na Magasins U não pôde ser confirmado automaticamente",
@@ -834,7 +910,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 4.1,
+      "age_hours": 4.3,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -872,7 +948,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.4,
+      "age_hours": 4.6,
       "requires_coupon": false,
       "promo_price_brl": 5999.0,
       "is_expired": false
@@ -897,7 +973,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.7,
+      "age_hours": 4.9,
       "requires_coupon": false,
       "promo_price_brl": 1039.8,
       "is_expired": false
@@ -922,7 +998,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.9,
+      "age_hours": 5.1,
       "requires_coupon": false,
       "promo_price_brl": 99.99,
       "is_expired": false
@@ -947,7 +1023,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.3,
+      "age_hours": 5.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -986,7 +1062,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.9,
+      "age_hours": 6.1,
       "requires_coupon": true,
       "promo_price_brl": 208.57,
       "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na AliExpress",
@@ -1013,7 +1089,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.2,
+      "age_hours": 6.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1052,7 +1128,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.8,
+      "age_hours": 7.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -1091,7 +1167,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.3,
+      "age_hours": 7.4,
       "requires_coupon": true,
       "promo_price_brl": 104.72,
       "is_expired": false
@@ -1116,7 +1192,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.2,
+      "age_hours": 8.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1155,7 +1231,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.4,
+      "age_hours": 9.6,
       "requires_coupon": false,
       "promo_price_brl": 815.41,
       "deal_status_reason": "Oferta antiga (4.4h) sem confirmação de estoque ativo na Amazon BR",
@@ -1182,7 +1258,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.6,
+      "age_hours": 9.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -1221,7 +1297,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.3,
+      "age_hours": 10.5,
       "requires_coupon": true,
       "promo_price_brl": 10.0,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Cdiscount",
@@ -1248,7 +1324,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.1,
+      "age_hours": 13.2,
       "requires_coupon": false,
       "promo_price_brl": 9.99,
       "is_expired": false
@@ -1273,7 +1349,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.3,
+      "age_hours": 16.4,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1311,7 +1387,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.5,
+      "age_hours": 21.7,
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "deal_status_reason": "Oferta antiga (17.4h) sem confirmação de estoque ativo na Sosh",
@@ -1338,7 +1414,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.3,
+      "age_hours": 22.5,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -1377,7 +1453,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.2,
+      "age_hours": 24.4,
       "requires_coupon": false,
       "promo_price_brl": 868.0,
       "deal_status_reason": "Oferta antiga (11.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -1404,7 +1480,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.1,
+      "age_hours": 27.3,
       "requires_coupon": true,
       "promo_price_brl": 349.0,
       "is_expired": false
@@ -1429,7 +1505,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.0,
+      "age_hours": 29.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1467,7 +1543,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.2,
+      "age_hours": 29.4,
       "requires_coupon": false,
       "promo_price_brl": 348.18,
       "is_expired": false
@@ -1492,34 +1568,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.8,
+      "age_hours": 30.9,
       "requires_coupon": false,
       "promo_price_brl": 529.0,
-      "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2888327",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "AliExpress",
-      "post_url": "https://www.mydealz.de/share-deal/2888327",
-      "timestamp": "2026-12-03T11:09:39+00:00",
-      "title": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro",
-      "head_text": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro 201.60 €",
-      "raw_text": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro - AliExpress - 201.60 €",
-      "price_brl": 201.6,
-      "raw_price_brl": 264.24,
-      "discount_applied": 62.64,
-      "coupon_code": "DEBF40",
-      "coupon_info": "Code: DEBF40",
-      "buy_url": "https://www.mydealz.de/share-deal/2888327",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 33.4,
-      "requires_coupon": true,
-      "promo_price_brl": 201.6,
       "is_expired": false
     },
     {
@@ -1542,9 +1593,34 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.4,
+      "age_hours": 33.5,
       "requires_coupon": false,
       "promo_price_brl": 268.9,
+      "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2888327",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "AliExpress",
+      "post_url": "https://www.mydealz.de/share-deal/2888327",
+      "timestamp": "2026-12-03T11:09:39+00:00",
+      "title": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro",
+      "head_text": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro 201.60 €",
+      "raw_text": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro - AliExpress - 201.60 €",
+      "price_brl": 201.6,
+      "raw_price_brl": 264.24,
+      "discount_applied": 62.64,
+      "coupon_code": "DEBF40",
+      "coupon_info": "Code: DEBF40",
+      "buy_url": "https://www.mydealz.de/share-deal/2888327",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 33.6,
+      "requires_coupon": true,
+      "promo_price_brl": 201.6,
       "is_expired": false
     },
     {
@@ -1567,7 +1643,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.9,
+      "age_hours": 35.1,
       "requires_coupon": false,
       "promo_price_brl": 180.0,
       "is_expired": false
@@ -1592,7 +1668,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.3,
+      "age_hours": 35.4,
       "requires_coupon": false,
       "promo_price_brl": 17.88,
       "is_expired": false
@@ -1617,7 +1693,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.3,
+      "age_hours": 36.4,
       "requires_coupon": false,
       "promo_price_brl": 479.0,
       "deal_status_reason": "Oferta antiga (11.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -1644,7 +1720,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.9,
+      "age_hours": 37.1,
       "requires_coupon": false,
       "promo_price_brl": 299.0,
       "is_expired": false
@@ -1669,7 +1745,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.1,
+      "age_hours": 39.3,
       "requires_coupon": false,
       "promo_price_brl": 139.0,
       "is_expired": false
@@ -1694,7 +1770,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.0,
+      "age_hours": 40.2,
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Orange",
@@ -1721,7 +1797,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.4,
+      "age_hours": 44.6,
       "requires_coupon": false,
       "promo_price_brl": 928.75,
       "deal_status_reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Berlet",
@@ -1748,7 +1824,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.0,
+      "age_hours": 46.2,
       "requires_coupon": false,
       "promo_price_brl": 885.74,
       "is_expired": false
@@ -5011,8 +5087,8 @@
         "coupon_status": "none",
         "store_name": "Magasins U",
         "final_url": "https://www.dealabs.com/bons-plans/airfryer-9l-tristar-fr-9404su-a-fenetre-3478746",
-        "tested_ts": 1796415954.7922444,
-        "updated_at": "2026-12-04 20:25:54"
+        "tested_ts": 1796417148.265494,
+        "updated_at": "2026-12-04 20:45:48"
       },
       "https://www.dealabs.com/share-deal/3478746": {
         "status": "untested",
@@ -5023,8 +5099,8 @@
         "coupon_status": "none",
         "store_name": "Magasins U",
         "final_url": "https://www.dealabs.com/bons-plans/airfryer-9l-tristar-fr-9404su-a-fenetre-3478746",
-        "tested_ts": 1796415954.7922444,
-        "updated_at": "2026-12-04 20:25:54"
+        "tested_ts": 1796417148.265494,
+        "updated_at": "2026-12-04 20:45:48"
       },
       "dealabs_fr/3478159": {
         "status": "expired",
@@ -5073,9 +5149,33 @@
         "final_url": "https://www.dealabs.com/bons-plans/via-scalapay-smartphone-683-xiaomi-redmi-note-17-pro-5g-6-256-go-amoled-15k-120-hz-8340-mah-67w-50-mp-ois-ip68-3478580",
         "tested_ts": 1796414927.7963603,
         "updated_at": "2026-12-04 20:08:47"
+      },
+      "dealabs_fr/3478802": {
+        "status": "untested",
+        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-3478802",
+        "tested_ts": 1796417147.8163066,
+        "updated_at": "2026-12-04 20:45:47"
+      },
+      "https://www.dealabs.com/share-deal/3478802": {
+        "status": "untested",
+        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-3478802",
+        "tested_ts": 1796417147.8163066,
+        "updated_at": "2026-12-04 20:45:47"
       }
     },
-    "updated_at": "2026-12-04 20:35:35",
+    "updated_at": "2026-12-04 20:45:48",
     "group_coupons": {
       "BLACKFRIDAY1": {
         "store_key": null,
@@ -5131,11 +5231,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 588,
+        "seen_count": 589,
         "first_seen_ts": 1795735148.0,
         "last_seen_ts": 1796296179.0,
         "sample_info": "Code: DEBF40",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "DEBF60": {
         "store_key": null,
@@ -5371,11 +5471,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 625,
+        "seen_count": 626,
         "first_seen_ts": 1796162503.0,
         "last_seen_ts": 1796318901.0,
         "sample_info": "Code: PAYPAL150",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "FRBF03": {
         "store_key": null,
@@ -5407,11 +5507,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 86,
+        "seen_count": 87,
         "first_seen_ts": 1796379495.0,
         "last_seen_ts": 1796379495.0,
         "sample_info": "Code: BEBE49",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "12CSFR15": {
         "store_key": null,
@@ -5419,11 +5519,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 126,
+        "seen_count": 128,
         "first_seen_ts": 1796382007.0,
         "last_seen_ts": 1796391942.0,
         "sample_info": "Code: 12CSFR15",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "MYDEALZ39": {
         "store_key": null,
@@ -5431,11 +5531,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 68,
+        "seen_count": 69,
         "first_seen_ts": 1796386934.0,
         "last_seen_ts": 1796386934.0,
         "sample_info": "Code: MYDEALZ39",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "MYDEALZ10": {
         "store_key": null,
@@ -5443,11 +5543,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 60,
+        "seen_count": 61,
         "first_seen_ts": 1796390329.0,
         "last_seen_ts": 1796390329.0,
         "sample_info": "Code: MYDEALZ10",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "12CSFR25": {
         "store_key": null,
@@ -5455,11 +5555,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 55,
+        "seen_count": 57,
         "first_seen_ts": 1796394372.0,
         "last_seen_ts": 1796395285.0,
         "sample_info": "Code: 12CSFR25",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "12CSFR39": {
         "store_key": null,
@@ -5467,11 +5567,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 44,
+        "seen_count": 45,
         "first_seen_ts": 1796397300.0,
         "last_seen_ts": 1796397300.0,
         "sample_info": "Code: 12CSFR39",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       },
       "25DES299": {
         "store_key": null,
@@ -5479,11 +5579,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 35,
+        "seen_count": 36,
         "first_seen_ts": 1796401678.0,
         "last_seen_ts": 1796401678.0,
         "sample_info": "Code: 25DES299",
-        "updated_at": "2026-12-04 20:35:35"
+        "updated_at": "2026-12-04 20:45:46"
       }
     }
   }
