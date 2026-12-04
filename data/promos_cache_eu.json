@@ -1,15 +1,54 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "12:54:20",
-  "last_sitewise_test_at": "2026-12-04 12:54:21",
+  "scanned_at": "12:59:53",
+  "last_sitewise_test_at": "2026-12-04 12:59:55",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 4,
+  "matched_count": 5,
   "matched_deals": [
+    {
+      "post_id": "dealabs_fr/3478433",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3478433",
+      "timestamp": "2026-12-04T11:00:07+00:00",
+      "title": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad",
+      "head_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad 115.68 €",
+      "raw_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad - AliExpress - 115.68 €",
+      "price_brl": 115.68,
+      "raw_price_brl": 115.68,
+      "discount_applied": 0.0,
+      "coupon_code": "12CSFR15",
+      "coupon_info": "Code: 12CSFR15",
+      "buy_url": "https://www.dealabs.com/share-deal/3478433",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.0,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-7-5700x",
+      "matched_name": "Ryzen 7 5700X",
+      "hb_price_brl": 199.9,
+      "savings_vs_hb_brl": 84.22,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM4",
+        "ddr": "DDR4"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 115.68,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "mydealz_de/2889058",
       "channel_id": "mydealz_de",
@@ -30,12 +69,12 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.5,
+      "age_hours": 0.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 437.0,
-      "savings_vs_hb_brl": 118.82,
+      "hb_price_brl": 384.0,
+      "savings_vs_hb_brl": 65.82,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -69,7 +108,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 14.6,
+      "age_hours": 14.7,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -108,7 +147,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.3,
+      "age_hours": 21.4,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -146,7 +185,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -187,7 +226,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.5,
+      "age_hours": 16.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -225,7 +264,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.0,
+      "age_hours": 22.1,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s25-128gb",
       "matched_name": "Samsung Galaxy S25 128GB",
@@ -263,7 +302,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.6,
+      "age_hours": 28.7,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -301,7 +340,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.3,
+      "age_hours": 32.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -339,7 +378,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.7,
+      "age_hours": 36.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -377,7 +416,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -415,7 +454,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.6,
+      "age_hours": 47.7,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -456,7 +495,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.6,
+      "age_hours": 2.7,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -561,12 +600,12 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.5,
+      "age_hours": 0.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 437.0,
-      "savings_vs_hb_brl": 118.82,
+      "hb_price_brl": 384.0,
+      "savings_vs_hb_brl": 65.82,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -575,6 +614,45 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 318.18,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+    },
+    {
+      "post_id": "dealabs_fr/3478433",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3478433",
+      "timestamp": "2026-12-04T11:00:07+00:00",
+      "title": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad",
+      "head_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad 115.68 €",
+      "raw_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad - AliExpress - 115.68 €",
+      "price_brl": 115.68,
+      "raw_price_brl": 115.68,
+      "discount_applied": 0.0,
+      "coupon_code": "12CSFR15",
+      "coupon_info": "Code: 12CSFR15",
+      "buy_url": "https://www.dealabs.com/share-deal/3478433",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.0,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-7-5700x",
+      "matched_name": "Ryzen 7 5700X",
+      "hb_price_brl": 199.9,
+      "savings_vs_hb_brl": 84.22,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM4",
+        "ddr": "DDR4"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 115.68,
       "is_expired": false,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
@@ -600,7 +678,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.6,
+      "age_hours": 2.7,
       "requires_coupon": true,
       "promo_price_brl": 10.0,
       "deal_status_reason": "Estoque/preço na Cdiscount não pôde ser confirmado automaticamente",
@@ -627,7 +705,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.4,
+      "age_hours": 5.5,
       "requires_coupon": false,
       "promo_price_brl": 9.99,
       "is_expired": false
@@ -652,7 +730,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -690,7 +768,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 14.6,
+      "age_hours": 14.7,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn0027ge-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN0027GE), Notebook",
@@ -729,7 +807,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 16.1,
+      "age_hours": 16.2,
       "requires_coupon": false,
       "promo_price_brl": 349.0,
       "is_expired": false
@@ -754,7 +832,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.5,
+      "age_hours": 16.6,
       "requires_coupon": false,
       "promo_price_brl": 868.0,
       "deal_status_reason": "Oferta antiga (11.8h) sem confirmação de estoque ativo na Amazon BR",
@@ -781,7 +859,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.4,
+      "age_hours": 19.5,
       "requires_coupon": true,
       "promo_price_brl": 349.0,
       "is_expired": false
@@ -806,7 +884,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.3,
+      "age_hours": 21.4,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -844,7 +922,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.0,
+      "age_hours": 22.1,
       "requires_coupon": false,
       "promo_price_brl": 533.45,
       "deal_status_reason": "Oferta antiga (5.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -871,7 +949,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 23.1,
+      "age_hours": 23.2,
       "requires_coupon": false,
       "promo_price_brl": 529.0,
       "is_expired": false
@@ -896,7 +974,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.7,
+      "age_hours": 25.8,
       "requires_coupon": true,
       "promo_price_brl": 201.6,
       "is_expired": false
@@ -921,7 +999,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.7,
+      "age_hours": 25.8,
       "requires_coupon": false,
       "promo_price_brl": 268.9,
       "is_expired": false
@@ -971,7 +1049,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.6,
+      "age_hours": 27.7,
       "requires_coupon": false,
       "promo_price_brl": 17.88,
       "is_expired": false
@@ -996,7 +1074,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.6,
+      "age_hours": 28.7,
       "requires_coupon": false,
       "promo_price_brl": 479.0,
       "deal_status_reason": "Oferta antiga (11.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -1023,7 +1101,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.2,
+      "age_hours": 29.3,
       "requires_coupon": false,
       "promo_price_brl": 299.0,
       "is_expired": false
@@ -1048,7 +1126,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.4,
+      "age_hours": 31.5,
       "requires_coupon": false,
       "promo_price_brl": 139.0,
       "is_expired": false
@@ -1073,7 +1151,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.3,
+      "age_hours": 32.4,
       "requires_coupon": false,
       "promo_price_brl": 599.0,
       "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Orange",
@@ -1100,7 +1178,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.7,
+      "age_hours": 36.8,
       "requires_coupon": false,
       "promo_price_brl": 928.75,
       "deal_status_reason": "Oferta antiga (18.2h) sem confirmação de estoque ativo na Berlet",
@@ -1127,7 +1205,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.3,
+      "age_hours": 38.4,
       "requires_coupon": false,
       "promo_price_brl": 885.74,
       "is_expired": false
@@ -1152,7 +1230,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 43.1,
+      "age_hours": 43.2,
       "requires_coupon": false,
       "promo_price_brl": 69.9,
       "is_expired": false
@@ -1177,7 +1255,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.6,
       "requires_coupon": false,
       "promo_price_brl": 179.0,
       "deal_status_reason": "Oferta antiga (26.9h) sem confirmação de estoque ativo na RED by SFR",
@@ -1204,7 +1282,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.6,
+      "age_hours": 47.7,
       "requires_coupon": false,
       "promo_price_brl": 1099.0,
       "deal_status_reason": "Oferta antiga (25.7h) sem confirmação de estoque ativo na RED by SFR",
@@ -1231,7 +1309,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.9,
+      "age_hours": 48.0,
       "requires_coupon": false,
       "promo_price_brl": 13.97,
       "is_expired": false
@@ -4206,8 +4284,8 @@
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-5700x-8-coeurs-16-threads-boost-46ghz-32mo-l3-am4-sans-ventirad-3478433",
-        "tested_ts": 1796388034.7862246,
-        "updated_at": "2026-12-04 12:40:34"
+        "tested_ts": 1796389195.0736814,
+        "updated_at": "2026-12-04 12:59:55"
       },
       "https://www.dealabs.com/share-deal/3478433": {
         "status": "untested",
@@ -4218,8 +4296,8 @@
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-5700x-8-coeurs-16-threads-boost-46ghz-32mo-l3-am4-sans-ventirad-3478433",
-        "tested_ts": 1796388034.7862246,
-        "updated_at": "2026-12-04 12:40:34"
+        "tested_ts": 1796389195.0736814,
+        "updated_at": "2026-12-04 12:59:55"
       },
       "mydealz_de/2889058": {
         "status": "untested",
@@ -4246,7 +4324,7 @@
         "updated_at": "2026-12-04 12:54:21"
       }
     },
-    "updated_at": "2026-12-04 12:54:21",
+    "updated_at": "2026-12-04 12:59:55",
     "group_coupons": {
       "BLACKFRIDAY1": {
         "store_key": null,
@@ -4302,11 +4380,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 525,
+        "seen_count": 526,
         "first_seen_ts": 1795735148.0,
         "last_seen_ts": 1796296179.0,
         "sample_info": "Code: DEBF40",
-        "updated_at": "2026-12-04 12:54:20"
+        "updated_at": "2026-12-04 12:59:53"
       },
       "DEBF60": {
         "store_key": null,
@@ -4602,11 +4680,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 562,
+        "seen_count": 563,
         "first_seen_ts": 1796162503.0,
         "last_seen_ts": 1796318901.0,
         "sample_info": "Code: PAYPAL150",
-        "updated_at": "2026-12-04 12:54:20"
+        "updated_at": "2026-12-04 12:59:53"
       },
       "FRBF03": {
         "store_key": null,
@@ -4638,11 +4716,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 23,
+        "seen_count": 24,
         "first_seen_ts": 1796379495.0,
         "last_seen_ts": 1796379495.0,
         "sample_info": "Code: BEBE49",
-        "updated_at": "2026-12-04 12:54:20"
+        "updated_at": "2026-12-04 12:59:53"
       },
       "12CSFR15": {
         "store_key": null,
@@ -4650,11 +4728,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 12,
+        "seen_count": 13,
         "first_seen_ts": 1796382007.0,
         "last_seen_ts": 1796382007.0,
         "sample_info": "Code: 12CSFR15",
-        "updated_at": "2026-12-04 12:40:33"
+        "updated_at": "2026-12-04 12:59:53"
       },
       "MYDEALZ39": {
         "store_key": null,
@@ -4662,11 +4740,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 5,
+        "seen_count": 6,
         "first_seen_ts": 1796386934.0,
         "last_seen_ts": 1796386934.0,
         "sample_info": "Code: MYDEALZ39",
-        "updated_at": "2026-12-04 12:54:20"
+        "updated_at": "2026-12-04 12:59:53"
       }
     }
   }
