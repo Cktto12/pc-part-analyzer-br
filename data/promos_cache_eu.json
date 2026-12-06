@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "16:00:41",
-  "last_sitewise_test_at": "2026-12-06 16:00:41",
+  "scanned_at": "16:08:52",
+  "last_sitewise_test_at": "2026-12-06 16:08:53",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.4,
+      "age_hours": 2.5,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -65,10 +65,10 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2890269",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-gre",
       "matched_name": "RX 9070 GRE",
@@ -81,10 +81,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 664.9,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na ASUS"
     },
     {
       "post_id": "dealabs_fr/3478857",
@@ -106,7 +106,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.1,
+      "age_hours": 41.2,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070-ti",
       "matched_name": "RTX 5070 Ti",
@@ -144,7 +144,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.1,
+      "age_hours": 20.3,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -183,7 +183,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -221,7 +221,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.1,
+      "age_hours": 8.3,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -262,7 +262,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.2,
+      "age_hours": 44.4,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-flip8-256gb",
       "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -300,7 +300,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.4,
+      "age_hours": 44.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -315,44 +315,6 @@
       "requires_coupon": false,
       "promo_price_brl": 899.0,
       "deal_status_reason": "Oferta antiga (15.8h) sem confirmação de estoque ativo na Boulanger",
-      "is_expired": true,
-      "coupon_status": "none"
-    },
-    {
-      "post_id": "dealabs_fr/3478643",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.dealabs.com/share-deal/3478643",
-      "timestamp": "2026-12-04T15:59:41+00:00",
-      "title": "Smartphone Samsung Galaxy S25 Galaxy AI - 12 Go de RAM, 256 Go, 50 MP - Plusieurs coloris disponibles",
-      "head_text": "Smartphone Samsung Galaxy S25 Galaxy AI - 12 Go de RAM, 256 Go, 50 MP - Plusieurs coloris disponibles 533.45 €",
-      "raw_text": "Smartphone Samsung Galaxy S25 Galaxy AI - 12 Go de RAM, 256 Go, 50 MP - Plusieurs coloris disponibles - Amazon.de - 533.45 €",
-      "price_brl": 533.45,
-      "raw_price_brl": 641.46,
-      "discount_applied": 108.01,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3478643",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "matched_kind": "smartphone",
-      "matched_slug": "samsung-galaxy-s25-128gb",
-      "matched_name": "Samsung Galaxy S25 128GB",
-      "brand": "Samsung",
-      "hb_price_brl": 1016.0,
-      "savings_vs_hb_brl": 482.55,
-      "item_specs": {
-        "brand": "Samsung",
-        "ram_gb": 12,
-        "storage_gb": 128
-      },
-      "requires_coupon": false,
-      "promo_price_brl": 533.45,
-      "deal_status_reason": "Oferta antiga (47.7h) sem confirmação de estoque ativo na Amazon BR",
       "is_expired": true,
       "coupon_status": "none"
     }
@@ -379,7 +341,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.3,
+      "age_hours": 20.4,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -431,7 +393,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.9,
+      "age_hours": 32.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -483,7 +445,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.1,
+      "age_hours": 45.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -588,7 +550,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.7,
+      "age_hours": 1.8,
       "requires_coupon": false,
       "promo_price_brl": 582.9,
       "is_expired": false
@@ -613,7 +575,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.4,
+      "age_hours": 2.5,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -651,7 +613,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.7,
+      "age_hours": 2.8,
       "requires_coupon": false,
       "promo_price_brl": 108.15,
       "is_expired": false
@@ -673,10 +635,10 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2890269",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.1,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-gre",
       "matched_name": "RX 9070 GRE",
@@ -689,10 +651,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 664.9,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na ASUS"
     },
     {
       "post_id": "mydealz_de/2858838",
@@ -714,7 +676,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.8,
+      "age_hours": 6.9,
       "requires_coupon": false,
       "promo_price_brl": 419.0,
       "is_expired": false
@@ -739,7 +701,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.1,
+      "age_hours": 8.3,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -777,7 +739,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 17.0,
+      "age_hours": 17.2,
       "requires_coupon": false,
       "promo_price_brl": 67.89,
       "is_expired": false
@@ -802,7 +764,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.1,
+      "age_hours": 20.3,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -841,7 +803,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.3,
+      "age_hours": 20.4,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -868,7 +830,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 20.9,
+      "age_hours": 21.0,
       "requires_coupon": false,
       "promo_price_brl": 122.89,
       "is_expired": false
@@ -893,7 +855,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.8,
+      "age_hours": 27.9,
       "requires_coupon": false,
       "promo_price_brl": 236.72,
       "is_expired": false
@@ -918,7 +880,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.4,
+      "age_hours": 29.5,
       "requires_coupon": true,
       "promo_price_brl": 503.1,
       "is_expired": false
@@ -943,7 +905,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.9,
+      "age_hours": 32.0,
       "requires_coupon": false,
       "promo_price_brl": 228.09,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes",
@@ -970,7 +932,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.1,
+      "age_hours": 41.2,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070-ti",
       "matched_name": "RTX 5070 Ti",
@@ -1008,7 +970,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.2,
+      "age_hours": 44.4,
       "requires_coupon": false,
       "promo_price_brl": 649.15,
       "deal_status_reason": "Oferta antiga (4.0h) sem confirmação de estoque ativo na Samsung",
@@ -1035,7 +997,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.4,
+      "age_hours": 44.6,
       "requires_coupon": false,
       "promo_price_brl": 899.0,
       "deal_status_reason": "Oferta antiga (15.8h) sem confirmação de estoque ativo na Boulanger",
@@ -1062,7 +1024,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.1,
+      "age_hours": 45.3,
       "requires_coupon": false,
       "promo_price_brl": 39.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Magasins U",
@@ -1089,7 +1051,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.5,
+      "age_hours": 47.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1106,33 +1068,6 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
-    },
-    {
-      "post_id": "dealabs_fr/3478643",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.dealabs.com/share-deal/3478643",
-      "timestamp": "2026-12-04T15:59:41+00:00",
-      "title": "Smartphone Samsung Galaxy S25 Galaxy AI - 12 Go de RAM, 256 Go, 50 MP - Plusieurs coloris disponibles",
-      "head_text": "Smartphone Samsung Galaxy S25 Galaxy AI - 12 Go de RAM, 256 Go, 50 MP - Plusieurs coloris disponibles 533.45 €",
-      "raw_text": "Smartphone Samsung Galaxy S25 Galaxy AI - 12 Go de RAM, 256 Go, 50 MP - Plusieurs coloris disponibles - Amazon.de - 533.45 €",
-      "price_brl": 533.45,
-      "raw_price_brl": 641.46,
-      "discount_applied": 108.01,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3478643",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "requires_coupon": false,
-      "promo_price_brl": 533.45,
-      "deal_status_reason": "Oferta antiga (47.7h) sem confirmação de estoque ativo na Amazon BR",
-      "is_expired": true,
-      "coupon_status": "none"
     }
   ],
   "coupon_status": {
@@ -4888,28 +4823,28 @@
         "updated_at": "2026-12-06 14:06:19"
       },
       "mydealz_de/2890269": {
-        "status": "untested",
-        "reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na ASUS",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "ASUS",
         "final_url": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-oc-edition-gddr6-gaming-grafikkarte-2890269",
-        "tested_ts": 1796572254.897531,
-        "updated_at": "2026-12-06 15:50:54"
+        "tested_ts": 1796573333.9326956,
+        "updated_at": "2026-12-06 16:08:53"
       },
       "https://www.mydealz.de/share-deal/2890269": {
-        "status": "untested",
-        "reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na ASUS",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "ASUS",
         "final_url": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-oc-edition-gddr6-gaming-grafikkarte-2890269",
-        "tested_ts": 1796572254.897531,
-        "updated_at": "2026-12-06 15:50:54"
+        "tested_ts": 1796573333.9326956,
+        "updated_at": "2026-12-06 16:08:53"
       },
       "mydealz_de/2890280": {
         "status": "untested",
@@ -4920,8 +4855,8 @@
         "coupon_status": "unverified",
         "store_name": "ASUS",
         "final_url": "https://www.mydealz.de/deals/asus-dual-radeon-rx-9060-xt-16-gb-schwarz-2890280",
-        "tested_ts": 1796572255.2126522,
-        "updated_at": "2026-12-06 15:50:55"
+        "tested_ts": 1796573333.6624496,
+        "updated_at": "2026-12-06 16:08:53"
       },
       "https://www.mydealz.de/share-deal/2890280": {
         "status": "untested",
@@ -4932,8 +4867,8 @@
         "coupon_status": "unverified",
         "store_name": "ASUS",
         "final_url": "https://www.mydealz.de/deals/asus-dual-radeon-rx-9060-xt-16-gb-schwarz-2890280",
-        "tested_ts": 1796572255.2126522,
-        "updated_at": "2026-12-06 15:50:55"
+        "tested_ts": 1796573333.6624496,
+        "updated_at": "2026-12-06 16:08:53"
       },
       "dealabs_fr/3478643": {
         "status": "expired",
@@ -4960,7 +4895,7 @@
         "updated_at": "2026-12-06 15:40:15"
       }
     },
-    "updated_at": "2026-12-06 16:00:41",
+    "updated_at": "2026-12-06 16:08:53",
     "group_coupons": {
       "BLACKFRIDAY1": {
         "store_key": null,
@@ -5280,11 +5215,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 696,
+        "seen_count": 698,
         "first_seen_ts": 1796401678.0,
         "last_seen_ts": 1796424963.0,
         "sample_info": "Code: 25DES299",
-        "updated_at": "2026-12-06 16:00:41"
+        "updated_at": "2026-12-06 16:08:52"
       },
       "GESCHENK10": {
         "store_key": null,
@@ -5292,11 +5227,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 227,
+        "seen_count": 228,
         "first_seen_ts": 1796467168.0,
         "last_seen_ts": 1796467168.0,
         "sample_info": "Code: GESCHENK10",
-        "updated_at": "2026-12-06 16:00:41"
+        "updated_at": "2026-12-06 16:08:52"
       },
       "15% ÜBER TRADEIN (LABDOO)": {
         "store_key": null,
@@ -5304,11 +5239,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 42,
+        "seen_count": 43,
         "first_seen_ts": 1796543560.0,
         "last_seen_ts": 1796543560.0,
         "sample_info": "Code: 15% über TradeIn (Labdoo)",
-        "updated_at": "2026-12-06 16:00:41"
+        "updated_at": "2026-12-06 16:08:52"
       }
     }
   }
