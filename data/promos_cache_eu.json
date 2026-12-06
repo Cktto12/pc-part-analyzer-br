@@ -1,15 +1,53 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "12:40:40",
-  "last_sitewise_test_at": "2026-12-06 12:40:40",
+  "scanned_at": "12:51:04",
+  "last_sitewise_test_at": "2026-12-06 12:51:06",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 7,
+  "matched_count": 8,
   "matched_deals": [
+    {
+      "post_id": "mydealz_de/2890258",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "ASUS",
+      "post_url": "https://www.mydealz.de/share-deal/2890258",
+      "timestamp": "2026-12-06T12:44:24+00:00",
+      "title": "ASUS Prime Radeon RX 9070 OC Edition",
+      "head_text": "ASUS Prime Radeon RX 9070 OC Edition 785.90 €",
+      "raw_text": "ASUS Prime Radeon RX 9070 OC Edition - ASUS - 785.90 €",
+      "price_brl": 785.9,
+      "raw_price_brl": 785.9,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2890258",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070",
+      "matched_name": "RX 9070",
+      "hb_price_brl": 729.0,
+      "savings_vs_hb_brl": -56.9,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 785.9,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "dealabs_fr/3478857",
       "channel_id": "dealabs_fr",
@@ -30,7 +68,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.7,
+      "age_hours": 37.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070-ti",
       "matched_name": "RTX 5070 Ti",
@@ -68,7 +106,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.2,
+      "age_hours": 46.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -107,7 +145,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.4,
+      "age_hours": 45.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -146,7 +184,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.9,
+      "age_hours": 47.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -185,7 +223,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.8,
+      "age_hours": 17.0,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -224,7 +262,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.2,
+      "age_hours": 44.4,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -262,7 +300,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 4.8,
+      "age_hours": 5.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -284,44 +322,6 @@
   "best_by_slug": {},
   "smartphone_deals": [
     {
-      "post_id": "dealabs_fr/3479288",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Orange",
-      "post_url": "https://www.dealabs.com/share-deal/3479288",
-      "timestamp": "2026-12-05T19:40:18+00:00",
-      "title": "Smartphone Xiaomi Redmi Note 15 Pro - 5G, Ram 8 Go, 256 Go",
-      "head_text": "Smartphone Xiaomi Redmi Note 15 Pro - 5G, Ram 8 Go, 256 Go 249.00 €",
-      "raw_text": "Smartphone Xiaomi Redmi Note 15 Pro - 5G, Ram 8 Go, 256 Go - Orange - 249.00 €",
-      "price_brl": 249.0,
-      "raw_price_brl": 399.0,
-      "discount_applied": 150.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3479288",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 17.0,
-      "matched_kind": "smartphone",
-      "matched_slug": "xiaomi-redmi-note-15-pro-256gb",
-      "matched_name": "Xiaomi Redmi Note 15 Pro 5G 256GB",
-      "brand": "Xiaomi",
-      "hb_price_brl": 349.0,
-      "savings_vs_hb_brl": 100.0,
-      "item_specs": {
-        "brand": "Xiaomi",
-        "ram_gb": 8,
-        "storage_gb": 256
-      },
-      "requires_coupon": false,
-      "promo_price_brl": 249.0,
-      "deal_status_reason": "Oferta antiga (12.1h) sem confirmação de estoque ativo na Orange",
-      "is_expired": true,
-      "coupon_status": "none"
-    },
-    {
       "post_id": "dealabs_fr/3478770",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -341,7 +341,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.9,
+      "age_hours": 41.1,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-flip8-256gb",
       "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -379,7 +379,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.1,
+      "age_hours": 41.3,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -417,7 +417,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.0,
+      "age_hours": 46.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -458,7 +458,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.9,
+      "age_hours": 17.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -510,7 +510,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.5,
+      "age_hours": 28.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -562,7 +562,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.8,
+      "age_hours": 42.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -648,6 +648,44 @@
   ],
   "recent_feed": [
     {
+      "post_id": "mydealz_de/2890258",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "ASUS",
+      "post_url": "https://www.mydealz.de/share-deal/2890258",
+      "timestamp": "2026-12-06T12:44:24+00:00",
+      "title": "ASUS Prime Radeon RX 9070 OC Edition",
+      "head_text": "ASUS Prime Radeon RX 9070 OC Edition 785.90 €",
+      "raw_text": "ASUS Prime Radeon RX 9070 OC Edition - ASUS - 785.90 €",
+      "price_brl": 785.9,
+      "raw_price_brl": 785.9,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2890258",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rx-9070",
+      "matched_name": "RX 9070",
+      "hb_price_brl": 729.0,
+      "savings_vs_hb_brl": -56.9,
+      "item_specs": {
+        "brand": "AMD",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 785.9,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "mydealz_de/2858838",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -667,7 +705,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.5,
+      "age_hours": 3.6,
       "requires_coupon": false,
       "promo_price_brl": 419.0,
       "is_expired": false
@@ -692,7 +730,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 4.8,
+      "age_hours": 5.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -730,7 +768,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.7,
+      "age_hours": 13.9,
       "requires_coupon": false,
       "promo_price_brl": 67.89,
       "is_expired": false
@@ -755,7 +793,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.8,
+      "age_hours": 17.0,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -794,37 +832,10 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.9,
+      "age_hours": 17.1,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
-      "is_expired": true,
-      "coupon_status": "none"
-    },
-    {
-      "post_id": "dealabs_fr/3479288",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Orange",
-      "post_url": "https://www.dealabs.com/share-deal/3479288",
-      "timestamp": "2026-12-05T19:40:18+00:00",
-      "title": "Smartphone Xiaomi Redmi Note 15 Pro - 5G, Ram 8 Go, 256 Go",
-      "head_text": "Smartphone Xiaomi Redmi Note 15 Pro - 5G, Ram 8 Go, 256 Go 249.00 €",
-      "raw_text": "Smartphone Xiaomi Redmi Note 15 Pro - 5G, Ram 8 Go, 256 Go - Orange - 249.00 €",
-      "price_brl": 249.0,
-      "raw_price_brl": 399.0,
-      "discount_applied": 150.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3479288",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 17.0,
-      "requires_coupon": false,
-      "promo_price_brl": 249.0,
-      "deal_status_reason": "Oferta antiga (12.1h) sem confirmação de estoque ativo na Orange",
       "is_expired": true,
       "coupon_status": "none"
     },
@@ -848,7 +859,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 17.5,
+      "age_hours": 17.7,
       "requires_coupon": false,
       "promo_price_brl": 122.89,
       "is_expired": false
@@ -873,7 +884,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.0,
+      "age_hours": 26.2,
       "requires_coupon": true,
       "promo_price_brl": 503.1,
       "is_expired": false
@@ -898,7 +909,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.5,
+      "age_hours": 28.7,
       "requires_coupon": false,
       "promo_price_brl": 228.09,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes",
@@ -925,7 +936,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.7,
+      "age_hours": 37.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070-ti",
       "matched_name": "RTX 5070 Ti",
@@ -963,7 +974,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.9,
+      "age_hours": 41.1,
       "requires_coupon": false,
       "promo_price_brl": 649.15,
       "deal_status_reason": "Oferta antiga (4.0h) sem confirmação de estoque ativo na Samsung",
@@ -990,7 +1001,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.1,
+      "age_hours": 41.3,
       "requires_coupon": false,
       "promo_price_brl": 899.0,
       "deal_status_reason": "Oferta antiga (15.8h) sem confirmação de estoque ativo na Boulanger",
@@ -1017,7 +1028,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.8,
+      "age_hours": 42.0,
       "requires_coupon": false,
       "promo_price_brl": 39.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Magasins U",
@@ -1044,7 +1055,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.2,
+      "age_hours": 44.4,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -1082,7 +1093,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 45.0,
+      "age_hours": 45.2,
       "requires_coupon": false,
       "promo_price_brl": 99.99,
       "is_expired": false
@@ -1107,7 +1118,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.4,
+      "age_hours": 45.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1146,7 +1157,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.0,
+      "age_hours": 46.2,
       "requires_coupon": true,
       "promo_price_brl": 208.57,
       "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na AliExpress",
@@ -1173,7 +1184,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.2,
+      "age_hours": 46.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1212,7 +1223,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.9,
+      "age_hours": 47.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9700x",
       "matched_name": "Ryzen 7 9700X",
@@ -1251,7 +1262,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.4,
+      "age_hours": 47.5,
       "requires_coupon": true,
       "promo_price_brl": 104.72,
       "is_expired": false
@@ -4984,9 +4995,33 @@
         "final_url": "https://www.dealabs.com/bons-plans/smartphone-xiaomi-redmi-note-15-pro-5g-3479288",
         "tested_ts": 1796543078.5630062,
         "updated_at": "2026-12-06 07:44:38"
+      },
+      "mydealz_de/2890258": {
+        "status": "untested",
+        "reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "ASUS",
+        "final_url": "https://www.mydealz.de/deals/asus-prime-radeon-rx-9070-oc-edition-2890258",
+        "tested_ts": 1796561466.017766,
+        "updated_at": "2026-12-06 12:51:06"
+      },
+      "https://www.mydealz.de/share-deal/2890258": {
+        "status": "untested",
+        "reason": "Estoque/preço na ASUS não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "ASUS",
+        "final_url": "https://www.mydealz.de/deals/asus-prime-radeon-rx-9070-oc-edition-2890258",
+        "tested_ts": 1796561466.017766,
+        "updated_at": "2026-12-06 12:51:06"
       }
     },
-    "updated_at": "2026-12-06 12:40:40",
+    "updated_at": "2026-12-06 12:51:06",
     "group_coupons": {
       "BLACKFRIDAY1": {
         "store_key": null,
@@ -5258,11 +5293,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 702,
+        "seen_count": 703,
         "first_seen_ts": 1796382007.0,
         "last_seen_ts": 1796391942.0,
         "sample_info": "Code: 12CSFR15",
-        "updated_at": "2026-12-06 12:40:40"
+        "updated_at": "2026-12-06 12:51:04"
       },
       "MYDEALZ39": {
         "store_key": null,
@@ -5282,11 +5317,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 373,
+        "seen_count": 374,
         "first_seen_ts": 1796390329.0,
         "last_seen_ts": 1796390329.0,
         "sample_info": "Code: MYDEALZ10",
-        "updated_at": "2026-12-06 12:40:40"
+        "updated_at": "2026-12-06 12:51:04"
       },
       "12CSFR25": {
         "store_key": null,
@@ -5294,11 +5329,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 573,
+        "seen_count": 575,
         "first_seen_ts": 1796394372.0,
         "last_seen_ts": 1796395285.0,
         "sample_info": "Code: 12CSFR25",
-        "updated_at": "2026-12-06 12:40:40"
+        "updated_at": "2026-12-06 12:51:04"
       },
       "12CSFR39": {
         "store_key": null,
@@ -5306,11 +5341,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 357,
+        "seen_count": 358,
         "first_seen_ts": 1796397300.0,
         "last_seen_ts": 1796397300.0,
         "sample_info": "Code: 12CSFR39",
-        "updated_at": "2026-12-06 12:40:40"
+        "updated_at": "2026-12-06 12:51:04"
       },
       "25DES299": {
         "store_key": null,
@@ -5318,11 +5353,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 644,
+        "seen_count": 646,
         "first_seen_ts": 1796401678.0,
         "last_seen_ts": 1796424963.0,
         "sample_info": "Code: 25DES299",
-        "updated_at": "2026-12-06 12:40:40"
+        "updated_at": "2026-12-06 12:51:04"
       },
       "GESCHENK10": {
         "store_key": null,
@@ -5330,11 +5365,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 201,
+        "seen_count": 202,
         "first_seen_ts": 1796467168.0,
         "last_seen_ts": 1796467168.0,
         "sample_info": "Code: GESCHENK10",
-        "updated_at": "2026-12-06 12:40:40"
+        "updated_at": "2026-12-06 12:51:04"
       },
       "15% ÜBER TRADEIN (LABDOO)": {
         "store_key": null,
@@ -5342,11 +5377,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 29,
+        "seen_count": 30,
         "first_seen_ts": 1796543560.0,
         "last_seen_ts": 1796543560.0,
         "sample_info": "Code: 15% über TradeIn (Labdoo)",
-        "updated_at": "2026-12-06 12:40:40"
+        "updated_at": "2026-12-06 12:51:04"
       }
     }
   }
