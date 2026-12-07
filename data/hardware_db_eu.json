@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-07 09:16:08",
+  "updated_at": "2026-12-07 09:25:52",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -208,6 +208,57 @@
         {
           "date": "2026-12-07",
           "price": 306.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "rtx-4060",
+      "name": "RTX 4060",
+      "href": "https://www.alternate.de/ZOTAC/GeForce-RTX-4060-Twin-Edge-Generalüberholt-Grafikkarte/html/product/100203642",
+      "brand": "NVIDIA",
+      "arch": "Ada Lovelace",
+      "vram_gb": 8,
+      "memory_type": "GDDR6",
+      "bus_bits": 128,
+      "bandwidth_gbs": 272,
+      "fp16_tflops": 30.3,
+      "tdp_w": 115,
+      "price_brl": 338.0,
+      "regular_price_brl": 338.0,
+      "coupon_price_brl": null,
+      "installment_price_brl": 338.0,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ZOTAC/GeForce-RTX-4060-Twin-Edge-Generalüberholt-Grafikkarte/html/product/100203642",
+      "offer_title": "ZOTAC GeForce RTX 4060 Twin Edge Generalüberholt, Grafikkarte",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mvm756flc2di0f",
+      "hb_cb_score": 73,
+      "gaming_score": 2301,
+      "ai_score": 1923,
+      "local_inf_score": 2226,
+      "software_score": 5132,
+      "llm_8b_tok_s": 39.7,
+      "llm_14b_tok_s": 8.8,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 310.96,
+        "min_all_time": 338.0,
+        "min_90d": 338.0,
+        "avg_30d": 338.0,
+        "avg_90d": 338.0,
+        "median_180d": 338.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 27.04,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 338.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -2202,44 +2253,6 @@
   ],
   "cpus": [
     {
-      "slug": "ryzen-5-5500",
-      "name": "Ryzen 5 5500",
-      "tdp_w": 65,
-      "benchmark": 5422,
-      "price_brl": 77.89,
-      "regular_price_brl": 77.89,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "AM4",
-      "ddr": "DDR4",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
-      "history": [
-        {
-          "date": "2026-12-07",
-          "price": 77.89,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
-      "offer_title": "AMD Ryzen 5 5500 3,6 GHz (Cezanne) Sockel AM4 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwee4244ee/images/data/product/HPAM/HPAM-234/HPAM-234_033b2ba53b0dbb9cdc844da15cbc4dacc7dc7dcc.jpg?sw=500",
-      "price_stats": {
-        "target_price": 71.66,
-        "min_all_time": 77.89,
-        "min_90d": 77.89,
-        "avg_30d": 77.89,
-        "avg_90d": 77.89,
-        "median_180d": 77.89,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 6.23,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "core-i3-14100f",
       "name": "Core i3 14100F",
       "tdp_w": 58,
@@ -2736,116 +2749,6 @@
       }
     },
     {
-      "slug": "ryzen-5-5600",
-      "name": "Ryzen 5 5600",
-      "tdp_w": 65,
-      "benchmark": 5675,
-      "price_brl": 128.85,
-      "regular_price_brl": 128.85,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "AM4",
-      "ddr": "DDR4",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5600-3-5-ghz-vermeer-sockel-am4-boxed/HPAM-235.html",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 139.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 128.85,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/amd-ryzen-5-5600-3-5-ghz-vermeer-sockel-am4-boxed/HPAM-235.html",
-      "offer_title": "AMD Ryzen 5 5600 3,5 GHz (Vermeer) Sockel AM4 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw0413c5ce/images/data/product/HPAM/HPAM-235/HPAM-235_852fb25b94c8bad646256c1b257945c515ca159a.jpg?sw=500",
-      "price_stats": {
-        "target_price": 119.27,
-        "min_all_time": 128.85,
-        "min_90d": 128.85,
-        "avg_30d": 129.64,
-        "avg_90d": 129.64,
-        "median_180d": 128.85,
-        "vs_avg_90d_pct": -0.6,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 9.58,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "core-i5-14400f",
       "name": "Core i5 14400F",
       "tdp_w": 65,
@@ -2953,6 +2856,116 @@
         "vs_min_90d_pct": 1.5,
         "vs_target_brl": 7.75,
         "status": "normal"
+      }
+    },
+    {
+      "slug": "ryzen-5-5600",
+      "name": "Ryzen 5 5600",
+      "tdp_w": 65,
+      "benchmark": 5675,
+      "price_brl": 139.9,
+      "regular_price_brl": 139.9,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM4",
+      "ddr": "DDR4",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/AMD/Ryzen-5-5600-Prozessor/html/product/1831263",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 139.9,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 128.85,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/AMD/Ryzen-5-5600-Prozessor/html/product/1831263",
+      "offer_title": "AMD Ryzen™ 5 5600, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/3/6/AMD_Ryzen__5_5600__Prozessor@@1831263.jpg",
+      "price_stats": {
+        "target_price": 120.0,
+        "min_all_time": 128.85,
+        "min_90d": 128.85,
+        "avg_30d": 130.43,
+        "avg_90d": 130.43,
+        "median_180d": 128.85,
+        "vs_avg_90d_pct": 7.3,
+        "vs_min_90d_pct": 8.6,
+        "vs_target_brl": 19.9,
+        "status": "rising"
       }
     },
     {
@@ -5630,116 +5643,6 @@
       }
     },
     {
-      "slug": "core-i7-12700k",
-      "name": "Core i7 12700K",
-      "tdp_w": 125,
-      "benchmark": 9997,
-      "price_brl": 263.8,
-      "regular_price_brl": 263.8,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/intel-core-i7-12700k-3.60-ghz-alder-lake-s-socket-1700-boxed/HPIT-745.html",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 270.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 263.8,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/intel-core-i7-12700k-3.60-ghz-alder-lake-s-socket-1700-boxed/HPIT-745.html",
-      "offer_title": "Intel Core i7-12700K 3.60 GHz (Alder Lake-S) Socket 1700 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw97975247/images/data/product/HPIT/HPIT-745/HPIT-745_728cc2a011b6f95975d2d6d0d3f79f6940275c6c.jpg?sw=500",
-      "price_stats": {
-        "target_price": 243.1,
-        "min_all_time": 263.8,
-        "min_90d": 263.8,
-        "avg_30d": 264.24,
-        "avg_90d": 264.24,
-        "median_180d": 263.8,
-        "vs_avg_90d_pct": -0.2,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 20.7,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "ryzen-9-7900x",
       "name": "Ryzen 9 7900X",
       "tdp_w": 170,
@@ -5846,6 +5749,116 @@
         "vs_avg_90d_pct": 0.0,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 21.14,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-i7-12700k",
+      "name": "Core i7 12700K",
+      "tdp_w": 125,
+      "benchmark": 9997,
+      "price_brl": 271.0,
+      "regular_price_brl": 271.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-i7-12700K-Prozessor/html/product/1778357",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 270.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 263.8,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-i7-12700K-Prozessor/html/product/1778357",
+      "offer_title": "Intel® Core™ i7-12700K, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/7/5/Intel__Core__i7_12700K__Prozessor@@1778357.jpg",
+      "price_stats": {
+        "target_price": 243.58,
+        "min_all_time": 263.8,
+        "min_90d": 263.8,
+        "avg_30d": 264.76,
+        "avg_90d": 264.76,
+        "median_180d": 263.8,
+        "vs_avg_90d_pct": 2.4,
+        "vs_min_90d_pct": 2.7,
+        "vs_target_brl": 27.42,
         "status": "normal"
       }
     },
@@ -6686,116 +6699,6 @@
       }
     },
     {
-      "slug": "core-i7-14700kf",
-      "name": "Core i7 14700KF",
-      "tdp_w": 125,
-      "benchmark": 14487,
-      "price_brl": 324.9,
-      "regular_price_brl": 324.9,
-      "coupon_price_brl": 1799.99,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 356.17,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 324.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.caseking.de/en/intel-core-i7-14700kf-3.4-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-807.html",
-      "offer_title": "Intel Core i7-14700KF 3.4 GHz (Raptor Lake Refresh) Socket 1700 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw80b6fe51/images/data/product/HPIT/HPIT-807/HPIT-807_37f6ca3f782af10064a248da424873f026fd47c9.jpg?sw=500",
-      "price_stats": {
-        "target_price": 300.96,
-        "min_all_time": 324.9,
-        "min_90d": 324.9,
-        "avg_30d": 327.13,
-        "avg_90d": 327.13,
-        "median_180d": 324.9,
-        "vs_avg_90d_pct": -0.7,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 23.94,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "core-i9-12900k",
       "name": "Core i9 12900K",
       "tdp_w": 125,
@@ -7123,6 +7026,116 @@
         "vs_min_90d_pct": 17.3,
         "vs_target_brl": 61.95,
         "status": "rising"
+      }
+    },
+    {
+      "slug": "core-i7-14700kf",
+      "name": "Core i7 14700KF",
+      "tdp_w": 125,
+      "benchmark": 14487,
+      "price_brl": 344.0,
+      "regular_price_brl": 344.0,
+      "coupon_price_brl": 1799.99,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 356.17,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 324.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-i7-14700KF-Prozessor/html/product/100009805",
+      "offer_title": "Intel® Core™ i7-14700KF, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/5/0/Intel__Core__i7_14700KF__Prozessor@@100009805.jpg",
+      "price_stats": {
+        "target_price": 302.22,
+        "min_all_time": 324.9,
+        "min_90d": 324.9,
+        "avg_30d": 328.5,
+        "avg_90d": 328.5,
+        "median_180d": 324.9,
+        "vs_avg_90d_pct": 4.7,
+        "vs_min_90d_pct": 5.9,
+        "vs_target_brl": 41.78,
+        "status": "normal"
       }
     },
     {
@@ -59300,8 +59313,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "09:16:10",
-    "last_sitewise_test_at": "2026-12-07 09:16:11",
+    "scanned_at": "09:25:54",
+    "last_sitewise_test_at": "2026-12-07 09:25:54",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -59329,7 +59342,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.7,
+        "age_hours": 0.9,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850M-T DDR5",
@@ -59372,7 +59385,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.1,
+        "age_hours": 2.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -59411,7 +59424,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 19.6,
+        "age_hours": 19.8,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -59449,7 +59462,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.4,
+        "age_hours": 37.6,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -59493,7 +59506,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.5,
+        "age_hours": 2.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59545,7 +59558,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.6,
+        "age_hours": 2.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59597,7 +59610,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.7,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59702,7 +59715,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.7,
+        "age_hours": 0.9,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850M-T DDR5",
@@ -59745,7 +59758,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 1.0,
+        "age_hours": 1.2,
         "requires_coupon": false,
         "promo_price_brl": 44.95,
         "is_expired": false
@@ -59770,7 +59783,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 1.7,
+        "age_hours": 1.8,
         "requires_coupon": false,
         "promo_price_brl": 749.9,
         "is_expired": false
@@ -59795,7 +59808,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.1,
+        "age_hours": 2.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -59834,7 +59847,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.5,
+        "age_hours": 2.6,
         "requires_coupon": false,
         "promo_price_brl": 219.99,
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -59861,7 +59874,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.6,
+        "age_hours": 2.8,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -59888,7 +59901,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 10.8,
+        "age_hours": 10.9,
         "requires_coupon": false,
         "promo_price_brl": 1615.9,
         "is_expired": false
@@ -59913,7 +59926,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.4,
+        "age_hours": 13.5,
         "requires_coupon": false,
         "promo_price_brl": 70.81,
         "is_expired": false
@@ -59938,7 +59951,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 19.6,
+        "age_hours": 19.8,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -59976,7 +59989,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.0,
+        "age_hours": 20.1,
         "requires_coupon": false,
         "promo_price_brl": 108.15,
         "is_expired": false
@@ -60001,7 +60014,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.1,
+        "age_hours": 24.2,
         "requires_coupon": false,
         "promo_price_brl": 419.0,
         "is_expired": false
@@ -60026,7 +60039,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 34.3,
+        "age_hours": 34.5,
         "requires_coupon": false,
         "promo_price_brl": 67.89,
         "is_expired": false
@@ -60051,7 +60064,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.4,
+        "age_hours": 37.6,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -60090,7 +60103,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.7,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -60117,7 +60130,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.1,
+        "age_hours": 45.2,
         "requires_coupon": false,
         "promo_price_brl": 236.72,
         "is_expired": false
@@ -60142,7 +60155,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 46.6,
+        "age_hours": 46.8,
         "requires_coupon": true,
         "promo_price_brl": 503.1,
         "is_expired": false
@@ -64173,8 +64186,8 @@
           "coupon_status": "none",
           "store_name": "Loja",
           "final_url": "https://www.alternate.de/ZOTAC/GeForce-RTX-3060-TWIN-EDGE-Generalüberholt-Grafikkarte/html/product/100195008",
-          "tested_ts": 1796634970.730512,
-          "updated_at": "2026-12-07 09:16:10"
+          "tested_ts": 1796635554.8445086,
+          "updated_at": "2026-12-07 09:25:54"
         },
         "mydealz_de/2859402": {
           "status": "untested",
@@ -64201,7 +64214,7 @@
           "updated_at": "2026-12-07 09:16:11"
         }
       },
-      "updated_at": "2026-12-07 09:16:11",
+      "updated_at": "2026-12-07 09:25:54",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -64425,11 +64438,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 352,
+          "seen_count": 353,
           "first_seen_ts": 1796467168.0,
           "last_seen_ts": 1796467168.0,
           "sample_info": "Code: GESCHENK10",
-          "updated_at": "2026-12-07 09:16:10"
+          "updated_at": "2026-12-07 09:25:54"
         },
         "15% ÜBER TRADEIN (LABDOO)": {
           "store_key": null,
@@ -64461,11 +64474,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 13,
+          "seen_count": 14,
           "first_seen_ts": 1796627296.0,
           "last_seen_ts": 1796627296.0,
           "sample_info": "Code: FRCS15",
-          "updated_at": "2026-12-07 09:16:10"
+          "updated_at": "2026-12-07 09:25:54"
         },
         "JD10OFF": {
           "store_key": null,
@@ -64473,11 +64486,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 5,
+          "seen_count": 6,
           "first_seen_ts": 1796632462.0,
           "last_seen_ts": 1796632462.0,
           "sample_info": "Code: JD10OFF",
-          "updated_at": "2026-12-07 09:16:10"
+          "updated_at": "2026-12-07 09:25:54"
         }
       }
     }
