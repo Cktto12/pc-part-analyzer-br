@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-07 07:35:59",
+  "updated_at": "2026-12-07 07:45:47",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -208,6 +208,57 @@
         {
           "date": "2026-12-07",
           "price": 306.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "rtx-4060",
+      "name": "RTX 4060",
+      "href": "https://www.alternate.de/ZOTAC/GeForce-RTX-4060-Twin-Edge-Generalüberholt-Grafikkarte/html/product/100203642",
+      "brand": "NVIDIA",
+      "arch": "Ada Lovelace",
+      "vram_gb": 8,
+      "memory_type": "GDDR6",
+      "bus_bits": 128,
+      "bandwidth_gbs": 272,
+      "fp16_tflops": 30.3,
+      "tdp_w": 115,
+      "price_brl": 338.0,
+      "regular_price_brl": 338.0,
+      "coupon_price_brl": null,
+      "installment_price_brl": 338.0,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ZOTAC/GeForce-RTX-4060-Twin-Edge-Generalüberholt-Grafikkarte/html/product/100203642",
+      "offer_title": "ZOTAC GeForce RTX 4060 Twin Edge Generalüberholt, Grafikkarte",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mvm756flc2di0f",
+      "hb_cb_score": 73,
+      "gaming_score": 2301,
+      "ai_score": 1923,
+      "local_inf_score": 2226,
+      "software_score": 5132,
+      "llm_8b_tok_s": 39.7,
+      "llm_14b_tok_s": 8.8,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 310.96,
+        "min_all_time": 338.0,
+        "min_90d": 338.0,
+        "avg_30d": 338.0,
+        "avg_90d": 338.0,
+        "median_180d": 338.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 27.04,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 338.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -1411,9 +1462,60 @@
       ]
     },
     {
+      "slug": "rtx-3080-ti",
+      "name": "RTX 3080 Ti",
+      "href": "https://www.alternate.de/ZOTAC/GeForce-RTX-3080-Ti-Trinity-Generalüberholt-Grafikkarte/html/product/100177261",
+      "brand": "NVIDIA",
+      "arch": "Ampere",
+      "vram_gb": 12,
+      "memory_type": "GDDR6X",
+      "bus_bits": 384,
+      "bandwidth_gbs": 912,
+      "fp16_tflops": 68.2,
+      "tdp_w": 350,
+      "price_brl": 799.0,
+      "regular_price_brl": 799.0,
+      "coupon_price_brl": null,
+      "installment_price_brl": 799.0,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ZOTAC/GeForce-RTX-3080-Ti-Trinity-Generalüberholt-Grafikkarte/html/product/100177261",
+      "offer_title": "ZOTAC GeForce RTX 3080 Ti Trinity Generalüberholt, Grafikkarte",
+      "image": "https://www.alternate.de/p/200x200/1/6/ZOTAC_GeForce_RTX_3080_Ti_Trinity_General_berholt__Grafikkarte@@100177261.jpg",
+      "hb_cb_score": 47,
+      "gaming_score": 5076,
+      "ai_score": 6712,
+      "local_inf_score": 8497,
+      "software_score": 11007,
+      "llm_8b_tok_s": 133.1,
+      "llm_14b_tok_s": 77.2,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 735.08,
+        "min_all_time": 799.0,
+        "min_90d": 799.0,
+        "avg_30d": 799.0,
+        "avg_90d": 799.0,
+        "median_180d": 799.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 63.92,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 799.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "rx-9060-xt-16gb",
       "name": "RX 9060 XT 16GB",
-      "href": "https://www.alternate.de/PowerColor/Radeon-RX-9060-XT-Hellhound-16GB-Grafikkarte/html/product/100133840",
+      "href": "https://www.alternate.de/SAPPHIRE/Radeon-RX-9060-XT-PULSE-16GB-Grafikkarte/html/product/100132222",
       "brand": "AMD",
       "arch": "RDNA 4",
       "vram_gb": 16,
@@ -1422,16 +1524,16 @@
       "bandwidth_gbs": 320,
       "fp16_tflops": 45.0,
       "tdp_w": 150,
-      "price_brl": 814.0,
-      "regular_price_brl": 814.0,
+      "price_brl": 823.0,
+      "regular_price_brl": 823.0,
       "coupon_price_brl": null,
-      "installment_price_brl": 814.0,
+      "installment_price_brl": 823.0,
       "coupon": null,
       "coupon_label": null,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/PowerColor/Radeon-RX-9060-XT-Hellhound-16GB-Grafikkarte/html/product/100133840",
-      "offer_title": "PowerColor Radeon RX 9060 XT Hellhound 16GB, Grafikkarte",
-      "image": "https://www.alternate.de/p/200x200/0/4/PowerColor_Radeon_RX_9060_XT_Hellhound_16GB__Grafikkarte@@100133840.jpg",
+      "offer_url": "https://www.alternate.de/SAPPHIRE/Radeon-RX-9060-XT-PULSE-16GB-Grafikkarte/html/product/100132222",
+      "offer_title": "SAPPHIRE Radeon RX 9060 XT PULSE 16GB, Grafikkarte",
+      "image": "https://www.alternate.de/p/200x200/2/2/SAPPHIRE_Radeon_RX_9060_XT_PULSE_16GB__Grafikkarte@@100132222_30.jpg",
       "hb_cb_score": 75,
       "gaming_score": 3791,
       "ai_score": 4103,
@@ -1444,12 +1546,12 @@
         "target_price": 659.0,
         "min_all_time": 659.0,
         "min_90d": 659.0,
-        "avg_30d": 762.21,
-        "avg_90d": 762.21,
+        "avg_30d": 762.86,
+        "avg_90d": 762.86,
         "median_180d": 769.0,
-        "vs_avg_90d_pct": 6.8,
-        "vs_min_90d_pct": 23.5,
-        "vs_target_brl": 155.0,
+        "vs_avg_90d_pct": 7.9,
+        "vs_min_90d_pct": 24.9,
+        "vs_target_brl": 164.0,
         "status": "rising"
       },
       "history": [
@@ -1775,75 +1877,6 @@
           "date": "2026-12-07",
           "price": 899.0,
           "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "rtx-3070",
-      "name": "RTX 3070",
-      "href": "https://www.alternate.de/ZOTAC/GeForce-RTX-3070-AMP-HOLO-Generalüberholt-Grafikkarte/html/product/100230533",
-      "brand": "NVIDIA",
-      "arch": "Ampere",
-      "vram_gb": 8,
-      "memory_type": "GDDR6",
-      "bus_bits": 256,
-      "bandwidth_gbs": 448,
-      "fp16_tflops": 40.6,
-      "tdp_w": 220,
-      "price_brl": 899.0,
-      "regular_price_brl": 899.0,
-      "coupon_price_brl": null,
-      "installment_price_brl": 899.0,
-      "coupon": null,
-      "coupon_label": null,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/ZOTAC/GeForce-RTX-3070-AMP-HOLO-Generalüberholt-Grafikkarte/html/product/100230533",
-      "offer_title": "ZOTAC GeForce RTX 3070 AMP HOLO Generalüberholt, Grafikkarte",
-      "image": "https://www.alternate.de/p/200x200/3/3/ZOTAC_GeForce_RTX_3070_AMP_HOLO_General_berholt__Grafikkarte@@100230533.jpg",
-      "hb_cb_score": 95,
-      "gaming_score": 3162,
-      "ai_score": 2388,
-      "local_inf_score": 2779,
-      "software_score": 6556,
-      "llm_8b_tok_s": 63.7,
-      "llm_14b_tok_s": 8.6,
-      "llm_32b_tok_s": 0,
-      "price_stats": {
-        "target_price": 827.08,
-        "min_all_time": 899.0,
-        "min_90d": 899.0,
-        "avg_30d": 899.0,
-        "avg_90d": 899.0,
-        "median_180d": 899.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 71.92,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-04",
-          "price": 899.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 899.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 899.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 899.0,
-          "store": "Alternate DE",
           "eu_live": true
         }
       ]
@@ -22106,6 +22139,44 @@
       ]
     },
     {
+      "slug": "be-quiet-pure-power-13m-80-plus-gold-power-supply-atx-3-1-pcie-5-1-550-watt-black",
+      "name": "be quiet! Pure Power 13M 80 PLUS Gold Power Supply, ATX 3.1, PCIe 5.1 - 550 Watt, black",
+      "brand": "be quiet!",
+      "watts": 550,
+      "modularity": "Non-Modular",
+      "certs": [
+        "80 Plus Gold"
+      ],
+      "price_brl": 92.9,
+      "regular_price_brl": 92.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/be-quiet-pure-power-13m-80-plus-gold-power-supply-atx-3.1-pcie-5.1-550-watt-black/NEBE-259.html",
+      "href": "https://www.caseking.de/en/be-quiet-pure-power-13m-80-plus-gold-power-supply-atx-3.1-pcie-5.1-550-watt-black/NEBE-259.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwc351b7cc/images/data/product/NEBE/NEBE-259/NEBE-259_8d7c43f38e8d75795a696c0a6cad618ec6bca874.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 85.47,
+        "min_all_time": 92.9,
+        "min_90d": 92.9,
+        "avg_30d": 92.9,
+        "avg_90d": 92.9,
+        "median_180d": 92.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 7.43,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 92.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "thermaltake-toughpower-gt-snow-850w",
       "name": "Thermaltake Toughpower GT Snow 850W",
       "brand": "Thermaltake",
@@ -22547,44 +22618,6 @@
           "store": "Caseking DE",
           "eu_live": true
         },
-        {
-          "date": "2026-12-07",
-          "price": 99.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "phanteks-amp-gh-750w-80-plus-gold-power-supply-pcie-5-1-atx-3-1-750-watt-white",
-      "name": "Phanteks AMP GH 750W 80 PLUS Gold Power Supply, PCIe 5.1, ATX 3.1 - 750 Watt, white",
-      "brand": "Phanteks",
-      "watts": 750,
-      "modularity": "Non-Modular",
-      "certs": [
-        "80 Plus Gold"
-      ],
-      "price_brl": 99.9,
-      "regular_price_brl": 99.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/phanteks-amp-gh-750w-80-plus-gold-power-supply-pcie-5.1-atx-3.1-750-watt-white/NEPH-023.html",
-      "href": "https://www.caseking.de/en/phanteks-amp-gh-750w-80-plus-gold-power-supply-pcie-5.1-atx-3.1-750-watt-white/NEPH-023.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwd81b4e25/images/data/product/NEPH/NEPH-023/NEPH-023_3118b64fb865da30ba4e477faaae9a670e1f4b47.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 91.91,
-        "min_all_time": 99.9,
-        "min_90d": 99.9,
-        "avg_30d": 99.9,
-        "avg_90d": 99.9,
-        "median_180d": 99.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 7.99,
-        "status": "normal"
-      },
-      "history": [
         {
           "date": "2026-12-07",
           "price": 99.9,
@@ -50697,64 +50730,6 @@
       "coupon_label": null
     },
     {
-      "slug": "ducky-one-3-yellow-mini-gaming-keyboard-rgb-led-mx-clear",
-      "zoom_product_id": "",
-      "kind": "keyboard",
-      "name": "Ducky One 3 Yellow Mini Gaming Keyboard, RGB LED - MX-Clear",
-      "brand": "Ducky",
-      "is_wireless": false,
-      "is_gamer": false,
-      "price_brl": 19.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/ducky-one-3-yellow-mini-gaming-keyboard-rgb-led-mx-clear/GATA-1622.html",
-      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw06975189/images/data/product/GATA/GATA-1622/GATA-1622_377f07ea0784e3538c8008e0c1b8ca416054469b.jpg?sw=500",
-      "perf_score": 48,
-      "build_score": 56,
-      "feature_score": 42,
-      "overall_score": 49,
-      "cb_score": 68,
-      "specs": {
-        "switch_type": "Membrana / Chiclet",
-        "layout": "QWERTZ (DE)",
-        "form_factor": "Full-Size (100%)",
-        "hot_swap": false,
-        "rgb": true,
-        "connection": "Com fio USB",
-        "summary": "Membrana / Chiclet • Full-Size (100%) • QWERTZ (DE) • USB"
-      },
-      "price_stats": {
-        "target_price": 17.91,
-        "min_all_time": 19.9,
-        "min_90d": 19.9,
-        "avg_30d": 19.9,
-        "avg_90d": 19.9,
-        "median_180d": 19.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 1.99,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 19.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 19.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ],
-      "regular_price_brl": 19.9,
-      "href": "https://www.caseking.de/en/ducky-one-3-yellow-mini-gaming-keyboard-rgb-led-mx-clear/GATA-1622.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw06975189/images/data/product/GATA/GATA-1622/GATA-1622_377f07ea0784e3538c8008e0c1b8ca416054469b.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null
-    },
-    {
       "slug": "sharkoon-crystal-shark",
       "zoom_product_id": "",
       "kind": "keyboard",
@@ -51461,6 +51436,58 @@
       "regular_price_brl": 64.9,
       "href": "https://www.caseking.de/en/ducky-ok-m-65-gaming-keyboard-65-us-layout-ansi-ktt-baby-blue-switches-black/GATA-2973.html",
       "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw6f736631/images/data/product/GATA/GATA-2973/GATA-2973_b5671b9256d5d01ee5deccc43389392446addbae.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null
+    },
+    {
+      "slug": "glorious-gmmk-3-pro-75-gaming-keyboard-fox-switches-iso-layout-black",
+      "zoom_product_id": "",
+      "kind": "keyboard",
+      "name": "Glorious GMMK 3 Pro 75% Gaming Keyboard, Fox Switches - ISO Layout, Black",
+      "brand": "Glorious",
+      "is_wireless": false,
+      "is_gamer": false,
+      "price_brl": 65.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/glorious-gmmk-3-pro-75-gaming-keyboard-fox-switches-iso-layout-black/GATA-2874.html",
+      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw1cc35d67/images/data/product/GATA/GATA-2874/GATA-2874_063180cdf9a3e2e0f5e99ef9100cc7843483ed25.jpg?sw=500",
+      "perf_score": 48,
+      "build_score": 56,
+      "feature_score": 40,
+      "overall_score": 48,
+      "cb_score": 42,
+      "specs": {
+        "switch_type": "Membrana / Chiclet",
+        "layout": "QWERTZ (DE)",
+        "form_factor": "75% Compacto",
+        "hot_swap": false,
+        "rgb": false,
+        "connection": "Com fio USB",
+        "summary": "Membrana / Chiclet • 75% Compacto • QWERTZ (DE) • USB"
+      },
+      "price_stats": {
+        "target_price": 59.31,
+        "min_all_time": 65.9,
+        "min_90d": 65.9,
+        "avg_30d": 65.9,
+        "avg_90d": 65.9,
+        "median_180d": 65.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 6.59,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 65.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "regular_price_brl": 65.9,
+      "href": "https://www.caseking.de/en/glorious-gmmk-3-pro-75-gaming-keyboard-fox-switches-iso-layout-black/GATA-2874.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw1cc35d67/images/data/product/GATA/GATA-2874/GATA-2874_063180cdf9a3e2e0f5e99ef9100cc7843483ed25.jpg?sw=500",
       "coupon": null,
       "coupon_label": null
     },
@@ -59442,8 +59469,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "07:36:02",
-    "last_sitewise_test_at": "2026-12-07 07:36:03",
+    "scanned_at": "07:45:49",
+    "last_sitewise_test_at": "2026-12-07 07:45:50",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -59471,7 +59498,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -59510,12 +59537,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.9,
+        "age_hours": 18.1,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
-        "hb_price_brl": 814.0,
-        "savings_vs_hb_brl": 211.1,
+        "hb_price_brl": 823.0,
+        "savings_vs_hb_brl": 220.1,
         "item_specs": {
           "brand": "AMD",
           "vram_gb": 16
@@ -59548,7 +59575,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.7,
+        "age_hours": 35.9,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -59587,7 +59614,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.7,
+        "age_hours": 23.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5080",
         "matched_name": "RTX 5080",
@@ -59630,7 +59657,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.8,
+        "age_hours": 1.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59682,7 +59709,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.9,
+        "age_hours": 1.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59734,7 +59761,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.8,
+        "age_hours": 36.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59786,7 +59813,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.5,
+        "age_hours": 47.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59891,7 +59918,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -59930,7 +59957,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.8,
+        "age_hours": 1.0,
         "requires_coupon": false,
         "promo_price_brl": 219.99,
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -59957,7 +59984,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.9,
+        "age_hours": 1.1,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -59984,7 +60011,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.1,
+        "age_hours": 9.3,
         "requires_coupon": false,
         "promo_price_brl": 1615.9,
         "is_expired": false
@@ -60009,7 +60036,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.7,
+        "age_hours": 11.9,
         "requires_coupon": false,
         "promo_price_brl": 70.81,
         "is_expired": false
@@ -60034,12 +60061,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.9,
+        "age_hours": 18.1,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
-        "hb_price_brl": 814.0,
-        "savings_vs_hb_brl": 211.1,
+        "hb_price_brl": 823.0,
+        "savings_vs_hb_brl": 220.1,
         "item_specs": {
           "brand": "AMD",
           "vram_gb": 16
@@ -60072,7 +60099,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 18.3,
+        "age_hours": 18.5,
         "requires_coupon": false,
         "promo_price_brl": 108.15,
         "is_expired": false
@@ -60097,7 +60124,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 22.4,
+        "age_hours": 22.6,
         "requires_coupon": false,
         "promo_price_brl": 419.0,
         "is_expired": false
@@ -60122,7 +60149,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.7,
+        "age_hours": 23.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5080",
         "matched_name": "RTX 5080",
@@ -60160,7 +60187,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.6,
+        "age_hours": 32.8,
         "requires_coupon": false,
         "promo_price_brl": 67.89,
         "is_expired": false
@@ -60185,7 +60212,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.7,
+        "age_hours": 35.9,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -60224,37 +60251,12 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.8,
+        "age_hours": 36.0,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
         "is_expired": true,
         "coupon_status": "none"
-      },
-      {
-        "post_id": "mydealz_de/2889872",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Alternate",
-        "post_url": "https://www.mydealz.de/share-deal/2889872",
-        "timestamp": "2026-12-05T19:08:19+00:00",
-        "title": "ATX-Netzteil Corsair RM1000X 1000W bei Bezahlung über WERO",
-        "head_text": "ATX-Netzteil Corsair RM1000X 1000W bei Bezahlung über WERO 122.89 €",
-        "raw_text": "ATX-Netzteil Corsair RM1000X 1000W bei Bezahlung über WERO - Alternate - 122.89 €",
-        "price_brl": 122.89,
-        "raw_price_brl": 165.9,
-        "discount_applied": 43.01,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2889872",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 36.5,
-        "requires_coupon": false,
-        "promo_price_brl": 122.89,
-        "is_expired": false
       },
       {
         "post_id": "mydealz_de/2889693",
@@ -60276,7 +60278,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.4,
+        "age_hours": 43.6,
         "requires_coupon": false,
         "promo_price_brl": 236.72,
         "is_expired": false
@@ -60301,7 +60303,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.9,
+        "age_hours": 45.1,
         "requires_coupon": true,
         "promo_price_brl": 503.1,
         "is_expired": false
@@ -60326,7 +60328,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.5,
+        "age_hours": 47.6,
         "requires_coupon": false,
         "promo_price_brl": 228.09,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes",
@@ -64351,7 +64353,7 @@
           "updated_at": "2026-12-07 07:36:03"
         }
       },
-      "updated_at": "2026-12-07 07:36:03",
+      "updated_at": "2026-12-07 07:45:49",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -64575,11 +64577,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 341,
+          "seen_count": 342,
           "first_seen_ts": 1796467168.0,
           "last_seen_ts": 1796467168.0,
           "sample_info": "Code: GESCHENK10",
-          "updated_at": "2026-12-07 07:36:02"
+          "updated_at": "2026-12-07 07:45:49"
         },
         "15% ÜBER TRADEIN (LABDOO)": {
           "store_key": null,
@@ -64587,11 +64589,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 152,
+          "seen_count": 153,
           "first_seen_ts": 1796543560.0,
           "last_seen_ts": 1796543560.0,
           "sample_info": "Code: 15% über TradeIn (Labdoo)",
-          "updated_at": "2026-12-07 07:36:02"
+          "updated_at": "2026-12-07 07:45:49"
         },
         "49% COUPON": {
           "store_key": "amazon",
@@ -64611,11 +64613,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 3,
+          "seen_count": 4,
           "first_seen_ts": 1796627296.0,
           "last_seen_ts": 1796627296.0,
           "sample_info": "Code: FRCS15",
-          "updated_at": "2026-12-07 07:36:02"
+          "updated_at": "2026-12-07 07:45:49"
         }
       }
     }
