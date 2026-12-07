@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "15:50:59",
-  "last_sitewise_test_at": "2026-12-07 15:51:00",
+  "scanned_at": "16:01:04",
+  "last_sitewise_test_at": "2026-12-07 16:01:05",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -27,10 +27,10 @@
       "coupon_info": "Code: 12CSFR15",
       "buy_url": "https://www.dealabs.com/share-deal/3480306",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
@@ -44,10 +44,10 @@
       "is_conditional_voucher": false,
       "requires_coupon": true,
       "promo_price_brl": 133.73,
-      "is_expired": false,
+      "is_expired": true,
       "is_coupon_expired": false,
       "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "mydealz_de/2865496",
@@ -69,7 +69,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.7,
+      "age_hours": 2.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -108,7 +108,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.7,
+      "age_hours": 8.9,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -147,7 +147,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.1,
+      "age_hours": 5.2,
       "matched_kind": "mobo",
       "matched_slug": "mobo-am5-ddr5",
       "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -190,7 +190,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.0,
+      "age_hours": 44.1,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -232,7 +232,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.2,
+      "age_hours": 2.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -254,6 +254,57 @@
   "peripheral_deals": [],
   "misc_deals": [
     {
+      "post_id": "mydealz_de/2891007",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2891007",
+      "timestamp": "2026-12-07T15:55:27+00:00",
+      "title": "Bosch Heißluftfritteuse, Airfryer Serie 2, 4L Volumen, MAF24AB0, Schwarz",
+      "head_text": "Bosch Heißluftfritteuse, Airfryer Serie 2, 4L Volumen, MAF24AB0, Schwarz 67.99 €",
+      "raw_text": "Bosch Heißluftfritteuse, Airfryer Serie 2, 4L Volumen, MAF24AB0, Schwarz - Amazon - 67.99 €",
+      "price_brl": 67.99,
+      "raw_price_brl": 87.89,
+      "discount_applied": 19.9,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2891007",
+      "coupon_url": null,
+      "deal_status": "out_of_stock",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "misc_category": "air_fryer",
+      "misc_specs": {
+        "brand": "Air Fryer",
+        "liters": 4.0,
+        "is_oven": false,
+        "is_digital": false,
+        "watts": 1500,
+        "price_per_liter": 17.0,
+        "summary": "Air Fryer • 4L • Cesto • Mecânica • 1500W • R$ 17/L"
+      },
+      "matched_kind": "air_fryer",
+      "brand": "Air Fryer",
+      "item_specs": {
+        "brand": "Air Fryer",
+        "liters": 4.0,
+        "is_oven": false,
+        "is_digital": false,
+        "watts": 1500,
+        "price_per_liter": 17.0,
+        "summary": "Air Fryer • 4L • Cesto • Mecânica • 1500W • R$ 17/L"
+      },
+      "matched_slug": "bosch-home-heissluftfritteuse-maf462b0-serie-4",
+      "matched_name": "Bosch Home Heißluftfritteuse MAF462B0 Serie 4",
+      "hb_price_brl": 104.9,
+      "savings_vs_hb_brl": 36.91,
+      "requires_coupon": false,
+      "promo_price_brl": 67.99,
+      "is_expired": true,
+      "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
+    },
+    {
       "post_id": "dealabs_fr/3480313",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -270,10 +321,10 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3480313",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -301,8 +352,8 @@
       "savings_vs_hb_brl": 29.91,
       "requires_coupon": false,
       "promo_price_brl": 89.99,
-      "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
-      "is_expired": false,
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Carrefour",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -325,7 +376,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.2,
+      "age_hours": 6.4,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -377,7 +428,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.0,
+      "age_hours": 9.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -429,7 +480,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.2,
+      "age_hours": 9.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -481,7 +532,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.1,
+      "age_hours": 44.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -567,6 +618,57 @@
   ],
   "recent_feed": [
     {
+      "post_id": "mydealz_de/2891010",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon",
+      "post_url": "https://www.mydealz.de/share-deal/2891010",
+      "timestamp": "2026-12-07T15:56:13+00:00",
+      "title": "[Prime] TechniSat Viola 200 in Weiß und Schwarz – tragbares DAB+ und UKW-Radio mit Netzteil",
+      "head_text": "[Prime] TechniSat Viola 200 in Weiß und Schwarz – tragbares DAB+ und UKW-Radio mit Netzteil 19.00 €",
+      "raw_text": "[Prime] TechniSat Viola 200 in Weiß und Schwarz – tragbares DAB+ und UKW-Radio mit Netzteil - Amazon - 19.00 €",
+      "price_brl": 19.0,
+      "raw_price_brl": 28.94,
+      "discount_applied": 9.94,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2891010",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "requires_coupon": false,
+      "promo_price_brl": 19.0,
+      "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2891007",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2891007",
+      "timestamp": "2026-12-07T15:55:27+00:00",
+      "title": "Bosch Heißluftfritteuse, Airfryer Serie 2, 4L Volumen, MAF24AB0, Schwarz",
+      "head_text": "Bosch Heißluftfritteuse, Airfryer Serie 2, 4L Volumen, MAF24AB0, Schwarz 67.99 €",
+      "raw_text": "Bosch Heißluftfritteuse, Airfryer Serie 2, 4L Volumen, MAF24AB0, Schwarz - Amazon - 67.99 €",
+      "price_brl": 67.99,
+      "raw_price_brl": 87.89,
+      "discount_applied": 19.9,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2891007",
+      "coupon_url": null,
+      "deal_status": "out_of_stock",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "requires_coupon": false,
+      "promo_price_brl": 67.99,
+      "is_expired": true,
+      "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
+    },
+    {
       "post_id": "mydealz_de/2885592",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -586,7 +688,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.7,
+      "age_hours": 0.9,
       "requires_coupon": true,
       "promo_price_brl": 646.95,
       "is_expired": false
@@ -611,7 +713,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.2,
+      "age_hours": 2.4,
       "requires_coupon": true,
       "promo_price_brl": 1010.8,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
@@ -638,7 +740,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.7,
+      "age_hours": 2.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -674,54 +776,15 @@
       "coupon_info": null,
       "buy_url": "https://www.dealabs.com/share-deal/3480313",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.9,
+      "age_hours": 3.1,
       "requires_coupon": false,
       "promo_price_brl": 89.99,
-      "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
-      "is_expired": false,
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Carrefour",
+      "is_expired": true,
       "coupon_status": "none"
-    },
-    {
-      "post_id": "dealabs_fr/3480306",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "AliExpress",
-      "post_url": "https://www.dealabs.com/share-deal/3480306",
-      "timestamp": "2026-12-07T12:48:39+00:00",
-      "title": "Processeur AMD Ryzen 5 9600X - 6 Cœurs, 5,4 GHz, Socket AM5 (Via Paiement Scalapay)",
-      "head_text": "Processeur AMD Ryzen 5 9600X - 6 Cœurs, 5,4 GHz, Socket AM5 (Via Paiement Scalapay) 133.73 €",
-      "raw_text": "Processeur AMD Ryzen 5 9600X - 6 Cœurs, 5,4 GHz, Socket AM5 (Via Paiement Scalapay) - AliExpress - 133.73 €",
-      "price_brl": 133.73,
-      "raw_price_brl": 133.73,
-      "discount_applied": 0.0,
-      "coupon_code": "12CSFR15",
-      "coupon_info": "Code: 12CSFR15",
-      "buy_url": "https://www.dealabs.com/share-deal/3480306",
-      "coupon_url": null,
-      "deal_status": "untested",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 3.0,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-5-9600x",
-      "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 184.9,
-      "savings_vs_hb_brl": 51.17,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM5",
-        "ddr": "DDR5"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 133.73,
-      "is_expired": false,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
     },
     {
       "post_id": "mydealz_de/2890882",
@@ -743,10 +806,49 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.1,
+      "age_hours": 3.2,
       "requires_coupon": false,
       "promo_price_brl": 59.9,
       "is_expired": false
+    },
+    {
+      "post_id": "dealabs_fr/3480306",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3480306",
+      "timestamp": "2026-12-07T12:48:39+00:00",
+      "title": "Processeur AMD Ryzen 5 9600X - 6 Cœurs, 5,4 GHz, Socket AM5 (Via Paiement Scalapay)",
+      "head_text": "Processeur AMD Ryzen 5 9600X - 6 Cœurs, 5,4 GHz, Socket AM5 (Via Paiement Scalapay) 133.73 €",
+      "raw_text": "Processeur AMD Ryzen 5 9600X - 6 Cœurs, 5,4 GHz, Socket AM5 (Via Paiement Scalapay) - AliExpress - 133.73 €",
+      "price_brl": 133.73,
+      "raw_price_brl": 133.73,
+      "discount_applied": 0.0,
+      "coupon_code": "12CSFR15",
+      "coupon_info": "Code: 12CSFR15",
+      "buy_url": "https://www.dealabs.com/share-deal/3480306",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 3.2,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-5-9600x",
+      "matched_name": "Ryzen 5 9600X",
+      "hb_price_brl": 184.9,
+      "savings_vs_hb_brl": 51.17,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM5",
+        "ddr": "DDR5"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 133.73,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "mydealz_de/2890831",
@@ -768,7 +870,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.8,
+      "age_hours": 4.0,
       "requires_coupon": true,
       "promo_price_brl": 205.22,
       "is_expired": false
@@ -793,7 +895,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.1,
+      "age_hours": 5.2,
       "matched_kind": "mobo",
       "matched_slug": "mobo-am5-ddr5",
       "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -836,7 +938,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.4,
+      "age_hours": 5.5,
       "requires_coupon": false,
       "promo_price_brl": 849.0,
       "is_expired": false
@@ -861,7 +963,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.5,
+      "age_hours": 5.6,
       "requires_coupon": false,
       "promo_price_brl": 549.0,
       "is_expired": false
@@ -886,7 +988,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.6,
+      "age_hours": 5.8,
       "requires_coupon": false,
       "promo_price_brl": 11.99,
       "is_expired": false
@@ -911,7 +1013,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.2,
+      "age_hours": 6.4,
       "requires_coupon": false,
       "promo_price_brl": 109.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -938,7 +1040,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.8,
+      "age_hours": 7.0,
       "requires_coupon": false,
       "promo_price_brl": 93.0,
       "is_expired": false
@@ -963,7 +1065,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.6,
+      "age_hours": 7.8,
       "requires_coupon": false,
       "promo_price_brl": 44.95,
       "is_expired": false
@@ -988,7 +1090,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.3,
+      "age_hours": 8.4,
       "requires_coupon": false,
       "promo_price_brl": 749.9,
       "is_expired": false
@@ -1013,7 +1115,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.7,
+      "age_hours": 8.9,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -1052,7 +1154,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.0,
+      "age_hours": 9.2,
       "requires_coupon": false,
       "promo_price_brl": 219.99,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -1079,7 +1181,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.2,
+      "age_hours": 9.3,
       "requires_coupon": false,
       "promo_price_brl": 99.98,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -1106,7 +1208,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 17.4,
+      "age_hours": 17.5,
       "requires_coupon": false,
       "promo_price_brl": 1615.9,
       "is_expired": false
@@ -1131,7 +1233,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 20.0,
+      "age_hours": 20.1,
       "requires_coupon": false,
       "promo_price_brl": 70.81,
       "is_expired": false
@@ -1156,7 +1258,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 26.7,
       "requires_coupon": false,
       "promo_price_brl": 108.15,
       "is_expired": false
@@ -1181,7 +1283,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.6,
+      "age_hours": 30.8,
       "requires_coupon": false,
       "promo_price_brl": 419.0,
       "is_expired": false
@@ -1206,7 +1308,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.0,
+      "age_hours": 44.1,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -1245,7 +1347,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.1,
+      "age_hours": 44.3,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -5390,52 +5492,52 @@
         "updated_at": "2026-12-07 11:05:40"
       },
       "dealabs_fr/3480306": {
-        "status": "untested",
-        "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-54-ghz-socket-am5-expedie-de-france-3480306",
-        "tested_ts": 1796658660.7415805,
-        "updated_at": "2026-12-07 15:51:00"
+        "tested_ts": 1796659265.787615,
+        "updated_at": "2026-12-07 16:01:05"
       },
       "https://www.dealabs.com/share-deal/3480306": {
-        "status": "untested",
-        "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na AliExpress",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "unverified",
         "store_name": "AliExpress",
         "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-54-ghz-socket-am5-expedie-de-france-3480306",
-        "tested_ts": 1796658660.7415805,
-        "updated_at": "2026-12-07 15:51:00"
+        "tested_ts": 1796659265.787615,
+        "updated_at": "2026-12-07 16:01:05"
       },
       "dealabs_fr/3480313": {
-        "status": "untested",
-        "reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Carrefour",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Carrefour",
         "final_url": "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-83l-easy-fry-dual-essential-yy6022fb-tefal-3480313",
-        "tested_ts": 1796658660.7640405,
-        "updated_at": "2026-12-07 15:51:00"
+        "tested_ts": 1796659265.9037616,
+        "updated_at": "2026-12-07 16:01:05"
       },
       "https://www.dealabs.com/share-deal/3480313": {
-        "status": "untested",
-        "reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Carrefour",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Carrefour",
         "final_url": "https://www.dealabs.com/bons-plans/friteuse-sans-huile-airfryer-83l-easy-fry-dual-essential-yy6022fb-tefal-3480313",
-        "tested_ts": 1796658660.7640405,
-        "updated_at": "2026-12-07 15:51:00"
+        "tested_ts": 1796659265.9037616,
+        "updated_at": "2026-12-07 16:01:05"
       },
       "mydealz_de/2865496": {
         "status": "out_of_stock",
@@ -5472,9 +5574,33 @@
         "final_url": "https://www.alternate.de/G-Skill/DIMM-16-GB-DDR4-3200-2x-8-GB-Dual-Kit-Arbeitsspeicher/html/product/1584014",
         "tested_ts": 1796654178.8335314,
         "updated_at": "2026-12-07 14:36:18"
+      },
+      "mydealz_de/2891007": {
+        "status": "out_of_stock",
+        "reason": "Produto removido / página não encontrada na loja (HTTP 404)",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": null,
+        "store_name": "Amazon BR",
+        "final_url": "https://apps.apple.com/app/id463557271?mt=8&pt=641466&ct=Sharing+deeplink",
+        "tested_ts": 1796659265.5627005,
+        "updated_at": "2026-12-07 16:01:05"
+      },
+      "https://www.mydealz.de/share-deal/2891007": {
+        "status": "out_of_stock",
+        "reason": "Produto removido / página não encontrada na loja (HTTP 404)",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": null,
+        "store_name": "Amazon BR",
+        "final_url": "https://apps.apple.com/app/id463557271?mt=8&pt=641466&ct=Sharing+deeplink",
+        "tested_ts": 1796659265.5627005,
+        "updated_at": "2026-12-07 16:01:05"
       }
     },
-    "updated_at": "2026-12-07 15:51:00",
+    "updated_at": "2026-12-07 16:01:05",
     "group_coupons": {
       "DEBF40": {
         "store_key": null,
@@ -5614,11 +5740,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 731,
+        "seen_count": 732,
         "first_seen_ts": 1796382007.0,
         "last_seen_ts": 1796647719.0,
         "sample_info": "Code: 12CSFR15",
-        "updated_at": "2026-12-07 15:50:59"
+        "updated_at": "2026-12-07 16:01:04"
       },
       "MYDEALZ39": {
         "store_key": null,
@@ -5722,11 +5848,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 52,
+        "seen_count": 53,
         "first_seen_ts": 1796627296.0,
         "last_seen_ts": 1796627296.0,
         "sample_info": "Code: FRCS15",
-        "updated_at": "2026-12-07 15:50:59"
+        "updated_at": "2026-12-07 16:01:04"
       },
       "JD10OFF": {
         "store_key": null,
@@ -5734,11 +5860,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 76,
+        "seen_count": 77,
         "first_seen_ts": 1796632462.0,
         "last_seen_ts": 1796640441.0,
         "sample_info": "Code: JD10OFF",
-        "updated_at": "2026-12-07 15:50:59"
+        "updated_at": "2026-12-07 16:01:04"
       },
       "12CSDE15": {
         "store_key": null,
@@ -5746,11 +5872,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 25,
+        "seen_count": 26,
         "first_seen_ts": 1796644918.0,
         "last_seen_ts": 1796644918.0,
         "sample_info": "Code: 12CSDE15",
-        "updated_at": "2026-12-07 15:50:59"
+        "updated_at": "2026-12-07 16:01:04"
       },
       "MYDEALZ25": {
         "store_key": null,
@@ -5758,11 +5884,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 18,
+        "seen_count": 19,
         "first_seen_ts": 1796649016.0,
         "last_seen_ts": 1796649016.0,
         "sample_info": "Code: MYDEALZ25",
-        "updated_at": "2026-12-07 15:50:59"
+        "updated_at": "2026-12-07 16:01:04"
       },
       "5AM3AD": {
         "store_key": null,
@@ -5770,11 +5896,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 15,
+        "seen_count": 16,
         "first_seen_ts": 1796650675.0,
         "last_seen_ts": 1796650675.0,
         "sample_info": "Code: 5AM3AD",
-        "updated_at": "2026-12-07 15:50:59"
+        "updated_at": "2026-12-07 16:01:04"
       },
       "MTSPAR-75FZG": {
         "store_key": null,
@@ -5782,11 +5908,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 5,
+        "seen_count": 6,
         "first_seen_ts": 1796656134.0,
         "last_seen_ts": 1796656134.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-12-07 15:50:59"
+        "updated_at": "2026-12-07 16:01:04"
       }
     }
   }
