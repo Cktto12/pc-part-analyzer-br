@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-07 12:42:05",
+  "updated_at": "2026-12-07 12:50:55",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -59047,15 +59047,54 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "12:42:08",
-    "last_sitewise_test_at": "2026-12-07 12:42:10",
+    "scanned_at": "12:50:57",
+    "last_sitewise_test_at": "2026-12-07 12:50:58",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
       "chollometro_es"
     ],
-    "matched_count": 4,
+    "matched_count": 5,
     "matched_deals": [
+      {
+        "post_id": "dealabs_fr/3480306",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "AliExpress",
+        "post_url": "https://www.dealabs.com/share-deal/3480306",
+        "timestamp": "2026-12-07T12:48:39+00:00",
+        "title": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 5,4 GHz, socket AM5 (expédié de France)",
+        "head_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 5,4 GHz, socket AM5 (expédié de France) 133.73 €",
+        "raw_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 5,4 GHz, socket AM5 (expédié de France) - AliExpress - 133.73 €",
+        "price_brl": 133.73,
+        "raw_price_brl": 158.73,
+        "discount_applied": 25.0,
+        "coupon_code": "12CSFR15",
+        "coupon_info": "Code: 12CSFR15",
+        "buy_url": "https://www.dealabs.com/share-deal/3480306",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "cpu",
+        "matched_slug": "ryzen-5-9600x",
+        "matched_name": "Ryzen 5 9600X",
+        "hb_price_brl": 184.9,
+        "savings_vs_hb_brl": 51.17,
+        "item_specs": {
+          "brand": "AMD",
+          "socket": "AM5",
+          "ddr": "DDR5"
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": true,
+        "promo_price_brl": 133.73,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "unverified",
+        "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+      },
       {
         "post_id": "mydealz_de/2859402",
         "channel_id": "mydealz_de",
@@ -59076,7 +59115,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.1,
+        "age_hours": 4.3,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850M-T DDR5",
@@ -59119,7 +59158,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.6,
+        "age_hours": 5.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -59158,7 +59197,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.9,
+        "age_hours": 2.1,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -59201,7 +59240,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 40.8,
+        "age_hours": 41.0,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -59245,7 +59284,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.1,
+        "age_hours": 3.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59297,7 +59336,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.9,
+        "age_hours": 6.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59349,7 +59388,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.0,
+        "age_hours": 6.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59401,7 +59440,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 40.9,
+        "age_hours": 41.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59487,6 +59526,70 @@
     ],
     "recent_feed": [
       {
+        "post_id": "mydealz_de/2890882",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Amazon",
+        "post_url": "https://www.mydealz.de/share-deal/2890882",
+        "timestamp": "2026-12-07T12:47:50+00:00",
+        "title": "[Amazon] ASUS Prime 750W Gold Black Edition PC-Netzteil ATX 3.1 & PCIe 5.1 kompatibel, 80 Plus & Cybernetics Gold",
+        "head_text": "[Amazon] ASUS Prime 750W Gold Black Edition PC-Netzteil ATX 3.1 & PCIe 5.1 kompatibel, 80 Plus & Cybernetics Gold 59.90 €",
+        "raw_text": "[Amazon] ASUS Prime 750W Gold Black Edition PC-Netzteil ATX 3.1 & PCIe 5.1 kompatibel, 80 Plus & Cybernetics Gold - Amazon - 59.90 €",
+        "price_brl": 59.9,
+        "raw_price_brl": 95.88,
+        "discount_applied": 35.98,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2890882",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "requires_coupon": false,
+        "promo_price_brl": 59.9,
+        "is_expired": false
+      },
+      {
+        "post_id": "dealabs_fr/3480306",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "AliExpress",
+        "post_url": "https://www.dealabs.com/share-deal/3480306",
+        "timestamp": "2026-12-07T12:48:39+00:00",
+        "title": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 5,4 GHz, socket AM5 (expédié de France)",
+        "head_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 5,4 GHz, socket AM5 (expédié de France) 133.73 €",
+        "raw_text": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 5,4 GHz, socket AM5 (expédié de France) - AliExpress - 133.73 €",
+        "price_brl": 133.73,
+        "raw_price_brl": 158.73,
+        "discount_applied": 25.0,
+        "coupon_code": "12CSFR15",
+        "coupon_info": "Code: 12CSFR15",
+        "buy_url": "https://www.dealabs.com/share-deal/3480306",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "cpu",
+        "matched_slug": "ryzen-5-9600x",
+        "matched_name": "Ryzen 5 9600X",
+        "hb_price_brl": 184.9,
+        "savings_vs_hb_brl": 51.17,
+        "item_specs": {
+          "brand": "AMD",
+          "socket": "AM5",
+          "ddr": "DDR5"
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": true,
+        "promo_price_brl": 133.73,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "unverified",
+        "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+      },
+      {
         "post_id": "mydealz_de/2890831",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -59506,7 +59609,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.7,
+        "age_hours": 0.8,
         "requires_coupon": true,
         "promo_price_brl": 205.22,
         "is_expired": false
@@ -59531,7 +59634,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.9,
+        "age_hours": 2.1,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -59574,7 +59677,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.2,
+        "age_hours": 2.4,
         "requires_coupon": false,
         "promo_price_brl": 849.0,
         "is_expired": false
@@ -59599,7 +59702,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.5,
+        "age_hours": 2.6,
         "requires_coupon": false,
         "promo_price_brl": 11.99,
         "is_expired": false
@@ -59624,7 +59727,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.1,
+        "age_hours": 3.2,
         "requires_coupon": false,
         "promo_price_brl": 109.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -59651,7 +59754,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.7,
+        "age_hours": 3.8,
         "requires_coupon": false,
         "promo_price_brl": 93.0,
         "is_expired": false
@@ -59676,7 +59779,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.1,
+        "age_hours": 4.3,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850M-T DDR5",
@@ -59719,7 +59822,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.5,
+        "age_hours": 4.6,
         "requires_coupon": false,
         "promo_price_brl": 44.95,
         "is_expired": false
@@ -59744,7 +59847,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.1,
+        "age_hours": 5.3,
         "requires_coupon": false,
         "promo_price_brl": 749.9,
         "is_expired": false
@@ -59769,7 +59872,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.6,
+        "age_hours": 5.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -59808,7 +59911,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.9,
+        "age_hours": 6.0,
         "requires_coupon": false,
         "promo_price_brl": 219.99,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -59835,7 +59938,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.0,
+        "age_hours": 6.2,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -59862,7 +59965,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 14.2,
+        "age_hours": 14.4,
         "requires_coupon": false,
         "promo_price_brl": 1615.9,
         "is_expired": false
@@ -59887,7 +59990,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.8,
+        "age_hours": 17.0,
         "requires_coupon": false,
         "promo_price_brl": 70.81,
         "is_expired": false
@@ -59912,7 +60015,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.4,
+        "age_hours": 23.5,
         "requires_coupon": false,
         "promo_price_brl": 108.15,
         "is_expired": false
@@ -59937,7 +60040,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.5,
+        "age_hours": 27.6,
         "requires_coupon": false,
         "promo_price_brl": 419.0,
         "is_expired": false
@@ -59962,7 +60065,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 37.7,
+        "age_hours": 37.9,
         "requires_coupon": false,
         "promo_price_brl": 67.89,
         "is_expired": false
@@ -59987,7 +60090,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 40.8,
+        "age_hours": 41.0,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -60026,7 +60129,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 40.9,
+        "age_hours": 41.1,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -64169,9 +64272,33 @@
           "final_url": "https://www.alternate.de/G-Skill/DIMM-32-GB-DDR4-3200-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/1230516",
           "tested_ts": 1796641540.2909045,
           "updated_at": "2026-12-07 11:05:40"
+        },
+        "dealabs_fr/3480306": {
+          "status": "untested",
+          "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "unverified",
+          "store_name": "AliExpress",
+          "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-54-ghz-socket-am5-expedie-de-france-3480306",
+          "tested_ts": 1796647858.6143973,
+          "updated_at": "2026-12-07 12:50:58"
+        },
+        "https://www.dealabs.com/share-deal/3480306": {
+          "status": "untested",
+          "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "unverified",
+          "store_name": "AliExpress",
+          "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-54-ghz-socket-am5-expedie-de-france-3480306",
+          "tested_ts": 1796647858.6143973,
+          "updated_at": "2026-12-07 12:50:58"
         }
       },
-      "updated_at": "2026-12-07 12:42:10",
+      "updated_at": "2026-12-07 12:50:58",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -64323,11 +64450,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 710,
+          "seen_count": 711,
           "first_seen_ts": 1796382007.0,
-          "last_seen_ts": 1796391942.0,
+          "last_seen_ts": 1796647719.0,
           "sample_info": "Code: 12CSFR15",
-          "updated_at": "2026-12-06 13:35:14"
+          "updated_at": "2026-12-07 12:50:57"
         },
         "MYDEALZ39": {
           "store_key": null,
@@ -64431,11 +64558,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 34,
+          "seen_count": 35,
           "first_seen_ts": 1796627296.0,
           "last_seen_ts": 1796627296.0,
           "sample_info": "Code: FRCS15",
-          "updated_at": "2026-12-07 12:42:08"
+          "updated_at": "2026-12-07 12:50:57"
         },
         "JD10OFF": {
           "store_key": null,
@@ -64443,11 +64570,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 41,
+          "seen_count": 43,
           "first_seen_ts": 1796632462.0,
           "last_seen_ts": 1796640441.0,
           "sample_info": "Code: JD10OFF",
-          "updated_at": "2026-12-07 12:42:08"
+          "updated_at": "2026-12-07 12:50:57"
         },
         "12CSDE15": {
           "store_key": null,
@@ -64455,11 +64582,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 4,
+          "seen_count": 5,
           "first_seen_ts": 1796644918.0,
           "last_seen_ts": 1796644918.0,
           "sample_info": "Code: 12CSDE15",
-          "updated_at": "2026-12-07 12:42:08"
+          "updated_at": "2026-12-07 12:50:57"
         }
       }
     }
