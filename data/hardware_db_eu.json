@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-07 17:44:38",
+  "updated_at": "2026-12-07 17:49:28",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -51426,7 +51426,7 @@
       "kind": "headset",
       "name": "ASUS ROG Delta S Core",
       "brand": "ASUS",
-      "is_wireless": false,
+      "is_wireless": true,
       "is_gamer": false,
       "price_brl": 87.0,
       "store_name": "Alternate DE",
@@ -51434,16 +51434,16 @@
       "image_url": "https://www.alternate.de/p/200x200/0/9/ASUS_ROG_Delta_S_Core__Gaming_Headset@@1867790_30.jpg",
       "perf_score": 54,
       "build_score": 68,
-      "feature_score": 40,
-      "overall_score": 54,
-      "cb_score": 43,
+      "feature_score": 78,
+      "overall_score": 64,
+      "cb_score": 51,
       "specs": {
         "driver_mm": 40,
-        "connection": "P2 3.5mm",
-        "has_anc": false,
-        "has_surround": false,
+        "connection": "Bluetooth",
+        "has_anc": true,
+        "has_surround": true,
         "mic_type": "Embutido",
-        "summary": "Driver 40mm • P2 3.5mm • Mic Embutido"
+        "summary": "Driver 40mm • Bluetooth • Mic Embutido • ANC"
       },
       "price_stats": {
         "target_price": 78.3,
@@ -51540,81 +51540,6 @@
       "regular_price_brl": 109.9,
       "href": "https://www.alternate.de/ASUS/ROG-Delta-S-Core-Gaming-Headset/html/product/1867790",
       "image": "https://www.alternate.de/p/200x200/0/9/ASUS_ROG_Delta_S_Core__Gaming_Headset@@1867790_30.jpg",
-      "coupon": null,
-      "coupon_label": null
-    },
-    {
-      "slug": "jabra-evolve2-50",
-      "zoom_product_id": "",
-      "kind": "headset",
-      "name": "Jabra Evolve2 50",
-      "brand": "Jabra",
-      "is_wireless": true,
-      "is_gamer": false,
-      "price_brl": 107.9,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Jabra/Evolve2-50-Headset/html/product/100125659",
-      "image_url": "https://www.alternate.de/p/200x200/9/5/Jabra_Evolve2_50__Headset@@100125659.jpg",
-      "perf_score": 54,
-      "build_score": 68,
-      "feature_score": 52,
-      "overall_score": 57,
-      "cb_score": 42,
-      "specs": {
-        "driver_mm": 40,
-        "connection": "Bluetooth",
-        "has_anc": false,
-        "has_surround": false,
-        "mic_type": "Embutido",
-        "summary": "Driver 40mm • Bluetooth • Mic Embutido"
-      },
-      "price_stats": {
-        "target_price": 97.11,
-        "min_all_time": 107.9,
-        "min_90d": 107.9,
-        "avg_30d": 107.9,
-        "avg_90d": 107.9,
-        "median_180d": 107.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 10.79,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-03",
-          "price": 107.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 107.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 107.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 107.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 107.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "regular_price_brl": 213.01,
-      "href": "https://www.alternate.de/Jabra/Evolve2-50-Headset/html/product/100125659",
-      "image": "https://www.alternate.de/p/200x200/9/5/Jabra_Evolve2_50__Headset@@100125659.jpg",
       "coupon": null,
       "coupon_label": null
     },
@@ -52971,6 +52896,57 @@
       "regular_price_brl": 199.9,
       "href": "https://www.alternate.de/SteelSeries/Arctis-Nova-7-Wireless-Gen-2-Gaming-Headset/html/product/100156689",
       "image": "https://www.alternate.de/p/200x200/9/8/SteelSeries_Arctis_Nova_7_Wireless_Gen_2__Gaming_Headset@@100156689.jpg",
+      "coupon": null,
+      "coupon_label": null
+    },
+    {
+      "slug": "asus-rog-cetra-open-wireless",
+      "zoom_product_id": "",
+      "kind": "headset",
+      "name": "ASUS ROG Cetra Open Wireless",
+      "brand": "ASUS",
+      "is_wireless": true,
+      "is_gamer": false,
+      "price_brl": 202.0,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ASUS/ROG-Cetra-Open-Wireless-Gaming-Headset/html/product/100192621",
+      "image_url": "https://www.alternate.de/p/200x200/1/2/ASUS_ROG_Cetra_Open_Wireless__Gaming_Headset@@100192621.jpg",
+      "perf_score": 54,
+      "build_score": 68,
+      "feature_score": 52,
+      "overall_score": 57,
+      "cb_score": 33,
+      "specs": {
+        "driver_mm": 40,
+        "connection": "Bluetooth",
+        "has_anc": false,
+        "has_surround": false,
+        "mic_type": "Embutido",
+        "summary": "Driver 40mm • Bluetooth • Mic Embutido"
+      },
+      "price_stats": {
+        "target_price": 181.8,
+        "min_all_time": 202.0,
+        "min_90d": 202.0,
+        "avg_30d": 202.0,
+        "avg_90d": 202.0,
+        "median_180d": 202.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 20.2,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 202.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "regular_price_brl": 202.0,
+      "href": "https://www.alternate.de/ASUS/ROG-Cetra-Open-Wireless-Gaming-Headset/html/product/100192621",
+      "image": "https://www.alternate.de/p/200x200/1/2/ASUS_ROG_Cetra_Open_Wireless__Gaming_Headset@@100192621.jpg",
       "coupon": null,
       "coupon_label": null
     }
@@ -56607,25 +56583,25 @@
         "cb_score": 74.3
       },
       {
-        "slug": "babylove-windeln-gr-4-maxi-8-14-kg-monatspack-136-st",
+        "slug": "babylove-windeln-premium-tag-nacht-gr-5-juniorplus-10-16-kg-136-st",
         "category_id": "diapers",
-        "name": "babylove Windeln Gr. 4 maxi (8-14 kg) Monatspack, 136 St",
+        "name": "babylove Windeln Premium Tag & Nacht Gr. 5+ juniorplus (10-16 kg), 136 St",
         "brand": "babylove",
         "price_brl": 21.45,
         "regular_price_brl": 21.45,
         "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
-        "href": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "offer_url": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "href": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
         "specs": {
           "brand": "babylove",
-          "size": "Gr. 4",
+          "size": "Gr. 5",
           "style": "Tape (Classic)",
           "is_pants": false,
           "units": 136,
           "price_per_unit": 0.16,
-          "summary": "babylove • Gr. 4 • Tape (Classic) • 136 St • € 0.16/unit"
+          "summary": "babylove • Gr. 5 • Tape (Classic) • 136 St • € 0.16/unit"
         },
         "source": "dm_de",
         "history": [
@@ -56670,25 +56646,25 @@
         "cb_score": 73.8
       },
       {
-        "slug": "babylove-windeln-premium-tag-nacht-gr-5-juniorplus-10-16-kg-136-st",
+        "slug": "babylove-windeln-gr-4-maxi-8-14-kg-monatspack-136-st",
         "category_id": "diapers",
-        "name": "babylove Windeln Premium Tag & Nacht Gr. 5+ juniorplus (10-16 kg), 136 St",
+        "name": "babylove Windeln Gr. 4 maxi (8-14 kg) Monatspack, 136 St",
         "brand": "babylove",
         "price_brl": 21.45,
         "regular_price_brl": 21.45,
         "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
-        "href": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "offer_url": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "href": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
         "specs": {
           "brand": "babylove",
-          "size": "Gr. 5",
+          "size": "Gr. 4",
           "style": "Tape (Classic)",
           "is_pants": false,
           "units": 136,
           "price_per_unit": 0.16,
-          "summary": "babylove • Gr. 5 • Tape (Classic) • 136 St • € 0.16/unit"
+          "summary": "babylove • Gr. 4 • Tape (Classic) • 136 St • € 0.16/unit"
         },
         "source": "dm_de",
         "history": [
@@ -58294,8 +58270,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "17:44:41",
-    "last_sitewise_test_at": "2026-12-07 17:44:41",
+    "scanned_at": "17:49:30",
+    "last_sitewise_test_at": "2026-12-07 17:49:30",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -58323,7 +58299,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.6,
+        "age_hours": 4.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -58362,7 +58338,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.6,
+        "age_hours": 10.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -58444,7 +58420,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.9,
+        "age_hours": 5.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -58483,7 +58459,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.9,
+        "age_hours": 46.0,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -58525,7 +58501,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.1,
+        "age_hours": 4.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58563,7 +58539,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.2,
+        "age_hours": 8.3,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-flip8-256gb",
         "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -58604,7 +58580,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.8,
+        "age_hours": 1.9,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58655,7 +58631,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.8,
+        "age_hours": 4.9,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58707,7 +58683,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.1,
+        "age_hours": 8.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58759,7 +58735,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.9,
+        "age_hours": 11.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58811,7 +58787,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.1,
+        "age_hours": 11.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58863,7 +58839,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 46.0,
+        "age_hours": 46.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58949,31 +58925,6 @@
     ],
     "recent_feed": [
       {
-        "post_id": "dealabs_fr/3480519",
-        "channel_id": "dealabs_fr",
-        "channel_name": "Dealabs FR",
-        "store_name": "AliExpress",
-        "post_url": "https://www.dealabs.com/share-deal/3480519",
-        "timestamp": "2026-12-07T17:43:59+00:00",
-        "title": "AMD Ryzen 7 9850X3D 8 coeurs, 4,7 GHz en mode basse consommation, 5,6 GHz en mode boost, 96 Mo de cache L3, socket AM5, DDR5, 120 W TDP.",
-        "head_text": "AMD Ryzen 7 9850X3D 8 coeurs, 4,7 GHz en mode basse consommation, 5,6 GHz en mode boost, 96 Mo de cache L3, socket AM5, DDR5, 120 W TDP. 356.17 €",
-        "raw_text": "AMD Ryzen 7 9850X3D 8 coeurs, 4,7 GHz en mode basse consommation, 5,6 GHz en mode boost, 96 Mo de cache L3, socket AM5, DDR5, 120 W TDP. - AliExpress - 356.17 €",
-        "price_brl": 356.17,
-        "raw_price_brl": 415.17,
-        "discount_applied": 59.0,
-        "coupon_code": "FRCS39",
-        "coupon_info": "Code: FRCS39",
-        "buy_url": "https://www.dealabs.com/share-deal/3480519",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 0.1,
-        "requires_coupon": true,
-        "promo_price_brl": 356.17,
-        "is_expired": false
-      },
-      {
         "post_id": "mydealz_de/2891010",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -58993,7 +58944,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 1.8,
+        "age_hours": 1.9,
         "requires_coupon": false,
         "promo_price_brl": 19.0,
         "is_expired": false
@@ -59018,7 +58969,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.8,
+        "age_hours": 1.9,
         "requires_coupon": false,
         "promo_price_brl": 67.99,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -59044,7 +58995,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.6,
+        "age_hours": 2.7,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -59069,7 +59020,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.1,
+        "age_hours": 4.2,
         "requires_coupon": true,
         "promo_price_brl": 1010.8,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
@@ -59096,7 +59047,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.6,
+        "age_hours": 4.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -59135,7 +59086,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.8,
+        "age_hours": 4.9,
         "requires_coupon": false,
         "promo_price_brl": 89.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Carrefour",
@@ -59162,7 +59113,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.9,
+        "age_hours": 5.0,
         "requires_coupon": false,
         "promo_price_brl": 59.9,
         "is_expired": false
@@ -59187,7 +59138,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.9,
+        "age_hours": 5.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -59226,7 +59177,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.7,
+        "age_hours": 5.8,
         "requires_coupon": true,
         "promo_price_brl": 199.94,
         "is_expired": false
@@ -59294,7 +59245,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.3,
+        "age_hours": 7.4,
         "requires_coupon": false,
         "promo_price_brl": 849.0,
         "is_expired": false
@@ -59344,7 +59295,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.5,
+        "age_hours": 7.6,
         "requires_coupon": false,
         "promo_price_brl": 11.99,
         "is_expired": false
@@ -59369,7 +59320,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.1,
+        "age_hours": 8.2,
         "requires_coupon": false,
         "promo_price_brl": 109.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -59396,7 +59347,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.2,
+        "age_hours": 8.3,
         "requires_coupon": false,
         "promo_price_brl": 699.0,
         "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na Samsung",
@@ -59423,7 +59374,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 8.7,
+        "age_hours": 8.8,
         "requires_coupon": false,
         "promo_price_brl": 93.0,
         "is_expired": false
@@ -59448,7 +59399,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.5,
+        "age_hours": 9.6,
         "requires_coupon": false,
         "promo_price_brl": 44.95,
         "is_expired": false
@@ -59498,7 +59449,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.6,
+        "age_hours": 10.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -59537,7 +59488,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.9,
+        "age_hours": 11.0,
         "requires_coupon": false,
         "promo_price_brl": 219.99,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -59564,7 +59515,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.1,
+        "age_hours": 11.2,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -59616,7 +59567,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.8,
+        "age_hours": 21.9,
         "requires_coupon": false,
         "promo_price_brl": 70.81,
         "is_expired": false
@@ -59641,7 +59592,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 28.4,
+        "age_hours": 28.5,
         "requires_coupon": false,
         "promo_price_brl": 108.15,
         "is_expired": false
@@ -59666,7 +59617,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.5,
+        "age_hours": 32.6,
         "requires_coupon": false,
         "promo_price_brl": 419.0,
         "is_expired": false
@@ -59691,7 +59642,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.9,
+        "age_hours": 46.0,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -59730,7 +59681,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 46.0,
+        "age_hours": 46.1,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -64055,7 +64006,7 @@
           "updated_at": "2026-12-07 17:15:28"
         }
       },
-      "updated_at": "2026-12-07 17:44:41",
+      "updated_at": "2026-12-07 17:49:30",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -64195,11 +64146,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 744,
+          "seen_count": 745,
           "first_seen_ts": 1796382007.0,
           "last_seen_ts": 1796647719.0,
           "sample_info": "Code: 12CSFR15",
-          "updated_at": "2026-12-07 17:44:41"
+          "updated_at": "2026-12-07 17:49:30"
         },
         "MYDEALZ39": {
           "store_key": null,
@@ -64303,11 +64254,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 61,
+          "seen_count": 62,
           "first_seen_ts": 1796627296.0,
           "last_seen_ts": 1796627296.0,
           "sample_info": "Code: FRCS15",
-          "updated_at": "2026-12-07 17:44:41"
+          "updated_at": "2026-12-07 17:49:30"
         },
         "JD10OFF": {
           "store_key": null,
@@ -64315,11 +64266,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 89,
+          "seen_count": 90,
           "first_seen_ts": 1796632462.0,
           "last_seen_ts": 1796640441.0,
           "sample_info": "Code: JD10OFF",
-          "updated_at": "2026-12-07 17:44:41"
+          "updated_at": "2026-12-07 17:49:30"
         },
         "12CSDE15": {
           "store_key": null,
@@ -64327,11 +64278,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 38,
+          "seen_count": 39,
           "first_seen_ts": 1796644918.0,
           "last_seen_ts": 1796644918.0,
           "sample_info": "Code: 12CSDE15",
-          "updated_at": "2026-12-07 17:44:41"
+          "updated_at": "2026-12-07 17:49:30"
         },
         "MYDEALZ25": {
           "store_key": null,
@@ -64339,11 +64290,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 31,
+          "seen_count": 32,
           "first_seen_ts": 1796649016.0,
           "last_seen_ts": 1796649016.0,
           "sample_info": "Code: MYDEALZ25",
-          "updated_at": "2026-12-07 17:44:41"
+          "updated_at": "2026-12-07 17:49:30"
         },
         "5AM3AD": {
           "store_key": null,
@@ -64351,11 +64302,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 28,
+          "seen_count": 29,
           "first_seen_ts": 1796650675.0,
           "last_seen_ts": 1796650675.0,
           "sample_info": "Code: 5AM3AD",
-          "updated_at": "2026-12-07 17:44:41"
+          "updated_at": "2026-12-07 17:49:30"
         },
         "MTSPAR-75FZG": {
           "store_key": null,
@@ -64363,11 +64314,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 18,
+          "seen_count": 19,
           "first_seen_ts": 1796656134.0,
           "last_seen_ts": 1796656134.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-07 17:44:41"
+          "updated_at": "2026-12-07 17:49:30"
         },
         "FRCS39": {
           "store_key": null,
