@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-07 06:45:06",
+  "updated_at": "2026-12-07 06:56:26",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -6361,75 +6361,19 @@
       }
     },
     {
-      "slug": "core-i7-13700kf",
-      "name": "Core i7 13700KF",
-      "tdp_w": 125,
-      "benchmark": 12514,
-      "price_brl": 300.0,
-      "regular_price_brl": 300.0,
-      "coupon_price_brl": null,
-      "coupon": null,
-      "coupon_label": null,
-      "socket": "LGA1700",
-      "ddr": "DDR4/DDR5",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Intel/Core-i7-13700KF-Prozessor/html/product/1865229",
-      "history": [
-        {
-          "date": "2026-12-04",
-          "price": 299.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 300.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 300.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 300.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/Intel/Core-i7-13700KF-Prozessor/html/product/1865229",
-      "offer_title": "Intel® Core™ i7-13700KF, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/9/2/Intel__Core__i7_13700KF__Prozessor@@1865229.jpg",
-      "price_stats": {
-        "target_price": 275.82,
-        "min_all_time": 299.0,
-        "min_90d": 299.0,
-        "avg_30d": 299.8,
-        "avg_90d": 299.8,
-        "median_180d": 300.0,
-        "vs_avg_90d_pct": 0.1,
-        "vs_min_90d_pct": 0.3,
-        "vs_target_brl": 24.18,
-        "status": "normal"
-      }
-    },
-    {
       "slug": "ryzen-7-7700x3d",
       "name": "Ryzen 7 7700X3D",
       "tdp_w": 120,
       "benchmark": 3000,
-      "price_brl": 318.55,
-      "regular_price_brl": 318.55,
+      "price_brl": 299.0,
+      "regular_price_brl": 345.0,
       "coupon_price_brl": 1706.54,
       "coupon": null,
       "coupon_label": null,
       "socket": "AM5",
       "ddr": "DDR5",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/amd-ryzen-7-7700x3d-4.5-ghz-raphael-am5-boxed/HPAM-327.html",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/AMD/Ryzen-7-7700X3D-Prozessor/html/product/100210064",
       "history": [
         {
           "date": "2026-11-25",
@@ -6505,24 +6449,80 @@
         },
         {
           "date": "2026-12-07",
-          "price": 318.55,
-          "store": "Caseking DE",
+          "price": 299.0,
+          "store": "Alternate DE",
           "eu_live": true
         }
       ],
-      "href": "https://www.caseking.de/en/amd-ryzen-7-7700x3d-4.5-ghz-raphael-am5-boxed/HPAM-327.html",
-      "offer_title": "AMD Ryzen 7 7700X3D 4.5 GHz (Raphael) AM5 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwe2856d61/images/data/product/HPAM/HPAM-327/HPAM-327_59d15cd04ac7670eb67f4601da1ecf10c4d2dfd8.jpg?sw=500",
+      "href": "https://www.alternate.de/AMD/Ryzen-7-7700X3D-Prozessor/html/product/100210064",
+      "offer_title": "AMD Ryzen™ 7 7700X3D, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/4/6/AMD_Ryzen__7_7700X3D__Prozessor@@100210064.jpg",
       "price_stats": {
-        "target_price": 293.07,
-        "min_all_time": 318.55,
-        "min_90d": 318.55,
-        "avg_30d": 318.55,
-        "avg_90d": 318.55,
+        "target_price": 290.5,
+        "min_all_time": 299.0,
+        "min_90d": 299.0,
+        "avg_30d": 315.76,
+        "avg_90d": 315.76,
         "median_180d": 318.55,
-        "vs_avg_90d_pct": 0.0,
+        "vs_avg_90d_pct": -5.3,
         "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 25.48,
+        "vs_target_brl": 8.5,
+        "status": "great"
+      }
+    },
+    {
+      "slug": "core-i7-13700kf",
+      "name": "Core i7 13700KF",
+      "tdp_w": 125,
+      "benchmark": 12514,
+      "price_brl": 300.0,
+      "regular_price_brl": 300.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-i7-13700KF-Prozessor/html/product/1865229",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 299.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 300.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 300.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 300.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-i7-13700KF-Prozessor/html/product/1865229",
+      "offer_title": "Intel® Core™ i7-13700KF, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/9/2/Intel__Core__i7_13700KF__Prozessor@@1865229.jpg",
+      "price_stats": {
+        "target_price": 275.82,
+        "min_all_time": 299.0,
+        "min_90d": 299.0,
+        "avg_30d": 299.8,
+        "avg_90d": 299.8,
+        "median_180d": 300.0,
+        "vs_avg_90d_pct": 0.1,
+        "vs_min_90d_pct": 0.3,
+        "vs_target_brl": 24.18,
         "status": "normal"
       }
     },
@@ -9123,6 +9123,42 @@
   ],
   "motherboards": [
     {
+      "slug": "asus-prime-a520m-k",
+      "name": "ASUS PRIME A520M-K",
+      "brand": "ASUS",
+      "socket": "AM4",
+      "memory_type": "DDR4",
+      "tdp_w": 40,
+      "price_brl": 62.0,
+      "regular_price_brl": 89.0,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ASUS/PRIME-A520M-K-Mainboard/html/product/1663754",
+      "href": "https://www.alternate.de/ASUS/PRIME-A520M-K-Mainboard/html/product/1663754",
+      "image": "https://www.alternate.de/p/200x200/4/5/ASUS_PRIME_A520M_K__Mainboard@@1663754.jpg",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 57.04,
+        "min_all_time": 62.0,
+        "min_90d": 62.0,
+        "avg_30d": 62.0,
+        "avg_90d": 62.0,
+        "median_180d": 62.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 4.96,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 62.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "asus-prime-h610m-k-d4-intel-h610-motherboard-socket-1700-ddr4",
       "name": "ASUS Prime H610M-K D4, Intel H610 motherboard - Socket 1700, DDR4",
       "brand": "ASUS",
@@ -10216,6 +10252,42 @@
           "date": "2026-12-07",
           "price": 129.9,
           "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "asus-prime-b760-plus-d4",
+      "name": "ASUS PRIME B760-PLUS D4",
+      "brand": "ASUS",
+      "socket": "LGA1700",
+      "memory_type": "DDR4",
+      "tdp_w": 40,
+      "price_brl": 136.0,
+      "regular_price_brl": 179.0,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ASUS/PRIME-B760-PLUS-D4-Mainboard/html/product/1886578",
+      "href": "https://www.alternate.de/ASUS/PRIME-B760-PLUS-D4-Mainboard/html/product/1886578",
+      "image": "https://www.alternate.de/p/200x200/8/7/ASUS_PRIME_B760_PLUS_D4__Mainboard@@1886578_30.jpg",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 125.12,
+        "min_all_time": 136.0,
+        "min_90d": 136.0,
+        "avg_30d": 136.0,
+        "avg_90d": 136.0,
+        "median_180d": 136.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 10.88,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 136.0,
+          "store": "Alternate DE",
           "eu_live": true
         }
       ]
@@ -14877,108 +14949,6 @@
         {
           "date": "2026-12-07",
           "price": 247.9,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "msi-mag-b850-tomahawk-wifi",
-      "name": "MSI MAG B850 TOMAHAWK WIFI",
-      "brand": "MSI",
-      "socket": "AM5",
-      "memory_type": "DDR5",
-      "tdp_w": 40,
-      "price_brl": 253.0,
-      "regular_price_brl": 253.0,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/MSI/MAG-B850-TOMAHAWK-WIFI-Mainboard/html/product/100165399",
-      "href": "https://www.alternate.de/MSI/MAG-B850-TOMAHAWK-WIFI-Mainboard/html/product/100165399",
-      "image": "https://www.alternate.de/p/200x200/9/9/MSI_MAG_B850_TOMAHAWK_WIFI__Mainboard@@100165399.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 232.36,
-        "min_all_time": 252.0,
-        "min_90d": 252.0,
-        "avg_30d": 252.57,
-        "avg_90d": 252.57,
-        "median_180d": 253.0,
-        "vs_avg_90d_pct": 0.2,
-        "vs_min_90d_pct": 0.4,
-        "vs_target_brl": 20.64,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 252.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 252.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 252.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 253.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 253.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 253.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "asus-tuf-gaming-b850-btf-wifi-w",
-      "name": "ASUS TUF GAMING B850-BTF WIFI W",
-      "brand": "ASUS",
-      "socket": "AM5",
-      "memory_type": "DDR5",
-      "tdp_w": 40,
-      "price_brl": 255.0,
-      "regular_price_brl": 359.0,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/ASUS/TUF-GAMING-B850-BTF-WIFI-W-Mainboard/html/product/100127329",
-      "href": "https://www.alternate.de/ASUS/TUF-GAMING-B850-BTF-WIFI-W-Mainboard/html/product/100127329",
-      "image": "https://www.alternate.de/p/200x200/9/2/ASUS_TUF_GAMING_B850_BTF_WIFI_W__Mainboard@@100127329.jpg",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 234.6,
-        "min_all_time": 255.0,
-        "min_90d": 255.0,
-        "avg_30d": 255.0,
-        "avg_90d": 255.0,
-        "median_180d": 255.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 20.4,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-07",
-          "price": 255.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -57762,25 +57732,25 @@
         "cb_score": 74.3
       },
       {
-        "slug": "babylove-windeln-gr-4-maxi-8-14-kg-monatspack-136-st",
+        "slug": "babylove-windeln-premium-tag-nacht-gr-5-juniorplus-10-16-kg-136-st",
         "category_id": "diapers",
-        "name": "babylove Windeln Gr. 4 maxi (8-14 kg) Monatspack, 136 St",
+        "name": "babylove Windeln Premium Tag & Nacht Gr. 5+ juniorplus (10-16 kg), 136 St",
         "brand": "babylove",
         "price_brl": 21.45,
         "regular_price_brl": 21.45,
         "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
-        "href": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "offer_url": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "href": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
         "specs": {
           "brand": "babylove",
-          "size": "Gr. 4",
+          "size": "Gr. 5",
           "style": "Tape (Classic)",
           "is_pants": false,
           "units": 136,
           "price_per_unit": 0.16,
-          "summary": "babylove • Gr. 4 • Tape (Classic) • 136 St • € 0.16/unit"
+          "summary": "babylove • Gr. 5 • Tape (Classic) • 136 St • € 0.16/unit"
         },
         "source": "dm_de",
         "history": [
@@ -57825,25 +57795,25 @@
         "cb_score": 73.8
       },
       {
-        "slug": "babylove-windeln-premium-tag-nacht-gr-5-juniorplus-10-16-kg-136-st",
+        "slug": "babylove-windeln-gr-4-maxi-8-14-kg-monatspack-136-st",
         "category_id": "diapers",
-        "name": "babylove Windeln Premium Tag & Nacht Gr. 5+ juniorplus (10-16 kg), 136 St",
+        "name": "babylove Windeln Gr. 4 maxi (8-14 kg) Monatspack, 136 St",
         "brand": "babylove",
         "price_brl": 21.45,
         "regular_price_brl": 21.45,
         "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
-        "href": "https://www.dm.de/p/d/1585425/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790839608/assets/pas/images/556cc489-dfd4-4342-8436-a5183dee03d5/babylove-windeln-premium-tag-und-nacht-gr-5-juniorplus-10-16-kg",
+        "offer_url": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "href": "https://www.dm.de/p/d/2977081/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565363/assets/pas/images/288e7a66-e08d-4f83-8d06-586d9eec9fd9/babylove-windeln-gr-4-maxi-8-14-kg-monatspack",
         "specs": {
           "brand": "babylove",
-          "size": "Gr. 5",
+          "size": "Gr. 4",
           "style": "Tape (Classic)",
           "is_pants": false,
           "units": 136,
           "price_per_unit": 0.16,
-          "summary": "babylove • Gr. 5 • Tape (Classic) • 136 St • € 0.16/unit"
+          "summary": "babylove • Gr. 4 • Tape (Classic) • 136 St • € 0.16/unit"
         },
         "source": "dm_de",
         "history": [
@@ -59449,8 +59419,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "06:45:09",
-    "last_sitewise_test_at": "2026-12-07 06:45:11",
+    "scanned_at": "06:56:29",
+    "last_sitewise_test_at": "2026-12-07 06:56:31",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -59478,7 +59448,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.3,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -59516,7 +59486,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.9,
+        "age_hours": 35.1,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -59555,7 +59525,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.9,
+        "age_hours": 23.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5080",
         "matched_name": "RTX 5080",
@@ -59579,6 +59549,58 @@
     "peripheral_deals": [],
     "misc_deals": [
       {
+        "post_id": "mydealz_de/2890577",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.mydealz.de/share-deal/2890577",
+        "timestamp": "2026-12-07T06:48:21+00:00",
+        "title": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie Keramikbeschichtung, Heißluftfritteuse, 2630W, Eissilber",
+        "head_text": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie Keramikbeschichtung, Heißluftfritteuse, 2630W, Eissilber 219.99 €",
+        "raw_text": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie Keramikbeschichtung, Heißluftfritteuse, 2630W, Eissilber - Amazon - 219.99 €",
+        "price_brl": 219.99,
+        "raw_price_brl": 259.99,
+        "discount_applied": 40.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2890577",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "misc_category": "air_fryer",
+        "misc_specs": {
+          "brand": "Air Fryer",
+          "liters": 10.8,
+          "is_oven": true,
+          "is_digital": false,
+          "watts": 1800,
+          "price_per_liter": 20.37,
+          "summary": "Air Fryer • 10.8L • Oven / Forno • Mecânica • 1800W • R$ 20/L"
+        },
+        "matched_kind": "air_fryer",
+        "brand": "Air Fryer",
+        "item_specs": {
+          "brand": "Air Fryer",
+          "liters": 10.8,
+          "is_oven": true,
+          "is_digital": false,
+          "watts": 1800,
+          "price_per_liter": 20.37,
+          "summary": "Air Fryer • 10.8L • Oven / Forno • Mecânica • 1800W • R$ 20/L"
+        },
+        "matched_slug": "cosori-heissluftfritteuse-dual-blaze-twinfry-caf-tf101s-aeur",
+        "matched_name": "Cosori Heißluftfritteuse Dual Blaze Twinfry CAF-TF101S-AEUR",
+        "hb_price_brl": 169.0,
+        "savings_vs_hb_brl": -50.99,
+        "requires_coupon": false,
+        "promo_price_brl": 219.99,
+        "is_expired": false,
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "coupon_status": "none"
+      },
+      {
         "post_id": "mydealz_de/2890573",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -59598,7 +59620,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.3,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59626,8 +59648,8 @@
         "savings_vs_hb_brl": 23.92,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
-        "is_expired": false,
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "is_expired": false,
         "coupon_status": "none"
       },
       {
@@ -59650,7 +59672,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.0,
+        "age_hours": 35.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59702,7 +59724,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 46.6,
+        "age_hours": 46.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59788,6 +59810,33 @@
     ],
     "recent_feed": [
       {
+        "post_id": "mydealz_de/2890577",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.mydealz.de/share-deal/2890577",
+        "timestamp": "2026-12-07T06:48:21+00:00",
+        "title": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie Keramikbeschichtung, Heißluftfritteuse, 2630W, Eissilber",
+        "head_text": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie Keramikbeschichtung, Heißluftfritteuse, 2630W, Eissilber 219.99 €",
+        "raw_text": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie Keramikbeschichtung, Heißluftfritteuse, 2630W, Eissilber - Amazon - 219.99 €",
+        "price_brl": 219.99,
+        "raw_price_brl": 259.99,
+        "discount_applied": 40.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.mydealz.de/share-deal/2890577",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "requires_coupon": false,
+        "promo_price_brl": 219.99,
+        "is_expired": false,
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "coupon_status": "none"
+      },
+      {
         "post_id": "mydealz_de/2890573",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -59807,11 +59856,11 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.3,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
-        "is_expired": false,
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "is_expired": false,
         "coupon_status": "none"
       },
       {
@@ -59834,7 +59883,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 8.3,
+        "age_hours": 8.5,
         "requires_coupon": false,
         "promo_price_brl": 1615.9,
         "is_expired": false
@@ -59859,7 +59908,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 10.9,
+        "age_hours": 11.0,
         "requires_coupon": false,
         "promo_price_brl": 70.81,
         "is_expired": false
@@ -59884,7 +59933,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.3,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-16gb",
         "matched_name": "RX 9060 XT 16GB",
@@ -59922,7 +59971,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.4,
+        "age_hours": 17.6,
         "requires_coupon": false,
         "promo_price_brl": 108.15,
         "is_expired": false
@@ -59947,7 +59996,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 21.5,
+        "age_hours": 21.7,
         "requires_coupon": false,
         "promo_price_brl": 419.0,
         "is_expired": false
@@ -59972,7 +60021,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.9,
+        "age_hours": 23.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5080",
         "matched_name": "RTX 5080",
@@ -60010,7 +60059,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.8,
+        "age_hours": 32.0,
         "requires_coupon": false,
         "promo_price_brl": 67.89,
         "is_expired": false
@@ -60035,7 +60084,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.9,
+        "age_hours": 35.1,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -60074,7 +60123,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.0,
+        "age_hours": 35.2,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -60101,7 +60150,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.6,
+        "age_hours": 35.8,
         "requires_coupon": false,
         "promo_price_brl": 122.89,
         "is_expired": false
@@ -60126,7 +60175,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 42.5,
+        "age_hours": 42.7,
         "requires_coupon": false,
         "promo_price_brl": 236.72,
         "is_expired": false
@@ -60151,7 +60200,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 44.1,
+        "age_hours": 44.3,
         "requires_coupon": true,
         "promo_price_brl": 503.1,
         "is_expired": false
@@ -60176,7 +60225,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 46.6,
+        "age_hours": 46.8,
         "requires_coupon": false,
         "promo_price_brl": 228.09,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes",
@@ -64125,8 +64174,8 @@
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/prime-cosori-airfryer-testsieger-stiftung-warentest-heissluftfritteuse-2-kammern-85-liter-cosori-caf-r903-farbe-schwarz-gold-2890573",
-          "tested_ts": 1796625911.160158,
-          "updated_at": "2026-12-07 06:45:11"
+          "tested_ts": 1796626591.464753,
+          "updated_at": "2026-12-07 06:56:31"
         },
         "https://www.mydealz.de/share-deal/2890573": {
           "status": "untested",
@@ -64137,11 +64186,47 @@
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.mydealz.de/deals/prime-cosori-airfryer-testsieger-stiftung-warentest-heissluftfritteuse-2-kammern-85-liter-cosori-caf-r903-farbe-schwarz-gold-2890573",
-          "tested_ts": 1796625911.160158,
-          "updated_at": "2026-12-07 06:45:11"
+          "tested_ts": 1796626591.464753,
+          "updated_at": "2026-12-07 06:56:31"
+        },
+        "https://www.alternate.de/AMD/Ryzen-7-7700X3D-Prozessor/html/product/100210064": {
+          "status": "active",
+          "reason": "Confirmado em estoque na Loja por R$ 299.00 (sem depender de cupom)",
+          "source": "live_test",
+          "live_price": 299.0,
+          "stock_verified": true,
+          "coupon_status": "none",
+          "store_name": "Loja",
+          "final_url": "https://www.alternate.de/AMD/Ryzen-7-7700X3D-Prozessor/html/product/100210064",
+          "tested_ts": 1796626590.874003,
+          "updated_at": "2026-12-07 06:56:30"
+        },
+        "mydealz_de/2890577": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.mydealz.de/deals/cosori-airfryer-turbo-tower-pro-108l-dual-blaze-tech-pfas-freie-keramikbeschichtung-heissluftfritteuse-2630w-eissilber-2890577",
+          "tested_ts": 1796626591.6616328,
+          "updated_at": "2026-12-07 06:56:31"
+        },
+        "https://www.mydealz.de/share-deal/2890577": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.mydealz.de/deals/cosori-airfryer-turbo-tower-pro-108l-dual-blaze-tech-pfas-freie-keramikbeschichtung-heissluftfritteuse-2630w-eissilber-2890577",
+          "tested_ts": 1796626591.6616328,
+          "updated_at": "2026-12-07 06:56:31"
         }
       },
-      "updated_at": "2026-12-07 06:45:11",
+      "updated_at": "2026-12-07 06:56:31",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -64179,18 +64264,6 @@
           "sample_info": "Code: DEALSBF",
           "updated_at": "2026-11-30 23:08:43"
         },
-        "MEGADEAL": {
-          "store_key": null,
-          "store_name": "Lenovo",
-          "channels": [
-            "mydealz_de"
-          ],
-          "seen_count": 267,
-          "first_seen_ts": 1796021541.0,
-          "last_seen_ts": 1796021541.0,
-          "sample_info": "Code: MEGADEAL",
-          "updated_at": "2026-12-01 06:13:54"
-        },
         "CYBER": {
           "store_key": null,
           "store_name": "Lenovo",
@@ -64226,18 +64299,6 @@
           "last_seen_ts": 1796084404.0,
           "sample_info": "Code: 26CYBER150",
           "updated_at": "2026-12-02 10:10:10"
-        },
-        "CYBERDEAL": {
-          "store_key": null,
-          "store_name": "Lenovo",
-          "channels": [
-            "mydealz_de"
-          ],
-          "seen_count": 258,
-          "first_seen_ts": 1796021541.0,
-          "last_seen_ts": 1796021541.0,
-          "sample_info": "Code: CYBERDEAL",
-          "updated_at": "2026-12-02 06:49:50"
         },
         "5SPAREN": {
           "store_key": null,
@@ -64389,11 +64450,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 336,
+          "seen_count": 337,
           "first_seen_ts": 1796467168.0,
           "last_seen_ts": 1796467168.0,
           "sample_info": "Code: GESCHENK10",
-          "updated_at": "2026-12-07 06:45:09"
+          "updated_at": "2026-12-07 06:56:29"
         },
         "15% ÜBER TRADEIN (LABDOO)": {
           "store_key": null,
@@ -64401,11 +64462,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 147,
+          "seen_count": 148,
           "first_seen_ts": 1796543560.0,
           "last_seen_ts": 1796543560.0,
           "sample_info": "Code: 15% über TradeIn (Labdoo)",
-          "updated_at": "2026-12-07 06:45:09"
+          "updated_at": "2026-12-07 06:56:29"
         },
         "49% COUPON": {
           "store_key": "amazon",
