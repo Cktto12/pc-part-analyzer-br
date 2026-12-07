@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-07 16:50:05",
+  "updated_at": "2026-12-07 17:00:03",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -208,6 +208,57 @@
         {
           "date": "2026-12-07",
           "price": 306.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "rtx-4060",
+      "name": "RTX 4060",
+      "href": "https://www.alternate.de/ZOTAC/GeForce-RTX-4060-Twin-Edge-Generalüberholt-Grafikkarte/html/product/100203642",
+      "brand": "NVIDIA",
+      "arch": "Ada Lovelace",
+      "vram_gb": 8,
+      "memory_type": "GDDR6",
+      "bus_bits": 128,
+      "bandwidth_gbs": 272,
+      "fp16_tflops": 30.3,
+      "tdp_w": 115,
+      "price_brl": 338.0,
+      "regular_price_brl": 338.0,
+      "coupon_price_brl": null,
+      "installment_price_brl": 338.0,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/ZOTAC/GeForce-RTX-4060-Twin-Edge-Generalüberholt-Grafikkarte/html/product/100203642",
+      "offer_title": "ZOTAC GeForce RTX 4060 Twin Edge Generalüberholt, Grafikkarte",
+      "image": "https://www.alternate.de/p/200x200/2/4/ZOTAC_GeForce_RTX_4060_Twin_Edge_General_berholt__Grafikkarte@@100203642.jpg",
+      "hb_cb_score": 73,
+      "gaming_score": 2301,
+      "ai_score": 1923,
+      "local_inf_score": 2226,
+      "software_score": 5132,
+      "llm_8b_tok_s": 39.7,
+      "llm_14b_tok_s": 8.8,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 310.96,
+        "min_all_time": 338.0,
+        "min_90d": 338.0,
+        "avg_30d": 338.0,
+        "avg_90d": 338.0,
+        "median_180d": 338.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 27.04,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 338.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -41095,88 +41146,6 @@
       "coupon_label": null
     },
     {
-      "slug": "samsung-galaxy-a37-enterprise-edition-128gb",
-      "zoom_product_id": "",
-      "name": "Samsung Galaxy A37 5G 128GB Enterprise Edition",
-      "brand": "Samsung",
-      "line": "",
-      "category": "upper_mid",
-      "os": "Android",
-      "price_brl": 350.0,
-      "regular_price_brl": 439.0,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Samsung/Galaxy-A37-5G-128GB-Enterprise-Edition-Handy/html/product/100197805",
-      "image_url": "https://www.alternate.de/p/200x200/5/0/Samsung_Galaxy_A37_5G_128GB_Enterprise_Edition__Handy@@100197805.jpg",
-      "num_parcels": 1,
-      "total_parceled_brl": 350.0,
-      "soc_name": "Exynos 1480",
-      "soc_arch": "Xclipse 530 4nm",
-      "soc_nm": 4,
-      "soc_single_score": 40,
-      "soc_multi_score": 3450,
-      "soc_gpu_score": 1680,
-      "soc_antutu": 740000,
-      "soc_npu_tops": 11,
-      "soc_sustained_pct": 85,
-      "perf_score": 34,
-      "ram_gb": 6,
-      "storage_gb": 128,
-      "storage_type": "UFS 3.1",
-      "has_microsd": false,
-      "screen_inches": 6.7,
-      "screen_type": "AMOLED",
-      "screen_hz": 120,
-      "screen_res": "Full HD+ (2400x1080)",
-      "brightness_nits": 1200,
-      "is_oled": true,
-      "is_ltpo": false,
-      "display_score": 85,
-      "cam_main_mp": 50,
-      "cam_ultrawide_mp": 12,
-      "cam_front_mp": 32,
-      "cam_ois": true,
-      "cam_zoom_optical": 0,
-      "cam_video_max": "4K 30fps",
-      "camera_score": 70,
-      "battery_mah": 5000,
-      "charge_w": 45,
-      "wireless_charge_w": 0,
-      "battery_hours_sot": 10.0,
-      "charge_0_100_min": 62,
-      "battery_score": 61,
-      "has_5g": true,
-      "has_nfc": true,
-      "has_esim": false,
-      "ip_rating": "IP67",
-      "os_updates_years": 6,
-      "connectivity_score": 86,
-      "longevity_score": 73,
-      "price_stats": {
-        "target_price": 322.0,
-        "min_all_time": 350.0,
-        "min_90d": 350.0,
-        "avg_30d": 350.0,
-        "avg_90d": 350.0,
-        "median_180d": 350.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 28.0,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-07",
-          "price": 350.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "href": "https://www.alternate.de/Samsung/Galaxy-A37-5G-128GB-Enterprise-Edition-Handy/html/product/100197805",
-      "image": "https://www.alternate.de/p/200x200/5/0/Samsung_Galaxy_A37_5G_128GB_Enterprise_Edition__Handy@@100197805.jpg",
-      "coupon": null,
-      "coupon_label": null
-    },
-    {
       "slug": "samsung-galaxy-a37-256gb",
       "zoom_product_id": "",
       "name": "Samsung Galaxy A37 5G 256GB",
@@ -58294,8 +58263,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "16:50:07",
-    "last_sitewise_test_at": "2026-12-07 16:50:08",
+    "scanned_at": "17:00:06",
+    "last_sitewise_test_at": "2026-12-07 17:00:07",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -58323,7 +58292,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.0,
+        "age_hours": 45.1,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -58362,7 +58331,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.7,
+        "age_hours": 3.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -58401,7 +58370,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -58440,7 +58409,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.0,
+        "age_hours": 6.2,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -58486,7 +58455,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.2,
+        "age_hours": 3.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58503,6 +58472,44 @@
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
         "is_expired": true,
         "coupon_status": "unverified"
+      },
+      {
+        "post_id": "dealabs_fr/3480133",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Samsung",
+        "post_url": "https://www.dealabs.com/share-deal/3480133",
+        "timestamp": "2026-12-07T09:34:24+00:00",
+        "title": "Smartphone 6,9\" Samsung Galaxy Z Flip 8 - 12 Go RAM, 256 Go (via 100€ de remise PayPal + ODR 200€)",
+        "head_text": "Smartphone 6,9\" Samsung Galaxy Z Flip 8 - 12 Go RAM, 256 Go (via 100€ de remise PayPal + ODR 200€) 699.00 €",
+        "raw_text": "Smartphone 6,9\" Samsung Galaxy Z Flip 8 - 12 Go RAM, 256 Go (via 100€ de remise PayPal + ODR 200€) - Samsung - 699.00 €",
+        "price_brl": 699.0,
+        "raw_price_brl": 699.0,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3480133",
+        "coupon_url": null,
+        "deal_status": "expired",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 7.4,
+        "matched_kind": "smartphone",
+        "matched_slug": "samsung-galaxy-z-flip8-256gb",
+        "matched_name": "Samsung Galaxy Z Flip8 256GB",
+        "brand": "Samsung",
+        "hb_price_brl": 853.0,
+        "savings_vs_hb_brl": 154.0,
+        "item_specs": {
+          "brand": "Samsung",
+          "ram_gb": 12,
+          "storage_gb": 256
+        },
+        "requires_coupon": false,
+        "promo_price_brl": 699.0,
+        "is_expired": true,
+        "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na Samsung",
+        "coupon_status": "none"
       }
     ],
     "peripheral_deals": [],
@@ -58527,7 +58534,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.9,
+        "age_hours": 1.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58578,7 +58585,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.9,
+        "age_hours": 4.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58630,7 +58637,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.2,
+        "age_hours": 7.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58682,7 +58689,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.0,
+        "age_hours": 10.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58734,7 +58741,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.2,
+        "age_hours": 10.3,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58786,7 +58793,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.1,
+        "age_hours": 45.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -58891,7 +58898,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.9,
+        "age_hours": 1.1,
         "requires_coupon": false,
         "promo_price_brl": 19.0,
         "is_expired": false
@@ -58916,7 +58923,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.9,
+        "age_hours": 1.1,
         "requires_coupon": false,
         "promo_price_brl": 67.99,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -58942,7 +58949,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 1.7,
+        "age_hours": 1.9,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -58967,7 +58974,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.2,
+        "age_hours": 3.4,
         "requires_coupon": true,
         "promo_price_brl": 1010.8,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
@@ -58994,7 +59001,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.7,
+        "age_hours": 3.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -59033,7 +59040,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.9,
+        "age_hours": 4.1,
         "requires_coupon": false,
         "promo_price_brl": 89.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Carrefour",
@@ -59060,7 +59067,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.2,
         "requires_coupon": false,
         "promo_price_brl": 59.9,
         "is_expired": false
@@ -59085,7 +59092,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -59124,7 +59131,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.8,
+        "age_hours": 5.0,
         "requires_coupon": true,
         "promo_price_brl": 205.22,
         "is_expired": false
@@ -59149,7 +59156,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.0,
+        "age_hours": 6.2,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -59192,7 +59199,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.4,
+        "age_hours": 6.5,
         "requires_coupon": false,
         "promo_price_brl": 849.0,
         "is_expired": false
@@ -59217,7 +59224,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.5,
+        "age_hours": 6.6,
         "requires_coupon": false,
         "promo_price_brl": 549.0,
         "is_expired": false
@@ -59242,7 +59249,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.6,
+        "age_hours": 6.8,
         "requires_coupon": false,
         "promo_price_brl": 11.99,
         "is_expired": false
@@ -59267,11 +59274,38 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.2,
+        "age_hours": 7.4,
         "requires_coupon": false,
         "promo_price_brl": 109.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
         "is_expired": true,
+        "coupon_status": "none"
+      },
+      {
+        "post_id": "dealabs_fr/3480133",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Samsung",
+        "post_url": "https://www.dealabs.com/share-deal/3480133",
+        "timestamp": "2026-12-07T09:34:24+00:00",
+        "title": "Smartphone 6,9\" Samsung Galaxy Z Flip 8 - 12 Go RAM, 256 Go (via 100€ de remise PayPal + ODR 200€)",
+        "head_text": "Smartphone 6,9\" Samsung Galaxy Z Flip 8 - 12 Go RAM, 256 Go (via 100€ de remise PayPal + ODR 200€) 699.00 €",
+        "raw_text": "Smartphone 6,9\" Samsung Galaxy Z Flip 8 - 12 Go RAM, 256 Go (via 100€ de remise PayPal + ODR 200€) - Samsung - 699.00 €",
+        "price_brl": 699.0,
+        "raw_price_brl": 699.0,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3480133",
+        "coupon_url": null,
+        "deal_status": "expired",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 7.4,
+        "requires_coupon": false,
+        "promo_price_brl": 699.0,
+        "is_expired": true,
+        "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na Samsung",
         "coupon_status": "none"
       },
       {
@@ -59294,7 +59328,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 7.8,
+        "age_hours": 8.0,
         "requires_coupon": false,
         "promo_price_brl": 93.0,
         "is_expired": false
@@ -59319,7 +59353,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 8.6,
+        "age_hours": 8.8,
         "requires_coupon": false,
         "promo_price_brl": 44.95,
         "is_expired": false
@@ -59344,7 +59378,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.2,
+        "age_hours": 9.4,
         "requires_coupon": false,
         "promo_price_brl": 749.9,
         "is_expired": false
@@ -59369,7 +59403,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.0,
+        "age_hours": 10.2,
         "requires_coupon": false,
         "promo_price_brl": 219.99,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -59396,7 +59430,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.2,
+        "age_hours": 10.3,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -59423,7 +59457,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 18.3,
+        "age_hours": 18.5,
         "requires_coupon": false,
         "promo_price_brl": 1615.9,
         "is_expired": false
@@ -59448,7 +59482,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.9,
+        "age_hours": 21.1,
         "requires_coupon": false,
         "promo_price_brl": 70.81,
         "is_expired": false
@@ -59473,7 +59507,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.5,
+        "age_hours": 27.7,
         "requires_coupon": false,
         "promo_price_brl": 108.15,
         "is_expired": false
@@ -59498,7 +59532,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.6,
+        "age_hours": 31.8,
         "requires_coupon": false,
         "promo_price_brl": 419.0,
         "is_expired": false
@@ -59523,7 +59557,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.0,
+        "age_hours": 45.1,
         "matched_kind": "laptop",
         "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
         "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -59562,7 +59596,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.1,
+        "age_hours": 45.2,
         "requires_coupon": false,
         "promo_price_brl": 49.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -63813,9 +63847,33 @@
           "final_url": "https://apps.apple.com/app/id463557271?mt=8&pt=641466&ct=Sharing+deeplink",
           "tested_ts": 1796659265.5627005,
           "updated_at": "2026-12-07 16:01:05"
+        },
+        "dealabs_fr/3480133": {
+          "status": "expired",
+          "reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na Samsung",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Samsung",
+          "final_url": "https://www.dealabs.com/bons-plans/smartphone-69-samsung-galaxy-z-flip-8-12-go-ram-256-go-via-100eur-de-remise-paypal-odr-200eur-3480133",
+          "tested_ts": 1796662807.6896555,
+          "updated_at": "2026-12-07 17:00:07"
+        },
+        "https://www.dealabs.com/share-deal/3480133": {
+          "status": "expired",
+          "reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na Samsung",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Samsung",
+          "final_url": "https://www.dealabs.com/bons-plans/smartphone-69-samsung-galaxy-z-flip-8-12-go-ram-256-go-via-100eur-de-remise-paypal-odr-200eur-3480133",
+          "tested_ts": 1796662807.6896555,
+          "updated_at": "2026-12-07 17:00:07"
         }
       },
-      "updated_at": "2026-12-07 16:50:07",
+      "updated_at": "2026-12-07 17:00:07",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -63955,11 +64013,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 738,
+          "seen_count": 739,
           "first_seen_ts": 1796382007.0,
           "last_seen_ts": 1796647719.0,
           "sample_info": "Code: 12CSFR15",
-          "updated_at": "2026-12-07 16:50:07"
+          "updated_at": "2026-12-07 17:00:06"
         },
         "MYDEALZ39": {
           "store_key": null,
@@ -64075,11 +64133,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 83,
+          "seen_count": 84,
           "first_seen_ts": 1796632462.0,
           "last_seen_ts": 1796640441.0,
           "sample_info": "Code: JD10OFF",
-          "updated_at": "2026-12-07 16:50:07"
+          "updated_at": "2026-12-07 17:00:06"
         },
         "12CSDE15": {
           "store_key": null,
@@ -64087,11 +64145,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 32,
+          "seen_count": 33,
           "first_seen_ts": 1796644918.0,
           "last_seen_ts": 1796644918.0,
           "sample_info": "Code: 12CSDE15",
-          "updated_at": "2026-12-07 16:50:07"
+          "updated_at": "2026-12-07 17:00:06"
         },
         "MYDEALZ25": {
           "store_key": null,
@@ -64099,11 +64157,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 25,
+          "seen_count": 26,
           "first_seen_ts": 1796649016.0,
           "last_seen_ts": 1796649016.0,
           "sample_info": "Code: MYDEALZ25",
-          "updated_at": "2026-12-07 16:50:07"
+          "updated_at": "2026-12-07 17:00:06"
         },
         "5AM3AD": {
           "store_key": null,
@@ -64111,11 +64169,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 22,
+          "seen_count": 23,
           "first_seen_ts": 1796650675.0,
           "last_seen_ts": 1796650675.0,
           "sample_info": "Code: 5AM3AD",
-          "updated_at": "2026-12-07 16:50:07"
+          "updated_at": "2026-12-07 17:00:06"
         },
         "MTSPAR-75FZG": {
           "store_key": null,
@@ -64123,11 +64181,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 12,
+          "seen_count": 13,
           "first_seen_ts": 1796656134.0,
           "last_seen_ts": 1796656134.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-07 16:50:07"
+          "updated_at": "2026-12-07 17:00:06"
         }
       }
     }
