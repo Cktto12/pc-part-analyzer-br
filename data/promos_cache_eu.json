@@ -1,15 +1,54 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "07:06:24",
-  "last_sitewise_test_at": "2026-12-07 07:06:24",
+  "scanned_at": "07:15:25",
+  "last_sitewise_test_at": "2026-12-07 07:15:27",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 3,
+  "matched_count": 4,
   "matched_deals": [
+    {
+      "post_id": "dealabs_fr/3479982",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3479982",
+      "timestamp": "2026-12-07T07:08:16+00:00",
+      "title": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad",
+      "head_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad 115.77 €",
+      "raw_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad - AliExpress - 115.77 €",
+      "price_brl": 115.77,
+      "raw_price_brl": 115.77,
+      "discount_applied": 0.0,
+      "coupon_code": "FRCS15",
+      "coupon_info": "Code: FRCS15",
+      "buy_url": "https://www.dealabs.com/share-deal/3479982",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-7-5700x",
+      "matched_name": "Ryzen 7 5700X",
+      "hb_price_brl": 199.9,
+      "savings_vs_hb_brl": 84.13,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM4",
+        "ddr": "DDR4"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 115.77,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "mydealz_de/2890280",
       "channel_id": "mydealz_de",
@@ -30,7 +69,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.4,
+      "age_hours": 17.6,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -68,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.2,
+      "age_hours": 35.4,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -107,12 +146,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.2,
+      "age_hours": 23.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
-      "hb_price_brl": 1949.0,
-      "savings_vs_hb_brl": -549.41,
+      "hb_price_brl": 1978.0,
+      "savings_vs_hb_brl": -520.41,
       "item_specs": {
         "brand": "NVIDIA",
         "vram_gb": 16
@@ -150,7 +189,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.3,
+      "age_hours": 0.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -202,7 +241,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.4,
+      "age_hours": 0.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -254,7 +293,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.4,
+      "age_hours": 35.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -306,7 +345,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.0,
+      "age_hours": 47.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -392,6 +431,45 @@
   ],
   "recent_feed": [
     {
+      "post_id": "dealabs_fr/3479982",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3479982",
+      "timestamp": "2026-12-07T07:08:16+00:00",
+      "title": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad",
+      "head_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad 115.77 €",
+      "raw_text": "[Via Scalapay] Processeur AMD Ryzen 7 5700X - 8 cœurs, 16 threads, boost 4.6GHz, 32Mo L3, AM4, sans ventirad - AliExpress - 115.77 €",
+      "price_brl": 115.77,
+      "raw_price_brl": 115.77,
+      "discount_applied": 0.0,
+      "coupon_code": "FRCS15",
+      "coupon_info": "Code: FRCS15",
+      "buy_url": "https://www.dealabs.com/share-deal/3479982",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-7-5700x",
+      "matched_name": "Ryzen 7 5700X",
+      "hb_price_brl": 199.9,
+      "savings_vs_hb_brl": 84.13,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM4",
+        "ddr": "DDR4"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 115.77,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "mydealz_de/2890577",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -411,7 +489,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.3,
+      "age_hours": 0.5,
       "requires_coupon": false,
       "promo_price_brl": 219.99,
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -438,7 +516,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.4,
+      "age_hours": 0.6,
       "requires_coupon": false,
       "promo_price_brl": 99.98,
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -465,7 +543,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.8,
       "requires_coupon": false,
       "promo_price_brl": 1615.9,
       "is_expired": false
@@ -490,7 +568,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.2,
+      "age_hours": 11.4,
       "requires_coupon": false,
       "promo_price_brl": 70.81,
       "is_expired": false
@@ -515,7 +593,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.4,
+      "age_hours": 17.6,
       "matched_kind": "gpu",
       "matched_slug": "rx-9060-xt-16gb",
       "matched_name": "RX 9060 XT 16GB",
@@ -553,7 +631,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 17.8,
+      "age_hours": 17.9,
       "requires_coupon": false,
       "promo_price_brl": 108.15,
       "is_expired": false
@@ -578,7 +656,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.9,
+      "age_hours": 22.0,
       "requires_coupon": false,
       "promo_price_brl": 419.0,
       "is_expired": false
@@ -603,12 +681,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.2,
+      "age_hours": 23.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
-      "hb_price_brl": 1949.0,
-      "savings_vs_hb_brl": -549.41,
+      "hb_price_brl": 1978.0,
+      "savings_vs_hb_brl": -520.41,
       "item_specs": {
         "brand": "NVIDIA",
         "vram_gb": 16
@@ -641,7 +719,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.1,
+      "age_hours": 32.3,
       "requires_coupon": false,
       "promo_price_brl": 67.89,
       "is_expired": false
@@ -666,7 +744,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.2,
+      "age_hours": 35.4,
       "matched_kind": "laptop",
       "matched_slug": "omen-hyperx-omen-15-ga0179ng-gaming-notebook",
       "matched_name": "OMEN HyperX OMEN 15-ga0179ng, Gaming-Notebook",
@@ -705,7 +783,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.4,
+      "age_hours": 35.5,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Carrefour",
@@ -732,7 +810,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.0,
+      "age_hours": 36.1,
       "requires_coupon": false,
       "promo_price_brl": 122.89,
       "is_expired": false
@@ -757,7 +835,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.9,
+      "age_hours": 43.1,
       "requires_coupon": false,
       "promo_price_brl": 236.72,
       "is_expired": false
@@ -782,7 +860,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 44.4,
+      "age_hours": 44.6,
       "requires_coupon": true,
       "promo_price_brl": 503.1,
       "is_expired": false
@@ -807,7 +885,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.0,
+      "age_hours": 47.1,
       "requires_coupon": false,
       "promo_price_brl": 228.09,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes",
@@ -4756,8 +4834,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/prime-cosori-airfryer-testsieger-stiftung-warentest-heissluftfritteuse-2-kammern-85-liter-cosori-caf-r903-farbe-schwarz-gold-2890573",
-        "tested_ts": 1796626591.464753,
-        "updated_at": "2026-12-07 06:56:31"
+        "tested_ts": 1796627727.1869948,
+        "updated_at": "2026-12-07 07:15:27"
       },
       "https://www.mydealz.de/share-deal/2890573": {
         "status": "untested",
@@ -4768,8 +4846,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/prime-cosori-airfryer-testsieger-stiftung-warentest-heissluftfritteuse-2-kammern-85-liter-cosori-caf-r903-farbe-schwarz-gold-2890573",
-        "tested_ts": 1796626591.464753,
-        "updated_at": "2026-12-07 06:56:31"
+        "tested_ts": 1796627727.1869948,
+        "updated_at": "2026-12-07 07:15:27"
       },
       "https://www.alternate.de/AMD/Ryzen-7-7700X3D-Prozessor/html/product/100210064": {
         "status": "active",
@@ -4792,8 +4870,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/cosori-airfryer-turbo-tower-pro-108l-dual-blaze-tech-pfas-freie-keramikbeschichtung-heissluftfritteuse-2630w-eissilber-2890577",
-        "tested_ts": 1796626591.6616328,
-        "updated_at": "2026-12-07 06:56:31"
+        "tested_ts": 1796627727.1191707,
+        "updated_at": "2026-12-07 07:15:27"
       },
       "https://www.mydealz.de/share-deal/2890577": {
         "status": "untested",
@@ -4804,11 +4882,35 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/cosori-airfryer-turbo-tower-pro-108l-dual-blaze-tech-pfas-freie-keramikbeschichtung-heissluftfritteuse-2630w-eissilber-2890577",
-        "tested_ts": 1796626591.6616328,
-        "updated_at": "2026-12-07 06:56:31"
+        "tested_ts": 1796627727.1191707,
+        "updated_at": "2026-12-07 07:15:27"
+      },
+      "dealabs_fr/3479982": {
+        "status": "untested",
+        "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "AliExpress",
+        "final_url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-5700x-8-coeurs-16-threads-boost-46ghz-32mo-l3-am4-sans-ventirad-3479982",
+        "tested_ts": 1796627727.1659174,
+        "updated_at": "2026-12-07 07:15:27"
+      },
+      "https://www.dealabs.com/share-deal/3479982": {
+        "status": "untested",
+        "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "AliExpress",
+        "final_url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-5700x-8-coeurs-16-threads-boost-46ghz-32mo-l3-am4-sans-ventirad-3479982",
+        "tested_ts": 1796627727.1659174,
+        "updated_at": "2026-12-07 07:15:27"
       }
     },
-    "updated_at": "2026-12-07 07:06:24",
+    "updated_at": "2026-12-07 07:15:27",
     "group_coupons": {
       "DEBF40": {
         "store_key": null,
@@ -5032,11 +5134,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 338,
+        "seen_count": 339,
         "first_seen_ts": 1796467168.0,
         "last_seen_ts": 1796467168.0,
         "sample_info": "Code: GESCHENK10",
-        "updated_at": "2026-12-07 07:06:24"
+        "updated_at": "2026-12-07 07:15:25"
       },
       "15% ÜBER TRADEIN (LABDOO)": {
         "store_key": null,
@@ -5044,11 +5146,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 149,
+        "seen_count": 150,
         "first_seen_ts": 1796543560.0,
         "last_seen_ts": 1796543560.0,
         "sample_info": "Code: 15% über TradeIn (Labdoo)",
-        "updated_at": "2026-12-07 07:06:24"
+        "updated_at": "2026-12-07 07:15:25"
       },
       "49% COUPON": {
         "store_key": "amazon",
@@ -5061,6 +5163,18 @@
         "last_seen_ts": 1796615552.0,
         "sample_info": "Code: 49% Coupon",
         "updated_at": "2026-12-07 06:25:20"
+      },
+      "FRCS15": {
+        "store_key": null,
+        "store_name": "AliExpress",
+        "channels": [
+          "dealabs_fr"
+        ],
+        "seen_count": 1,
+        "first_seen_ts": 1796627296.0,
+        "last_seen_ts": 1796627296.0,
+        "sample_info": "Code: FRCS15",
+        "updated_at": "2026-12-07 07:15:25"
       }
     }
   }
