@@ -515,14 +515,14 @@
       "reason": "Grupo/Canal @iskandarsouza avisou: 'KFMELI ACABOU\nKFMELI ACABOU\nKFMELI ACABOU...'",
       "source": "channel_report",
       "reported_ts": 1796670265.0,
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "EDIT": {
       "status": "expired",
       "reason": "Grupo/Canal @nerdofertas avisou: '➡️ Crucial SSD NVMe P510 2TB Gen5, até 10.000 MB/s, SSD PCIe 5.0 M.2 2280\n➡️ Cru...'",
       "source": "channel_report",
       "reported_ts": 1796757767.0,
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     }
   },
   "deals": {
@@ -871,8 +871,8 @@
       "coupon_status": "none",
       "store_name": "Gigantec",
       "final_url": "https://www.gigantec.com.br/processador-amd-ryzen-9-7950x3d-am5-4-2ghz-5-7ghz-max-turbo-144mb-com-video-s-cooler-100-100000908wof.html",
-      "tested_ts": 1796762743.5493698,
-      "updated_at": "2026-12-08 20:45:43"
+      "tested_ts": 1796763255.0306046,
+      "updated_at": "2026-12-08 20:54:15"
     },
     "IskandarSouza/203342": {
       "status": "untested",
@@ -28831,7 +28831,7 @@
       "reason": "Post tachado (riscado) como encerrado/esgotado no canal",
       "source": "channel_report",
       "tested_ts": 1796757734.0,
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "superofertasbr/38043": {
       "status": "out_of_stock",
@@ -29235,9 +29235,33 @@
       "final_url": "https://www.amazon.com.br/dp/B0DXQ9XTN8?m=A1ZZFT5FULY4LN&th=1&linkCode=sl2&tag=grupoferta-20&linkId=257a4d2a9b44115169b9f667ad9c4128&ref_=as_li_ss_tl&ascsubtag=srctok-070ec9decfd99f44&btn_type=ss&btn_ref=srctok-070ec9decfd99f44",
       "tested_ts": 1796762738.3697963,
       "updated_at": "2026-12-08 20:45:38"
+    },
+    "pechinchou/244872": {
+      "status": "untested",
+      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "unverified",
+      "store_name": "Amazon BR",
+      "final_url": "https://www.amazon.com.br/dp/B0D519XS9K?tag=parceiropechi-20",
+      "tested_ts": 1796763254.137702,
+      "updated_at": "2026-12-08 20:54:14"
+    },
+    "https://pechin.co/114924": {
+      "status": "untested",
+      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "unverified",
+      "store_name": "Amazon BR",
+      "final_url": "https://www.amazon.com.br/dp/B0D519XS9K?tag=parceiropechi-20",
+      "tested_ts": 1796763254.137702,
+      "updated_at": "2026-12-08 20:54:14"
     }
   },
-  "updated_at": "2026-12-08 20:45:45",
+  "updated_at": "2026-12-08 20:54:15",
   "group_coupons": {
     "IMPERDIVEL30": {
       "store_key": "amazon",
@@ -29272,11 +29296,11 @@
         "benchpromos",
         "ofertasadrenaline"
       ],
-      "seen_count": 46556,
+      "seen_count": 46557,
       "first_seen_ts": 1795697729.0,
       "last_seen_ts": 1796590800.0,
       "sample_info": "Use cupom: 25IMPERDIVEL ou resgate no anúncio",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CASADINHO": {
       "store_key": "kabum",
@@ -29885,11 +29909,11 @@
         "pechinchou",
         "peperaiohardware"
       ],
-      "seen_count": 2657,
+      "seen_count": 2663,
       "first_seen_ts": 1795701640.0,
       "last_seen_ts": 1796758132.0,
       "sample_info": "Cupom: INFLU300",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "BLACKAE2": {
       "store_key": null,
@@ -29935,11 +29959,11 @@
         "benchpromos",
         "promobebe"
       ],
-      "seen_count": 1904,
+      "seen_count": 1905,
       "first_seen_ts": 1795704773.0,
       "last_seen_ts": 1796758132.0,
       "sample_info": "Cupom Magalu",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MELIOFF35": {
       "store_key": "mercado-livre",
@@ -30326,11 +30350,11 @@
         "ofertasadrenaline",
         "nerdofertas"
       ],
-      "seen_count": 10361,
+      "seen_count": 10373,
       "first_seen_ts": 1795740219.0,
       "last_seen_ts": 1796757730.0,
       "sample_info": "R$ 161 com cupom: ESQUENTA",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "IFPX4CDQ": {
       "store_key": null,
@@ -30368,11 +30392,11 @@
         "pechinchou",
         "peperaiohardware"
       ],
-      "seen_count": 190,
+      "seen_count": 191,
       "first_seen_ts": 1795743247.0,
       "last_seen_ts": 1796758132.0,
       "sample_info": "Cupom Magalu",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "BLACKAFF11": {
       "store_key": null,
@@ -30701,11 +30725,11 @@
       "channels": [
         "pechinchou"
       ],
-      "seen_count": 412,
+      "seen_count": 413,
       "first_seen_ts": 1795876668.0,
       "last_seen_ts": 1796762120.0,
       "sample_info": "➡ Cupom: PECHINCHOU",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "BLACKAE12": {
       "store_key": null,
@@ -30846,20 +30870,6 @@
       "last_seen_ts": 1796741748.0,
       "sample_info": "➡ Cupom: MELISUPERCLUB",
       "updated_at": "2026-12-08 16:04:54"
-    },
-    "LEVEAGORA30": {
-      "store_key": "mercado-livre",
-      "store_name": "Mercado Livre",
-      "channels": [
-        "pechinchou",
-        "nerdofertas",
-        "promobebe"
-      ],
-      "seen_count": 88,
-      "first_seen_ts": 1795960069.0,
-      "last_seen_ts": 1796158100.0,
-      "sample_info": "Cupom: AGORAOUNUNCA ou LEVEAGORA30 ou MAISOFERTA",
-      "updated_at": "2026-12-02 03:04:23"
     },
     "TORCIDA50": {
       "store_key": "amazon",
@@ -31136,18 +31146,6 @@
       "last_seen_ts": 1796511789.0,
       "sample_info": "Cupom: MUNDOINFANTIL",
       "updated_at": "2026-12-06 01:29:54"
-    },
-    "C0M3C0U200": {
-      "store_key": "shopee",
-      "store_name": "Shopee",
-      "channels": [
-        "pechinchou"
-      ],
-      "seen_count": 7,
-      "first_seen_ts": 1796158196.0,
-      "last_seen_ts": 1796158196.0,
-      "sample_info": "1º Resgate Cupom aqui:",
-      "updated_at": "2026-12-01 21:34:01"
     },
     "MENGO20": {
       "store_key": null,
@@ -31522,11 +31520,11 @@
         "iskandarsouza",
         "promobebe"
       ],
-      "seen_count": 2519,
+      "seen_count": 2522,
       "first_seen_ts": 1796221605.0,
       "last_seen_ts": 1796757961.0,
       "sample_info": "Cupom:  LIBRETX55X3D + TDP6 + moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "LIBRETXNVME": {
       "store_key": null,
@@ -31694,11 +31692,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 232,
+      "seen_count": 233,
       "first_seen_ts": 1796231451.0,
       "last_seen_ts": 1796672332.0,
       "sample_info": "Cupom: S2VTP2GY0CPH + IFPUZUQ6 ou TDP2 + 682 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CUPOMFULL20": {
       "store_key": "magazine-luiza",
@@ -33140,11 +33138,11 @@
         "promobebe",
         "iskandarsouza"
       ],
-      "seen_count": 3326,
+      "seen_count": 3341,
       "first_seen_ts": 1796418207.0,
       "last_seen_ts": 1796761070.0,
       "sample_info": "VOLTOU O CUPOM DE 10% OFF EM PLACAS DE VÍDEO NA KABUM",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "SAMSUNG": {
       "store_key": "amazon",
@@ -33580,11 +33578,11 @@
       "channels": [
         "ofertasadrenaline"
       ],
-      "seen_count": 376,
+      "seen_count": 377,
       "first_seen_ts": 1796499179.0,
       "last_seen_ts": 1796750299.0,
       "sample_info": "Com cupom ESQUENTA12DO12",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MELIZA": {
       "store_key": "mercado-livre",
@@ -33768,11 +33766,11 @@
       "channels": [
         "peperaiohardware"
       ],
-      "seen_count": 709,
+      "seen_count": 710,
       "first_seen_ts": 1796560056.0,
       "last_seen_ts": 1796606369.0,
       "sample_info": "Use cupom: OFFSEMPREML",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "QUEROPROMOS25": {
       "store_key": "mercado-livre",
@@ -33860,11 +33858,11 @@
         "pechinchou",
         "escolhasegura"
       ],
-      "seen_count": 272,
+      "seen_count": 273,
       "first_seen_ts": 1796577830.0,
       "last_seen_ts": 1796755064.0,
       "sample_info": "Use o cupom ESPORTES",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "GAMES15OFF": {
       "store_key": "amazon",
@@ -34023,11 +34021,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 311,
+      "seen_count": 313,
       "first_seen_ts": 1796612503.0,
       "last_seen_ts": 1796745544.0,
       "sample_info": "🥇 Moedas:",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "56XLIBRETX": {
       "store_key": null,
@@ -34035,11 +34033,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 311,
+      "seen_count": 313,
       "first_seen_ts": 1796612503.0,
       "last_seen_ts": 1796745544.0,
       "sample_info": "🥇 Moedas:",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "TDP5": {
       "store_key": null,
@@ -34050,11 +34048,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 802,
+      "seen_count": 807,
       "first_seen_ts": 1796612503.0,
       "last_seen_ts": 1796759438.0,
       "sample_info": "🥇 Moedas:",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "TDP6": {
       "store_key": null,
@@ -34063,11 +34061,11 @@
         "iskandarsouza",
         "pechinchou"
       ],
-      "seen_count": 1017,
+      "seen_count": 1023,
       "first_seen_ts": 1796612566.0,
       "last_seen_ts": 1796757961.0,
-      "sample_info": "Cupom: 97XLIBRETX ou LIBRETX97X + TDP6 + moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "sample_info": "Cupom:  LIBRETX55X3D + TDP6 + moedas no APP",
+      "updated_at": "2026-12-08 20:54:13"
     },
     "97XLIBRETX": {
       "store_key": null,
@@ -34076,11 +34074,11 @@
         "iskandarsouza",
         "promobebe"
       ],
-      "seen_count": 464,
+      "seen_count": 467,
       "first_seen_ts": 1796612596.0,
       "last_seen_ts": 1796757865.0,
       "sample_info": "Cupom: 97XLIBRETX ou LIBRETX97X + TDP6 + moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "LIBRETX97X": {
       "store_key": null,
@@ -34088,11 +34086,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 461,
+      "seen_count": 464,
       "first_seen_ts": 1796612596.0,
       "last_seen_ts": 1796757865.0,
       "sample_info": "Cupom: 97XLIBRETX ou LIBRETX97X + TDP6 + moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "LIBRETX1T": {
       "store_key": null,
@@ -34131,11 +34129,11 @@
         "benchpromos",
         "escolhasegura"
       ],
-      "seen_count": 5522,
+      "seen_count": 5548,
       "first_seen_ts": 1796612773.0,
       "last_seen_ts": 1796759473.0,
-      "sample_info": "R$ 228 com cupom: TDP2 + Moedas no App",
-      "updated_at": "2026-12-08 20:45:36"
+      "sample_info": "Cupom: BRGH001 + TDP2 + 54 moedas no APP",
+      "updated_at": "2026-12-08 20:54:13"
     },
     "BRGH001": {
       "store_key": null,
@@ -34144,11 +34142,11 @@
         "iskandarsouza",
         "peperaiohardware"
       ],
-      "seen_count": 584,
+      "seen_count": 587,
       "first_seen_ts": 1796612815.0,
       "last_seen_ts": 1796690778.0,
       "sample_info": "Cupom: BRGH001 + TDP2 + 54 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "IFPPG74M": {
       "store_key": null,
@@ -34157,11 +34155,11 @@
         "iskandarsouza",
         "promobebe"
       ],
-      "seen_count": 445,
+      "seen_count": 448,
       "first_seen_ts": 1796612978.0,
       "last_seen_ts": 1796745087.0,
       "sample_info": "Cupom: O9PFVTSE54O1 + IFPPG74M ou TDP3 + 766 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "TDP3": {
       "store_key": null,
@@ -34173,11 +34171,11 @@
         "peperaiohardware",
         "benchpromos"
       ],
-      "seen_count": 1532,
+      "seen_count": 1540,
       "first_seen_ts": 1796612978.0,
       "last_seen_ts": 1796761900.0,
       "sample_info": "💰 Valor: R$ 527 + 121 moedas",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "IFPUZUQ6": {
       "store_key": null,
@@ -34188,11 +34186,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 1171,
+      "seen_count": 1176,
       "first_seen_ts": 1796612978.0,
       "last_seen_ts": 1796741399.0,
       "sample_info": "Cupom: IFPUZUQ6 ou TDP2 + 113 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "IFPWYXQR": {
       "store_key": null,
@@ -34203,11 +34201,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 1382,
+      "seen_count": 1387,
       "first_seen_ts": 1796612978.0,
       "last_seen_ts": 1796733685.0,
       "sample_info": "Cupom: TDP2 ou IFPWYXQR + 394 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "TDP1": {
       "store_key": null,
@@ -34218,11 +34216,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 4455,
+      "seen_count": 4475,
       "first_seen_ts": 1796612978.0,
       "last_seen_ts": 1796745347.0,
       "sample_info": "Cupom: TDP1 + Moedas no app",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "IFPNVSEZ": {
       "store_key": null,
@@ -34232,11 +34230,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 1052,
+      "seen_count": 1058,
       "first_seen_ts": 1796613026.0,
       "last_seen_ts": 1796745213.0,
       "sample_info": "💰 Valor: R$ 241 + 83 Moedas",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "VN01PS": {
       "store_key": null,
@@ -34309,11 +34307,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 668,
+      "seen_count": 671,
       "first_seen_ts": 1796613411.0,
       "last_seen_ts": 1796700203.0,
       "sample_info": "🤑 Valor: (441 Moedas) R$650,11",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "23SZL7R07P25": {
       "store_key": null,
@@ -34352,11 +34350,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 1359,
+      "seen_count": 1363,
       "first_seen_ts": 1796614389.0,
       "last_seen_ts": 1796700879.0,
-      "sample_info": "Cupom: TDP1 ou IFPS38KE + 348 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "sample_info": "Cupom: TDP1 ou ENTRENO ou IFPS38KE + Moedas no app",
+      "updated_at": "2026-12-08 20:54:13"
     },
     "3FE31385GMSN": {
       "store_key": null,
@@ -34393,11 +34391,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 1008,
+      "seen_count": 1015,
       "first_seen_ts": 1796615128.0,
       "last_seen_ts": 1796745347.0,
       "sample_info": "Cupom: IFP5YI3V ou TDP1 + Moedas no app",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "ENTRENO": {
       "store_key": null,
@@ -34406,11 +34404,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 319,
+      "seen_count": 320,
       "first_seen_ts": 1796615804.0,
       "last_seen_ts": 1796615809.0,
       "sample_info": "Cupom: TDP1 ou ENTRENO ou IFPS38KE + Moedas no app",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "O9PFVTSE54O1": {
       "store_key": null,
@@ -34420,11 +34418,11 @@
         "promobebe",
         "iskandarsouza"
       ],
-      "seen_count": 379,
+      "seen_count": 380,
       "first_seen_ts": 1796617030.0,
       "last_seen_ts": 1796676897.0,
       "sample_info": "Cupom: O9PFVTSE54O1 + IFPPG74M ou TDP3 + 766 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "NATALFELIZ": {
       "store_key": "amazon",
@@ -34533,11 +34531,11 @@
         "peperaiohardware",
         "escolhasegura"
       ],
-      "seen_count": 150,
+      "seen_count": 151,
       "first_seen_ts": 1796643928.0,
       "last_seen_ts": 1796760483.0,
       "sample_info": "➡ Cupom: CURTENATAL",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "ELFO150": {
       "store_key": "magazine-luiza",
@@ -34548,11 +34546,11 @@
         "promobebe",
         "iskandarsouza"
       ],
-      "seen_count": 257,
+      "seen_count": 258,
       "first_seen_ts": 1796644998.0,
       "last_seen_ts": 1796645494.0,
       "sample_info": "Cupom:ELFO150",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "OFERTATECHCASA": {
       "store_key": "mercado-livre",
@@ -34567,11 +34565,11 @@
         "escolhasegura",
         "benchpromos"
       ],
-      "seen_count": 2041,
+      "seen_count": 2047,
       "first_seen_ts": 1796644956.0,
       "last_seen_ts": 1796674161.0,
       "sample_info": "Cupom: OFERTATECHCASA",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "SEUNATAL": {
       "store_key": "amazon",
@@ -34585,11 +34583,11 @@
         "ofertasadrenaline",
         "escolhasegura"
       ],
-      "seen_count": 2295,
+      "seen_count": 2307,
       "first_seen_ts": 1796645292.0,
       "last_seen_ts": 1796752097.0,
       "sample_info": "Cupom Amazon",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "N3KD": {
       "store_key": "shopee",
@@ -34643,11 +34641,11 @@
         "escolhasegura",
         "promobebe"
       ],
-      "seen_count": 280,
+      "seen_count": 284,
       "first_seen_ts": 1796646338.0,
       "last_seen_ts": 1796762585.0,
       "sample_info": "Com cupom CASANATAL40 no APP da Amazon!",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "APROVEITA50": {
       "store_key": "amazon",
@@ -34767,11 +34765,11 @@
         "promobebe",
         "nerdofertas"
       ],
-      "seen_count": 367,
+      "seen_count": 368,
       "first_seen_ts": 1796649172.0,
       "last_seen_ts": 1796747695.0,
       "sample_info": "Com cupom ACELERA45",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "ALONG98WQ": {
       "store_key": null,
@@ -34821,11 +34819,11 @@
         "iskandarsouza",
         "benchpromos"
       ],
-      "seen_count": 1601,
+      "seen_count": 1610,
       "first_seen_ts": 1796650034.0,
       "last_seen_ts": 1796694626.0,
       "sample_info": "Cupom: PROMOMELI",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "LOOKDODIA": {
       "store_key": "mercado-livre",
@@ -34920,11 +34918,11 @@
       "channels": [
         "ofertasadrenaline"
       ],
-      "seen_count": 209,
+      "seen_count": 210,
       "first_seen_ts": 1796650973.0,
       "last_seen_ts": 1796650973.0,
       "sample_info": "Com cupom 57XLIBRETX + TDP5 + Moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CUPOMDIAPOTES": {
       "store_key": "magazine-luiza",
@@ -34950,11 +34948,11 @@
         "peperaiohardware",
         "pechinchou"
       ],
-      "seen_count": 855,
+      "seen_count": 858,
       "first_seen_ts": 1796652221.0,
       "last_seen_ts": 1796653193.0,
-      "sample_info": "Cupom: NATALINA12",
-      "updated_at": "2026-12-08 20:45:36"
+      "sample_info": "➡ Cupom: NATALINA12",
+      "updated_at": "2026-12-08 20:54:13"
     },
     "PROMOOLLIE": {
       "store_key": "amazon",
@@ -35056,11 +35054,11 @@
         "pechinchou",
         "escolhasegura"
       ],
-      "seen_count": 848,
+      "seen_count": 851,
       "first_seen_ts": 1796659516.0,
       "last_seen_ts": 1796663290.0,
       "sample_info": "Cupom: FERIAS20",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "ACABA": {
       "store_key": "mercado-livre",
@@ -35094,11 +35092,11 @@
       "channels": [
         "pechinchou"
       ],
-      "seen_count": 25,
+      "seen_count": 26,
       "first_seen_ts": 1796660149.0,
       "last_seen_ts": 1796760401.0,
       "sample_info": "➡ Cupom: 15OFF12DO12",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CASUAL30": {
       "store_key": null,
@@ -35122,11 +35120,11 @@
         "promobebe",
         "iskandarsouza"
       ],
-      "seen_count": 103,
+      "seen_count": 104,
       "first_seen_ts": 1796663081.0,
       "last_seen_ts": 1796760192.0,
       "sample_info": "🪙 Cupom: 10ZINHO",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MOVEIS100": {
       "store_key": "mercado-livre",
@@ -35147,11 +35145,11 @@
         "ofertasadrenaline",
         "promobebe"
       ],
-      "seen_count": 192,
+      "seen_count": 193,
       "first_seen_ts": 1796664747.0,
       "last_seen_ts": 1796678983.0,
       "sample_info": "Com cupom MORDIDA600",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "LINGUICA1": {
       "store_key": null,
@@ -35183,11 +35181,11 @@
       "channels": [
         "ofertasadrenaline"
       ],
-      "seen_count": 185,
+      "seen_count": 186,
       "first_seen_ts": 1796664910.0,
       "last_seen_ts": 1796664910.0,
       "sample_info": "Com cupom CPU16OFF",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "KFMELI": {
       "store_key": "mercado-livre",
@@ -35202,11 +35200,11 @@
         "escolhasegura",
         "iskandarsouza"
       ],
-      "seen_count": 1221,
+      "seen_count": 1224,
       "first_seen_ts": 1796666478.0,
       "last_seen_ts": 1796681078.0,
       "sample_info": "Cupom: KFMELI",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MELI4J": {
       "store_key": "mercado-livre",
@@ -35236,11 +35234,11 @@
         "escolhasegura",
         "pechinchou"
       ],
-      "seen_count": 1944,
+      "seen_count": 1945,
       "first_seen_ts": 1796666478.0,
       "last_seen_ts": 1796690446.0,
       "sample_info": "Cupom: 02MELI",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "VIRADA120": {
       "store_key": "magazine-luiza",
@@ -35264,11 +35262,11 @@
         "iskandarsouza",
         "benchpromos"
       ],
-      "seen_count": 958,
+      "seen_count": 963,
       "first_seen_ts": 1796667325.0,
       "last_seen_ts": 1796669051.0,
       "sample_info": "Cupom: PAYDAY150",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "VOLI5OFF": {
       "store_key": null,
@@ -35316,11 +35314,11 @@
         "iskandarsouza",
         "ofertasadrenaline"
       ],
-      "seen_count": 526,
+      "seen_count": 527,
       "first_seen_ts": 1796672830.0,
       "last_seen_ts": 1796685102.0,
       "sample_info": "Com cupom GARANTEJA e pagando no PIX!",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "LIBRETX57X": {
       "store_key": null,
@@ -35328,11 +35326,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 177,
+      "seen_count": 179,
       "first_seen_ts": 1796673307.0,
       "last_seen_ts": 1796759438.0,
       "sample_info": "Cupom: LIBRETX57X + TDP5 + 1.410 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "FUT20": {
       "store_key": null,
@@ -35356,11 +35354,11 @@
         "pechinchou",
         "benchpromos"
       ],
-      "seen_count": 938,
+      "seen_count": 942,
       "first_seen_ts": 1796673782.0,
       "last_seen_ts": 1796679132.0,
-      "sample_info": "R$ 2128 com cupom: HOHOHO220 no app",
-      "updated_at": "2026-12-08 20:45:36"
+      "sample_info": "R$ 3089 com cupom: HOHOHO220 no app",
+      "updated_at": "2026-12-08 20:54:13"
     },
     "C0Y01L": {
       "store_key": null,
@@ -35370,11 +35368,11 @@
         "promobebe",
         "peperaiohardware"
       ],
-      "seen_count": 127,
+      "seen_count": 128,
       "first_seen_ts": 1796674387.0,
       "last_seen_ts": 1796744925.0,
       "sample_info": "💰 Valor: R$ 134 + 540 moedas",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CONTROLEZAO": {
       "store_key": "kabum",
@@ -35411,11 +35409,11 @@
         "nerdofertas",
         "ofertasadrenaline"
       ],
-      "seen_count": 878,
+      "seen_count": 882,
       "first_seen_ts": 1796675177.0,
       "last_seen_ts": 1796686644.0,
       "sample_info": "Com cupom NINJANELES e pagando no PIX!",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "DEZNOAIR": {
       "store_key": "kabum",
@@ -35454,11 +35452,11 @@
         "pechinchou",
         "ofertasadrenaline"
       ],
-      "seen_count": 3155,
+      "seen_count": 3171,
       "first_seen_ts": 1796680996.0,
       "last_seen_ts": 1796683432.0,
       "sample_info": "Cupom: PRESENTE320",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "P8QC54R2R6C4": {
       "store_key": null,
@@ -35540,11 +35538,11 @@
         "iskandarsouza",
         "promobebe"
       ],
-      "seen_count": 127,
+      "seen_count": 128,
       "first_seen_ts": 1796696545.0,
       "last_seen_ts": 1796696904.0,
       "sample_info": "💰 Valor: R$ 264 + 521 moedas",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MELIXY": {
       "store_key": "mercado-livre",
@@ -35566,11 +35564,11 @@
       "channels": [
         "benchpromos"
       ],
-      "seen_count": 121,
+      "seen_count": 122,
       "first_seen_ts": 1796699878.0,
       "last_seen_ts": 1796699878.0,
       "sample_info": "Cupom: PRESENTEAPP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "SSDPROMO": {
       "store_key": "kabum",
@@ -35621,11 +35619,11 @@
         "promobebe",
         "iskandarsouza"
       ],
-      "seen_count": 134,
+      "seen_count": 135,
       "first_seen_ts": 1796731232.0,
       "last_seen_ts": 1796736302.0,
       "sample_info": "Cupom: MELIIY",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "OFFPRATECHCASA": {
       "store_key": "mercado-livre",
@@ -35638,11 +35636,11 @@
         "pechinchou",
         "escolhasegura"
       ],
-      "seen_count": 699,
+      "seen_count": 705,
       "first_seen_ts": 1796731956.0,
       "last_seen_ts": 1796752295.0,
       "sample_info": "R$ 265 com cupom: OFFPRATECHCASA",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "TDP8": {
       "store_key": null,
@@ -35689,11 +35687,11 @@
         "iskandarsouza",
         "ofertasadrenaline"
       ],
-      "seen_count": 421,
+      "seen_count": 423,
       "first_seen_ts": 1796733299.0,
       "last_seen_ts": 1796748487.0,
       "sample_info": "Cupom: INTELPROMO",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MELIIS": {
       "store_key": "mercado-livre",
@@ -35719,11 +35717,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 196,
+      "seen_count": 199,
       "first_seen_ts": 1796733863.0,
       "last_seen_ts": 1796737727.0,
       "sample_info": "Cupom: DEZEMBROSH0AF",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CUPOMDIANATAL": {
       "store_key": null,
@@ -35795,11 +35793,11 @@
         "pechinchou",
         "ofertasadrenaline"
       ],
-      "seen_count": 102,
+      "seen_count": 104,
       "first_seen_ts": 1796742009.0,
       "last_seen_ts": 1796745714.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "3U4M0MU1T0": {
       "store_key": "shopee",
@@ -35810,11 +35808,11 @@
         "babyofertas",
         "promobebe"
       ],
-      "seen_count": 94,
+      "seen_count": 95,
       "first_seen_ts": 1796742035.0,
       "last_seen_ts": 1796742073.0,
       "sample_info": "Cupom Shopee",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "AVH2K7": {
       "store_key": null,
@@ -35822,11 +35820,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 32,
+      "seen_count": 33,
       "first_seen_ts": 1796745087.0,
       "last_seen_ts": 1796745087.0,
       "sample_info": "Cupom: AVH2K7 + IFPPG74M ou TDP3 + 97 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "BUMELI": {
       "store_key": "mercado-livre",
@@ -35837,11 +35835,11 @@
         "promobebe",
         "escolhasegura"
       ],
-      "seen_count": 68,
+      "seen_count": 70,
       "first_seen_ts": 1796745629.0,
       "last_seen_ts": 1796752295.0,
       "sample_info": "Cupom Mercado Livre",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "15OFFWATCH": {
       "store_key": "mercado-livre",
@@ -35876,11 +35874,11 @@
         "promobebe",
         "babyofertas"
       ],
-      "seen_count": 69,
+      "seen_count": 71,
       "first_seen_ts": 1796748322.0,
       "last_seen_ts": 1796748322.0,
       "sample_info": "🚨 Cupom Shopee! para: ESPORTES E LAZER",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "AMIGOLENOVO": {
       "store_key": null,
@@ -35888,11 +35886,11 @@
       "channels": [
         "benchpromos"
       ],
-      "seen_count": 25,
+      "seen_count": 26,
       "first_seen_ts": 1796749140.0,
       "last_seen_ts": 1796749140.0,
       "sample_info": "Cupom: AMIGOLENOVO",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "GELOU10": {
       "store_key": "kabum",
@@ -35915,11 +35913,11 @@
         "babyofertas",
         "promobebe"
       ],
-      "seen_count": 50,
+      "seen_count": 52,
       "first_seen_ts": 1796752954.0,
       "last_seen_ts": 1796752958.0,
       "sample_info": "🚨 Cupom Shopee! para: GIFT CARD GOOGLE PLAY",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CUPOMESCOVA10": {
       "store_key": "magazine-luiza",
@@ -35929,11 +35927,11 @@
         "promobebe",
         "pechinchou"
       ],
-      "seen_count": 29,
+      "seen_count": 30,
       "first_seen_ts": 1796753141.0,
       "last_seen_ts": 1796755087.0,
       "sample_info": "Cupom: CUPOMESCOVA10",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MELIUM": {
       "store_key": "mercado-livre",
@@ -35946,11 +35944,11 @@
         "pechinchou",
         "promobebe"
       ],
-      "seen_count": 244,
+      "seen_count": 256,
       "first_seen_ts": 1796752855.0,
       "last_seen_ts": 1796756707.0,
-      "sample_info": "Novos Cupons no Mercado Livre",
-      "updated_at": "2026-12-08 20:45:36"
+      "sample_info": "Cupom Mercado Livre",
+      "updated_at": "2026-12-08 20:54:13"
     },
     "ETMELI": {
       "store_key": "mercado-livre",
@@ -35961,11 +35959,11 @@
         "pechinchou",
         "promobebe"
       ],
-      "seen_count": 57,
+      "seen_count": 59,
       "first_seen_ts": 1796752855.0,
       "last_seen_ts": 1796760378.0,
-      "sample_info": "Novos Cupons no Mercado Livre",
-      "updated_at": "2026-12-08 20:45:36"
+      "sample_info": "Cupom Mercado Livre",
+      "updated_at": "2026-12-08 20:54:13"
     },
     "VIP10": {
       "store_key": null,
@@ -35987,11 +35985,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 25,
+      "seen_count": 26,
       "first_seen_ts": 1796755135.0,
       "last_seen_ts": 1796755135.0,
       "sample_info": "Cupom: LU200",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "OFERTAESPECIAL": {
       "store_key": "mercado-livre",
@@ -36012,11 +36010,11 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 24,
+      "seen_count": 25,
       "first_seen_ts": 1796756594.0,
       "last_seen_ts": 1796757598.0,
       "sample_info": "Cupom: LASTCHANCE",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "JOGONAMAO": {
       "store_key": "kabum",
@@ -36029,11 +36027,11 @@
         "ofertasadrenaline",
         "iskandarsouza"
       ],
-      "seen_count": 169,
+      "seen_count": 179,
       "first_seen_ts": 1796756760.0,
       "last_seen_ts": 1796760210.0,
       "sample_info": "Cupom Kabum 50% OFF em Jogos selecionados",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "MODAPRIME20": {
       "store_key": "amazon",
@@ -36054,11 +36052,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 10,
+      "seen_count": 11,
       "first_seen_ts": 1796757961.0,
       "last_seen_ts": 1796757961.0,
       "sample_info": "Cupom:  LIBRETX55X3D + TDP6 ou IFPW97S1 + 2.061 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "CLASSICO50": {
       "store_key": "shopee",
@@ -36069,11 +36067,11 @@
         "babyofertas",
         "promobebe"
       ],
-      "seen_count": 30,
+      "seen_count": 34,
       "first_seen_ts": 1796759359.0,
       "last_seen_ts": 1796759925.0,
       "sample_info": "Cupom Shopee !",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "IFPG6ZUP": {
       "store_key": null,
@@ -36081,11 +36079,11 @@
       "channels": [
         "iskandarsouza"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "first_seen_ts": 1796759438.0,
       "last_seen_ts": 1796759438.0,
       "sample_info": "Cupom: LIBRETX57X + TDP5 ou IFPG6ZUP + 1.394 moedas no APP",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "NUUGOTY": {
       "store_key": null,
@@ -36094,24 +36092,25 @@
         "nerdofertas",
         "promobebe"
       ],
-      "seen_count": 10,
+      "seen_count": 11,
       "first_seen_ts": 1796760360.0,
       "last_seen_ts": 1796760364.0,
       "sample_info": "Cupom: NUUGOTY",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     },
     "BAYER": {
       "store_key": "amazon",
       "store_name": "Amazon BR",
       "channels": [
         "ofertasdospequenos",
-        "babyofertas"
+        "babyofertas",
+        "promobebe"
       ],
-      "seen_count": 2,
+      "seen_count": 5,
       "first_seen_ts": 1796762576.0,
-      "last_seen_ts": 1796762576.0,
+      "last_seen_ts": 1796762882.0,
       "sample_info": "Cupom: BAYER",
-      "updated_at": "2026-12-08 20:45:36"
+      "updated_at": "2026-12-08 20:54:13"
     }
   }
 }
