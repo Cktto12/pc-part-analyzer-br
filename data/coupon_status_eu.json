@@ -4603,28 +4603,28 @@
       "updated_at": "2026-12-08 09:31:30"
     },
     "dealabs_fr/3480860": {
-      "status": "untested",
-      "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+      "status": "expired",
+      "reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na AliExpress",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "AliExpress",
       "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-am5-version-tray-sans-ventirad-via-scalapay-3480860",
-      "tested_ts": 1796725495.5848978,
-      "updated_at": "2026-12-08 10:24:55"
+      "tested_ts": 1796726467.9595225,
+      "updated_at": "2026-12-08 10:41:07"
     },
     "https://www.dealabs.com/share-deal/3480860": {
-      "status": "untested",
-      "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+      "status": "expired",
+      "reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na AliExpress",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "AliExpress",
       "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-am5-version-tray-sans-ventirad-via-scalapay-3480860",
-      "tested_ts": 1796725495.5848978,
-      "updated_at": "2026-12-08 10:24:55"
+      "tested_ts": 1796726467.9595225,
+      "updated_at": "2026-12-08 10:41:07"
     },
     "mydealz_de/2891300": {
       "status": "out_of_stock",
@@ -4719,8 +4719,8 @@
       "coupon_status": "unverified",
       "store_name": "EU Shop",
       "final_url": "https://www.dealabs.com/bons-plans/airfryer-severin-s-fry-duo-stack-fr-2468-11l-3480915",
-      "tested_ts": 1796725495.5472023,
-      "updated_at": "2026-12-08 10:24:55"
+      "tested_ts": 1796726467.8830621,
+      "updated_at": "2026-12-08 10:41:07"
     },
     "https://www.dealabs.com/share-deal/3480915": {
       "status": "untested",
@@ -4731,8 +4731,8 @@
       "coupon_status": "unverified",
       "store_name": "EU Shop",
       "final_url": "https://www.dealabs.com/bons-plans/airfryer-severin-s-fry-duo-stack-fr-2468-11l-3480915",
-      "tested_ts": 1796725495.5472023,
-      "updated_at": "2026-12-08 10:24:55"
+      "tested_ts": 1796726467.8830621,
+      "updated_at": "2026-12-08 10:41:07"
     },
     "mydealz_de/2890944": {
       "status": "out_of_stock",
@@ -4767,8 +4767,8 @@
       "coupon_status": "unverified",
       "store_name": "AliExpress",
       "final_url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-5-5600-6-coeurs-12-threads-boost-44ghz-32mo-l3-am4-ddr4-sans-ventirad-3480952",
-      "tested_ts": 1796725495.3669882,
-      "updated_at": "2026-12-08 10:24:55"
+      "tested_ts": 1796726468.3978293,
+      "updated_at": "2026-12-08 10:41:08"
     },
     "https://www.dealabs.com/share-deal/3480952": {
       "status": "untested",
@@ -4779,8 +4779,8 @@
       "coupon_status": "unverified",
       "store_name": "AliExpress",
       "final_url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-5-5600-6-coeurs-12-threads-boost-44ghz-32mo-l3-am4-ddr4-sans-ventirad-3480952",
-      "tested_ts": 1796725495.3669882,
-      "updated_at": "2026-12-08 10:24:55"
+      "tested_ts": 1796726468.3978293,
+      "updated_at": "2026-12-08 10:41:08"
     },
     "mydealz_de/2891369": {
       "status": "out_of_stock",
@@ -4901,9 +4901,21 @@
       "final_url": "https://apps.apple.com/app/id463557271?mt=8&pt=641466&ct=Sharing+deeplink",
       "tested_ts": 1796724637.0993347,
       "updated_at": "2026-12-08 10:10:37"
+    },
+    "https://www.alternate.de/Intel/Core-i5-12400-Prozessor/html/product/1800922": {
+      "status": "active",
+      "reason": "Confirmado em estoque na Loja por R$ 147.90 (sem depender de cupom)",
+      "source": "live_test",
+      "live_price": 147.9,
+      "stock_verified": true,
+      "coupon_status": "none",
+      "store_name": "Loja",
+      "final_url": "https://www.alternate.de/Intel/Core-i5-12400-Prozessor/html/product/1800922",
+      "tested_ts": 1796726466.9376264,
+      "updated_at": "2026-12-08 10:41:06"
     }
   },
-  "updated_at": "2026-12-08 10:30:35",
+  "updated_at": "2026-12-08 10:41:08",
   "group_coupons": {
     "DEBF40": {
       "store_key": null,
@@ -5007,11 +5019,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 857,
+      "seen_count": 858,
       "first_seen_ts": 1796382007.0,
       "last_seen_ts": 1796647719.0,
       "sample_info": "Code: 12CSFR15",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "MYDEALZ39": {
       "store_key": null,
@@ -5127,11 +5139,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 202,
+      "seen_count": 203,
       "first_seen_ts": 1796632462.0,
       "last_seen_ts": 1796640441.0,
       "sample_info": "Code: JD10OFF",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "12CSDE15": {
       "store_key": null,
@@ -5139,11 +5151,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 151,
+      "seen_count": 152,
       "first_seen_ts": 1796644918.0,
       "last_seen_ts": 1796644918.0,
       "sample_info": "Code: 12CSDE15",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "MYDEALZ25": {
       "store_key": null,
@@ -5151,11 +5163,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 144,
+      "seen_count": 145,
       "first_seen_ts": 1796649016.0,
       "last_seen_ts": 1796649016.0,
       "sample_info": "Code: MYDEALZ25",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "5AM3AD": {
       "store_key": null,
@@ -5163,11 +5175,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 141,
+      "seen_count": 142,
       "first_seen_ts": 1796650675.0,
       "last_seen_ts": 1796650675.0,
       "sample_info": "Code: 5AM3AD",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "MTSPAR-75FZG": {
       "store_key": null,
@@ -5175,11 +5187,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 131,
+      "seen_count": 132,
       "first_seen_ts": 1796656134.0,
       "last_seen_ts": 1796656134.0,
       "sample_info": "Code: MTSPAR-75FZG",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "FRCS39": {
       "store_key": null,
@@ -5187,11 +5199,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 17,
+      "seen_count": 18,
       "first_seen_ts": 1796665439.0,
       "last_seen_ts": 1796717519.0,
       "sample_info": "Code: FRCS39",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "FRCS15 / 12CSFR15": {
       "store_key": null,
@@ -5199,11 +5211,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 95,
+      "seen_count": 96,
       "first_seen_ts": 1796627296.0,
       "last_seen_ts": 1796627296.0,
       "sample_info": "Code: FRCS15 / 12CSFR15",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "WOW11": {
       "store_key": null,
@@ -5211,11 +5223,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 89,
+      "seen_count": 90,
       "first_seen_ts": 1796676058.0,
       "last_seen_ts": 1796676058.0,
       "sample_info": "Code: WOW11",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "COSORIDEAL": {
       "store_key": null,
@@ -5223,11 +5235,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 88,
+      "seen_count": 89,
       "first_seen_ts": 1796676897.0,
       "last_seen_ts": 1796676897.0,
       "sample_info": "Code: cosorideal",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "12CSDE25": {
       "store_key": null,
@@ -5235,11 +5247,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 78,
+      "seen_count": 79,
       "first_seen_ts": 1796649342.0,
       "last_seen_ts": 1796649342.0,
       "sample_info": "Code: 12CSDE25",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "DECS15": {
       "store_key": null,
@@ -5247,11 +5259,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 26,
+      "seen_count": 27,
       "first_seen_ts": 1796711977.0,
       "last_seen_ts": 1796711977.0,
       "sample_info": "Code: DECS15",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "FRCS39 / 12CSFR39": {
       "store_key": null,
@@ -5259,11 +5271,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 22,
+      "seen_count": 23,
       "first_seen_ts": 1796714528.0,
       "last_seen_ts": 1796714528.0,
       "sample_info": "Code: FRCS39 / 12CSFR39",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "25XMAS": {
       "store_key": null,
@@ -5271,11 +5283,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 14,
+      "seen_count": 15,
       "first_seen_ts": 1796718674.0,
       "last_seen_ts": 1796718674.0,
       "sample_info": "Code: 25xmas",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "12CSFR10": {
       "store_key": null,
@@ -5283,11 +5295,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 19,
+      "seen_count": 21,
       "first_seen_ts": 1796721014.0,
       "last_seen_ts": 1796721182.0,
       "sample_info": "Code: 12CSFR10",
-      "updated_at": "2026-12-08 10:30:35"
+      "updated_at": "2026-12-08 10:41:05"
     },
     "NWECS39": {
       "store_key": null,
