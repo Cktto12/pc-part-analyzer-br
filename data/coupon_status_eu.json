@@ -4999,16 +4999,16 @@
       "updated_at": "2026-12-08 12:25:14"
     },
     "https://www.alternate.de/Intel/Core-i5-14400-Prozessor/html/product/100030186": {
-      "status": "out_of_stock",
-      "reason": "Produto esgotado / indisponível na loja",
+      "status": "active",
+      "reason": "Confirmado em estoque na Loja por R$ 167.90 (sem depender de cupom)",
       "source": "live_test",
-      "live_price": null,
-      "stock_verified": false,
-      "coupon_status": null,
+      "live_price": 167.9,
+      "stock_verified": true,
+      "coupon_status": "none",
       "store_name": "Loja",
       "final_url": "https://www.alternate.de/Intel/Core-i5-14400-Prozessor/html/product/100030186",
-      "tested_ts": 1796745957.3437676,
-      "updated_at": "2026-12-08 16:05:57"
+      "tested_ts": 1796746599.7975497,
+      "updated_at": "2026-12-08 16:16:39"
     },
     "https://www.alternate.de/Intel/Core-Ultra-5-245KF-Prozessor/html/product/100077078": {
       "status": "active",
@@ -5031,8 +5031,8 @@
       "coupon_status": null,
       "store_name": "Loja",
       "final_url": "https://www.alternate.de/Intel/Core-i5-14600KF-Prozessor/html/product/100009808",
-      "tested_ts": 1796745958.4215593,
-      "updated_at": "2026-12-08 16:05:58"
+      "tested_ts": 1796746600.6882296,
+      "updated_at": "2026-12-08 16:16:40"
     },
     "mydealz_de/2891523": {
       "status": "out_of_stock",
@@ -5091,8 +5091,8 @@
       "coupon_status": "none",
       "store_name": "Carrefour",
       "final_url": "https://www.dealabs.com/bons-plans/multicuiseur-airfryer-cookeo-3481229",
-      "tested_ts": 1796745397.9845278,
-      "updated_at": "2026-12-08 15:56:37"
+      "tested_ts": 1796746601.9857538,
+      "updated_at": "2026-12-08 16:16:41"
     },
     "https://www.dealabs.com/share-deal/3481229": {
       "status": "untested",
@@ -5103,8 +5103,8 @@
       "coupon_status": "none",
       "store_name": "Carrefour",
       "final_url": "https://www.dealabs.com/bons-plans/multicuiseur-airfryer-cookeo-3481229",
-      "tested_ts": 1796745397.9845278,
-      "updated_at": "2026-12-08 15:56:37"
+      "tested_ts": 1796746601.9857538,
+      "updated_at": "2026-12-08 16:16:41"
     },
     "dealabs_fr/3481264": {
       "status": "untested",
@@ -5115,8 +5115,8 @@
       "coupon_status": "none",
       "store_name": "Alternate",
       "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
-      "tested_ts": 1796745960.0736063,
-      "updated_at": "2026-12-08 16:06:00"
+      "tested_ts": 1796746601.294506,
+      "updated_at": "2026-12-08 16:16:41"
     },
     "https://www.dealabs.com/share-deal/3481264": {
       "status": "untested",
@@ -5127,11 +5127,35 @@
       "coupon_status": "none",
       "store_name": "Alternate",
       "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
-      "tested_ts": 1796745960.0736063,
-      "updated_at": "2026-12-08 16:06:00"
+      "tested_ts": 1796746601.294506,
+      "updated_at": "2026-12-08 16:16:41"
+    },
+    "dealabs_fr/3480964": {
+      "status": "expired",
+      "reason": "Oferta antiga (6.6h) sem confirmação de estoque ativo na Magasins U",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "none",
+      "store_name": "Magasins U",
+      "final_url": "https://www.dealabs.com/bons-plans/smartphone-69-apple-iphone-18-pro-max-ram-12-go-256-go-bordeaux-local-via-3258eur-en-bon-dachat-3480964",
+      "tested_ts": 1796746602.592661,
+      "updated_at": "2026-12-08 16:16:42"
+    },
+    "https://www.dealabs.com/share-deal/3480964": {
+      "status": "expired",
+      "reason": "Oferta antiga (6.6h) sem confirmação de estoque ativo na Magasins U",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "none",
+      "store_name": "Magasins U",
+      "final_url": "https://www.dealabs.com/bons-plans/smartphone-69-apple-iphone-18-pro-max-ram-12-go-256-go-bordeaux-local-via-3258eur-en-bon-dachat-3480964",
+      "tested_ts": 1796746602.592661,
+      "updated_at": "2026-12-08 16:16:42"
     }
   },
-  "updated_at": "2026-12-08 16:06:00",
+  "updated_at": "2026-12-08 16:16:42",
   "group_coupons": {
     "DEBF40": {
       "store_key": null,
@@ -5211,11 +5235,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 894,
+      "seen_count": 895,
       "first_seen_ts": 1796382007.0,
       "last_seen_ts": 1796647719.0,
       "sample_info": "Code: 12CSFR15",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "MYDEALZ39": {
       "store_key": null,
@@ -5331,11 +5355,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 239,
+      "seen_count": 240,
       "first_seen_ts": 1796632462.0,
       "last_seen_ts": 1796640441.0,
       "sample_info": "Code: JD10OFF",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "12CSDE15": {
       "store_key": null,
@@ -5343,11 +5367,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 188,
+      "seen_count": 189,
       "first_seen_ts": 1796644918.0,
       "last_seen_ts": 1796644918.0,
       "sample_info": "Code: 12CSDE15",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "MYDEALZ25": {
       "store_key": null,
@@ -5355,11 +5379,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 181,
+      "seen_count": 182,
       "first_seen_ts": 1796649016.0,
       "last_seen_ts": 1796649016.0,
       "sample_info": "Code: MYDEALZ25",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "5AM3AD": {
       "store_key": null,
@@ -5367,11 +5391,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 178,
+      "seen_count": 179,
       "first_seen_ts": 1796650675.0,
       "last_seen_ts": 1796650675.0,
       "sample_info": "Code: 5AM3AD",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "MTSPAR-75FZG": {
       "store_key": null,
@@ -5379,11 +5403,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 168,
+      "seen_count": 169,
       "first_seen_ts": 1796656134.0,
       "last_seen_ts": 1796656134.0,
       "sample_info": "Code: MTSPAR-75FZG",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "FRCS39": {
       "store_key": null,
@@ -5391,11 +5415,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 76,
+      "seen_count": 78,
       "first_seen_ts": 1796665439.0,
       "last_seen_ts": 1796733836.0,
       "sample_info": "Code: FRCS39",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "FRCS15 / 12CSFR15": {
       "store_key": null,
@@ -5403,11 +5427,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 125,
+      "seen_count": 126,
       "first_seen_ts": 1796627296.0,
       "last_seen_ts": 1796627296.0,
       "sample_info": "Code: FRCS15 / 12CSFR15",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "WOW11": {
       "store_key": null,
@@ -5415,11 +5439,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 126,
+      "seen_count": 127,
       "first_seen_ts": 1796676058.0,
       "last_seen_ts": 1796676058.0,
       "sample_info": "Code: WOW11",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "COSORIDEAL": {
       "store_key": null,
@@ -5427,11 +5451,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 125,
+      "seen_count": 126,
       "first_seen_ts": 1796676897.0,
       "last_seen_ts": 1796676897.0,
       "sample_info": "Code: cosorideal",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "12CSDE25": {
       "store_key": null,
@@ -5451,11 +5475,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 63,
+      "seen_count": 64,
       "first_seen_ts": 1796711977.0,
       "last_seen_ts": 1796711977.0,
       "sample_info": "Code: DECS15",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "FRCS39 / 12CSFR39": {
       "store_key": null,
@@ -5463,11 +5487,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 59,
+      "seen_count": 60,
       "first_seen_ts": 1796714528.0,
       "last_seen_ts": 1796714528.0,
       "sample_info": "Code: FRCS39 / 12CSFR39",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "25XMAS": {
       "store_key": null,
@@ -5475,11 +5499,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 51,
+      "seen_count": 52,
       "first_seen_ts": 1796718674.0,
       "last_seen_ts": 1796718674.0,
       "sample_info": "Code: 25xmas",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "12CSFR10": {
       "store_key": null,
@@ -5487,11 +5511,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 93,
+      "seen_count": 95,
       "first_seen_ts": 1796721014.0,
       "last_seen_ts": 1796721182.0,
       "sample_info": "Code: 12CSFR10",
-      "updated_at": "2026-12-08 16:05:56"
+      "updated_at": "2026-12-08 16:16:38"
     },
     "NWECS39": {
       "store_key": null,
