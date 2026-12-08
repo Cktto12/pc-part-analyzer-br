@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-08 00:16:03",
+  "updated_at": "2026-12-08 00:24:20",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -62092,53 +62092,15 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "00:16:05",
-    "last_sitewise_test_at": "2026-12-08 00:16:05",
+    "scanned_at": "00:24:22",
+    "last_sitewise_test_at": "2026-12-08 00:24:24",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
       "chollometro_es"
     ],
-    "matched_count": 9,
+    "matched_count": 8,
     "matched_deals": [
-      {
-        "post_id": "mydealz_de/2891213",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Amazon BR",
-        "post_url": "https://www.mydealz.de/share-deal/2891213",
-        "timestamp": "2026-12-07T23:27:03+00:00",
-        "title": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz)",
-        "head_text": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz) 869.99 €",
-        "raw_text": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz) - Amazon - 869.99 €",
-        "price_brl": 869.99,
-        "raw_price_brl": 1069.0,
-        "discount_applied": 199.01,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2891213",
-        "coupon_url": null,
-        "deal_status": "out_of_stock",
-        "stock_verified": false,
-        "region_id": "eu",
-        "age_hours": 0.8,
-        "matched_kind": "gpu",
-        "matched_slug": "rx-9070-xt",
-        "matched_name": "RX 9070 XT",
-        "hb_price_brl": 899.0,
-        "savings_vs_hb_brl": 29.01,
-        "item_specs": {
-          "brand": "AMD",
-          "vram_gb": 16
-        },
-        "is_conditional_voucher": false,
-        "requires_coupon": true,
-        "promo_price_brl": 869.99,
-        "is_expired": true,
-        "is_coupon_expired": false,
-        "coupon_status": "unverified",
-        "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
-      },
       {
         "post_id": "dealabs_fr/3480754",
         "channel_id": "dealabs_fr",
@@ -62159,7 +62121,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.7,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-8gb",
         "matched_name": "RX 9060 XT 8GB",
@@ -62197,7 +62159,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.1,
+        "age_hours": 11.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -62236,7 +62198,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.1,
+        "age_hours": 2.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-gre",
         "matched_name": "RX 9070 GRE",
@@ -62274,7 +62236,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.3,
+        "age_hours": 4.4,
         "matched_kind": "mobo",
         "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
         "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -62317,7 +62279,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -62356,7 +62318,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.5,
+        "age_hours": 13.6,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -62399,7 +62361,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.5,
+        "age_hours": 11.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -62438,7 +62400,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.3,
+        "age_hours": 5.4,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070",
         "matched_name": "RX 9070",
@@ -62479,7 +62441,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.6,
+        "age_hours": 3.7,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -62516,7 +62478,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.6,
+        "age_hours": 10.8,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -62554,7 +62516,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.7,
+        "age_hours": 14.8,
         "matched_kind": "smartphone",
         "matched_slug": "samsung-galaxy-z-flip8-256gb",
         "matched_name": "Samsung Galaxy Z Flip8 256GB",
@@ -62595,7 +62557,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.4,
+        "age_hours": 3.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -62646,7 +62608,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.2,
         "misc_category": "diapers",
         "misc_specs": {
           "brand": "Pampers",
@@ -62698,7 +62660,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.0,
+        "age_hours": 6.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -62749,7 +62711,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.3,
+        "age_hours": 8.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -62800,7 +62762,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.3,
+        "age_hours": 11.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -62852,7 +62814,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.7,
+        "age_hours": 14.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -62904,7 +62866,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.5,
+        "age_hours": 17.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -62956,7 +62918,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.6,
+        "age_hours": 17.7,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -63061,7 +63023,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.7,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-8gb",
         "matched_name": "RX 9060 XT 8GB",
@@ -63078,44 +63040,6 @@
         "is_coupon_expired": false,
         "coupon_status": "none",
         "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
-      },
-      {
-        "post_id": "mydealz_de/2891213",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "Amazon BR",
-        "post_url": "https://www.mydealz.de/share-deal/2891213",
-        "timestamp": "2026-12-07T23:27:03+00:00",
-        "title": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz)",
-        "head_text": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz) 869.99 €",
-        "raw_text": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz) - Amazon - 869.99 €",
-        "price_brl": 869.99,
-        "raw_price_brl": 1069.0,
-        "discount_applied": 199.01,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.mydealz.de/share-deal/2891213",
-        "coupon_url": null,
-        "deal_status": "out_of_stock",
-        "stock_verified": false,
-        "region_id": "eu",
-        "age_hours": 0.8,
-        "matched_kind": "gpu",
-        "matched_slug": "rx-9070-xt",
-        "matched_name": "RX 9070 XT",
-        "hb_price_brl": 899.0,
-        "savings_vs_hb_brl": 29.01,
-        "item_specs": {
-          "brand": "AMD",
-          "vram_gb": 16
-        },
-        "is_conditional_voucher": false,
-        "requires_coupon": true,
-        "promo_price_brl": 869.99,
-        "is_expired": true,
-        "is_coupon_expired": false,
-        "coupon_status": "unverified",
-        "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
       },
       {
         "post_id": "mydealz_de/2891188",
@@ -63137,7 +63061,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.1,
+        "age_hours": 2.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070-gre",
         "matched_name": "RX 9070 GRE",
@@ -63175,7 +63099,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.4,
+        "age_hours": 3.5,
         "requires_coupon": true,
         "promo_price_brl": 85.0,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -63201,7 +63125,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 3.6,
+        "age_hours": 3.7,
         "requires_coupon": true,
         "promo_price_brl": 728.91,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -63227,7 +63151,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.0,
+        "age_hours": 4.2,
         "requires_coupon": false,
         "promo_price_brl": 5.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -63254,7 +63178,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 4.3,
+        "age_hours": 4.4,
         "matched_kind": "mobo",
         "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
         "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -63297,7 +63221,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.3,
+        "age_hours": 5.4,
         "requires_coupon": false,
         "promo_price_brl": 87.9,
         "is_expired": false
@@ -63322,7 +63246,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.3,
+        "age_hours": 5.4,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070",
         "matched_name": "RX 9070",
@@ -63360,7 +63284,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 6.0,
+        "age_hours": 6.1,
         "requires_coupon": false,
         "promo_price_brl": 99.0,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -63386,7 +63310,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 8.3,
+        "age_hours": 8.5,
         "requires_coupon": false,
         "promo_price_brl": 19.0,
         "is_expired": false
@@ -63411,7 +63335,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.3,
+        "age_hours": 8.5,
         "requires_coupon": false,
         "promo_price_brl": 67.99,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -63437,7 +63361,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.1,
+        "age_hours": 9.3,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -63462,7 +63386,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.6,
+        "age_hours": 9.7,
         "requires_coupon": false,
         "promo_price_brl": 14.24,
         "is_expired": false
@@ -63487,7 +63411,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 10.6,
+        "age_hours": 10.8,
         "requires_coupon": true,
         "promo_price_brl": 1010.8,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Back Market",
@@ -63514,7 +63438,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.0,
+        "age_hours": 11.1,
         "requires_coupon": true,
         "promo_price_brl": 265.28,
         "is_expired": false
@@ -63539,7 +63463,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.1,
+        "age_hours": 11.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -63578,7 +63502,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.3,
+        "age_hours": 11.5,
         "requires_coupon": false,
         "promo_price_brl": 89.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Carrefour",
@@ -63605,7 +63529,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.5,
+        "age_hours": 11.6,
         "requires_coupon": false,
         "promo_price_brl": 59.9,
         "is_expired": false
@@ -63630,7 +63554,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.5,
+        "age_hours": 11.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -63669,7 +63593,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 12.2,
+        "age_hours": 12.4,
         "requires_coupon": true,
         "promo_price_brl": 199.94,
         "is_expired": false
@@ -63694,7 +63618,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.5,
+        "age_hours": 13.6,
         "matched_kind": "mobo",
         "matched_slug": "mobo-am5-ddr5",
         "matched_name": "Placa-Mãe Colorful B850I DDR5",
@@ -63737,7 +63661,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.8,
+        "age_hours": 13.9,
         "requires_coupon": false,
         "promo_price_brl": 849.0,
         "is_expired": false
@@ -63762,7 +63686,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.9,
+        "age_hours": 14.0,
         "requires_coupon": false,
         "promo_price_brl": 549.0,
         "is_expired": false
@@ -63787,7 +63711,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 14.0,
+        "age_hours": 14.2,
         "requires_coupon": false,
         "promo_price_brl": 11.99,
         "is_expired": false
@@ -63812,7 +63736,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.7,
+        "age_hours": 14.8,
         "requires_coupon": false,
         "promo_price_brl": 109.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -63839,7 +63763,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.7,
+        "age_hours": 14.8,
         "requires_coupon": false,
         "promo_price_brl": 699.0,
         "deal_status_reason": "Oferta antiga (7.4h) sem confirmação de estoque ativo na Samsung",
@@ -63866,7 +63790,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.2,
+        "age_hours": 15.4,
         "requires_coupon": false,
         "promo_price_brl": 93.0,
         "is_expired": false
@@ -63891,7 +63815,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.0,
+        "age_hours": 16.2,
         "requires_coupon": false,
         "promo_price_brl": 44.95,
         "is_expired": false
@@ -63916,7 +63840,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.7,
+        "age_hours": 16.8,
         "requires_coupon": false,
         "promo_price_brl": 749.9,
         "is_expired": false
@@ -63941,7 +63865,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-5700x",
         "matched_name": "Ryzen 7 5700X",
@@ -63980,7 +63904,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.5,
+        "age_hours": 17.6,
         "requires_coupon": false,
         "promo_price_brl": 219.99,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -64007,7 +63931,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.6,
+        "age_hours": 17.7,
         "requires_coupon": false,
         "promo_price_brl": 99.98,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -64034,7 +63958,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.8,
+        "age_hours": 25.9,
         "requires_coupon": false,
         "promo_price_brl": 1615.9,
         "is_expired": false
@@ -64059,7 +63983,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 28.4,
+        "age_hours": 28.5,
         "requires_coupon": false,
         "promo_price_brl": 70.81,
         "is_expired": false
@@ -64084,7 +64008,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.0,
+        "age_hours": 35.1,
         "requires_coupon": false,
         "promo_price_brl": 108.15,
         "is_expired": false
@@ -64109,7 +64033,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 37.4,
+        "age_hours": 37.6,
         "requires_coupon": false,
         "promo_price_brl": 2849.01,
         "is_expired": false
@@ -64134,7 +64058,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.1,
+        "age_hours": 39.2,
         "requires_coupon": false,
         "promo_price_brl": 419.0,
         "is_expired": false
@@ -68681,8 +68605,8 @@
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/xfx-rx-9060xt-swift-triple-fan-oc-white-16gb-3480754",
-          "tested_ts": 1796688405.2031763,
-          "updated_at": "2026-12-08 00:06:45"
+          "tested_ts": 1796689464.541138,
+          "updated_at": "2026-12-08 00:24:24"
         },
         "https://www.dealabs.com/share-deal/3480754": {
           "status": "untested",
@@ -68693,8 +68617,8 @@
           "coupon_status": "none",
           "store_name": "Amazon BR",
           "final_url": "https://www.dealabs.com/bons-plans/xfx-rx-9060xt-swift-triple-fan-oc-white-16gb-3480754",
-          "tested_ts": 1796688405.2031763,
-          "updated_at": "2026-12-08 00:06:45"
+          "tested_ts": 1796689464.541138,
+          "updated_at": "2026-12-08 00:24:24"
         },
         "mydealz_de/2891213": {
           "status": "out_of_stock",
@@ -68721,7 +68645,7 @@
           "updated_at": "2026-12-08 00:16:05"
         }
       },
-      "updated_at": "2026-12-08 00:16:05",
+      "updated_at": "2026-12-08 00:24:24",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -68758,18 +68682,6 @@
           "last_seen_ts": 1796118848.0,
           "sample_info": "Code: CYBER",
           "updated_at": "2026-12-03 09:45:08"
-        },
-        "26CYBER150": {
-          "store_key": null,
-          "store_name": "Orange",
-          "channels": [
-            "dealabs_fr"
-          ],
-          "seen_count": 702,
-          "first_seen_ts": 1796053588.0,
-          "last_seen_ts": 1796084404.0,
-          "sample_info": "Code: 26CYBER150",
-          "updated_at": "2026-12-02 10:10:10"
         },
         "5SPAREN": {
           "store_key": null,
@@ -68849,11 +68761,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 788,
+          "seen_count": 789,
           "first_seen_ts": 1796382007.0,
           "last_seen_ts": 1796647719.0,
           "sample_info": "Code: 12CSFR15",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "MYDEALZ39": {
           "store_key": null,
@@ -68969,11 +68881,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 133,
+          "seen_count": 134,
           "first_seen_ts": 1796632462.0,
           "last_seen_ts": 1796640441.0,
           "sample_info": "Code: JD10OFF",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "12CSDE15": {
           "store_key": null,
@@ -68981,11 +68893,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 82,
+          "seen_count": 83,
           "first_seen_ts": 1796644918.0,
           "last_seen_ts": 1796644918.0,
           "sample_info": "Code: 12CSDE15",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "MYDEALZ25": {
           "store_key": null,
@@ -68993,11 +68905,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 75,
+          "seen_count": 76,
           "first_seen_ts": 1796649016.0,
           "last_seen_ts": 1796649016.0,
           "sample_info": "Code: MYDEALZ25",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "5AM3AD": {
           "store_key": null,
@@ -69005,11 +68917,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 72,
+          "seen_count": 73,
           "first_seen_ts": 1796650675.0,
           "last_seen_ts": 1796650675.0,
           "sample_info": "Code: 5AM3AD",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "MTSPAR-75FZG": {
           "store_key": null,
@@ -69017,11 +68929,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 62,
+          "seen_count": 63,
           "first_seen_ts": 1796656134.0,
           "last_seen_ts": 1796656134.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "FRCS39": {
           "store_key": null,
@@ -69041,11 +68953,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 35,
+          "seen_count": 36,
           "first_seen_ts": 1796627296.0,
           "last_seen_ts": 1796627296.0,
           "sample_info": "Code: FRCS15 / 12CSFR15",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "WOW11": {
           "store_key": null,
@@ -69053,11 +68965,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 20,
+          "seen_count": 21,
           "first_seen_ts": 1796676058.0,
           "last_seen_ts": 1796676058.0,
           "sample_info": "Code: WOW11",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "COSORIDEAL": {
           "store_key": null,
@@ -69065,11 +68977,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 19,
+          "seen_count": 20,
           "first_seen_ts": 1796676897.0,
           "last_seen_ts": 1796676897.0,
           "sample_info": "Code: cosorideal",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         },
         "12CSDE25": {
           "store_key": null,
@@ -69077,11 +68989,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 9,
+          "seen_count": 10,
           "first_seen_ts": 1796649342.0,
           "last_seen_ts": 1796649342.0,
           "sample_info": "Code: 12CSDE25",
-          "updated_at": "2026-12-08 00:16:05"
+          "updated_at": "2026-12-08 00:24:22"
         }
       }
     }
