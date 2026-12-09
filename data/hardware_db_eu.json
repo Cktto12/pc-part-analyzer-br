@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-09 13:45:25",
+  "updated_at": "2026-12-09 13:56:35",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -9342,6 +9342,44 @@
         "vs_avg_90d_pct": -0.9,
         "vs_min_90d_pct": 0.0,
         "vs_target_brl": 41.72,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-i9-13900",
+      "name": "Core i9 13900",
+      "tdp_w": 65,
+      "benchmark": 14575,
+      "price_brl": 605.0,
+      "regular_price_brl": 605.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/Intel/Core-i9-13900-Prozessor/html/product/1865264",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "price": 605.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.alternate.de/Intel/Core-i9-13900-Prozessor/html/product/1865264",
+      "offer_title": "Intel® Core™ i9-13900, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/4/6/Intel__Core__i9_13900__Prozessor@@1865264.jpg",
+      "price_stats": {
+        "target_price": 556.6,
+        "min_all_time": 605.0,
+        "min_90d": 605.0,
+        "avg_30d": 605.0,
+        "avg_90d": 605.0,
+        "median_180d": 605.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 48.4,
         "status": "normal"
       }
     },
@@ -42400,13 +42438,13 @@
       "line": "",
       "category": "midrange",
       "os": "Android",
-      "price_brl": 218.9,
-      "regular_price_brl": 218.9,
+      "price_brl": 202.9,
+      "regular_price_brl": 202.9,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Xiaomi/Redmi-Note-17-128GB-Handy/html/product/100223691",
-      "image_url": "https://www.alternate.de/p/200x200/1/9/Xiaomi_Redmi_Note_17_128GB__Handy@@100223691.jpg",
+      "offer_url": "https://www.alternate.de/Xiaomi/Redmi-Note-17-128GB-Handy/html/product/100223675",
+      "image_url": "https://www.alternate.de/p/200x200/5/7/Xiaomi_Redmi_Note_17_128GB__Handy@@100223675.jpg",
       "num_parcels": 1,
-      "total_parceled_brl": 218.9,
+      "total_parceled_brl": 202.9,
       "soc_name": "Octa-Core Intermediário",
       "soc_arch": "ARMv8 6nm",
       "soc_nm": 6,
@@ -42437,11 +42475,11 @@
       "cam_video_max": "Full HD 60fps",
       "camera_score": 48,
       "battery_mah": 5000,
-      "charge_w": 45,
+      "charge_w": 33,
       "wireless_charge_w": 0,
       "battery_hours_sot": 8.8,
-      "charge_0_100_min": 62,
-      "battery_score": 56,
+      "charge_0_100_min": 85,
+      "battery_score": 52,
       "has_5g": true,
       "has_nfc": true,
       "has_esim": false,
@@ -42450,16 +42488,16 @@
       "connectivity_score": 81,
       "longevity_score": 41,
       "price_stats": {
-        "target_price": 201.39,
-        "min_all_time": 218.9,
-        "min_90d": 218.9,
-        "avg_30d": 218.9,
-        "avg_90d": 218.9,
+        "target_price": 197.71,
+        "min_all_time": 202.9,
+        "min_90d": 202.9,
+        "avg_30d": 214.9,
+        "avg_90d": 214.9,
         "median_180d": 218.9,
-        "vs_avg_90d_pct": 0.0,
+        "vs_avg_90d_pct": -5.6,
         "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 17.51,
-        "status": "normal"
+        "vs_target_brl": 5.19,
+        "status": "great"
       },
       "history": [
         {
@@ -42500,13 +42538,13 @@
         },
         {
           "date": "2026-12-09",
-          "price": 218.9,
+          "price": 202.9,
           "store": "Alternate DE",
           "eu_live": true
         }
       ],
-      "href": "https://www.alternate.de/Xiaomi/Redmi-Note-17-128GB-Handy/html/product/100223691",
-      "image": "https://www.alternate.de/p/200x200/1/9/Xiaomi_Redmi_Note_17_128GB__Handy@@100223691.jpg",
+      "href": "https://www.alternate.de/Xiaomi/Redmi-Note-17-128GB-Handy/html/product/100223675",
+      "image": "https://www.alternate.de/p/200x200/5/7/Xiaomi_Redmi_Note_17_128GB__Handy@@100223675.jpg",
       "coupon": null,
       "coupon_label": null
     },
@@ -50634,11 +50672,11 @@
       "specs": {
         "switch_type": "Membrana / Chiclet",
         "layout": "QWERTZ (DE)",
-        "form_factor": "60% Compacto",
+        "form_factor": "Full-Size (100%)",
         "hot_swap": false,
         "rgb": true,
         "connection": "Com fio USB",
-        "summary": "Membrana / Chiclet • 60% Compacto • QWERTZ (DE) • USB"
+        "summary": "Membrana / Chiclet • Full-Size (100%) • QWERTZ (DE) • USB"
       },
       "price_stats": {
         "target_price": 22.49,
@@ -50775,58 +50813,6 @@
       "regular_price_brl": 27.99,
       "href": "https://www.alternate.de/Sharkoon/SKILLER-SGK4-Gaming-Tastatur/html/product/1339262",
       "image": "https://www.alternate.de/p/200x200/n/Sharkoon_SKILLER_SGK4__Gaming_Tastatur@@ntzs83.jpg",
-      "coupon": null,
-      "coupon_label": null
-    },
-    {
-      "slug": "cherry-stream-keyboard",
-      "zoom_product_id": "",
-      "kind": "keyboard",
-      "name": "CHERRY STREAM KEYBOARD",
-      "brand": "CHERRY",
-      "is_wireless": true,
-      "is_gamer": false,
-      "price_brl": 32.29,
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/CHERRY/STREAM-KEYBOARD-Tastatur/html/product/1585058",
-      "image_url": "https://www.alternate.de/p/200x200/n/CHERRY_STREAM_KEYBOARD__Tastatur@@ntec42.jpg",
-      "perf_score": 96,
-      "build_score": 88,
-      "feature_score": 88,
-      "overall_score": 92,
-      "cb_score": 99,
-      "specs": {
-        "switch_type": "Magnético (Hall Effect)",
-        "layout": "ANSI (US)",
-        "form_factor": "TKL (80%)",
-        "hot_swap": true,
-        "rgb": true,
-        "connection": "Sem fio 2.4GHz / BT",
-        "summary": "Magnético (Hall Effect) • TKL (80%) • ANSI (US) • Sem fio"
-      },
-      "price_stats": {
-        "target_price": 29.06,
-        "min_all_time": 32.29,
-        "min_90d": 32.29,
-        "avg_30d": 32.29,
-        "avg_90d": 32.29,
-        "median_180d": 32.29,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 3.23,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-09",
-          "price": 32.29,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ],
-      "regular_price_brl": 32.29,
-      "href": "https://www.alternate.de/CHERRY/STREAM-KEYBOARD-Tastatur/html/product/1585058",
-      "image": "https://www.alternate.de/p/200x200/n/CHERRY_STREAM_KEYBOARD__Tastatur@@ntec42.jpg",
       "coupon": null,
       "coupon_label": null
     },
@@ -51461,6 +51447,58 @@
       "regular_price_brl": 64.9,
       "href": "https://www.caseking.de/en/ducky-ok-m-65-gaming-keyboard-65-us-layout-ansi-ktt-baby-blue-switches-black/GATA-2973.html",
       "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw6f736631/images/data/product/GATA/GATA-2973/GATA-2973_b5671b9256d5d01ee5deccc43389392446addbae.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null
+    },
+    {
+      "slug": "ducky-ok-m-65-gaming-keyboard-65-de-layout-iso-ktt-linear-switches-black",
+      "zoom_product_id": "",
+      "kind": "keyboard",
+      "name": "Ducky OK-M 65 Gaming Keyboard, 65%, DE Layout (ISO), KTT Linear Switches - black",
+      "brand": "Ducky",
+      "is_wireless": false,
+      "is_gamer": false,
+      "price_brl": 64.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/ducky-ok-m-65-gaming-keyboard-65-de-layout-iso-ktt-linear-switches-black/GATA-2964.html",
+      "image_url": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwbb71b98f/images/data/product/GATA/GATA-2964/GATA-2964_981a18e261db152ebbd100a4f77899b8d17da98e.jpg?sw=500",
+      "perf_score": 48,
+      "build_score": 56,
+      "feature_score": 40,
+      "overall_score": 48,
+      "cb_score": 42,
+      "specs": {
+        "switch_type": "Membrana / Chiclet",
+        "layout": "QWERTZ (DE)",
+        "form_factor": "65% Compacto",
+        "hot_swap": false,
+        "rgb": false,
+        "connection": "Com fio USB",
+        "summary": "Membrana / Chiclet • 65% Compacto • QWERTZ (DE) • USB"
+      },
+      "price_stats": {
+        "target_price": 58.41,
+        "min_all_time": 64.9,
+        "min_90d": 64.9,
+        "avg_30d": 64.9,
+        "avg_90d": 64.9,
+        "median_180d": 64.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 6.49,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-09",
+          "price": 64.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "regular_price_brl": 64.9,
+      "href": "https://www.caseking.de/en/ducky-ok-m-65-gaming-keyboard-65-de-layout-iso-ktt-linear-switches-black/GATA-2964.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwbb71b98f/images/data/product/GATA/GATA-2964/GATA-2964_981a18e261db152ebbd100a4f77899b8d17da98e.jpg?sw=500",
       "coupon": null,
       "coupon_label": null
     },
@@ -56603,51 +56641,6 @@
         "cb_score": 70.7
       },
       {
-        "slug": "babylove-windeln-premium-tag-nacht-gr-4-8-14-kg-38-st",
-        "category_id": "diapers",
-        "name": "babylove Windeln Premium Tag & Nacht Gr. 4+ (8-14 kg), 38 St",
-        "brand": "babylove",
-        "price_brl": 5.55,
-        "regular_price_brl": 5.55,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3165469/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "href": "https://www.dm.de/p/d/3165469/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1789561374/assets/pas/images/2c8fe8a8-4aec-4b4d-af44-a6f5a25e8af3/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1789561374/assets/pas/images/2c8fe8a8-4aec-4b4d-af44-a6f5a25e8af3/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "specs": {
-          "brand": "babylove",
-          "size": "Gr. 4",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 38,
-          "price_per_unit": 0.15,
-          "summary": "babylove • Gr. 4 • Tape (Classic) • 38 St • € 0.15/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-09",
-            "price": 5.55,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 5.0,
-          "min_all_time": 5.55,
-          "min_90d": 5.55,
-          "avg_30d": 5.55,
-          "avg_90d": 5.55,
-          "median_180d": 5.55,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 0.55,
-          "status": "normal"
-        },
-        "overall_score": 77.5,
-        "cb_score": 71.1
-      },
-      {
         "slug": "babylove-windeln-premium-gr-5-junior-10-16-kg-jumbopack-72-st",
         "category_id": "diapers",
         "name": "babylove Windeln Premium Gr.5 junior (10-16 kg) Jumbopack, 72 St",
@@ -57557,6 +57550,51 @@
         "cb_score": 68.4
       },
       {
+        "slug": "babylove-windeln-premium-tag-nacht-gr-7-xxl-plus-16-kg-28-st",
+        "category_id": "diapers",
+        "name": "babylove Windeln Premium Tag & Nacht Gr. 7+ xxl plus (16+kg), 28 St",
+        "brand": "babylove",
+        "price_brl": 5.75,
+        "regular_price_brl": 5.75,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3165468/babylove-windeln-premium-tag-und-nacht-gr-7-xxl-plus-16-kg",
+        "href": "https://www.dm.de/p/d/3165468/babylove-windeln-premium-tag-und-nacht-gr-7-xxl-plus-16-kg",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1789561274/assets/pas/images/cfa268eb-8077-4e42-9fcf-37a7be958538/babylove-windeln-premium-tag-und-nacht-gr-7-xxl-plus-16-kg",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1789561274/assets/pas/images/cfa268eb-8077-4e42-9fcf-37a7be958538/babylove-windeln-premium-tag-und-nacht-gr-7-xxl-plus-16-kg",
+        "specs": {
+          "brand": "babylove",
+          "size": "Gr. 7",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 28,
+          "price_per_unit": 0.21,
+          "summary": "babylove • Gr. 7 • Tape (Classic) • 28 St • € 0.21/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-09",
+            "price": 5.75,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 5.17,
+          "min_all_time": 5.75,
+          "min_90d": 5.75,
+          "avg_30d": 5.75,
+          "avg_90d": 5.75,
+          "median_180d": 5.75,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 0.58,
+          "status": "normal"
+        },
+        "overall_score": 71.0,
+        "cb_score": 64.2
+      },
+      {
         "slug": "pampers-premium-protection-windeln-gr-1-2-5-kg-33-st",
         "category_id": "diapers",
         "name": "Pampers premium protection Windeln Gr. 1 (2-5 kg), 33 St",
@@ -58088,6 +58126,51 @@
         "cb_score": 62.2
       },
       {
+        "slug": "pampers-baby-dry-windeln-gr-3-midi-6-10-kg-monatsbox-222-st",
+        "category_id": "diapers",
+        "name": "Pampers baby-dry Windeln Gr. 3 Midi (6-10 kg) Monatsbox, 222 St",
+        "brand": "Pampers baby-dry",
+        "price_brl": 49.95,
+        "regular_price_brl": 49.95,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/1679604/pampers-baby-dry-windeln-gr-3-midi-6-10-kg-monatsbox",
+        "href": "https://www.dm.de/p/d/1679604/pampers-baby-dry-windeln-gr-3-midi-6-10-kg-monatsbox",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1771547750/assets/pas/images/1006ce89-08cd-4490-b776-0f9160b8aec0/pampers-baby-dry-windeln-gr-3-midi-6-10-kg-monatsbox",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1771547750/assets/pas/images/1006ce89-08cd-4490-b776-0f9160b8aec0/pampers-baby-dry-windeln-gr-3-midi-6-10-kg-monatsbox",
+        "specs": {
+          "brand": "Pampers baby-dry",
+          "size": "Gr. 3",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 222,
+          "price_per_unit": 0.23,
+          "summary": "Pampers baby-dry • Gr. 3 • Tape (Classic) • 222 St • € 0.23/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-09",
+            "price": 49.95,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 44.96,
+          "min_all_time": 49.95,
+          "min_90d": 49.95,
+          "avg_30d": 49.95,
+          "avg_90d": 49.95,
+          "median_180d": 49.95,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 4.99,
+          "status": "normal"
+        },
+        "overall_score": 84.9,
+        "cb_score": 70.9
+      },
+      {
         "slug": "lillydoo-windeln-gr-3-6-kg-29-st",
         "category_id": "diapers",
         "name": "LILLYDOO Windeln Gr. 3 (6+ kg), 29 St",
@@ -58233,59 +58316,14 @@
         },
         "overall_score": 76.5,
         "cb_score": 66.1
-      },
-      {
-        "slug": "lillydoo-windeln-gr-3-6-kg-monatsbox-174-st",
-        "category_id": "diapers",
-        "name": "LILLYDOO Windeln Gr. 3 (6+ kg) Monatsbox, 174 St",
-        "brand": "LILLYDOO",
-        "price_brl": 40.95,
-        "regular_price_brl": 40.95,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3067190/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "href": "https://www.dm.de/p/d/3067190/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1774658584/assets/pas/images/31eb2844-c6e8-41f0-a493-21ca0eeb6651/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1774658584/assets/pas/images/31eb2844-c6e8-41f0-a493-21ca0eeb6651/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "specs": {
-          "brand": "LILLYDOO",
-          "size": "Gr. 3",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 174,
-          "price_per_unit": 0.24,
-          "summary": "LILLYDOO • Gr. 3 • Tape (Classic) • 174 St • € 0.24/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-09",
-            "price": 40.95,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 36.86,
-          "min_all_time": 40.95,
-          "min_90d": 40.95,
-          "avg_30d": 40.95,
-          "avg_90d": 40.95,
-          "median_180d": 40.95,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 4.09,
-          "status": "normal"
-        },
-        "overall_score": 83.5,
-        "cb_score": 69.6
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "13:45:27",
-    "last_sitewise_test_at": "2026-12-09 13:45:27",
+    "scanned_at": "13:56:37",
+    "last_sitewise_test_at": "2026-12-09 13:56:37",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -58313,7 +58351,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 20.3,
+        "age_hours": 20.5,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
         "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -58352,7 +58390,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.9,
+        "age_hours": 16.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -58390,7 +58428,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.4,
+        "age_hours": 30.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -58429,7 +58467,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.5,
+        "age_hours": 1.6,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -58467,7 +58505,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.5,
+        "age_hours": 28.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -58506,7 +58544,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.0,
+        "age_hours": 22.2,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -58544,7 +58582,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.0,
+        "age_hours": 30.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
         "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -58587,7 +58625,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.5,
+        "age_hours": 26.7,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
         "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -58630,7 +58668,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.6,
+        "age_hours": 47.8,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-x870-plus-wifi",
         "matched_name": "ASUS TUF GAMING X870-PLUS WIFI",
@@ -58673,7 +58711,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.0,
+        "age_hours": 21.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070",
         "matched_name": "RX 9070",
@@ -58711,7 +58749,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 38.0,
+        "age_hours": 38.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-8gb",
         "matched_name": "RX 9060 XT 8GB",
@@ -58752,7 +58790,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 19.5,
+        "age_hours": 19.7,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58790,7 +58828,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.1,
+        "age_hours": 28.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58828,7 +58866,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.4,
+        "age_hours": 28.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58865,7 +58903,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.8,
+        "age_hours": 30.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58903,7 +58941,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.0,
+        "age_hours": 31.1,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58941,7 +58979,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.1,
+        "age_hours": 41.3,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -58981,7 +59019,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.5,
+        "age_hours": 14.6,
         "misc_category": "diapers",
         "misc_specs": {
           "brand": "Pampers",
@@ -59032,7 +59070,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.1,
+        "age_hours": 23.3,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59083,7 +59121,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.2,
+        "age_hours": 29.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59135,7 +59173,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.5,
+        "age_hours": 41.7,
         "misc_category": "diapers",
         "misc_specs": {
           "brand": "Pampers",
@@ -59187,7 +59225,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59238,7 +59276,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.8,
+        "age_hours": 46.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -59342,7 +59380,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.4,
+        "age_hours": 0.6,
         "requires_coupon": false,
         "promo_price_brl": 430.76,
         "is_expired": false
@@ -59367,7 +59405,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.5,
+        "age_hours": 1.6,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5070",
         "matched_name": "RTX 5070",
@@ -59405,7 +59443,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.4,
+        "age_hours": 3.6,
         "requires_coupon": true,
         "promo_price_brl": 93.7,
         "is_expired": false
@@ -59430,7 +59468,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 8.4,
+        "age_hours": 8.5,
         "requires_coupon": false,
         "promo_price_brl": 249.0,
         "is_expired": false
@@ -59455,7 +59493,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 14.4,
+        "age_hours": 14.6,
         "requires_coupon": false,
         "promo_price_brl": 16.99,
         "is_expired": false
@@ -59480,7 +59518,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.5,
+        "age_hours": 14.6,
         "requires_coupon": true,
         "promo_price_brl": 32.57,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -59506,7 +59544,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.9,
+        "age_hours": 16.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -59544,7 +59582,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.5,
+        "age_hours": 16.7,
         "requires_coupon": false,
         "promo_price_brl": 16.99,
         "is_expired": false
@@ -59569,7 +59607,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 19.5,
+        "age_hours": 19.7,
         "requires_coupon": true,
         "promo_price_brl": 379.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Sosh",
@@ -59596,7 +59634,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 20.3,
+        "age_hours": 20.5,
         "matched_kind": "laptop",
         "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
         "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -59635,7 +59673,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.0,
+        "age_hours": 21.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-9070",
         "matched_name": "RX 9070",
@@ -59673,7 +59711,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.0,
+        "age_hours": 22.2,
         "matched_kind": "gpu",
         "matched_slug": "rtx-5060-ti-8gb",
         "matched_name": "RTX 5060 Ti 8GB",
@@ -59711,7 +59749,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 22.1,
+        "age_hours": 22.3,
         "requires_coupon": false,
         "promo_price_brl": 349.0,
         "is_expired": false
@@ -59736,7 +59774,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.1,
+        "age_hours": 23.3,
         "requires_coupon": false,
         "promo_price_brl": 79.99,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -59762,7 +59800,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.6,
+        "age_hours": 23.8,
         "requires_coupon": false,
         "promo_price_brl": 429.0,
         "is_expired": false
@@ -59787,7 +59825,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.9,
+        "age_hours": 25.1,
         "requires_coupon": false,
         "promo_price_brl": 767.99,
         "is_expired": false
@@ -59812,7 +59850,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.0,
+        "age_hours": 25.2,
         "requires_coupon": true,
         "promo_price_brl": 356.17,
         "is_expired": false
@@ -59837,7 +59875,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.8,
+        "age_hours": 25.9,
         "requires_coupon": false,
         "promo_price_brl": 29.06,
         "is_expired": false
@@ -59862,7 +59900,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 26.5,
+        "age_hours": 26.7,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
         "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -59905,7 +59943,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.6,
+        "age_hours": 27.7,
         "requires_coupon": false,
         "promo_price_brl": 115.99,
         "is_expired": false
@@ -59930,7 +59968,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.6,
+        "age_hours": 27.8,
         "requires_coupon": false,
         "promo_price_brl": 341.87,
         "is_expired": false
@@ -59955,7 +59993,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.1,
+        "age_hours": 28.2,
         "requires_coupon": false,
         "promo_price_brl": 1303.2,
         "deal_status_reason": "Oferta antiga (6.6h) sem confirmação de estoque ativo na Magasins U",
@@ -59982,7 +60020,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.4,
+        "age_hours": 28.6,
         "requires_coupon": true,
         "promo_price_brl": 491.28,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -60008,7 +60046,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.5,
+        "age_hours": 28.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -60047,7 +60085,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 28.6,
+        "age_hours": 28.8,
         "requires_coupon": true,
         "promo_price_brl": 86.28,
         "is_expired": false
@@ -60072,7 +60110,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.2,
+        "age_hours": 29.4,
         "requires_coupon": true,
         "promo_price_brl": 63.74,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na EU Shop",
@@ -60099,7 +60137,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 29.4,
+        "age_hours": 29.6,
         "requires_coupon": false,
         "promo_price_brl": 648.99,
         "is_expired": false
@@ -60124,7 +60162,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 29.5,
+        "age_hours": 29.7,
         "requires_coupon": false,
         "promo_price_brl": 87.89,
         "is_expired": false
@@ -60149,7 +60187,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 29.8,
+        "age_hours": 30.0,
         "requires_coupon": false,
         "promo_price_brl": 999.0,
         "deal_status_reason": "Oferta antiga (4.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -60176,7 +60214,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.0,
+        "age_hours": 30.2,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
         "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -60219,7 +60257,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.4,
+        "age_hours": 30.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -60258,7 +60296,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.0,
+        "age_hours": 31.1,
         "requires_coupon": false,
         "promo_price_brl": 799.0,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -60285,7 +60323,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 31.1,
+        "age_hours": 31.3,
         "requires_coupon": true,
         "promo_price_brl": 123.6,
         "is_expired": false
@@ -60310,7 +60348,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 38.0,
+        "age_hours": 38.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-9060-xt-8gb",
         "matched_name": "RX 9060 XT 8GB",
@@ -60348,7 +60386,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.1,
+        "age_hours": 41.3,
         "requires_coupon": true,
         "promo_price_brl": 728.91,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -60374,7 +60412,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.5,
+        "age_hours": 41.7,
         "requires_coupon": false,
         "promo_price_brl": 5.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -60401,7 +60439,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 42.8,
+        "age_hours": 42.9,
         "requires_coupon": false,
         "promo_price_brl": 87.9,
         "is_expired": false
@@ -60426,7 +60464,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.6,
         "requires_coupon": false,
         "promo_price_brl": 99.0,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -60452,7 +60490,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.8,
+        "age_hours": 46.0,
         "requires_coupon": false,
         "promo_price_brl": 19.0,
         "is_expired": false
@@ -60477,7 +60515,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.8,
+        "age_hours": 46.0,
         "requires_coupon": false,
         "promo_price_brl": 67.99,
         "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -60503,7 +60541,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 46.6,
+        "age_hours": 46.8,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -60528,7 +60566,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.0,
+        "age_hours": 47.2,
         "requires_coupon": false,
         "promo_price_brl": 14.24,
         "is_expired": false
@@ -60553,7 +60591,7 @@
         "deal_status": "out_of_stock",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.6,
+        "age_hours": 47.8,
         "matched_kind": "mobo",
         "matched_slug": "asus-tuf-gaming-x870-plus-wifi",
         "matched_name": "ASUS TUF GAMING X870-PLUS WIFI",
@@ -65902,7 +65940,7 @@
           "updated_at": "2026-12-09 12:21:25"
         }
       },
-      "updated_at": "2026-12-09 13:45:27",
+      "updated_at": "2026-12-09 13:56:37",
       "group_coupons": {
         "DEBF40": {
           "store_key": null,
@@ -66126,11 +66164,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 312,
+          "seen_count": 313,
           "first_seen_ts": 1796656134.0,
           "last_seen_ts": 1796656134.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "FRCS39": {
           "store_key": null,
@@ -66138,11 +66176,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 454,
+          "seen_count": 456,
           "first_seen_ts": 1796665439.0,
           "last_seen_ts": 1796766792.0,
           "sample_info": "Code: FRCS39",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "FRCS15 / 12CSFR15": {
           "store_key": null,
@@ -66162,11 +66200,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 270,
+          "seen_count": 271,
           "first_seen_ts": 1796676058.0,
           "last_seen_ts": 1796676058.0,
           "sample_info": "Code: WOW11",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "COSORIDEAL": {
           "store_key": null,
@@ -66198,11 +66236,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 207,
+          "seen_count": 208,
           "first_seen_ts": 1796711977.0,
           "last_seen_ts": 1796711977.0,
           "sample_info": "Code: DECS15",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "FRCS39 / 12CSFR39": {
           "store_key": null,
@@ -66210,11 +66248,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 203,
+          "seen_count": 204,
           "first_seen_ts": 1796714528.0,
           "last_seen_ts": 1796714528.0,
           "sample_info": "Code: FRCS39 / 12CSFR39",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "25XMAS": {
           "store_key": null,
@@ -66222,11 +66260,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 195,
+          "seen_count": 196,
           "first_seen_ts": 1796718674.0,
           "last_seen_ts": 1796718674.0,
           "sample_info": "Code: 25xmas",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "12CSFR10": {
           "store_key": null,
@@ -66234,11 +66272,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 404,
+          "seen_count": 407,
           "first_seen_ts": 1796721014.0,
           "last_seen_ts": 1796811762.0,
           "sample_info": "Code: 12CSFR10",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "NWECS39": {
           "store_key": null,
@@ -66258,11 +66296,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 125,
+          "seen_count": 126,
           "first_seen_ts": 1796753846.0,
           "last_seen_ts": 1796753846.0,
           "sample_info": "Code: LIVENOEL26",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "SPAR-ABO 10%": {
           "store_key": "amazon",
@@ -66270,11 +66308,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 98,
+          "seen_count": 99,
           "first_seen_ts": 1796771888.0,
           "last_seen_ts": 1796771888.0,
           "sample_info": "Code: Spar-Abo 10%",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "MYDEALZ55": {
           "store_key": null,
@@ -66282,11 +66320,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 56,
+          "seen_count": 57,
           "first_seen_ts": 1796721654.0,
           "last_seen_ts": 1796721654.0,
           "sample_info": "Code: MYDEALZ55",
-          "updated_at": "2026-12-09 13:45:27"
+          "updated_at": "2026-12-09 13:56:37"
         },
         "12CSFR02": {
           "store_key": null,
