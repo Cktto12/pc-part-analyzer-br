@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "mx",
-  "scanned_at": "17:35:00",
-  "last_sitewise_test_at": "2026-12-09 17:35:05",
+  "scanned_at": "17:44:41",
+  "last_sitewise_test_at": "2026-12-09 17:44:45",
   "channels_scanned": [
     "promodescuentos_gpus",
     "promodescuentos_pc",
@@ -28,7 +28,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1217442",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 14.0,
+      "age_hours": 14.2,
       "matched_kind": "ram",
       "matched_slug": "ddr5-16gb-5600",
       "matched_name": "DDR5 16 GB 5600 MT/s",
@@ -124,7 +124,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1217529",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 2.2,
+      "age_hours": 2.4,
       "requires_coupon": true,
       "promo_price_brl": 3512,
       "deal_status": "untested",
@@ -149,12 +149,13 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1217513",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 3.0,
+      "age_hours": 3.2,
       "requires_coupon": true,
       "promo_price_brl": 9349,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
-      "is_expired": false
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo"
     },
     {
       "post_id": "pdmx/1217442",
@@ -174,7 +175,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1217442",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 14.0,
+      "age_hours": 14.2,
       "matched_kind": "ram",
       "matched_slug": "ddr5-16gb-5600",
       "matched_name": "DDR5 16 GB 5600 MT/s",
@@ -411,8 +412,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206600%20XT",
-        "tested_ts": 1796837703.010695,
-        "updated_at": "2026-12-09 17:35:03"
+        "tested_ts": 1796838283.4945276,
+        "updated_at": "2026-12-09 17:44:43"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT": {
         "status": "untested",
@@ -423,8 +424,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT",
-        "tested_ts": 1796837704.5014417,
-        "updated_at": "2026-12-09 17:35:04"
+        "tested_ts": 1796838284.0291374,
+        "updated_at": "2026-12-09 17:44:44"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D": {
         "status": "untested",
@@ -435,8 +436,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D",
-        "tested_ts": 1796837705.389735,
-        "updated_at": "2026-12-09 17:35:05"
+        "tested_ts": 1796838285.662532,
+        "updated_at": "2026-12-09 17:44:45"
       },
       "pdmx/1214501": {
         "status": "expired",
@@ -679,7 +680,7 @@
         "updated_at": "2026-12-09 06:43:43"
       }
     },
-    "updated_at": "2026-12-09 17:35:05",
+    "updated_at": "2026-12-09 17:44:45",
     "group_coupons": {
       "MXBF13": {
         "store_key": null,
@@ -699,11 +700,11 @@
         "channels": [
           "promodescuentos_pc"
         ],
-        "seen_count": 97,
+        "seen_count": 98,
         "first_seen_ts": 1796652331.0,
         "last_seen_ts": 1796787142.0,
         "sample_info": "Cupón MX: PROMONV4",
-        "updated_at": "2026-12-09 17:35:00"
+        "updated_at": "2026-12-09 17:44:41"
       },
       "VS183": {
         "store_key": null,
@@ -711,11 +712,11 @@
         "channels": [
           "promodescuentos_pc"
         ],
-        "seen_count": 19,
+        "seen_count": 20,
         "first_seen_ts": 1796826939.0,
         "last_seen_ts": 1796826939.0,
         "sample_info": "Cupón MX: VS183",
-        "updated_at": "2026-12-09 17:35:00"
+        "updated_at": "2026-12-09 17:44:41"
       },
       "XMAS44": {
         "store_key": null,
@@ -723,11 +724,11 @@
         "channels": [
           "promodescuentos_pc"
         ],
-        "seen_count": 14,
+        "seen_count": 15,
         "first_seen_ts": 1796829711.0,
         "last_seen_ts": 1796829711.0,
         "sample_info": "Cupón MX: XMAS44",
-        "updated_at": "2026-12-09 17:35:00"
+        "updated_at": "2026-12-09 17:44:41"
       }
     }
   }
