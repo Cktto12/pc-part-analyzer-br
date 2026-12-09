@@ -1,15 +1,53 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "22:15:27",
-  "last_sitewise_test_at": "2026-12-09 22:15:27",
+  "scanned_at": "22:27:27",
+  "last_sitewise_test_at": "2026-12-09 22:27:29",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 10,
+  "matched_count": 11,
   "matched_deals": [
+    {
+      "post_id": "dealabs_fr/3482379",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "JoyBuy",
+      "post_url": "https://www.dealabs.com/share-deal/3482379",
+      "timestamp": "2026-12-09T22:25:38+00:00",
+      "title": "Gainward GeForce RTX 5080 Infinity 3 Carte Graphique 16 Go GDDR7",
+      "head_text": "Gainward GeForce RTX 5080 Infinity 3 Carte Graphique 16 Go GDDR7 1,879.99 €",
+      "raw_text": "Gainward GeForce RTX 5080 Infinity 3 Carte Graphique 16 Go GDDR7 - JoyBuy - 1,879.99 €",
+      "price_brl": 1879.99,
+      "raw_price_brl": 1879.99,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3482379",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-5080",
+      "matched_name": "RTX 5080",
+      "hb_price_brl": 1949.0,
+      "savings_vs_hb_brl": 69.01,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 1879.99,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na JoyBuy não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "mydealz_de/2891703",
       "channel_id": "mydealz_de",
@@ -30,7 +68,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.8,
+      "age_hours": 29.0,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -69,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.4,
+      "age_hours": 24.6,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -107,7 +145,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.6,
+      "age_hours": 3.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -146,7 +184,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.3,
+      "age_hours": 5.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -185,7 +223,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.9,
+      "age_hours": 39.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -224,7 +262,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.0,
+      "age_hours": 37.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-5600",
       "matched_name": "Ryzen 5 5600",
@@ -263,7 +301,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.5,
+      "age_hours": 30.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -301,7 +339,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.5,
+      "age_hours": 38.8,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -344,7 +382,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.0,
+      "age_hours": 35.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -387,7 +425,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.5,
+      "age_hours": 29.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -428,7 +466,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.9,
+      "age_hours": 37.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -465,7 +503,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.3,
+      "age_hours": 38.5,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -503,7 +541,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.5,
+      "age_hours": 39.7,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -544,7 +582,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.2,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -595,7 +633,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.6,
+      "age_hours": 31.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -646,7 +684,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.7,
+      "age_hours": 37.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -732,6 +770,44 @@
   ],
   "recent_feed": [
     {
+      "post_id": "dealabs_fr/3482379",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "JoyBuy",
+      "post_url": "https://www.dealabs.com/share-deal/3482379",
+      "timestamp": "2026-12-09T22:25:38+00:00",
+      "title": "Gainward GeForce RTX 5080 Infinity 3 Carte Graphique 16 Go GDDR7",
+      "head_text": "Gainward GeForce RTX 5080 Infinity 3 Carte Graphique 16 Go GDDR7 1,879.99 €",
+      "raw_text": "Gainward GeForce RTX 5080 Infinity 3 Carte Graphique 16 Go GDDR7 - JoyBuy - 1,879.99 €",
+      "price_brl": 1879.99,
+      "raw_price_brl": 1879.99,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3482379",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-5080",
+      "matched_name": "RTX 5080",
+      "hb_price_brl": 1949.0,
+      "savings_vs_hb_brl": 69.01,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 1879.99,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na JoyBuy não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "dealabs_fr/3482350",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -751,7 +827,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.9,
+      "age_hours": 1.1,
       "requires_coupon": true,
       "promo_price_brl": 292.37,
       "is_expired": false
@@ -776,7 +852,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.7,
+      "age_hours": 1.9,
       "requires_coupon": false,
       "promo_price_brl": 59.0,
       "is_expired": false
@@ -801,7 +877,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.6,
+      "age_hours": 3.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -840,7 +916,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.3,
+      "age_hours": 5.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -879,7 +955,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.9,
+      "age_hours": 9.1,
       "requires_coupon": false,
       "promo_price_brl": 430.76,
       "is_expired": false
@@ -904,7 +980,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.9,
+      "age_hours": 12.1,
       "requires_coupon": true,
       "promo_price_brl": 93.7,
       "is_expired": false
@@ -929,7 +1005,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 22.9,
+      "age_hours": 23.1,
       "requires_coupon": false,
       "promo_price_brl": 16.99,
       "is_expired": false
@@ -954,7 +1030,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.2,
       "requires_coupon": true,
       "promo_price_brl": 32.57,
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -980,7 +1056,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.4,
+      "age_hours": 24.6,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -1018,7 +1094,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.0,
+      "age_hours": 25.2,
       "requires_coupon": false,
       "promo_price_brl": 16.99,
       "is_expired": false
@@ -1043,7 +1119,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.8,
+      "age_hours": 29.0,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -1082,7 +1158,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.5,
+      "age_hours": 29.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -1120,7 +1196,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.5,
+      "age_hours": 30.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -1158,7 +1234,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.6,
+      "age_hours": 30.8,
       "requires_coupon": false,
       "promo_price_brl": 349.0,
       "is_expired": false
@@ -1183,7 +1259,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.6,
+      "age_hours": 31.8,
       "requires_coupon": false,
       "promo_price_brl": 79.99,
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -1209,7 +1285,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.1,
+      "age_hours": 32.3,
       "requires_coupon": false,
       "promo_price_brl": 429.0,
       "is_expired": false
@@ -1234,7 +1310,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.4,
+      "age_hours": 33.6,
       "requires_coupon": false,
       "promo_price_brl": 767.99,
       "is_expired": false
@@ -1259,7 +1335,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.5,
+      "age_hours": 33.7,
       "requires_coupon": true,
       "promo_price_brl": 356.17,
       "is_expired": false
@@ -1284,7 +1360,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.3,
+      "age_hours": 34.5,
       "requires_coupon": false,
       "promo_price_brl": 29.06,
       "is_expired": false
@@ -1309,7 +1385,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.0,
+      "age_hours": 35.2,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -1352,7 +1428,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.1,
+      "age_hours": 36.3,
       "requires_coupon": false,
       "promo_price_brl": 115.99,
       "is_expired": false
@@ -1377,7 +1453,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.1,
+      "age_hours": 36.3,
       "requires_coupon": false,
       "promo_price_brl": 341.87,
       "is_expired": false
@@ -1402,7 +1478,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.9,
+      "age_hours": 37.1,
       "requires_coupon": true,
       "promo_price_brl": 491.28,
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -1428,7 +1504,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.0,
+      "age_hours": 37.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-5600",
       "matched_name": "Ryzen 5 5600",
@@ -1467,7 +1543,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.1,
+      "age_hours": 37.3,
       "requires_coupon": true,
       "promo_price_brl": 86.28,
       "is_expired": false
@@ -1492,7 +1568,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.7,
+      "age_hours": 37.9,
       "requires_coupon": true,
       "promo_price_brl": 35.61,
       "is_expired": false
@@ -1517,7 +1593,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.7,
+      "age_hours": 37.9,
       "requires_coupon": true,
       "promo_price_brl": 63.74,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na EU Shop",
@@ -1544,7 +1620,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.9,
+      "age_hours": 38.1,
       "requires_coupon": false,
       "promo_price_brl": 648.99,
       "is_expired": false
@@ -1569,7 +1645,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.0,
+      "age_hours": 38.2,
       "requires_coupon": false,
       "promo_price_brl": 87.89,
       "is_expired": false
@@ -1594,7 +1670,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.3,
+      "age_hours": 38.5,
       "requires_coupon": false,
       "promo_price_brl": 999.0,
       "deal_status_reason": "Oferta antiga (4.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -1621,7 +1697,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.5,
+      "age_hours": 38.8,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -1664,7 +1740,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.9,
+      "age_hours": 39.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -1703,7 +1779,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.5,
+      "age_hours": 39.7,
       "requires_coupon": false,
       "promo_price_brl": 799.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na RED by SFR",
@@ -1730,7 +1806,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.6,
+      "age_hours": 39.8,
       "requires_coupon": true,
       "promo_price_brl": 123.6,
       "is_expired": false
@@ -7167,9 +7243,33 @@
         "final_url": "https://www.mydealz.de/deals/pampers-premium-protection-grosse-1-248-windeln-2kg-5kg-prime-2892553",
         "tested_ts": 1796850426.3423042,
         "updated_at": "2026-12-09 21:07:06"
+      },
+      "dealabs_fr/3482379": {
+        "status": "untested",
+        "reason": "Estoque/preço na JoyBuy não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "JoyBuy",
+        "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5080-infinity-3-carte-graphique-16-go-gddr7-3482379",
+        "tested_ts": 1796855249.3233957,
+        "updated_at": "2026-12-09 22:27:29"
+      },
+      "https://www.dealabs.com/share-deal/3482379": {
+        "status": "untested",
+        "reason": "Estoque/preço na JoyBuy não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "JoyBuy",
+        "final_url": "https://www.dealabs.com/bons-plans/gainward-geforce-rtx-5080-infinity-3-carte-graphique-16-go-gddr7-3482379",
+        "tested_ts": 1796855249.3233957,
+        "updated_at": "2026-12-09 22:27:29"
       }
     },
-    "updated_at": "2026-12-09 22:15:27",
+    "updated_at": "2026-12-09 22:27:29",
     "group_coupons": {
       "DEBF40": {
         "store_key": null,
@@ -7405,11 +7505,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 566,
+        "seen_count": 568,
         "first_seen_ts": 1796665439.0,
         "last_seen_ts": 1796766792.0,
         "sample_info": "Code: FRCS39",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "FRCS15 / 12CSFR15": {
         "store_key": null,
@@ -7465,11 +7565,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 262,
+        "seen_count": 263,
         "first_seen_ts": 1796711977.0,
         "last_seen_ts": 1796711977.0,
         "sample_info": "Code: DECS15",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "FRCS39 / 12CSFR39": {
         "store_key": null,
@@ -7477,11 +7577,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 259,
+        "seen_count": 260,
         "first_seen_ts": 1796714528.0,
         "last_seen_ts": 1796714528.0,
         "sample_info": "Code: FRCS39 / 12CSFR39",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "25XMAS": {
         "store_key": null,
@@ -7489,11 +7589,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 251,
+        "seen_count": 252,
         "first_seen_ts": 1796718674.0,
         "last_seen_ts": 1796718674.0,
         "sample_info": "Code: 25xmas",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "12CSFR10": {
         "store_key": null,
@@ -7501,11 +7601,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 572,
+        "seen_count": 575,
         "first_seen_ts": 1796721014.0,
         "last_seen_ts": 1796811762.0,
         "sample_info": "Code: 12CSFR10",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "NWECS39": {
         "store_key": null,
@@ -7537,11 +7637,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 152,
+        "seen_count": 153,
         "first_seen_ts": 1796771888.0,
         "last_seen_ts": 1796771888.0,
         "sample_info": "Code: Spar-Abo 10%",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "MYDEALZ55": {
         "store_key": null,
@@ -7549,11 +7649,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 111,
+        "seen_count": 112,
         "first_seen_ts": 1796721654.0,
         "last_seen_ts": 1796721654.0,
         "sample_info": "Code: MYDEALZ55",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "12CSFR02": {
         "store_key": null,
@@ -7561,11 +7661,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 35,
+        "seen_count": 36,
         "first_seen_ts": 1796718820.0,
         "last_seen_ts": 1796718820.0,
         "sample_info": "Code: 12CSFR02",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "DECS25": {
         "store_key": null,
@@ -7573,11 +7673,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 36,
+        "seen_count": 37,
         "first_seen_ts": 1796835359.0,
         "last_seen_ts": 1796835359.0,
         "sample_info": "Code: DECS25",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       },
       "FRCS25": {
         "store_key": null,
@@ -7585,11 +7685,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 7,
+        "seen_count": 8,
         "first_seen_ts": 1796851285.0,
         "last_seen_ts": 1796851285.0,
         "sample_info": "Code: FRCS25",
-        "updated_at": "2026-12-09 22:15:27"
+        "updated_at": "2026-12-09 22:27:27"
       }
     }
   }
