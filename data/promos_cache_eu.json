@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "10:26:36",
-  "last_sitewise_test_at": "2026-12-10 10:26:38",
+  "scanned_at": "10:36:47",
+  "last_sitewise_test_at": "2026-12-10 10:36:49",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.0,
+      "age_hours": 41.2,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -69,7 +69,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.6,
+      "age_hours": 36.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -107,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.5,
+      "age_hours": 17.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -125,6 +125,49 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "mydealz_de/2891457",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2891457",
+      "timestamp": "2026-12-08T11:17:24+00:00",
+      "title": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5",
+      "head_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 189.90 €",
+      "raw_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 - Amazon - 189.90 €",
+      "price_brl": 189.9,
+      "raw_price_brl": 245.12,
+      "discount_applied": 55.22,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2891457",
+      "coupon_url": null,
+      "deal_status": "out_of_stock",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 47.3,
+      "matched_kind": "mobo",
+      "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
+      "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
+      "hb_price_brl": 264.9,
+      "savings_vs_hb_brl": 75.0,
+      "item_specs": {
+        "brand": "ASUS",
+        "socket": "AM5",
+        "platform": "AMD",
+        "memory_type": "DDR5",
+        "memory_type_ambiguous": false,
+        "chipset": "B850-A",
+        "chip_base": "b850"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 189.9,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
     },
     {
       "post_id": "dealabs_fr/3482379",
@@ -146,7 +189,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.0,
+      "age_hours": 12.2,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -184,7 +227,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.7,
+      "age_hours": 42.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -201,49 +244,6 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Alternate"
-    },
-    {
-      "post_id": "mydealz_de/2891457",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2891457",
-      "timestamp": "2026-12-08T11:17:24+00:00",
-      "title": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5",
-      "head_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 189.90 €",
-      "raw_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 - Amazon - 189.90 €",
-      "price_brl": 189.9,
-      "raw_price_brl": 245.12,
-      "discount_applied": 55.22,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2891457",
-      "coupon_url": null,
-      "deal_status": "out_of_stock",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 47.2,
-      "matched_kind": "mobo",
-      "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
-      "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
-      "hb_price_brl": 149.97,
-      "savings_vs_hb_brl": -39.93,
-      "item_specs": {
-        "brand": "ASUS",
-        "socket": "AM5",
-        "platform": "AMD",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "B850-A",
-        "chip_base": "b850"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 189.9,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
     },
     {
       "post_id": "mydealz_de/2891682",
@@ -265,7 +265,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.7,
+      "age_hours": 41.9,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -306,7 +306,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.7,
+      "age_hours": 16.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -344,7 +344,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.6,
+      "age_hours": 25.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -382,7 +382,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.2,
+      "age_hours": 40.3,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -404,58 +404,6 @@
   "peripheral_deals": [],
   "misc_deals": [
     {
-      "post_id": "dealabs_fr/3482659",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Darty",
-      "post_url": "https://www.dealabs.com/share-deal/3482659",
-      "timestamp": "2026-12-10T09:11:47+00:00",
-      "title": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal",
-      "head_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal 219.99 €",
-      "raw_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal - Darty - 219.99 €",
-      "price_brl": 219.99,
-      "raw_price_brl": 219.99,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3482659",
-      "coupon_url": null,
-      "deal_status": "untested",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 1.2,
-      "misc_category": "air_fryer",
-      "misc_specs": {
-        "brand": "Air Fryer",
-        "liters": 0.0,
-        "is_oven": false,
-        "is_digital": false,
-        "watts": 1500,
-        "price_per_liter": 0.0,
-        "summary": "Air Fryer • Cesto • Mecânica • 1500W"
-      },
-      "matched_kind": "air_fryer",
-      "brand": "Air Fryer",
-      "item_specs": {
-        "brand": "Air Fryer",
-        "liters": 0.0,
-        "is_oven": false,
-        "is_digital": false,
-        "watts": 1500,
-        "price_per_liter": 0.0,
-        "summary": "Air Fryer • Cesto • Mecânica • 1500W"
-      },
-      "matched_slug": null,
-      "matched_name": null,
-      "hb_price_brl": 0.0,
-      "savings_vs_hb_brl": 0.0,
-      "requires_coupon": false,
-      "promo_price_brl": 219.99,
-      "deal_status_reason": "Estoque/preço na Darty não pôde ser confirmado automaticamente",
-      "is_expired": false,
-      "coupon_status": "none"
-    },
-    {
       "post_id": "mydealz_de/2892769",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -475,7 +423,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.3,
+      "age_hours": 1.5,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -508,6 +456,58 @@
       "coupon_status": "unverified"
     },
     {
+      "post_id": "dealabs_fr/3482659",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Darty",
+      "post_url": "https://www.dealabs.com/share-deal/3482659",
+      "timestamp": "2026-12-10T09:11:47+00:00",
+      "title": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal",
+      "head_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal 219.99 €",
+      "raw_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal - Darty - 219.99 €",
+      "price_brl": 219.99,
+      "raw_price_brl": 219.99,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3482659",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 1.4,
+      "misc_category": "air_fryer",
+      "misc_specs": {
+        "brand": "Air Fryer",
+        "liters": 0.0,
+        "is_oven": false,
+        "is_digital": false,
+        "watts": 1500,
+        "price_per_liter": 0.0,
+        "summary": "Air Fryer • Cesto • Mecânica • 1500W"
+      },
+      "matched_kind": "air_fryer",
+      "brand": "Air Fryer",
+      "item_specs": {
+        "brand": "Air Fryer",
+        "liters": 0.0,
+        "is_oven": false,
+        "is_digital": false,
+        "watts": 1500,
+        "price_per_liter": 0.0,
+        "summary": "Air Fryer • Cesto • Mecânica • 1500W"
+      },
+      "matched_slug": null,
+      "matched_name": null,
+      "hb_price_brl": 0.0,
+      "savings_vs_hb_brl": 0.0,
+      "requires_coupon": false,
+      "promo_price_brl": 219.99,
+      "deal_status_reason": "Estoque/preço na Darty não pôde ser confirmado automaticamente",
+      "is_expired": false,
+      "coupon_status": "none"
+    },
+    {
       "post_id": "dealabs_fr/3482613",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -527,7 +527,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.9,
+      "age_hours": 2.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -579,7 +579,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.0,
+      "age_hours": 2.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -631,7 +631,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.1,
+      "age_hours": 35.3,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -682,7 +682,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 43.8,
+      "age_hours": 44.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -767,33 +767,6 @@
   ],
   "recent_feed": [
     {
-      "post_id": "dealabs_fr/3482659",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Darty",
-      "post_url": "https://www.dealabs.com/share-deal/3482659",
-      "timestamp": "2026-12-10T09:11:47+00:00",
-      "title": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal",
-      "head_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal 219.99 €",
-      "raw_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal - Darty - 219.99 €",
-      "price_brl": 219.99,
-      "raw_price_brl": 219.99,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3482659",
-      "coupon_url": null,
-      "deal_status": "untested",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 1.2,
-      "requires_coupon": false,
-      "promo_price_brl": 219.99,
-      "deal_status_reason": "Estoque/preço na Darty não pôde ser confirmado automaticamente",
-      "is_expired": false,
-      "coupon_status": "none"
-    },
-    {
       "post_id": "mydealz_de/2892769",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -813,12 +786,39 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.3,
+      "age_hours": 1.5,
       "requires_coupon": true,
       "promo_price_brl": 34.84,
       "deal_status_reason": "Estoque/preço na Joybuy não pôde ser confirmado automaticamente",
       "is_expired": false,
       "coupon_status": "unverified"
+    },
+    {
+      "post_id": "dealabs_fr/3482659",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Darty",
+      "post_url": "https://www.dealabs.com/share-deal/3482659",
+      "timestamp": "2026-12-10T09:11:47+00:00",
+      "title": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal",
+      "head_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal 219.99 €",
+      "raw_text": "Airfryer Philips Série 5000 - Double Panier Vapeur NA555/00, Argent/Métal - Darty - 219.99 €",
+      "price_brl": 219.99,
+      "raw_price_brl": 219.99,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3482659",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 1.4,
+      "requires_coupon": false,
+      "promo_price_brl": 219.99,
+      "deal_status_reason": "Estoque/preço na Darty não pôde ser confirmado automaticamente",
+      "is_expired": false,
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3482613",
@@ -840,7 +840,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.9,
+      "age_hours": 2.1,
       "requires_coupon": false,
       "promo_price_brl": 77.99,
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -867,7 +867,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.0,
+      "age_hours": 2.1,
       "requires_coupon": false,
       "promo_price_brl": 119.99,
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -894,7 +894,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.3,
+      "age_hours": 3.5,
       "requires_coupon": false,
       "promo_price_brl": 319.0,
       "is_expired": false
@@ -919,7 +919,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.3,
+      "age_hours": 4.5,
       "requires_coupon": false,
       "promo_price_brl": 485.99,
       "is_expired": false
@@ -944,7 +944,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 9.7,
+      "age_hours": 9.9,
       "requires_coupon": false,
       "promo_price_brl": 949.0,
       "is_expired": false
@@ -969,7 +969,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.0,
+      "age_hours": 12.2,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -1007,7 +1007,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.1,
+      "age_hours": 13.3,
       "requires_coupon": true,
       "promo_price_brl": 292.37,
       "is_expired": false
@@ -1032,7 +1032,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.9,
+      "age_hours": 14.0,
       "requires_coupon": false,
       "promo_price_brl": 59.0,
       "is_expired": false
@@ -1057,7 +1057,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 16.7,
+      "age_hours": 16.9,
       "requires_coupon": true,
       "promo_price_brl": 372.31,
       "deal_status_reason": "Oferta antiga (14.2h) sem confirmação de estoque ativo na AliExpress",
@@ -1084,7 +1084,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.5,
+      "age_hours": 17.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1123,7 +1123,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.5,
+      "age_hours": 19.7,
       "requires_coupon": false,
       "promo_price_brl": 716.7,
       "is_expired": false
@@ -1148,7 +1148,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.1,
+      "age_hours": 21.3,
       "requires_coupon": false,
       "promo_price_brl": 430.76,
       "is_expired": false
@@ -1173,7 +1173,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.1,
+      "age_hours": 24.2,
       "requires_coupon": true,
       "promo_price_brl": 93.7,
       "is_expired": false
@@ -1198,7 +1198,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.6,
+      "age_hours": 25.8,
       "requires_coupon": false,
       "promo_price_brl": 1174.7,
       "deal_status_reason": "Oferta antiga (22.7h) sem confirmação de estoque ativo na Media Markt Tarifwelt",
@@ -1225,7 +1225,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.1,
+      "age_hours": 35.3,
       "requires_coupon": false,
       "promo_price_brl": 16.99,
       "is_expired": false
@@ -1250,7 +1250,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.1,
+      "age_hours": 35.3,
       "requires_coupon": true,
       "promo_price_brl": 32.57,
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -1276,7 +1276,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.6,
+      "age_hours": 36.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -1314,7 +1314,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.2,
+      "age_hours": 37.3,
       "requires_coupon": false,
       "promo_price_brl": 16.99,
       "is_expired": false
@@ -1339,7 +1339,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.2,
+      "age_hours": 40.3,
       "requires_coupon": true,
       "promo_price_brl": 379.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Sosh",
@@ -1366,7 +1366,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.0,
+      "age_hours": 41.2,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -1405,7 +1405,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.7,
+      "age_hours": 41.9,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -1443,7 +1443,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.7,
+      "age_hours": 42.9,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -1460,6 +1460,31 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Alternate"
+    },
+    {
+      "post_id": "mydealz_de/2891637",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon",
+      "post_url": "https://www.mydealz.de/share-deal/2891637",
+      "timestamp": "2026-12-08T15:38:31+00:00",
+      "title": "ECOVACS GOAT O600 RTK Mähroboter ohne Begrenzungskabel, 600 m²",
+      "head_text": "ECOVACS GOAT O600 RTK Mähroboter ohne Begrenzungskabel, 600 m² 349.00 €",
+      "raw_text": "ECOVACS GOAT O600 RTK Mähroboter ohne Begrenzungskabel, 600 m² - Amazon - 349.00 €",
+      "price_brl": 349.0,
+      "raw_price_brl": 471.0,
+      "discount_applied": 122.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2891637",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 43.0,
+      "requires_coupon": false,
+      "promo_price_brl": 349.0,
+      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2891595",
@@ -1481,7 +1506,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 43.8,
+      "age_hours": 44.0,
       "requires_coupon": false,
       "promo_price_brl": 79.99,
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -1507,7 +1532,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 44.3,
+      "age_hours": 44.5,
       "requires_coupon": false,
       "promo_price_brl": 429.0,
       "is_expired": false
@@ -1532,7 +1557,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 45.6,
+      "age_hours": 45.7,
       "requires_coupon": false,
       "promo_price_brl": 767.99,
       "is_expired": false
@@ -1557,7 +1582,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 45.7,
+      "age_hours": 45.9,
       "requires_coupon": true,
       "promo_price_brl": 356.17,
       "is_expired": false
@@ -1582,7 +1607,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.4,
+      "age_hours": 46.6,
       "requires_coupon": false,
       "promo_price_brl": 29.06,
       "is_expired": false
@@ -1607,12 +1632,12 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.2,
+      "age_hours": 47.3,
       "matched_kind": "mobo",
-      "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
-      "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
-      "hb_price_brl": 149.97,
-      "savings_vs_hb_brl": -39.93,
+      "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
+      "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
+      "hb_price_brl": 264.9,
+      "savings_vs_hb_brl": 75.0,
       "item_specs": {
         "brand": "ASUS",
         "socket": "AM5",
@@ -7144,8 +7169,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/moulinex-easy-fry-dual-crispy-stack-air-fryer-10-l-noir-3482605",
-        "tested_ts": 1796898398.050507,
-        "updated_at": "2026-12-10 10:26:38"
+        "tested_ts": 1796899008.7708728,
+        "updated_at": "2026-12-10 10:36:48"
       },
       "https://www.dealabs.com/share-deal/3482605": {
         "status": "untested",
@@ -7156,8 +7181,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/moulinex-easy-fry-dual-crispy-stack-air-fryer-10-l-noir-3482605",
-        "tested_ts": 1796898398.050507,
-        "updated_at": "2026-12-10 10:26:38"
+        "tested_ts": 1796899008.7708728,
+        "updated_at": "2026-12-10 10:36:48"
       },
       "dealabs_fr/3482613": {
         "status": "untested",
@@ -7168,8 +7193,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/cecotec-friteuse-a-air-10-l-airfryer-cecofry-duolevel-10000-3482613",
-        "tested_ts": 1796898397.9355633,
-        "updated_at": "2026-12-10 10:26:37"
+        "tested_ts": 1796899009.029315,
+        "updated_at": "2026-12-10 10:36:49"
       },
       "https://www.dealabs.com/share-deal/3482613": {
         "status": "untested",
@@ -7180,8 +7205,8 @@
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.dealabs.com/bons-plans/cecotec-friteuse-a-air-10-l-airfryer-cecofry-duolevel-10000-3482613",
-        "tested_ts": 1796898397.9355633,
-        "updated_at": "2026-12-10 10:26:37"
+        "tested_ts": 1796899009.029315,
+        "updated_at": "2026-12-10 10:36:49"
       },
       "dealabs_fr/3482659": {
         "status": "untested",
@@ -7192,8 +7217,8 @@
         "coupon_status": "none",
         "store_name": "Darty",
         "final_url": "https://www.dealabs.com/bons-plans/airfryer-philips-serie-5000-double-panier-vapeur-na55500-argentmetal-3482659",
-        "tested_ts": 1796898397.9792805,
-        "updated_at": "2026-12-10 10:26:37"
+        "tested_ts": 1796899008.9403896,
+        "updated_at": "2026-12-10 10:36:48"
       },
       "https://www.dealabs.com/share-deal/3482659": {
         "status": "untested",
@@ -7204,8 +7229,8 @@
         "coupon_status": "none",
         "store_name": "Darty",
         "final_url": "https://www.dealabs.com/bons-plans/airfryer-philips-serie-5000-double-panier-vapeur-na55500-argentmetal-3482659",
-        "tested_ts": 1796898397.9792805,
-        "updated_at": "2026-12-10 10:26:37"
+        "tested_ts": 1796899008.9403896,
+        "updated_at": "2026-12-10 10:36:48"
       },
       "mydealz_de/2892769": {
         "status": "untested",
@@ -7216,8 +7241,8 @@
         "coupon_status": "unverified",
         "store_name": "Joybuy",
         "final_url": "https://www.mydealz.de/deals/pampers-premium-protection-grosse-6-13-18-kg-monatsbox-144-stuck-fur-je-024-eur-joybuy-2892769",
-        "tested_ts": 1796898397.7758093,
-        "updated_at": "2026-12-10 10:26:37"
+        "tested_ts": 1796899009.160063,
+        "updated_at": "2026-12-10 10:36:49"
       },
       "https://www.mydealz.de/share-deal/2892769": {
         "status": "untested",
@@ -7228,11 +7253,11 @@
         "coupon_status": "unverified",
         "store_name": "Joybuy",
         "final_url": "https://www.mydealz.de/deals/pampers-premium-protection-grosse-6-13-18-kg-monatsbox-144-stuck-fur-je-024-eur-joybuy-2892769",
-        "tested_ts": 1796898397.7758093,
-        "updated_at": "2026-12-10 10:26:37"
+        "tested_ts": 1796899009.160063,
+        "updated_at": "2026-12-10 10:36:49"
       }
     },
-    "updated_at": "2026-12-10 10:26:38",
+    "updated_at": "2026-12-10 10:36:49",
     "group_coupons": {
       "DEBF40": {
         "store_key": null,
@@ -7456,11 +7481,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 722,
+        "seen_count": 724,
         "first_seen_ts": 1796665439.0,
         "last_seen_ts": 1796766792.0,
         "sample_info": "Code: FRCS39",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       },
       "FRCS15 / 12CSFR15": {
         "store_key": null,
@@ -7552,11 +7577,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 789,
+        "seen_count": 790,
         "first_seen_ts": 1796721014.0,
         "last_seen_ts": 1796811762.0,
         "sample_info": "Code: 12CSFR10",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       },
       "NWECS39": {
         "store_key": null,
@@ -7576,11 +7601,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 128,
+        "seen_count": 129,
         "first_seen_ts": 1796753846.0,
         "last_seen_ts": 1796753846.0,
         "sample_info": "Code: LIVENOEL26",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       },
       "SPAR-ABO 10%": {
         "store_key": "amazon",
@@ -7588,11 +7613,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 230,
+        "seen_count": 231,
         "first_seen_ts": 1796771888.0,
         "last_seen_ts": 1796771888.0,
         "sample_info": "Code: Spar-Abo 10%",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       },
       "MYDEALZ55": {
         "store_key": null,
@@ -7624,11 +7649,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 114,
+        "seen_count": 115,
         "first_seen_ts": 1796835359.0,
         "last_seen_ts": 1796835359.0,
         "sample_info": "Code: DECS25",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       },
       "FRCS25": {
         "store_key": null,
@@ -7636,11 +7661,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 85,
+        "seen_count": 86,
         "first_seen_ts": 1796851285.0,
         "last_seen_ts": 1796851285.0,
         "sample_info": "Code: FRCS25",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       },
       "DECS39": {
         "store_key": null,
@@ -7660,11 +7685,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 17,
+        "seen_count": 18,
         "first_seen_ts": 1796838118.0,
         "last_seen_ts": 1796838118.0,
         "sample_info": "Code: 12CSDE39",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       },
       "BFCAH": {
         "store_key": null,
@@ -7672,11 +7697,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 8,
+        "seen_count": 9,
         "first_seen_ts": 1796893788.0,
         "last_seen_ts": 1796893788.0,
         "sample_info": "Code: BFCAH",
-        "updated_at": "2026-12-10 10:26:36"
+        "updated_at": "2026-12-10 10:36:47"
       }
     }
   }
