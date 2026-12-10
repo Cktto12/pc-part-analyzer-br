@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "11:16:51",
-  "last_sitewise_test_at": "2026-12-10 11:16:53",
+  "scanned_at": "11:26:34",
+  "last_sitewise_test_at": "2026-12-10 11:26:35",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 7,
+  "matched_count": 6,
   "matched_deals": [
     {
       "post_id": "mydealz_de/2891703",
@@ -30,7 +30,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.8,
+      "age_hours": 42.0,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -69,7 +69,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.4,
+      "age_hours": 37.6,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -107,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.3,
+      "age_hours": 18.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -146,7 +146,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.9,
+      "age_hours": 13.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -184,7 +184,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 43.5,
+      "age_hours": 43.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -201,49 +201,6 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Alternate"
-    },
-    {
-      "post_id": "mydealz_de/2891457",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2891457",
-      "timestamp": "2026-12-08T11:17:24+00:00",
-      "title": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5",
-      "head_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 189.90 €",
-      "raw_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 - Amazon - 189.90 €",
-      "price_brl": 189.9,
-      "raw_price_brl": 245.12,
-      "discount_applied": 55.22,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2891457",
-      "coupon_url": null,
-      "deal_status": "out_of_stock",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "matched_kind": "mobo",
-      "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
-      "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
-      "hb_price_brl": 149.97,
-      "savings_vs_hb_brl": -39.93,
-      "item_specs": {
-        "brand": "ASUS",
-        "socket": "AM5",
-        "platform": "AMD",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "B850-A",
-        "chip_base": "b850"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 189.9,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
     },
     {
       "post_id": "mydealz_de/2891682",
@@ -265,7 +222,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.5,
+      "age_hours": 42.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -306,7 +263,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.6,
+      "age_hours": 17.7,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -344,7 +301,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 26.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -382,7 +339,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.0,
+      "age_hours": 41.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -404,58 +361,6 @@
   "peripheral_deals": [],
   "misc_deals": [
     {
-      "post_id": "mydealz_de/2892769",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Joybuy",
-      "post_url": "https://www.mydealz.de/share-deal/2892769",
-      "timestamp": "2026-12-10T09:09:48+00:00",
-      "title": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy",
-      "head_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy 34.84 €",
-      "raw_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy - Joybuy - 34.84 €",
-      "price_brl": 34.84,
-      "raw_price_brl": 53.99,
-      "discount_applied": 19.15,
-      "coupon_code": "BFCAH",
-      "coupon_info": "Code: BFCAH",
-      "buy_url": "https://www.mydealz.de/share-deal/2892769",
-      "coupon_url": null,
-      "deal_status": "untested",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 2.1,
-      "misc_category": "diapers",
-      "misc_specs": {
-        "brand": "Pampers",
-        "size": "Vários",
-        "style": "Fita (Tradicional)",
-        "is_pants": false,
-        "units": 144,
-        "price_per_unit": 0.24,
-        "summary": "Pampers • Fita (Tradicional) • 144 unid. • R$ 0.24/fralda"
-      },
-      "matched_kind": "diapers",
-      "brand": "Pampers",
-      "item_specs": {
-        "brand": "Pampers",
-        "size": "Vários",
-        "style": "Fita (Tradicional)",
-        "is_pants": false,
-        "units": 144,
-        "price_per_unit": 0.24,
-        "summary": "Pampers • Fita (Tradicional) • 144 unid. • R$ 0.24/fralda"
-      },
-      "matched_slug": "pampers-premium-protection-windeln-gr-1-newborn-2-5-kg-monatsbox-180-st",
-      "matched_name": "Pampers premium protection Windeln Gr. 1 Newborn (2-5 kg) Monatsbox, 180 St",
-      "hb_price_brl": 39.55,
-      "savings_vs_hb_brl": 4.71,
-      "requires_coupon": true,
-      "promo_price_brl": 34.84,
-      "deal_status_reason": "Estoque/preço na Joybuy não pôde ser confirmado automaticamente",
-      "is_expired": false,
-      "coupon_status": "unverified"
-    },
-    {
       "post_id": "dealabs_fr/3482659",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -475,7 +380,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.1,
+      "age_hours": 2.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -508,6 +413,58 @@
       "coupon_status": "none"
     },
     {
+      "post_id": "mydealz_de/2892769",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Joybuy",
+      "post_url": "https://www.mydealz.de/share-deal/2892769",
+      "timestamp": "2026-12-10T09:09:48+00:00",
+      "title": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy",
+      "head_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy 34.84 €",
+      "raw_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy - Joybuy - 34.84 €",
+      "price_brl": 34.84,
+      "raw_price_brl": 53.99,
+      "discount_applied": 19.15,
+      "coupon_code": "BFCAH",
+      "coupon_info": "Code: BFCAH",
+      "buy_url": "https://www.mydealz.de/share-deal/2892769",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.3,
+      "misc_category": "diapers",
+      "misc_specs": {
+        "brand": "Pampers",
+        "size": "Vários",
+        "style": "Fita (Tradicional)",
+        "is_pants": false,
+        "units": 144,
+        "price_per_unit": 0.24,
+        "summary": "Pampers • Fita (Tradicional) • 144 unid. • R$ 0.24/fralda"
+      },
+      "matched_kind": "diapers",
+      "brand": "Pampers",
+      "item_specs": {
+        "brand": "Pampers",
+        "size": "Vários",
+        "style": "Fita (Tradicional)",
+        "is_pants": false,
+        "units": 144,
+        "price_per_unit": 0.24,
+        "summary": "Pampers • Fita (Tradicional) • 144 unid. • R$ 0.24/fralda"
+      },
+      "matched_slug": "pampers-premium-protection-windeln-gr-1-newborn-2-5-kg-monatsbox-180-st",
+      "matched_name": "Pampers premium protection Windeln Gr. 1 Newborn (2-5 kg) Monatsbox, 180 St",
+      "hb_price_brl": 39.55,
+      "savings_vs_hb_brl": 4.71,
+      "requires_coupon": true,
+      "promo_price_brl": 34.84,
+      "deal_status_reason": "Estoque/preço na Joybuy não pôde ser confirmado automaticamente",
+      "is_expired": false,
+      "coupon_status": "unverified"
+    },
+    {
       "post_id": "dealabs_fr/3482613",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -527,7 +484,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.7,
+      "age_hours": 2.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -579,7 +536,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.8,
+      "age_hours": 3.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -631,7 +588,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.0,
+      "age_hours": 36.1,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -682,7 +639,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.7,
+      "age_hours": 44.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -767,33 +724,6 @@
   ],
   "recent_feed": [
     {
-      "post_id": "mydealz_de/2892769",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Joybuy",
-      "post_url": "https://www.mydealz.de/share-deal/2892769",
-      "timestamp": "2026-12-10T09:09:48+00:00",
-      "title": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy",
-      "head_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy 34.84 €",
-      "raw_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy - Joybuy - 34.84 €",
-      "price_brl": 34.84,
-      "raw_price_brl": 53.99,
-      "discount_applied": 19.15,
-      "coupon_code": "BFCAH",
-      "coupon_info": "Code: BFCAH",
-      "buy_url": "https://www.mydealz.de/share-deal/2892769",
-      "coupon_url": null,
-      "deal_status": "untested",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 2.1,
-      "requires_coupon": true,
-      "promo_price_brl": 34.84,
-      "deal_status_reason": "Estoque/preço na Joybuy não pôde ser confirmado automaticamente",
-      "is_expired": false,
-      "coupon_status": "unverified"
-    },
-    {
       "post_id": "dealabs_fr/3482659",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -813,12 +743,39 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.1,
+      "age_hours": 2.2,
       "requires_coupon": false,
       "promo_price_brl": 219.99,
       "deal_status_reason": "Estoque/preço na Darty não pôde ser confirmado automaticamente",
       "is_expired": false,
       "coupon_status": "none"
+    },
+    {
+      "post_id": "mydealz_de/2892769",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Joybuy",
+      "post_url": "https://www.mydealz.de/share-deal/2892769",
+      "timestamp": "2026-12-10T09:09:48+00:00",
+      "title": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy",
+      "head_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy 34.84 €",
+      "raw_text": "Pampers Premium Protection Größe 6 (13–18 kg) Monatsbox mit 144 Stück für nur 0,24 € pro Windel bei Joybuy - Joybuy - 34.84 €",
+      "price_brl": 34.84,
+      "raw_price_brl": 53.99,
+      "discount_applied": 19.15,
+      "coupon_code": "BFCAH",
+      "coupon_info": "Code: BFCAH",
+      "buy_url": "https://www.mydealz.de/share-deal/2892769",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.3,
+      "requires_coupon": true,
+      "promo_price_brl": 34.84,
+      "deal_status_reason": "Estoque/preço na Joybuy não pôde ser confirmado automaticamente",
+      "is_expired": false,
+      "coupon_status": "unverified"
     },
     {
       "post_id": "dealabs_fr/3482613",
@@ -840,7 +797,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.7,
+      "age_hours": 2.9,
       "requires_coupon": false,
       "promo_price_brl": 77.99,
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -867,7 +824,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.8,
+      "age_hours": 3.0,
       "requires_coupon": false,
       "promo_price_brl": 119.99,
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
@@ -894,7 +851,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.2,
+      "age_hours": 4.3,
       "requires_coupon": false,
       "promo_price_brl": 319.0,
       "is_expired": false
@@ -919,7 +876,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.1,
+      "age_hours": 5.3,
       "requires_coupon": false,
       "promo_price_brl": 485.99,
       "is_expired": false
@@ -944,7 +901,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 10.6,
+      "age_hours": 10.7,
       "requires_coupon": false,
       "promo_price_brl": 949.0,
       "is_expired": false
@@ -969,7 +926,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.9,
+      "age_hours": 13.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -1007,7 +964,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 13.9,
+      "age_hours": 14.1,
       "requires_coupon": true,
       "promo_price_brl": 292.37,
       "is_expired": false
@@ -1032,7 +989,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 14.7,
+      "age_hours": 14.9,
       "requires_coupon": false,
       "promo_price_brl": 59.0,
       "is_expired": false
@@ -1057,7 +1014,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 17.6,
+      "age_hours": 17.7,
       "requires_coupon": true,
       "promo_price_brl": 372.31,
       "deal_status_reason": "Oferta antiga (14.2h) sem confirmação de estoque ativo na AliExpress",
@@ -1084,7 +1041,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.3,
+      "age_hours": 18.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1123,7 +1080,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 20.3,
+      "age_hours": 20.5,
       "requires_coupon": false,
       "promo_price_brl": 716.7,
       "is_expired": false
@@ -1148,7 +1105,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 22.0,
+      "age_hours": 22.1,
       "requires_coupon": false,
       "promo_price_brl": 430.76,
       "is_expired": false
@@ -1173,7 +1130,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.9,
+      "age_hours": 25.1,
       "requires_coupon": true,
       "promo_price_brl": 93.7,
       "is_expired": false
@@ -1198,7 +1155,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 26.6,
       "requires_coupon": false,
       "promo_price_brl": 1174.7,
       "deal_status_reason": "Oferta antiga (22.7h) sem confirmação de estoque ativo na Media Markt Tarifwelt",
@@ -1225,7 +1182,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.0,
+      "age_hours": 36.1,
       "requires_coupon": false,
       "promo_price_brl": 16.99,
       "is_expired": false
@@ -1250,7 +1207,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.0,
+      "age_hours": 36.1,
       "requires_coupon": true,
       "promo_price_brl": 32.57,
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -1276,7 +1233,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.4,
+      "age_hours": 37.6,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -1314,7 +1271,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.0,
+      "age_hours": 38.2,
       "requires_coupon": false,
       "promo_price_brl": 16.99,
       "is_expired": false
@@ -1339,7 +1296,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.0,
+      "age_hours": 41.2,
       "requires_coupon": true,
       "promo_price_brl": 379.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Sosh",
@@ -1366,7 +1323,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.8,
+      "age_hours": 42.0,
       "matched_kind": "laptop",
       "matched_slug": "lenovo-loq-15ahp11-83tn006gge-gaming-notebook",
       "matched_name": "Lenovo LOQ 15AHP11 (83TN006GGE), Gaming-Notebook",
@@ -1405,7 +1362,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.5,
+      "age_hours": 42.7,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070",
       "matched_name": "RX 9070",
@@ -1443,7 +1400,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 43.5,
+      "age_hours": 43.7,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -1481,7 +1438,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 43.6,
+      "age_hours": 43.8,
       "requires_coupon": false,
       "promo_price_brl": 349.0,
       "is_expired": false
@@ -1506,7 +1463,7 @@
       "deal_status": "out_of_stock",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.7,
+      "age_hours": 44.8,
       "requires_coupon": false,
       "promo_price_brl": 79.99,
       "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)",
@@ -1532,7 +1489,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 45.2,
+      "age_hours": 45.3,
       "requires_coupon": false,
       "promo_price_brl": 429.0,
       "is_expired": false
@@ -1557,7 +1514,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.4,
+      "age_hours": 46.6,
       "requires_coupon": false,
       "promo_price_brl": 767.99,
       "is_expired": false
@@ -1582,7 +1539,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.5,
+      "age_hours": 46.7,
       "requires_coupon": true,
       "promo_price_brl": 356.17,
       "is_expired": false
@@ -1607,53 +1564,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.3,
+      "age_hours": 47.4,
       "requires_coupon": false,
       "promo_price_brl": 29.06,
       "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2891457",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2891457",
-      "timestamp": "2026-12-08T11:17:24+00:00",
-      "title": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5",
-      "head_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 189.90 €",
-      "raw_text": "[Amazon] ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5 - Amazon - 189.90 €",
-      "price_brl": 189.9,
-      "raw_price_brl": 245.12,
-      "discount_applied": 55.22,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2891457",
-      "coupon_url": null,
-      "deal_status": "out_of_stock",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "matched_kind": "mobo",
-      "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
-      "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
-      "hb_price_brl": 149.97,
-      "savings_vs_hb_brl": -39.93,
-      "item_specs": {
-        "brand": "ASUS",
-        "socket": "AM5",
-        "platform": "AMD",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "B850-A",
-        "chip_base": "b850"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 189.9,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Produto removido / página não encontrada na loja (HTTP 404)"
     }
   ],
   "coupon_status": {
@@ -7255,9 +7169,21 @@
         "final_url": "https://www.mydealz.de/deals/pampers-premium-protection-grosse-6-13-18-kg-monatsbox-144-stuck-fur-je-024-eur-joybuy-2892769",
         "tested_ts": 1796901412.207367,
         "updated_at": "2026-12-10 11:16:52"
+      },
+      "https://www.alternate.de/Intel/Core-i3-14100-Prozessor/html/product/100030206": {
+        "status": "active",
+        "reason": "Confirmado em estoque na Loja por R$ 106.90 (sem depender de cupom)",
+        "source": "live_test",
+        "live_price": 106.9,
+        "stock_verified": true,
+        "coupon_status": "none",
+        "store_name": "Loja",
+        "final_url": "https://www.alternate.de/Intel/Core-i3-14100-Prozessor/html/product/100030206",
+        "tested_ts": 1796901995.7680786,
+        "updated_at": "2026-12-10 11:26:35"
       }
     },
-    "updated_at": "2026-12-10 11:16:53",
+    "updated_at": "2026-12-10 11:26:35",
     "group_coupons": {
       "PAYPAL150": {
         "store_key": null,
@@ -7469,11 +7395,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 732,
+        "seen_count": 734,
         "first_seen_ts": 1796665439.0,
         "last_seen_ts": 1796766792.0,
         "sample_info": "Code: FRCS39",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       },
       "FRCS15 / 12CSFR15": {
         "store_key": null,
@@ -7565,11 +7491,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 794,
+        "seen_count": 795,
         "first_seen_ts": 1796721014.0,
         "last_seen_ts": 1796811762.0,
         "sample_info": "Code: 12CSFR10",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       },
       "NWECS39": {
         "store_key": null,
@@ -7589,11 +7515,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 133,
+        "seen_count": 134,
         "first_seen_ts": 1796753846.0,
         "last_seen_ts": 1796753846.0,
         "sample_info": "Code: LIVENOEL26",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       },
       "SPAR-ABO 10%": {
         "store_key": "amazon",
@@ -7601,11 +7527,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 235,
+        "seen_count": 236,
         "first_seen_ts": 1796771888.0,
         "last_seen_ts": 1796771888.0,
         "sample_info": "Code: Spar-Abo 10%",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       },
       "MYDEALZ55": {
         "store_key": null,
@@ -7637,11 +7563,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 119,
+        "seen_count": 120,
         "first_seen_ts": 1796835359.0,
         "last_seen_ts": 1796835359.0,
         "sample_info": "Code: DECS25",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       },
       "FRCS25": {
         "store_key": null,
@@ -7649,11 +7575,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 90,
+        "seen_count": 91,
         "first_seen_ts": 1796851285.0,
         "last_seen_ts": 1796851285.0,
         "sample_info": "Code: FRCS25",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       },
       "DECS39": {
         "store_key": null,
@@ -7673,11 +7599,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 22,
+        "seen_count": 23,
         "first_seen_ts": 1796838118.0,
         "last_seen_ts": 1796838118.0,
         "sample_info": "Code: 12CSDE39",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       },
       "BFCAH": {
         "store_key": null,
@@ -7685,11 +7611,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 13,
+        "seen_count": 14,
         "first_seen_ts": 1796893788.0,
         "last_seen_ts": 1796893788.0,
         "sample_info": "Code: BFCAH",
-        "updated_at": "2026-12-10 11:16:51"
+        "updated_at": "2026-12-10 11:26:34"
       }
     }
   }
