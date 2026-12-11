@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "07:34:45",
-  "last_sitewise_test_at": "2026-12-11 07:34:47",
+  "scanned_at": "07:40:00",
+  "last_sitewise_test_at": "2026-12-11 07:40:00",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.2,
+      "age_hours": 2.3,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -106,7 +106,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.6,
+      "age_hours": 38.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -183,7 +183,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.3,
+      "age_hours": 8.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -225,7 +225,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.7,
+      "age_hours": 11.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -263,7 +263,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 14.0,
+      "age_hours": 14.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -301,7 +301,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.8,
+      "age_hours": 46.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -342,7 +342,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.4,
+      "age_hours": 22.5,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -394,7 +394,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.4,
+      "age_hours": 22.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -446,7 +446,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -498,7 +498,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.1,
+      "age_hours": 23.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -584,42 +584,29 @@
   ],
   "recent_feed": [
     {
-      "post_id": "dealabs_fr/3483341",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Alternate",
-      "post_url": "https://www.dealabs.com/share-deal/3483341",
-      "timestamp": "2026-12-11T05:24:09+00:00",
-      "title": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2",
-      "head_text": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2 879.00 €",
-      "raw_text": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2 - Alternate - 879.00 €",
-      "price_brl": 879.0,
-      "raw_price_brl": 879.0,
-      "discount_applied": 0.0,
+      "post_id": "mydealz_de/2893328",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Lenovo",
+      "post_url": "https://www.mydealz.de/share-deal/2893328",
+      "timestamp": "2026-12-11T07:35:14+00:00",
+      "title": "[1.158,71€ eff.] Lenovo 14\" Yoga Slim 7a Laptop (2880x1800 120Hz OLED, Ryzen AI 7 445, 32GB Ram, 512GB SSD) + 4% Cashback",
+      "head_text": "[1.158,71€ eff.] Lenovo 14\" Yoga Slim 7a Laptop (2880x1800 120Hz OLED, Ryzen AI 7 445, 32GB Ram, 512GB SSD) + 4% Cashback 1,199.01 €",
+      "raw_text": "[1.158,71€ eff.] Lenovo 14\" Yoga Slim 7a Laptop (2880x1800 120Hz OLED, Ryzen AI 7 445, 32GB Ram, 512GB SSD) + 4% Cashback - Lenovo - 1,199.01 €",
+      "price_brl": 1199.01,
+      "raw_price_brl": 2038.01,
+      "discount_applied": 839.0,
       "coupon_code": null,
       "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3483341",
+      "buy_url": "https://www.mydealz.de/share-deal/2893328",
       "coupon_url": null,
-      "deal_status": "untested",
-      "stock_verified": false,
+      "deal_status": "active",
+      "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.2,
-      "matched_kind": "gpu",
-      "matched_slug": "rtx-5070",
-      "matched_name": "RTX 5070",
-      "hb_price_brl": 929.0,
-      "savings_vs_hb_brl": 50.0,
-      "item_specs": {
-        "brand": "NVIDIA",
-        "vram_gb": 12
-      },
-      "is_conditional_voucher": false,
+      "age_hours": 0.1,
       "requires_coupon": false,
-      "promo_price_brl": 879.0,
-      "is_expired": false,
-      "is_coupon_expired": false,
-      "coupon_status": "none",
-      "deal_status_reason": "Estoque/preço na Alternate não pôde ser confirmado automaticamente"
+      "promo_price_brl": 1199.01,
+      "is_expired": false
     },
     {
       "post_id": "dealabs_fr/3483342",
@@ -660,6 +647,44 @@
       "deal_status_reason": "Estoque/preço na Alternate não pôde ser confirmado automaticamente"
     },
     {
+      "post_id": "dealabs_fr/3483341",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Alternate",
+      "post_url": "https://www.dealabs.com/share-deal/3483341",
+      "timestamp": "2026-12-11T05:24:09+00:00",
+      "title": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2",
+      "head_text": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2 879.00 €",
+      "raw_text": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2 - Alternate - 879.00 €",
+      "price_brl": 879.0,
+      "raw_price_brl": 879.0,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3483341",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.3,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-5070",
+      "matched_name": "RTX 5070",
+      "hb_price_brl": 929.0,
+      "savings_vs_hb_brl": 50.0,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 12
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 879.0,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na Alternate não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "mydealz_de/2893277",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -679,7 +704,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.3,
+      "age_hours": 2.4,
       "requires_coupon": false,
       "promo_price_brl": 398.22,
       "is_expired": false
@@ -704,7 +729,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.3,
+      "age_hours": 2.4,
       "requires_coupon": false,
       "promo_price_brl": 498.74,
       "is_expired": false
@@ -729,7 +754,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.3,
+      "age_hours": 8.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-5700x",
       "matched_name": "Ryzen 7 5700X",
@@ -768,7 +793,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.7,
+      "age_hours": 11.8,
       "requires_coupon": true,
       "promo_price_brl": 626.52,
       "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Back Market",
@@ -795,7 +820,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 14.0,
+      "age_hours": 14.1,
       "requires_coupon": false,
       "promo_price_brl": 206.7,
       "deal_status_reason": "Oferta antiga (13.1h) sem confirmação de estoque ativo na Media Markt Tarifwelt",
@@ -822,7 +847,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.0,
+      "age_hours": 18.1,
       "requires_coupon": false,
       "promo_price_brl": 564.7,
       "is_expired": false
@@ -872,7 +897,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.4,
+      "age_hours": 22.5,
       "requires_coupon": true,
       "promo_price_brl": 34.84,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Joybuy",
@@ -899,7 +924,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.4,
+      "age_hours": 22.5,
       "requires_coupon": false,
       "promo_price_brl": 219.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Darty",
@@ -926,7 +951,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.1,
       "requires_coupon": false,
       "promo_price_brl": 77.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -953,7 +978,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.1,
+      "age_hours": 23.2,
       "requires_coupon": false,
       "promo_price_brl": 119.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -980,7 +1005,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.5,
+      "age_hours": 24.6,
       "requires_coupon": false,
       "promo_price_brl": 319.0,
       "is_expired": false
@@ -1005,7 +1030,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.4,
+      "age_hours": 25.5,
       "requires_coupon": false,
       "promo_price_brl": 485.99,
       "is_expired": false
@@ -1030,7 +1055,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.9,
+      "age_hours": 31.0,
       "requires_coupon": false,
       "promo_price_brl": 949.0,
       "is_expired": false
@@ -1093,7 +1118,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.2,
+      "age_hours": 34.3,
       "requires_coupon": true,
       "promo_price_brl": 292.37,
       "is_expired": false
@@ -1118,7 +1143,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.0,
+      "age_hours": 35.1,
       "requires_coupon": false,
       "promo_price_brl": 59.0,
       "is_expired": false
@@ -1143,7 +1168,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.6,
+      "age_hours": 38.7,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -1182,7 +1207,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.6,
+      "age_hours": 40.7,
       "requires_coupon": false,
       "promo_price_brl": 716.7,
       "is_expired": false
@@ -1232,7 +1257,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 45.2,
+      "age_hours": 45.3,
       "requires_coupon": true,
       "promo_price_brl": 93.7,
       "is_expired": false
@@ -1257,7 +1282,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.8,
+      "age_hours": 46.9,
       "requires_coupon": false,
       "promo_price_brl": 1174.7,
       "deal_status_reason": "Oferta antiga (22.7h) sem confirmação de estoque ativo na Media Markt Tarifwelt",
@@ -6986,7 +7011,7 @@
         "updated_at": "2026-12-11 06:37:10"
       }
     },
-    "updated_at": "2026-12-11 07:34:47",
+    "updated_at": "2026-12-11 07:40:00",
     "group_coupons": {
       "BEBE49": {
         "store_key": null,
@@ -7162,11 +7187,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 397,
+        "seen_count": 398,
         "first_seen_ts": 1796650675.0,
         "last_seen_ts": 1796932405.0,
         "sample_info": "Code: 5am3ad",
-        "updated_at": "2026-12-11 07:34:45"
+        "updated_at": "2026-12-11 07:40:00"
       },
       "MTSPAR-75FZG": {
         "store_key": null,
@@ -7282,11 +7307,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 927,
+        "seen_count": 928,
         "first_seen_ts": 1796721014.0,
         "last_seen_ts": 1796811762.0,
         "sample_info": "Code: 12CSFR10",
-        "updated_at": "2026-12-11 07:34:45"
+        "updated_at": "2026-12-11 07:40:00"
       },
       "NWECS39": {
         "store_key": null,
@@ -7354,11 +7379,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 243,
+        "seen_count": 244,
         "first_seen_ts": 1796835359.0,
         "last_seen_ts": 1796835359.0,
         "sample_info": "Code: DECS25",
-        "updated_at": "2026-12-11 07:34:45"
+        "updated_at": "2026-12-11 07:40:00"
       },
       "FRCS25": {
         "store_key": null,
@@ -7366,11 +7391,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 223,
+        "seen_count": 224,
         "first_seen_ts": 1796851285.0,
         "last_seen_ts": 1796851285.0,
         "sample_info": "Code: FRCS25",
-        "updated_at": "2026-12-11 07:34:45"
+        "updated_at": "2026-12-11 07:40:00"
       },
       "DECS39": {
         "store_key": null,
@@ -7402,11 +7427,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 146,
+        "seen_count": 147,
         "first_seen_ts": 1796893788.0,
         "last_seen_ts": 1796893788.0,
         "sample_info": "Code: BFCAH",
-        "updated_at": "2026-12-11 07:34:45"
+        "updated_at": "2026-12-11 07:40:00"
       }
     }
   }
