@@ -5743,28 +5743,28 @@
       "updated_at": "2026-12-11 11:55:45"
     },
     "dealabs_fr/3483486": {
-      "status": "untested",
-      "reason": "Estoque/preço na Fnac não pôde ser confirmado automaticamente",
+      "status": "expired",
+      "reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Fnac",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Fnac",
       "final_url": "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-z-fold8-76-5g-double-sim-256-go-violet-lavande-3483486",
-      "tested_ts": 1796990771.454378,
-      "updated_at": "2026-12-11 12:06:11"
+      "tested_ts": 1796991662.177605,
+      "updated_at": "2026-12-11 12:21:02"
     },
     "https://www.dealabs.com/share-deal/3483486": {
-      "status": "untested",
-      "reason": "Estoque/preço na Fnac não pôde ser confirmado automaticamente",
+      "status": "expired",
+      "reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Fnac",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Fnac",
       "final_url": "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-z-fold8-76-5g-double-sim-256-go-violet-lavande-3483486",
-      "tested_ts": 1796990771.454378,
-      "updated_at": "2026-12-11 12:06:11"
+      "tested_ts": 1796991662.177605,
+      "updated_at": "2026-12-11 12:21:02"
     },
     "https://www.caseking.de/en/v-color-manta-xfinity-rgb-ddr5-6000-ram-cl30-xmp-expo-32-gb-dual-kit-schwarz/MEVC-045.html": {
       "status": "active",
@@ -5779,19 +5779,19 @@
       "updated_at": "2026-12-11 12:06:09"
     },
     "https://www.caseking.de/en/v-color-manta-xfinity-rgb-ddr5-6000-ram-cl30-xmp-expo-32-gb-dual-kit-weiss/MEVC-046.html": {
-      "status": "out_of_stock",
-      "reason": "Oferta encerrada na Loja — menor preço em estoque hoje: R$ 629.90 (era R$ 589.90)",
+      "status": "active",
+      "reason": "Confirmado em estoque na Loja por R$ 589.90 (sem depender de cupom)",
       "source": "live_test",
-      "live_price": 629.9,
-      "stock_verified": false,
-      "coupon_status": null,
+      "live_price": 589.9,
+      "stock_verified": true,
+      "coupon_status": "none",
       "store_name": "Loja",
       "final_url": "https://www.caseking.de/en/v-color-manta-xfinity-rgb-ddr5-6000-ram-cl30-xmp-expo-32-gb-dual-kit-weiss/MEVC-046.html",
-      "tested_ts": 1796991283.4588006,
-      "updated_at": "2026-12-11 12:14:43"
+      "tested_ts": 1796991660.7629807,
+      "updated_at": "2026-12-11 12:21:00"
     }
   },
-  "updated_at": "2026-12-11 12:14:43",
+  "updated_at": "2026-12-11 12:21:02",
   "group_coupons": {
     "12CSFR15": {
       "store_key": null,
@@ -5955,11 +5955,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 425,
+      "seen_count": 426,
       "first_seen_ts": 1796650675.0,
       "last_seen_ts": 1796932405.0,
       "sample_info": "Code: 5am3ad",
-      "updated_at": "2026-12-11 12:14:42"
+      "updated_at": "2026-12-11 12:21:00"
     },
     "MTSPAR-75FZG": {
       "store_key": null,
@@ -6159,11 +6159,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 251,
+      "seen_count": 252,
       "first_seen_ts": 1796851285.0,
       "last_seen_ts": 1796851285.0,
       "sample_info": "Code: FRCS25",
-      "updated_at": "2026-12-11 12:14:42"
+      "updated_at": "2026-12-11 12:21:00"
     },
     "DECS39": {
       "store_key": null,
@@ -6195,11 +6195,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 174,
+      "seen_count": 175,
       "first_seen_ts": 1796893788.0,
       "last_seen_ts": 1796893788.0,
       "sample_info": "Code: BFCAH",
-      "updated_at": "2026-12-11 12:14:42"
+      "updated_at": "2026-12-11 12:21:00"
     },
     "PAYPAL150": {
       "store_key": null,
@@ -6207,11 +6207,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 21,
+      "seen_count": 22,
       "first_seen_ts": 1796978284.0,
       "last_seen_ts": 1796978284.0,
       "sample_info": "Code: PayPal150",
-      "updated_at": "2026-12-11 12:14:42"
+      "updated_at": "2026-12-11 12:21:00"
     }
   }
 }
