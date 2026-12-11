@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "17:11:21",
-  "last_sitewise_test_at": "2026-12-11 17:11:23",
+  "scanned_at": "17:23:19",
+  "last_sitewise_test_at": "2026-12-11 17:23:21",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.5,
+      "age_hours": 1.7,
       "matched_kind": "mobo",
       "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -54,44 +54,6 @@
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
     },
     {
-      "post_id": "dealabs_fr/3483729",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "Fnac",
-      "post_url": "https://www.dealabs.com/share-deal/3483729",
-      "timestamp": "2026-12-11T14:07:01+00:00",
-      "title": "[Fnac+] Carte graphique MSI Nvidia GeForce RTX 5060 Ti 8 Go Ventus 2X OC PLUS (+90€ cagnottés)",
-      "head_text": "[Fnac+] Carte graphique MSI Nvidia GeForce RTX 5060 Ti 8 Go Ventus 2X OC PLUS (+90€ cagnottés) 619.99 €",
-      "raw_text": "[Fnac+] Carte graphique MSI Nvidia GeForce RTX 5060 Ti 8 Go Ventus 2X OC PLUS (+90€ cagnottés) - Fnac - 619.99 €",
-      "price_brl": 619.99,
-      "raw_price_brl": 619.99,
-      "discount_applied": 0.0,
-      "coupon_code": "NOELADH11",
-      "coupon_info": "Code: NOELADH11",
-      "buy_url": "https://www.dealabs.com/share-deal/3483729",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 3.1,
-      "matched_kind": "gpu",
-      "matched_slug": "rtx-5060-ti-8gb",
-      "matched_name": "RTX 5060 Ti 8GB",
-      "hb_price_brl": 569.0,
-      "savings_vs_hb_brl": -50.99,
-      "item_specs": {
-        "brand": "NVIDIA",
-        "vram_gb": 8
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 619.99,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Fnac"
-    },
-    {
       "post_id": "dealabs_fr/3482379",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -111,7 +73,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.8,
+      "age_hours": 43.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -149,7 +111,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.8,
+      "age_hours": 12.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -187,7 +149,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.8,
+      "age_hours": 12.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -204,6 +166,44 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Alternate"
+    },
+    {
+      "post_id": "dealabs_fr/3483729",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Fnac",
+      "post_url": "https://www.dealabs.com/share-deal/3483729",
+      "timestamp": "2026-12-11T14:07:01+00:00",
+      "title": "[Fnac+] Carte graphique MSI Nvidia GeForce RTX 5060 Ti 8 Go Ventus 2X OC PLUS (+90€ cagnottés)",
+      "head_text": "[Fnac+] Carte graphique MSI Nvidia GeForce RTX 5060 Ti 8 Go Ventus 2X OC PLUS (+90€ cagnottés) 619.99 €",
+      "raw_text": "[Fnac+] Carte graphique MSI Nvidia GeForce RTX 5060 Ti 8 Go Ventus 2X OC PLUS (+90€ cagnottés) - Fnac - 619.99 €",
+      "price_brl": 619.99,
+      "raw_price_brl": 619.99,
+      "discount_applied": 0.0,
+      "coupon_code": "NOELADH11",
+      "coupon_info": "Code: NOELADH11",
+      "buy_url": "https://www.dealabs.com/share-deal/3483729",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 3.3,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-5060-ti-8gb",
+      "matched_name": "RTX 5060 Ti 8GB",
+      "hb_price_brl": 569.0,
+      "savings_vs_hb_brl": -50.99,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 8
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 619.99,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Fnac"
     }
   ],
   "best_by_slug": {},
@@ -228,7 +228,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.9,
+      "age_hours": 2.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -266,7 +266,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.6,
+      "age_hours": 5.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -304,7 +304,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.1,
+      "age_hours": 7.3,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -342,7 +342,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.3,
+      "age_hours": 21.5,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -380,7 +380,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.6,
+      "age_hours": 23.8,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -421,7 +421,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.4,
+      "age_hours": 8.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -473,7 +473,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.0,
+      "age_hours": 32.2,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -525,7 +525,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.0,
+      "age_hours": 32.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -577,7 +577,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.6,
+      "age_hours": 32.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -629,7 +629,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.7,
+      "age_hours": 32.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -734,7 +734,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.4,
+      "age_hours": 0.6,
       "requires_coupon": false,
       "promo_price_brl": 64.9,
       "is_expired": false
@@ -759,7 +759,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.5,
+      "age_hours": 1.7,
       "matched_kind": "mobo",
       "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -802,7 +802,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.9,
+      "age_hours": 2.1,
       "requires_coupon": true,
       "promo_price_brl": 149.99,
       "deal_status_reason": "Estoque/preço na Cdiscount não pôde ser confirmado automaticamente",
@@ -829,7 +829,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.1,
+      "age_hours": 3.3,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -867,7 +867,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.6,
+      "age_hours": 5.8,
       "requires_coupon": false,
       "promo_price_brl": 699.0,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Orange",
@@ -894,7 +894,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.8,
+      "age_hours": 6.0,
       "requires_coupon": false,
       "promo_price_brl": 334.79,
       "is_expired": false
@@ -919,7 +919,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.7,
+      "age_hours": 6.9,
       "requires_coupon": false,
       "promo_price_brl": 3048.99,
       "is_expired": false
@@ -944,7 +944,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 7.1,
+      "age_hours": 7.3,
       "requires_coupon": false,
       "promo_price_brl": 699.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Sosh",
@@ -971,7 +971,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.4,
+      "age_hours": 8.6,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -998,7 +998,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.5,
+      "age_hours": 8.7,
       "requires_coupon": false,
       "promo_price_brl": 111.06,
       "is_expired": false
@@ -1023,7 +1023,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.8,
       "requires_coupon": true,
       "promo_price_brl": 299.0,
       "is_expired": false
@@ -1048,7 +1048,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 9.6,
+      "age_hours": 9.8,
       "requires_coupon": false,
       "promo_price_brl": 1199.01,
       "is_expired": false
@@ -1073,7 +1073,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.8,
+      "age_hours": 12.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -1111,7 +1111,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.8,
+      "age_hours": 12.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -1149,7 +1149,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.9,
+      "age_hours": 12.1,
       "requires_coupon": false,
       "promo_price_brl": 498.74,
       "is_expired": false
@@ -1174,7 +1174,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 12.0,
+      "age_hours": 12.2,
       "requires_coupon": false,
       "promo_price_brl": 398.22,
       "is_expired": false
@@ -1199,7 +1199,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.3,
+      "age_hours": 21.5,
       "requires_coupon": true,
       "promo_price_brl": 626.52,
       "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Back Market",
@@ -1226,7 +1226,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.6,
+      "age_hours": 23.8,
       "requires_coupon": false,
       "promo_price_brl": 206.7,
       "deal_status_reason": "Oferta antiga (13.1h) sem confirmação de estoque ativo na Media Markt Tarifwelt",
@@ -1253,7 +1253,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.6,
+      "age_hours": 27.8,
       "requires_coupon": false,
       "promo_price_brl": 564.7,
       "is_expired": false
@@ -1278,7 +1278,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.2,
       "requires_coupon": false,
       "promo_price_brl": 999.0,
       "is_expired": false
@@ -1303,7 +1303,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.0,
+      "age_hours": 32.2,
       "requires_coupon": true,
       "promo_price_brl": 34.84,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Joybuy",
@@ -1330,7 +1330,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.0,
+      "age_hours": 32.2,
       "requires_coupon": false,
       "promo_price_brl": 219.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Darty",
@@ -1357,7 +1357,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.6,
+      "age_hours": 32.8,
       "requires_coupon": false,
       "promo_price_brl": 77.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -1384,7 +1384,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.7,
+      "age_hours": 32.9,
       "requires_coupon": false,
       "promo_price_brl": 119.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -1411,7 +1411,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.1,
+      "age_hours": 34.3,
       "requires_coupon": false,
       "promo_price_brl": 319.0,
       "is_expired": false
@@ -1436,7 +1436,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 35.0,
+      "age_hours": 35.2,
       "requires_coupon": false,
       "promo_price_brl": 485.99,
       "is_expired": false
@@ -1461,7 +1461,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.5,
+      "age_hours": 40.7,
       "requires_coupon": false,
       "promo_price_brl": 949.0,
       "is_expired": false
@@ -1486,7 +1486,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 42.8,
+      "age_hours": 43.0,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -1524,7 +1524,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 43.8,
+      "age_hours": 44.0,
       "requires_coupon": true,
       "promo_price_brl": 292.37,
       "is_expired": false
@@ -1549,7 +1549,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 44.6,
+      "age_hours": 44.8,
       "requires_coupon": false,
       "promo_price_brl": 59.0,
       "is_expired": false
@@ -7488,8 +7488,8 @@
         "coupon_status": "unverified",
         "store_name": "Cdiscount",
         "final_url": "https://www.dealabs.com/bons-plans/huawei-p30-pro-processeur-kirin-980-8256-go-3483799",
-        "tested_ts": 1797009083.2276978,
-        "updated_at": "2026-12-11 17:11:23"
+        "tested_ts": 1797009801.22504,
+        "updated_at": "2026-12-11 17:23:21"
       },
       "https://www.dealabs.com/share-deal/3483799": {
         "status": "untested",
@@ -7500,8 +7500,8 @@
         "coupon_status": "unverified",
         "store_name": "Cdiscount",
         "final_url": "https://www.dealabs.com/bons-plans/huawei-p30-pro-processeur-kirin-980-8256-go-3483799",
-        "tested_ts": 1797009083.2276978,
-        "updated_at": "2026-12-11 17:11:23"
+        "tested_ts": 1797009801.22504,
+        "updated_at": "2026-12-11 17:23:21"
       },
       "mydealz_de/2893685": {
         "status": "untested",
@@ -7512,8 +7512,8 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-rog-strix-b850-g-gaming-wifi-mainboard-amd-am5-micro-atx-ddr5-pcie-50-wifi-7-2893685",
-        "tested_ts": 1797009083.1412294,
-        "updated_at": "2026-12-11 17:11:23"
+        "tested_ts": 1797009800.8952155,
+        "updated_at": "2026-12-11 17:23:20"
       },
       "https://www.mydealz.de/share-deal/2893685": {
         "status": "untested",
@@ -7524,11 +7524,11 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-rog-strix-b850-g-gaming-wifi-mainboard-amd-am5-micro-atx-ddr5-pcie-50-wifi-7-2893685",
-        "tested_ts": 1797009083.1412294,
-        "updated_at": "2026-12-11 17:11:23"
+        "tested_ts": 1797009800.8952155,
+        "updated_at": "2026-12-11 17:23:20"
       }
     },
-    "updated_at": "2026-12-11 17:11:23",
+    "updated_at": "2026-12-11 17:23:21",
     "group_coupons": {
       "12CSFR15": {
         "store_key": null,
@@ -7644,11 +7644,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 457,
+        "seen_count": 458,
         "first_seen_ts": 1796650675.0,
         "last_seen_ts": 1796932405.0,
         "sample_info": "Code: 5am3ad",
-        "updated_at": "2026-12-11 17:11:21"
+        "updated_at": "2026-12-11 17:23:19"
       },
       "MTSPAR-75FZG": {
         "store_key": null,
@@ -7848,11 +7848,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 283,
+        "seen_count": 284,
         "first_seen_ts": 1796851285.0,
         "last_seen_ts": 1796851285.0,
         "sample_info": "Code: FRCS25",
-        "updated_at": "2026-12-11 17:11:21"
+        "updated_at": "2026-12-11 17:23:19"
       },
       "DECS39": {
         "store_key": null,
@@ -7884,11 +7884,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 206,
+        "seen_count": 207,
         "first_seen_ts": 1796893788.0,
         "last_seen_ts": 1796893788.0,
         "sample_info": "Code: BFCAH",
-        "updated_at": "2026-12-11 17:11:21"
+        "updated_at": "2026-12-11 17:23:19"
       },
       "PAYPAL150": {
         "store_key": null,
@@ -7896,11 +7896,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 53,
+        "seen_count": 54,
         "first_seen_ts": 1796978284.0,
         "last_seen_ts": 1796978284.0,
         "sample_info": "Code: PayPal150",
-        "updated_at": "2026-12-11 17:11:21"
+        "updated_at": "2026-12-11 17:23:19"
       },
       "NOELADH11": {
         "store_key": null,
@@ -7908,11 +7908,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 21,
+        "seen_count": 22,
         "first_seen_ts": 1796998021.0,
         "last_seen_ts": 1796998021.0,
         "sample_info": "Code: NOELADH11",
-        "updated_at": "2026-12-11 17:11:21"
+        "updated_at": "2026-12-11 17:23:19"
       },
       "10DES129": {
         "store_key": null,
@@ -7920,11 +7920,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 14,
+        "seen_count": 15,
         "first_seen_ts": 1797002396.0,
         "last_seen_ts": 1797002396.0,
         "sample_info": "Code: 10DES129",
-        "updated_at": "2026-12-11 17:11:21"
+        "updated_at": "2026-12-11 17:23:19"
       }
     }
   }
