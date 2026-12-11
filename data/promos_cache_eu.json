@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "15:20:45",
-  "last_sitewise_test_at": "2026-12-11 15:20:46",
+  "scanned_at": "15:30:57",
+  "last_sitewise_test_at": "2026-12-11 15:30:59",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 6,
+  "matched_count": 5,
   "matched_deals": [
     {
       "post_id": "dealabs_fr/3483729",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.2,
+      "age_hours": 1.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -68,7 +68,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.4,
+      "age_hours": 46.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -107,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.9,
+      "age_hours": 41.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -124,45 +124,6 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na JoyBuy"
-    },
-    {
-      "post_id": "dealabs_fr/3483285",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "PcComponentes",
-      "post_url": "https://www.dealabs.com/share-deal/3483285",
-      "timestamp": "2026-12-10T23:16:57+00:00",
-      "title": "Processeur Ryzen 7 5700X - AM4",
-      "head_text": "Processeur Ryzen 7 5700X - AM4 144.99 €",
-      "raw_text": "Processeur Ryzen 7 5700X - AM4 - PcComponentes - 144.99 €",
-      "price_brl": 144.99,
-      "raw_price_brl": 144.99,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3483285",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 16.1,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-7-5700x",
-      "matched_name": "Ryzen 7 5700X",
-      "hb_price_brl": 199.9,
-      "savings_vs_hb_brl": 54.91,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM4",
-        "ddr": "DDR4"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": false,
-      "promo_price_brl": 144.99,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes"
     },
     {
       "post_id": "dealabs_fr/3483341",
@@ -184,7 +145,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -222,7 +183,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -244,6 +205,44 @@
   "best_by_slug": {},
   "smartphone_deals": [
     {
+      "post_id": "dealabs_fr/3483799",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Cdiscount",
+      "post_url": "https://www.dealabs.com/share-deal/3483799",
+      "timestamp": "2026-12-11T15:19:56+00:00",
+      "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
+      "head_text": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers) 149.99 €",
+      "raw_text": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers) - Cdiscount - 149.99 €",
+      "price_brl": 149.99,
+      "raw_price_brl": 159.99,
+      "discount_applied": 10.0,
+      "coupon_code": "10DES129",
+      "coupon_info": "Code: 10DES129",
+      "buy_url": "https://www.dealabs.com/share-deal/3483799",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.2,
+      "matched_kind": "smartphone",
+      "matched_slug": null,
+      "matched_name": null,
+      "brand": "",
+      "hb_price_brl": 0.0,
+      "savings_vs_hb_brl": 0.0,
+      "item_specs": {
+        "brand": "",
+        "ram_gb": 0,
+        "storage_gb": 0
+      },
+      "requires_coupon": true,
+      "promo_price_brl": 149.99,
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Cdiscount não pôde ser confirmado automaticamente",
+      "coupon_status": "unverified"
+    },
+    {
       "post_id": "dealabs_fr/3483617",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -263,7 +262,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.7,
+      "age_hours": 3.9,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -301,7 +300,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.2,
+      "age_hours": 5.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -339,7 +338,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.5,
+      "age_hours": 19.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -377,7 +376,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.8,
+      "age_hours": 22.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -418,7 +417,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.5,
+      "age_hours": 6.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -470,7 +469,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.1,
+      "age_hours": 30.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -522,7 +521,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.2,
+      "age_hours": 30.4,
       "misc_category": "diapers",
       "misc_specs": {
         "brand": "Pampers",
@@ -574,7 +573,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.8,
+      "age_hours": 31.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -626,7 +625,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.9,
+      "age_hours": 31.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -718,9 +717,9 @@
       "store_name": "Cdiscount",
       "post_url": "https://www.dealabs.com/share-deal/3483799",
       "timestamp": "2026-12-11T15:19:56+00:00",
-      "title": "Huawei P30 Pro, processeur Kirin 980, 8/256 Go",
-      "head_text": "Huawei P30 Pro, processeur Kirin 980, 8/256 Go 149.99 €",
-      "raw_text": "Huawei P30 Pro, processeur Kirin 980, 8/256 Go - Cdiscount - 149.99 €",
+      "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
+      "head_text": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers) 149.99 €",
+      "raw_text": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers) - Cdiscount - 149.99 €",
       "price_brl": 149.99,
       "raw_price_brl": 159.99,
       "discount_applied": 10.0,
@@ -728,13 +727,15 @@
       "coupon_info": "Code: 10DES129",
       "buy_url": "https://www.dealabs.com/share-deal/3483799",
       "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
+      "deal_status": "untested",
+      "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.1,
+      "age_hours": 0.2,
       "requires_coupon": true,
       "promo_price_brl": 149.99,
-      "is_expired": false
+      "is_expired": false,
+      "deal_status_reason": "Estoque/preço na Cdiscount não pôde ser confirmado automaticamente",
+      "coupon_status": "unverified"
     },
     {
       "post_id": "dealabs_fr/3483729",
@@ -756,7 +757,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.2,
+      "age_hours": 1.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -794,7 +795,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.7,
+      "age_hours": 3.9,
       "requires_coupon": false,
       "promo_price_brl": 699.0,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Orange",
@@ -821,7 +822,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.9,
+      "age_hours": 4.1,
       "requires_coupon": false,
       "promo_price_brl": 334.79,
       "is_expired": false
@@ -846,7 +847,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.8,
+      "age_hours": 5.0,
       "requires_coupon": false,
       "promo_price_brl": 3048.99,
       "is_expired": false
@@ -871,7 +872,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.2,
+      "age_hours": 5.4,
       "requires_coupon": false,
       "promo_price_brl": 699.0,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Sosh",
@@ -898,37 +899,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.5,
+      "age_hours": 6.7,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
       "is_expired": true,
       "coupon_status": "none"
-    },
-    {
-      "post_id": "mydealz_de/2893373",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "notebooksbilliger",
-      "post_url": "https://www.mydealz.de/share-deal/2893373",
-      "timestamp": "2026-12-11T08:38:04+00:00",
-      "title": "[notebooksbilliger / PayPal] Acer Aspire Lite 15 – 15,6\" FHD, AMD Ryzen 3 5400U, 8GB RAM, 256GB SSD, Windows 11 für 307,99€ (PVG: 477,15€)",
-      "head_text": "[notebooksbilliger / PayPal] Acer Aspire Lite 15 – 15,6\" FHD, AMD Ryzen 3 5400U, 8GB RAM, 256GB SSD, Windows 11 für 307,99€ (PVG: 477,15€) 299.00 €",
-      "raw_text": "[notebooksbilliger / PayPal] Acer Aspire Lite 15 – 15,6\" FHD, AMD Ryzen 3 5400U, 8GB RAM, 256GB SSD, Windows 11 für 307,99€ (PVG: 477,15€) - notebooksbilliger - 299.00 €",
-      "price_brl": 299.0,
-      "raw_price_brl": 477.15,
-      "discount_applied": 178.15,
-      "coupon_code": "PAYPAL150",
-      "coupon_info": "Code: PayPal150",
-      "buy_url": "https://www.mydealz.de/share-deal/2893373",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 6.7,
-      "requires_coupon": true,
-      "promo_price_brl": 299.0,
-      "is_expired": false
     },
     {
       "post_id": "mydealz_de/2893375",
@@ -950,9 +926,34 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.7,
+      "age_hours": 6.8,
       "requires_coupon": false,
       "promo_price_brl": 111.06,
+      "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2893373",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "notebooksbilliger",
+      "post_url": "https://www.mydealz.de/share-deal/2893373",
+      "timestamp": "2026-12-11T08:38:04+00:00",
+      "title": "[notebooksbilliger / PayPal] Acer Aspire Lite 15 – 15,6\" FHD, AMD Ryzen 3 5400U, 8GB RAM, 256GB SSD, Windows 11 für 307,99€ (PVG: 477,15€)",
+      "head_text": "[notebooksbilliger / PayPal] Acer Aspire Lite 15 – 15,6\" FHD, AMD Ryzen 3 5400U, 8GB RAM, 256GB SSD, Windows 11 für 307,99€ (PVG: 477,15€) 299.00 €",
+      "raw_text": "[notebooksbilliger / PayPal] Acer Aspire Lite 15 – 15,6\" FHD, AMD Ryzen 3 5400U, 8GB RAM, 256GB SSD, Windows 11 für 307,99€ (PVG: 477,15€) - notebooksbilliger - 299.00 €",
+      "price_brl": 299.0,
+      "raw_price_brl": 477.15,
+      "discount_applied": 178.15,
+      "coupon_code": "PAYPAL150",
+      "coupon_info": "Code: PayPal150",
+      "buy_url": "https://www.mydealz.de/share-deal/2893373",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 6.9,
+      "requires_coupon": true,
+      "promo_price_brl": 299.0,
       "is_expired": false
     },
     {
@@ -975,7 +976,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.8,
+      "age_hours": 7.9,
       "requires_coupon": false,
       "promo_price_brl": 1199.01,
       "is_expired": false
@@ -1000,7 +1001,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -1038,7 +1039,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.9,
+      "age_hours": 10.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5070",
       "matched_name": "RTX 5070",
@@ -1076,7 +1077,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 10.1,
+      "age_hours": 10.3,
       "requires_coupon": false,
       "promo_price_brl": 398.22,
       "is_expired": false
@@ -1101,49 +1102,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 10.1,
+      "age_hours": 10.3,
       "requires_coupon": false,
       "promo_price_brl": 498.74,
       "is_expired": false
-    },
-    {
-      "post_id": "dealabs_fr/3483285",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "PcComponentes",
-      "post_url": "https://www.dealabs.com/share-deal/3483285",
-      "timestamp": "2026-12-10T23:16:57+00:00",
-      "title": "Processeur Ryzen 7 5700X - AM4",
-      "head_text": "Processeur Ryzen 7 5700X - AM4 144.99 €",
-      "raw_text": "Processeur Ryzen 7 5700X - AM4 - PcComponentes - 144.99 €",
-      "price_brl": 144.99,
-      "raw_price_brl": 144.99,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.dealabs.com/share-deal/3483285",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 16.1,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-7-5700x",
-      "matched_name": "Ryzen 7 5700X",
-      "hb_price_brl": 199.9,
-      "savings_vs_hb_brl": 54.91,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM4",
-        "ddr": "DDR4"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": false,
-      "promo_price_brl": 144.99,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "none",
-      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes"
     },
     {
       "post_id": "mydealz_de/2887047",
@@ -1165,7 +1127,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.5,
+      "age_hours": 19.6,
       "requires_coupon": true,
       "promo_price_brl": 626.52,
       "deal_status_reason": "Oferta antiga (20.0h) sem confirmação de estoque ativo na Back Market",
@@ -1192,7 +1154,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.8,
+      "age_hours": 22.0,
       "requires_coupon": false,
       "promo_price_brl": 206.7,
       "deal_status_reason": "Oferta antiga (13.1h) sem confirmação de estoque ativo na Media Markt Tarifwelt",
@@ -1219,7 +1181,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.8,
+      "age_hours": 26.0,
       "requires_coupon": false,
       "promo_price_brl": 564.7,
       "is_expired": false
@@ -1244,7 +1206,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.1,
+      "age_hours": 28.3,
       "requires_coupon": false,
       "promo_price_brl": 999.0,
       "is_expired": false
@@ -1269,7 +1231,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.1,
+      "age_hours": 30.3,
       "requires_coupon": false,
       "promo_price_brl": 219.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Darty",
@@ -1296,7 +1258,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.2,
+      "age_hours": 30.4,
       "requires_coupon": true,
       "promo_price_brl": 34.84,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Joybuy",
@@ -1323,7 +1285,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.8,
+      "age_hours": 31.0,
       "requires_coupon": false,
       "promo_price_brl": 77.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -1350,7 +1312,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.9,
+      "age_hours": 31.0,
       "requires_coupon": false,
       "promo_price_brl": 119.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -1377,7 +1339,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 32.2,
+      "age_hours": 32.4,
       "requires_coupon": false,
       "promo_price_brl": 319.0,
       "is_expired": false
@@ -1402,7 +1364,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.2,
+      "age_hours": 33.4,
       "requires_coupon": false,
       "promo_price_brl": 485.99,
       "is_expired": false
@@ -1427,7 +1389,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.6,
+      "age_hours": 38.8,
       "requires_coupon": false,
       "promo_price_brl": 949.0,
       "is_expired": false
@@ -1452,7 +1414,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 40.9,
+      "age_hours": 41.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -1490,7 +1452,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.0,
+      "age_hours": 42.2,
       "requires_coupon": true,
       "promo_price_brl": 292.37,
       "is_expired": false
@@ -1515,7 +1477,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 42.8,
+      "age_hours": 42.9,
       "requires_coupon": false,
       "promo_price_brl": 59.0,
       "is_expired": false
@@ -1540,7 +1502,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.4,
+      "age_hours": 46.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-7800x3d",
       "matched_name": "Ryzen 7 7800X3D",
@@ -7433,8 +7395,8 @@
         "coupon_status": "unverified",
         "store_name": "Fnac",
         "final_url": "https://www.dealabs.com/bons-plans/fnac-carte-graphique-msi-nvidia-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus-90eur-compte-adherent-3483729",
-        "tested_ts": 1797001871.589967,
-        "updated_at": "2026-12-11 15:11:11"
+        "tested_ts": 1797003059.1492085,
+        "updated_at": "2026-12-11 15:30:59"
       },
       "https://www.dealabs.com/share-deal/3483729": {
         "status": "untested",
@@ -7445,8 +7407,8 @@
         "coupon_status": "unverified",
         "store_name": "Fnac",
         "final_url": "https://www.dealabs.com/bons-plans/fnac-carte-graphique-msi-nvidia-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus-90eur-compte-adherent-3483729",
-        "tested_ts": 1797001871.589967,
-        "updated_at": "2026-12-11 15:11:11"
+        "tested_ts": 1797003059.1492085,
+        "updated_at": "2026-12-11 15:30:59"
       },
       "https://www.caseking.de/en/v-color-1-1-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-16-gb-single-kit-black/MEVC-001.html": {
         "status": "active",
@@ -7483,9 +7445,33 @@
         "final_url": "https://www.dealabs.com/bons-plans/smartphone-68-google-pixel-11-pro-xl-5g-ram-12-go-256-go-via-200eur-dodr-google-200eur-de-bonus-reprise-3483617",
         "tested_ts": 1797000720.673121,
         "updated_at": "2026-12-11 14:52:00"
+      },
+      "dealabs_fr/3483799": {
+        "status": "untested",
+        "reason": "Estoque/preço na Cdiscount não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Cdiscount",
+        "final_url": "https://www.dealabs.com/bons-plans/huawei-p30-pro-processeur-kirin-980-8256-go-3483799",
+        "tested_ts": 1797003059.2415128,
+        "updated_at": "2026-12-11 15:30:59"
+      },
+      "https://www.dealabs.com/share-deal/3483799": {
+        "status": "untested",
+        "reason": "Estoque/preço na Cdiscount não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Cdiscount",
+        "final_url": "https://www.dealabs.com/bons-plans/huawei-p30-pro-processeur-kirin-980-8256-go-3483799",
+        "tested_ts": 1797003059.2415128,
+        "updated_at": "2026-12-11 15:30:59"
       }
     },
-    "updated_at": "2026-12-11 15:20:45",
+    "updated_at": "2026-12-11 15:30:59",
     "group_coupons": {
       "12CSFR15": {
         "store_key": null,
@@ -7601,11 +7587,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 444,
+        "seen_count": 445,
         "first_seen_ts": 1796650675.0,
         "last_seen_ts": 1796932405.0,
         "sample_info": "Code: 5am3ad",
-        "updated_at": "2026-12-11 15:20:45"
+        "updated_at": "2026-12-11 15:30:57"
       },
       "MTSPAR-75FZG": {
         "store_key": null,
@@ -7793,11 +7779,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 263,
+        "seen_count": 264,
         "first_seen_ts": 1796835359.0,
         "last_seen_ts": 1796835359.0,
         "sample_info": "Code: DECS25",
-        "updated_at": "2026-12-11 15:20:45"
+        "updated_at": "2026-12-11 15:30:57"
       },
       "FRCS25": {
         "store_key": null,
@@ -7805,11 +7791,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 270,
+        "seen_count": 271,
         "first_seen_ts": 1796851285.0,
         "last_seen_ts": 1796851285.0,
         "sample_info": "Code: FRCS25",
-        "updated_at": "2026-12-11 15:20:45"
+        "updated_at": "2026-12-11 15:30:57"
       },
       "DECS39": {
         "store_key": null,
@@ -7841,11 +7827,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 193,
+        "seen_count": 194,
         "first_seen_ts": 1796893788.0,
         "last_seen_ts": 1796893788.0,
         "sample_info": "Code: BFCAH",
-        "updated_at": "2026-12-11 15:20:45"
+        "updated_at": "2026-12-11 15:30:57"
       },
       "PAYPAL150": {
         "store_key": null,
@@ -7853,11 +7839,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 40,
+        "seen_count": 41,
         "first_seen_ts": 1796978284.0,
         "last_seen_ts": 1796978284.0,
         "sample_info": "Code: PayPal150",
-        "updated_at": "2026-12-11 15:20:45"
+        "updated_at": "2026-12-11 15:30:57"
       },
       "NOELADH11": {
         "store_key": null,
@@ -7865,11 +7851,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 8,
+        "seen_count": 9,
         "first_seen_ts": 1796998021.0,
         "last_seen_ts": 1796998021.0,
         "sample_info": "Code: NOELADH11",
-        "updated_at": "2026-12-11 15:20:45"
+        "updated_at": "2026-12-11 15:30:57"
       },
       "10DES129": {
         "store_key": null,
@@ -7877,11 +7863,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 1,
+        "seen_count": 2,
         "first_seen_ts": 1797002396.0,
         "last_seen_ts": 1797002396.0,
         "sample_info": "Code: 10DES129",
-        "updated_at": "2026-12-11 15:20:45"
+        "updated_at": "2026-12-11 15:30:57"
       }
     }
   }
