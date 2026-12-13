@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-13 19:17:44",
+  "updated_at": "2026-12-13 19:24:52",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -2829,6 +2829,44 @@
   ],
   "cpus": [
     {
+      "slug": "ryzen-5-5500",
+      "name": "Ryzen 5 5500",
+      "tdp_w": 65,
+      "benchmark": 5422,
+      "price_brl": 77.89,
+      "regular_price_brl": 77.89,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "AM4",
+      "ddr": "DDR4",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "price": 77.89,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/amd-ryzen-5-5500-3-6-ghz-cezanne-sockel-am4-boxed/HPAM-234.html",
+      "offer_title": "AMD Ryzen 5 5500 3,6 GHz (Cezanne) Sockel AM4 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwee4244ee/images/data/product/HPAM/HPAM-234/HPAM-234_033b2ba53b0dbb9cdc844da15cbc4dacc7dc7dcc.jpg?sw=500",
+      "price_stats": {
+        "target_price": 71.66,
+        "min_all_time": 77.89,
+        "min_90d": 77.89,
+        "avg_30d": 77.89,
+        "avg_90d": 77.89,
+        "median_180d": 77.89,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 6.23,
+        "status": "normal"
+      }
+    },
+    {
       "slug": "core-i3-14100f",
       "name": "Core i3 14100F",
       "tdp_w": 58,
@@ -3509,15 +3547,15 @@
       "name": "Ryzen 5 5600",
       "tdp_w": 65,
       "benchmark": 5675,
-      "price_brl": 128.85,
-      "regular_price_brl": 128.85,
+      "price_brl": 139.9,
+      "regular_price_brl": 139.9,
       "coupon_price_brl": null,
       "coupon": null,
       "coupon_label": null,
       "socket": "AM4",
       "ddr": "DDR4",
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/amd-ryzen-5-5600-3-5-ghz-vermeer-sockel-am4-boxed/HPAM-235.html",
+      "store_name": "Alternate DE",
+      "offer_url": "https://www.alternate.de/AMD/Ryzen-5-5600-Prozessor/html/product/1831263",
       "history": [
         {
           "date": "2026-11-25",
@@ -3634,20 +3672,20 @@
           "eu_live": true
         }
       ],
-      "href": "https://www.caseking.de/en/amd-ryzen-5-5600-3-5-ghz-vermeer-sockel-am4-boxed/HPAM-235.html",
-      "offer_title": "AMD Ryzen 5 5600 3,5 GHz (Vermeer) Sockel AM4 - boxed",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw0413c5ce/images/data/product/HPAM/HPAM-235/HPAM-235_852fb25b94c8bad646256c1b257945c515ca159a.jpg?sw=500",
+      "href": "https://www.alternate.de/AMD/Ryzen-5-5600-Prozessor/html/product/1831263",
+      "offer_title": "AMD Ryzen™ 5 5600, Prozessor",
+      "image": "https://www.alternate.de/p/200x200/3/6/AMD_Ryzen__5_5600__Prozessor@@1831263.jpg",
       "price_stats": {
-        "target_price": 119.05,
+        "target_price": 119.55,
         "min_all_time": 128.85,
         "min_90d": 128.85,
-        "avg_30d": 129.4,
-        "avg_90d": 129.4,
+        "avg_30d": 129.95,
+        "avg_90d": 129.95,
         "median_180d": 128.85,
-        "vs_avg_90d_pct": -0.4,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 9.8,
-        "status": "normal"
+        "vs_avg_90d_pct": 7.7,
+        "vs_min_90d_pct": 8.6,
+        "vs_target_brl": 20.35,
+        "status": "rising"
       }
     },
     {
@@ -11581,6 +11619,44 @@
         "vs_avg_90d_pct": 1.9,
         "vs_min_90d_pct": 5.8,
         "vs_target_brl": 62.26,
+        "status": "normal"
+      }
+    },
+    {
+      "slug": "core-i9-14900ks",
+      "name": "Core i9 14900KS",
+      "tdp_w": 150,
+      "benchmark": 14487,
+      "price_brl": 659.0,
+      "regular_price_brl": 659.0,
+      "coupon_price_brl": null,
+      "coupon": null,
+      "coupon_label": null,
+      "socket": "LGA1700",
+      "ddr": "DDR4/DDR5",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/intel-core-i9-14900ks-3.2-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-833.html",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "price": 659.0,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ],
+      "href": "https://www.caseking.de/en/intel-core-i9-14900ks-3.2-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-833.html",
+      "offer_title": "Intel Core i9-14900KS 3.2 GHz (Raptor Lake Refresh) Socket 1700 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw578df2c0/images/data/product/HPIT/HPIT-833/HPIT-833_c50955aa2fbe3e8e1df51eee43ea17115aaa64df.jpg?sw=500",
+      "price_stats": {
+        "target_price": 606.28,
+        "min_all_time": 659.0,
+        "min_90d": 659.0,
+        "avg_30d": 659.0,
+        "avg_90d": 659.0,
+        "median_180d": 659.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 52.72,
         "status": "normal"
       }
     },
@@ -69335,8 +69411,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "19:17:47",
-    "last_sitewise_test_at": "2026-12-13 19:17:47",
+    "scanned_at": "19:24:54",
+    "last_sitewise_test_at": "2026-12-13 19:24:54",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -69364,7 +69440,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 20.9,
+        "age_hours": 21.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-7600x",
         "matched_name": "Ryzen 5 7600X",
@@ -69403,7 +69479,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.1,
+        "age_hours": 8.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-7600",
         "matched_name": "RX 7600",
@@ -69441,7 +69517,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.8,
+        "age_hours": 32.0,
         "matched_kind": "laptop",
         "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
         "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -69480,7 +69556,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.0,
+        "age_hours": 36.1,
         "matched_kind": "laptop",
         "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
         "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -69522,7 +69598,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.9,
+        "age_hours": 12.0,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -69560,7 +69636,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.4,
+        "age_hours": 45.5,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -69601,7 +69677,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.3,
+        "age_hours": 5.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -69653,7 +69729,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.6,
+        "age_hours": 9.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -69705,7 +69781,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.2,
+        "age_hours": 11.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -69757,7 +69833,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 12.0,
+        "age_hours": 12.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -69809,7 +69885,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.4,
+        "age_hours": 21.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -69861,7 +69937,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -69947,31 +70023,6 @@
     ],
     "recent_feed": [
       {
-        "post_id": "mydealz_de/2885592",
-        "channel_id": "mydealz_de",
-        "channel_name": "MyDealz DE",
-        "store_name": "MacTrade",
-        "post_url": "https://www.mydealz.de/share-deal/2885592",
-        "timestamp": "2026-12-13T18:52:59+00:00",
-        "title": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil MHFH4D/A (Finanzierung)",
-        "head_text": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil MHFH4D/A (Finanzierung) 646.95 €",
-        "raw_text": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil MHFH4D/A (Finanzierung) - MacTrade - 646.95 €",
-        "price_brl": 646.95,
-        "raw_price_brl": 646.95,
-        "discount_applied": 0.0,
-        "coupon_code": "MTSPAR-75FZG",
-        "coupon_info": "Code: MTSPAR-75FZG",
-        "buy_url": "https://www.mydealz.de/share-deal/2885592",
-        "coupon_url": null,
-        "deal_status": "active",
-        "stock_verified": true,
-        "region_id": "eu",
-        "age_hours": 0.4,
-        "requires_coupon": true,
-        "promo_price_brl": 646.95,
-        "is_expired": false
-      },
-      {
         "post_id": "mydealz_de/2894849",
         "channel_id": "mydealz_de",
         "channel_name": "MyDealz DE",
@@ -69991,7 +70042,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 0.9,
+        "age_hours": 1.1,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -70016,7 +70067,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.6,
+        "age_hours": 3.7,
         "requires_coupon": false,
         "promo_price_brl": 4666.68,
         "is_expired": false
@@ -70041,7 +70092,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 3.7,
+        "age_hours": 3.8,
         "requires_coupon": false,
         "promo_price_brl": 85.0,
         "is_expired": false
@@ -70066,7 +70117,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.3,
+        "age_hours": 5.4,
         "requires_coupon": false,
         "promo_price_brl": 139.85,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Amazon BR",
@@ -70093,7 +70144,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.8,
+        "age_hours": 6.9,
         "requires_coupon": false,
         "promo_price_brl": 159.9,
         "is_expired": false
@@ -70118,7 +70169,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.1,
+        "age_hours": 8.2,
         "matched_kind": "gpu",
         "matched_slug": "rx-7600",
         "matched_name": "RX 7600",
@@ -70156,7 +70207,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.6,
+        "age_hours": 9.8,
         "requires_coupon": false,
         "promo_price_brl": 78.79,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
@@ -70183,7 +70234,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 9.8,
+        "age_hours": 9.9,
         "requires_coupon": false,
         "promo_price_brl": 2302.48,
         "is_expired": false
@@ -70208,7 +70259,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.2,
+        "age_hours": 11.4,
         "requires_coupon": false,
         "promo_price_brl": 84.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -70235,7 +70286,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 11.8,
+        "age_hours": 11.9,
         "requires_coupon": false,
         "promo_price_brl": 139.0,
         "is_expired": false
@@ -70260,7 +70311,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.9,
+        "age_hours": 12.0,
         "requires_coupon": false,
         "promo_price_brl": 404.99,
         "deal_status_reason": "Oferta antiga (11.7h) sem confirmação de estoque ativo na Marktkauf",
@@ -70287,7 +70338,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 12.0,
+        "age_hours": 12.1,
         "requires_coupon": true,
         "promo_price_brl": 34.9,
         "is_expired": false
@@ -70312,7 +70363,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 12.0,
+        "age_hours": 12.2,
         "requires_coupon": false,
         "promo_price_brl": 69.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Fnac",
@@ -70339,7 +70390,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.3,
+        "age_hours": 20.4,
         "requires_coupon": false,
         "promo_price_brl": 57.78,
         "is_expired": false
@@ -70364,7 +70415,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 20.9,
+        "age_hours": 21.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-7600x",
         "matched_name": "Ryzen 5 7600X",
@@ -70403,7 +70454,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.4,
+        "age_hours": 21.5,
         "requires_coupon": true,
         "promo_price_brl": 151.89,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -70430,7 +70481,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 22.4,
+        "age_hours": 22.5,
         "requires_coupon": true,
         "promo_price_brl": 84.0,
         "is_expired": false
@@ -70455,7 +70506,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 22.6,
+        "age_hours": 22.8,
         "requires_coupon": true,
         "promo_price_brl": 134.0,
         "is_expired": false
@@ -70480,7 +70531,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.8,
+        "age_hours": 25.9,
         "requires_coupon": false,
         "promo_price_brl": 96.11,
         "is_expired": false
@@ -70505,7 +70556,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.8,
+        "age_hours": 32.0,
         "matched_kind": "laptop",
         "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
         "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -70544,7 +70595,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.4,
+        "age_hours": 32.5,
         "requires_coupon": true,
         "promo_price_brl": 215.01,
         "is_expired": false
@@ -70569,7 +70620,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 34.8,
+        "age_hours": 34.9,
         "requires_coupon": false,
         "promo_price_brl": 19.9,
         "is_expired": false
@@ -70594,7 +70645,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 35.9,
+        "age_hours": 36.0,
         "requires_coupon": false,
         "promo_price_brl": 486.89,
         "is_expired": false
@@ -70619,7 +70670,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 36.0,
+        "age_hours": 36.1,
         "matched_kind": "laptop",
         "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
         "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -70658,7 +70709,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.6,
         "requires_coupon": false,
         "promo_price_brl": 47.05,
         "deal_status_reason": "Oferta antiga (4.0h) sem confirmação de estoque ativo na E.Leclerc",
@@ -70685,7 +70736,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.4,
+        "age_hours": 45.5,
         "requires_coupon": false,
         "promo_price_brl": 669.9,
         "deal_status_reason": "Oferta antiga (13.0h) sem confirmação de estoque ativo na Xiaomi",
@@ -70712,7 +70763,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.6,
+        "age_hours": 45.7,
         "requires_coupon": false,
         "promo_price_brl": 89.9,
         "is_expired": false
@@ -70737,7 +70788,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 46.9,
+        "age_hours": 47.0,
         "requires_coupon": false,
         "promo_price_brl": 849.0,
         "is_expired": false
@@ -77172,7 +77223,7 @@
           "updated_at": "2026-12-13 19:06:27"
         }
       },
-      "updated_at": "2026-12-13 19:17:47",
+      "updated_at": "2026-12-13 19:24:54",
       "group_coupons": {
         "12CSFR15": {
           "store_key": null,
@@ -77264,11 +77315,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 329,
+          "seen_count": 330,
           "first_seen_ts": 1796656134.0,
           "last_seen_ts": 1797187979.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-13 19:17:47"
+          "updated_at": "2026-12-13 19:24:54"
         },
         "FRCS39": {
           "store_key": null,
@@ -77540,11 +77591,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 201,
+          "seen_count": 202,
           "first_seen_ts": 1797072953.0,
           "last_seen_ts": 1797072953.0,
           "sample_info": "Code: DECS25 & Klarna",
-          "updated_at": "2026-12-13 19:17:47"
+          "updated_at": "2026-12-13 19:24:54"
         },
         "CBFKA": {
           "store_key": null,
@@ -77552,11 +77603,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 404,
+          "seen_count": 407,
           "first_seen_ts": 1797108801.0,
           "last_seen_ts": 1797114246.0,
           "sample_info": "Code: CBFKA",
-          "updated_at": "2026-12-13 19:17:47"
+          "updated_at": "2026-12-13 19:24:54"
         },
         "FLASH10": {
           "store_key": null,
@@ -77564,11 +77615,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 132,
+          "seen_count": 133,
           "first_seen_ts": 1797112338.0,
           "last_seen_ts": 1797112338.0,
           "sample_info": "Code: FLASH10",
-          "updated_at": "2026-12-13 19:17:47"
+          "updated_at": "2026-12-13 19:24:54"
         },
         "HP-HSN-IX01": {
           "store_key": null,
@@ -77576,11 +77627,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 71,
+          "seen_count": 72,
           "first_seen_ts": 1797146441.0,
           "last_seen_ts": 1797146441.0,
           "sample_info": "Code: HP-HSN-IX01",
-          "updated_at": "2026-12-13 19:17:47"
+          "updated_at": "2026-12-13 19:24:54"
         },
         "25DES299": {
           "store_key": null,
@@ -77588,11 +77639,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 49,
+          "seen_count": 50,
           "first_seen_ts": 1797160309.0,
           "last_seen_ts": 1797160309.0,
           "sample_info": "Code: 25DES299",
-          "updated_at": "2026-12-13 19:17:47"
+          "updated_at": "2026-12-13 19:24:54"
         },
         "FRCS10": {
           "store_key": null,
