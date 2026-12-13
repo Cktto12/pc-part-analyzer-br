@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "13:21:14",
-  "last_sitewise_test_at": "2026-12-13 13:21:15",
+  "scanned_at": "13:30:57",
+  "last_sitewise_test_at": "2026-12-13 13:30:57",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.2,
+      "age_hours": 2.3,
       "matched_kind": "gpu",
       "matched_slug": "rx-7600",
       "matched_name": "RX 7600",
@@ -47,6 +47,49 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Estoque/preço na Cdiscount não pôde ser confirmado automaticamente"
+    },
+    {
+      "post_id": "mydealz_de/2893685",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2893685",
+      "timestamp": "2026-12-11T15:40:34+00:00",
+      "title": "ASUS ROG Strix B850-G Gaming WiFi Mainboard, AMD AM5, Micro-ATX, DDR5, PCIe 5.0, WiFi 7",
+      "head_text": "ASUS ROG Strix B850-G Gaming WiFi Mainboard, AMD AM5, Micro-ATX, DDR5, PCIe 5.0, WiFi 7 177.99 €",
+      "raw_text": "ASUS ROG Strix B850-G Gaming WiFi Mainboard, AMD AM5, Micro-ATX, DDR5, PCIe 5.0, WiFi 7 - Amazon - 177.99 €",
+      "price_brl": 177.99,
+      "raw_price_brl": 219.46,
+      "discount_applied": 41.47,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2893685",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 45.8,
+      "matched_kind": "mobo",
+      "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
+      "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
+      "hb_price_brl": 264.9,
+      "savings_vs_hb_brl": 86.91,
+      "item_specs": {
+        "brand": "ASUS",
+        "socket": "AM5",
+        "platform": "AMD",
+        "memory_type": "DDR5",
+        "memory_type_ambiguous": false,
+        "chipset": "B850-G",
+        "chip_base": "b850"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 177.99,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "mydealz_de/2894376",
@@ -68,7 +111,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.0,
+      "age_hours": 15.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-7600x",
       "matched_name": "Ryzen 5 7600X",
@@ -107,7 +150,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.6,
+      "age_hours": 39.7,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -131,49 +174,6 @@
       "deal_status_reason": "Oferta antiga (3.4h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
-      "post_id": "mydealz_de/2893685",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2893685",
-      "timestamp": "2026-12-11T15:40:34+00:00",
-      "title": "ASUS ROG Strix B850-G Gaming WiFi Mainboard, AMD AM5, Micro-ATX, DDR5, PCIe 5.0, WiFi 7",
-      "head_text": "ASUS ROG Strix B850-G Gaming WiFi Mainboard, AMD AM5, Micro-ATX, DDR5, PCIe 5.0, WiFi 7 177.99 €",
-      "raw_text": "ASUS ROG Strix B850-G Gaming WiFi Mainboard, AMD AM5, Micro-ATX, DDR5, PCIe 5.0, WiFi 7 - Amazon - 177.99 €",
-      "price_brl": 177.99,
-      "raw_price_brl": 219.46,
-      "discount_applied": 41.47,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2893685",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 45.7,
-      "matched_kind": "mobo",
-      "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
-      "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
-      "hb_price_brl": 149.97,
-      "savings_vs_hb_brl": -28.02,
-      "item_specs": {
-        "brand": "ASUS",
-        "socket": "AM5",
-        "platform": "AMD",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "B850-G",
-        "chip_base": "b850"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 177.99,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
-    },
-    {
       "post_id": "mydealz_de/2894124",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -193,7 +193,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.9,
+      "age_hours": 26.1,
       "matched_kind": "laptop",
       "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
       "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -232,7 +232,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.2,
       "matched_kind": "laptop",
       "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
       "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -274,7 +274,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.4,
+      "age_hours": 39.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -312,7 +312,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.0,
+      "age_hours": 46.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -353,7 +353,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.7,
+      "age_hours": 3.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -405,7 +405,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.3,
+      "age_hours": 5.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -457,7 +457,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.1,
+      "age_hours": 6.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -509,7 +509,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.5,
+      "age_hours": 15.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -561,7 +561,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.6,
+      "age_hours": 31.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -666,7 +666,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.8,
+      "age_hours": 1.0,
       "requires_coupon": false,
       "promo_price_brl": 159.9,
       "is_expired": false
@@ -691,7 +691,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 2.2,
+      "age_hours": 2.3,
       "matched_kind": "gpu",
       "matched_slug": "rx-7600",
       "matched_name": "RX 7600",
@@ -729,7 +729,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 3.7,
+      "age_hours": 3.9,
       "requires_coupon": false,
       "promo_price_brl": 78.79,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
@@ -756,7 +756,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.8,
+      "age_hours": 4.0,
       "requires_coupon": false,
       "promo_price_brl": 2302.48,
       "is_expired": false
@@ -781,7 +781,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.3,
+      "age_hours": 5.5,
       "requires_coupon": false,
       "promo_price_brl": 84.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -808,7 +808,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.8,
+      "age_hours": 6.0,
       "requires_coupon": false,
       "promo_price_brl": 139.0,
       "is_expired": false
@@ -833,7 +833,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.0,
+      "age_hours": 6.2,
       "requires_coupon": true,
       "promo_price_brl": 34.9,
       "is_expired": false
@@ -858,7 +858,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.1,
+      "age_hours": 6.3,
       "requires_coupon": false,
       "promo_price_brl": 69.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Fnac",
@@ -885,7 +885,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 14.4,
+      "age_hours": 14.5,
       "requires_coupon": false,
       "promo_price_brl": 57.78,
       "is_expired": false
@@ -910,7 +910,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.0,
+      "age_hours": 15.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-7600x",
       "matched_name": "Ryzen 5 7600X",
@@ -949,7 +949,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 15.5,
+      "age_hours": 15.6,
       "requires_coupon": true,
       "promo_price_brl": 151.89,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -976,7 +976,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 16.5,
+      "age_hours": 16.6,
       "requires_coupon": true,
       "promo_price_brl": 84.0,
       "is_expired": false
@@ -1001,7 +1001,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 16.7,
+      "age_hours": 16.9,
       "requires_coupon": true,
       "promo_price_brl": 134.0,
       "is_expired": false
@@ -1026,7 +1026,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.0,
+      "age_hours": 19.1,
       "requires_coupon": false,
       "promo_price_brl": 389.0,
       "is_expired": false
@@ -1051,7 +1051,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 19.8,
+      "age_hours": 20.0,
       "requires_coupon": false,
       "promo_price_brl": 96.11,
       "is_expired": false
@@ -1076,7 +1076,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.9,
+      "age_hours": 26.1,
       "matched_kind": "laptop",
       "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
       "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -1115,7 +1115,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.4,
+      "age_hours": 26.6,
       "requires_coupon": true,
       "promo_price_brl": 215.01,
       "is_expired": false
@@ -1140,7 +1140,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.8,
+      "age_hours": 29.0,
       "requires_coupon": false,
       "promo_price_brl": 19.9,
       "is_expired": false
@@ -1165,7 +1165,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.1,
       "requires_coupon": false,
       "promo_price_brl": 486.89,
       "is_expired": false
@@ -1190,7 +1190,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.2,
       "matched_kind": "laptop",
       "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
       "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -1229,7 +1229,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.6,
+      "age_hours": 31.7,
       "requires_coupon": false,
       "promo_price_brl": 47.05,
       "deal_status_reason": "Oferta antiga (4.0h) sem confirmação de estoque ativo na E.Leclerc",
@@ -1256,7 +1256,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.4,
+      "age_hours": 39.6,
       "requires_coupon": false,
       "promo_price_brl": 669.9,
       "deal_status_reason": "Oferta antiga (13.0h) sem confirmação de estoque ativo na Xiaomi",
@@ -1283,7 +1283,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.6,
+      "age_hours": 39.7,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
       "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
@@ -1326,7 +1326,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 39.7,
+      "age_hours": 39.8,
       "requires_coupon": false,
       "promo_price_brl": 89.9,
       "is_expired": false
@@ -1351,7 +1351,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.9,
+      "age_hours": 41.1,
       "requires_coupon": false,
       "promo_price_brl": 849.0,
       "is_expired": false
@@ -1376,7 +1376,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 43.1,
+      "age_hours": 43.3,
       "requires_coupon": false,
       "promo_price_brl": 999.0,
       "is_expired": false
@@ -1401,12 +1401,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.7,
+      "age_hours": 45.8,
       "matched_kind": "mobo",
-      "matched_slug": "asus-prime-b850-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
-      "matched_name": "ASUS Prime B850 Plus WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
-      "hb_price_brl": 149.97,
-      "savings_vs_hb_brl": -28.02,
+      "matched_slug": "asus-rog-strix-b850-a-gaming-wifi-motherboard-socket-am5-amd-b850-atx-ddr5",
+      "matched_name": "ASUS ROG STRIX B850-A Gaming WiFi Motherboard, Socket AM5, AMD B850, ATX, DDR5",
+      "hb_price_brl": 264.9,
+      "savings_vs_hb_brl": 86.91,
       "item_specs": {
         "brand": "ASUS",
         "socket": "AM5",
@@ -1444,7 +1444,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.0,
+      "age_hours": 46.2,
       "requires_coupon": true,
       "promo_price_brl": 149.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Cdiscount",
@@ -7833,7 +7833,7 @@
         "updated_at": "2026-12-13 13:21:15"
       }
     },
-    "updated_at": "2026-12-13 13:21:15",
+    "updated_at": "2026-12-13 13:30:57",
     "group_coupons": {
       "12CSFR15": {
         "store_key": null,
@@ -8189,11 +8189,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 295,
+        "seen_count": 296,
         "first_seen_ts": 1797002396.0,
         "last_seen_ts": 1797002396.0,
         "sample_info": "Code: 10DES129",
-        "updated_at": "2026-12-13 13:21:14"
+        "updated_at": "2026-12-13 13:30:57"
       },
       "DECS25 & KLARNA": {
         "store_key": null,
@@ -8201,11 +8201,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 165,
+        "seen_count": 166,
         "first_seen_ts": 1797072953.0,
         "last_seen_ts": 1797072953.0,
         "sample_info": "Code: DECS25 & Klarna",
-        "updated_at": "2026-12-13 13:21:14"
+        "updated_at": "2026-12-13 13:30:57"
       },
       "CBFKA": {
         "store_key": null,
@@ -8213,11 +8213,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 296,
+        "seen_count": 299,
         "first_seen_ts": 1797108801.0,
         "last_seen_ts": 1797114246.0,
         "sample_info": "Code: CBFKA",
-        "updated_at": "2026-12-13 13:21:14"
+        "updated_at": "2026-12-13 13:30:57"
       },
       "FLASH10": {
         "store_key": null,
@@ -8225,11 +8225,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 96,
+        "seen_count": 97,
         "first_seen_ts": 1797112338.0,
         "last_seen_ts": 1797112338.0,
         "sample_info": "Code: FLASH10",
-        "updated_at": "2026-12-13 13:21:14"
+        "updated_at": "2026-12-13 13:30:57"
       },
       "HP-HSN-IX01": {
         "store_key": null,
@@ -8237,11 +8237,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 35,
+        "seen_count": 36,
         "first_seen_ts": 1797146441.0,
         "last_seen_ts": 1797146441.0,
         "sample_info": "Code: HP-HSN-IX01",
-        "updated_at": "2026-12-13 13:21:14"
+        "updated_at": "2026-12-13 13:30:57"
       },
       "25DES299": {
         "store_key": null,
@@ -8249,11 +8249,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 13,
+        "seen_count": 14,
         "first_seen_ts": 1797160309.0,
         "last_seen_ts": 1797160309.0,
         "sample_info": "Code: 25DES299",
-        "updated_at": "2026-12-13 13:21:14"
+        "updated_at": "2026-12-13 13:30:57"
       },
       "FRCS10": {
         "store_key": null,
