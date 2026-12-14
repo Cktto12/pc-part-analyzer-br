@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "09:37:49",
-  "last_sitewise_test_at": "2026-12-14 09:37:50",
+  "scanned_at": "09:47:20",
+  "last_sitewise_test_at": "2026-12-14 09:47:21",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 4,
+  "matched_count": 5,
   "matched_deals": [
     {
       "post_id": "mydealz_de/2895134",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.7,
+      "age_hours": 0.9,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-x870-plus-wifi",
       "matched_name": "ASUS TUF GAMING X870-PLUS WIFI",
@@ -54,6 +54,44 @@
       "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
     },
     {
+      "post_id": "dealabs_fr/3485603",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "PcComponentes",
+      "post_url": "https://www.dealabs.com/share-deal/3485603",
+      "timestamp": "2026-12-14T09:40:14+00:00",
+      "title": "Carte Graphique Asus Dual GeForce RTX 3060 OC V2 90YV0GB2-M0NA10 - 12 Go GDDR6, Double Ventilateur",
+      "head_text": "Carte Graphique Asus Dual GeForce RTX 3060 OC V2 90YV0GB2-M0NA10 - 12 Go GDDR6, Double Ventilateur 456.19 €",
+      "raw_text": "Carte Graphique Asus Dual GeForce RTX 3060 OC V2 90YV0GB2-M0NA10 - 12 Go GDDR6, Double Ventilateur - PcComponentes - 456.19 €",
+      "price_brl": 456.19,
+      "raw_price_brl": 456.19,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3485603",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-3060-12gb",
+      "matched_name": "RTX 3060 12GB",
+      "hb_price_brl": 488.0,
+      "savings_vs_hb_brl": 31.81,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 12
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 456.19,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na PcComponentes não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "mydealz_de/2894376",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -73,7 +111,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.2,
+      "age_hours": 35.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-7600x",
       "matched_name": "Ryzen 5 7600X",
@@ -112,7 +150,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.4,
+      "age_hours": 22.6,
       "matched_kind": "gpu",
       "matched_slug": "rx-7600",
       "matched_name": "RX 7600",
@@ -150,7 +188,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.2,
+      "age_hours": 46.3,
       "matched_kind": "laptop",
       "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
       "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -192,7 +230,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.6,
+      "age_hours": 18.7,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s26-256gb",
       "matched_name": "Samsung Galaxy S26 256GB",
@@ -230,7 +268,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.1,
+      "age_hours": 23.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -268,7 +306,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.2,
+      "age_hours": 26.4,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -309,7 +347,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.8,
+      "age_hours": 9.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -361,7 +399,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.4,
+      "age_hours": 13.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -413,7 +451,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.0,
+      "age_hours": 24.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -465,7 +503,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.6,
+      "age_hours": 25.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -517,7 +555,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.4,
+      "age_hours": 26.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -569,7 +607,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.8,
+      "age_hours": 35.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -655,6 +693,44 @@
   ],
   "recent_feed": [
     {
+      "post_id": "dealabs_fr/3485603",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "PcComponentes",
+      "post_url": "https://www.dealabs.com/share-deal/3485603",
+      "timestamp": "2026-12-14T09:40:14+00:00",
+      "title": "Carte Graphique Asus Dual GeForce RTX 3060 OC V2 90YV0GB2-M0NA10 - 12 Go GDDR6, Double Ventilateur",
+      "head_text": "Carte Graphique Asus Dual GeForce RTX 3060 OC V2 90YV0GB2-M0NA10 - 12 Go GDDR6, Double Ventilateur 456.19 €",
+      "raw_text": "Carte Graphique Asus Dual GeForce RTX 3060 OC V2 90YV0GB2-M0NA10 - 12 Go GDDR6, Double Ventilateur - PcComponentes - 456.19 €",
+      "price_brl": 456.19,
+      "raw_price_brl": 456.19,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3485603",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-3060-12gb",
+      "matched_name": "RTX 3060 12GB",
+      "hb_price_brl": 488.0,
+      "savings_vs_hb_brl": 31.81,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 12
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 456.19,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na PcComponentes não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "mydealz_de/2895134",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -674,7 +750,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.7,
+      "age_hours": 0.9,
       "matched_kind": "mobo",
       "matched_slug": "asus-tuf-gaming-x870-plus-wifi",
       "matched_name": "ASUS TUF GAMING X870-PLUS WIFI",
@@ -717,7 +793,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.5,
+      "age_hours": 2.6,
       "requires_coupon": false,
       "promo_price_brl": 785.99,
       "is_expired": false
@@ -742,7 +818,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.9,
+      "age_hours": 4.1,
       "requires_coupon": true,
       "promo_price_brl": 389.0,
       "is_expired": false
@@ -767,7 +843,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.3,
+      "age_hours": 4.4,
       "requires_coupon": false,
       "promo_price_brl": 399.0,
       "is_expired": false
@@ -792,7 +868,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.8,
+      "age_hours": 9.0,
       "requires_coupon": false,
       "promo_price_brl": 99.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Darty",
@@ -819,7 +895,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.4,
+      "age_hours": 13.5,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Auchan",
@@ -846,7 +922,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 15.3,
+      "age_hours": 15.4,
       "requires_coupon": true,
       "promo_price_brl": 646.95,
       "is_expired": false
@@ -871,7 +947,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.0,
+      "age_hours": 18.1,
       "requires_coupon": false,
       "promo_price_brl": 4666.68,
       "is_expired": false
@@ -896,7 +972,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 18.1,
+      "age_hours": 18.2,
       "requires_coupon": false,
       "promo_price_brl": 85.0,
       "is_expired": false
@@ -921,7 +997,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 18.6,
+      "age_hours": 18.7,
       "requires_coupon": false,
       "promo_price_brl": 749.0,
       "deal_status_reason": "Oferta antiga (16.9h) sem confirmação de estoque ativo na Amazon BR",
@@ -948,7 +1024,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.1,
+      "age_hours": 21.3,
       "requires_coupon": false,
       "promo_price_brl": 159.9,
       "is_expired": false
@@ -973,7 +1049,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.4,
+      "age_hours": 22.6,
       "matched_kind": "gpu",
       "matched_slug": "rx-7600",
       "matched_name": "RX 7600",
@@ -1011,7 +1087,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.1,
+      "age_hours": 23.2,
       "requires_coupon": true,
       "promo_price_brl": 444.0,
       "deal_status_reason": "Oferta antiga (20.4h) sem confirmação de estoque ativo na AliExpress",
@@ -1038,7 +1114,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.0,
+      "age_hours": 24.1,
       "requires_coupon": false,
       "promo_price_brl": 79.78,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
@@ -1065,7 +1141,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.1,
+      "age_hours": 24.2,
       "requires_coupon": false,
       "promo_price_brl": 2302.48,
       "is_expired": false
@@ -1090,62 +1166,10 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.6,
+      "age_hours": 25.7,
       "requires_coupon": false,
       "promo_price_brl": 84.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
-      "is_expired": true,
-      "coupon_status": "none"
-    },
-    {
-      "post_id": "mydealz_de/2894497",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "AMSO",
-      "post_url": "https://www.mydealz.de/share-deal/2894497",
-      "timestamp": "2026-12-13T07:32:38+00:00",
-      "title": "Dell Optiplex 3060 Micro Mini PC - Intel i5 8500T, 8GB DDR4 RAM (upgradebar), USB C - refurbished Office-PC, DiY Proxmox Server - Klasse A",
-      "head_text": "Dell Optiplex 3060 Micro Mini PC - Intel i5 8500T, 8GB DDR4 RAM (upgradebar), USB C - refurbished Office-PC, DiY Proxmox Server - Klasse A 139.00 €",
-      "raw_text": "Dell Optiplex 3060 Micro Mini PC - Intel i5 8500T, 8GB DDR4 RAM (upgradebar), USB C - refurbished Office-PC, DiY Proxmox Server - Klasse A - AMSO - 139.00 €",
-      "price_brl": 139.0,
-      "raw_price_brl": 139.0,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2894497",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 26.1,
-      "requires_coupon": false,
-      "promo_price_brl": 139.0,
-      "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2894461",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Marktkauf",
-      "post_url": "https://www.mydealz.de/share-deal/2894461",
-      "timestamp": "2026-12-13T07:25:57+00:00",
-      "title": "[Lokal] Marktkauf: Nintendo Switch 2 für 404,99 € + 30 € Gutschein | Apple iPhone 18 Pro 256 GB für 1.199,70 € | mit App (Fr/Sa)",
-      "head_text": "[Lokal] Marktkauf: Nintendo Switch 2 für 404,99 € + 30 € Gutschein | Apple iPhone 18 Pro 256 GB für 1.199,70 € | mit App (Fr/Sa) 404.99 €",
-      "raw_text": "[Lokal] Marktkauf: Nintendo Switch 2 für 404,99 € + 30 € Gutschein | Apple iPhone 18 Pro 256 GB für 1.199,70 € | mit App (Fr/Sa) - Marktkauf - 404.99 €",
-      "price_brl": 404.99,
-      "raw_price_brl": 439.99,
-      "discount_applied": 35.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2894461",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 26.2,
-      "requires_coupon": false,
-      "promo_price_brl": 404.99,
-      "deal_status_reason": "Oferta antiga (11.7h) sem confirmação de estoque ativo na Marktkauf",
       "is_expired": true,
       "coupon_status": "none"
     },
@@ -1169,10 +1193,37 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.3,
+      "age_hours": 26.4,
       "requires_coupon": true,
       "promo_price_brl": 34.9,
       "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2894461",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Marktkauf",
+      "post_url": "https://www.mydealz.de/share-deal/2894461",
+      "timestamp": "2026-12-13T07:25:57+00:00",
+      "title": "[Lokal] Marktkauf: Nintendo Switch 2 für 404,99 € + 30 € Gutschein | Apple iPhone 18 Pro 256 GB für 1.199,70 € | mit App (Fr/Sa)",
+      "head_text": "[Lokal] Marktkauf: Nintendo Switch 2 für 404,99 € + 30 € Gutschein | Apple iPhone 18 Pro 256 GB für 1.199,70 € | mit App (Fr/Sa) 404.99 €",
+      "raw_text": "[Lokal] Marktkauf: Nintendo Switch 2 für 404,99 € + 30 € Gutschein | Apple iPhone 18 Pro 256 GB für 1.199,70 € | mit App (Fr/Sa) - Marktkauf - 404.99 €",
+      "price_brl": 404.99,
+      "raw_price_brl": 439.99,
+      "discount_applied": 35.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2894461",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 26.4,
+      "requires_coupon": false,
+      "promo_price_brl": 404.99,
+      "deal_status_reason": "Oferta antiga (11.7h) sem confirmação de estoque ativo na Marktkauf",
+      "is_expired": true,
+      "coupon_status": "none"
     },
     {
       "post_id": "dealabs_fr/3484835",
@@ -1194,7 +1245,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.4,
+      "age_hours": 26.5,
       "requires_coupon": false,
       "promo_price_brl": 69.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Fnac",
@@ -1221,7 +1272,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.6,
+      "age_hours": 34.8,
       "requires_coupon": false,
       "promo_price_brl": 57.78,
       "is_expired": false
@@ -1246,7 +1297,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.2,
+      "age_hours": 35.4,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-7600x",
       "matched_name": "Ryzen 5 7600X",
@@ -1285,7 +1336,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.8,
+      "age_hours": 35.9,
       "requires_coupon": true,
       "promo_price_brl": 151.89,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -1312,7 +1363,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 36.7,
+      "age_hours": 36.9,
       "requires_coupon": true,
       "promo_price_brl": 84.0,
       "is_expired": false
@@ -1337,7 +1388,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 37.0,
+      "age_hours": 37.1,
       "requires_coupon": true,
       "promo_price_brl": 134.0,
       "is_expired": false
@@ -1362,7 +1413,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.1,
+      "age_hours": 40.3,
       "requires_coupon": false,
       "promo_price_brl": 96.11,
       "is_expired": false
@@ -1387,7 +1438,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.2,
+      "age_hours": 46.3,
       "matched_kind": "laptop",
       "matched_slug": "asus-vivobook-s16-s5608qa-mb255w-notebook",
       "matched_name": "ASUS Vivobook S16 (S5608QA-MB255W), Notebook",
@@ -1426,7 +1477,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.7,
+      "age_hours": 46.9,
       "requires_coupon": true,
       "promo_price_brl": 215.01,
       "is_expired": false
@@ -8003,9 +8054,33 @@
         "final_url": "https://www.mydealz.de/deals/asus-x870-max-gaming-wifi7-w-mainboard-amd-am5-atx-ddr5-bis-256-gb-pcie-50-wifi-7-mit-29-gbits-usb4-mit-40-gbits-aura-sync-2895134",
         "tested_ts": 1797241070.7234366,
         "updated_at": "2026-12-14 09:37:50"
+      },
+      "dealabs_fr/3485603": {
+        "status": "untested",
+        "reason": "Estoque/preço na PcComponentes não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "PcComponentes",
+        "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-asus-dual-geforce-rtx-3060-oc-v2-90yv0gb2-m0na10-12-go-gddr6-double-ventilateur-3485603",
+        "tested_ts": 1797241641.968627,
+        "updated_at": "2026-12-14 09:47:21"
+      },
+      "https://www.dealabs.com/share-deal/3485603": {
+        "status": "untested",
+        "reason": "Estoque/preço na PcComponentes não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "PcComponentes",
+        "final_url": "https://www.dealabs.com/bons-plans/carte-graphique-asus-dual-geforce-rtx-3060-oc-v2-90yv0gb2-m0na10-12-go-gddr6-double-ventilateur-3485603",
+        "tested_ts": 1797241641.968627,
+        "updated_at": "2026-12-14 09:47:21"
       }
     },
-    "updated_at": "2026-12-14 09:37:50",
+    "updated_at": "2026-12-14 09:47:21",
     "group_coupons": {
       "12CSFR15": {
         "store_key": null,
@@ -8073,11 +8148,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 419,
+        "seen_count": 420,
         "first_seen_ts": 1796656134.0,
         "last_seen_ts": 1797187979.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       },
       "FRCS39": {
         "store_key": null,
@@ -8337,11 +8412,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 290,
+        "seen_count": 291,
         "first_seen_ts": 1797072953.0,
         "last_seen_ts": 1797072953.0,
         "sample_info": "Code: DECS25 & Klarna",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       },
       "CBFKA": {
         "store_key": null,
@@ -8349,11 +8424,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 671,
+        "seen_count": 674,
         "first_seen_ts": 1797108801.0,
         "last_seen_ts": 1797114246.0,
         "sample_info": "Code: CBFKA",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       },
       "FLASH10": {
         "store_key": null,
@@ -8361,11 +8436,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 222,
+        "seen_count": 223,
         "first_seen_ts": 1797112338.0,
         "last_seen_ts": 1797112338.0,
         "sample_info": "Code: FLASH10",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       },
       "HP-HSN-IX01": {
         "store_key": null,
@@ -8373,11 +8448,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 161,
+        "seen_count": 162,
         "first_seen_ts": 1797146441.0,
         "last_seen_ts": 1797146441.0,
         "sample_info": "Code: HP-HSN-IX01",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       },
       "25DES299": {
         "store_key": null,
@@ -8385,11 +8460,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 138,
+        "seen_count": 139,
         "first_seen_ts": 1797160309.0,
         "last_seen_ts": 1797160309.0,
         "sample_info": "Code: 25DES299",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       },
       "FRCS10": {
         "store_key": null,
@@ -8409,11 +8484,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 20,
+        "seen_count": 21,
         "first_seen_ts": 1797226954.0,
         "last_seen_ts": 1797226954.0,
         "sample_info": "Code: FIREFLY80",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       },
       "DECS55": {
         "store_key": null,
@@ -8421,11 +8496,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 16,
+        "seen_count": 17,
         "first_seen_ts": 1797158044.0,
         "last_seen_ts": 1797158044.0,
         "sample_info": "Code: DECS55",
-        "updated_at": "2026-12-14 09:37:49"
+        "updated_at": "2026-12-14 09:47:20"
       }
     }
   }
