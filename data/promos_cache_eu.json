@@ -1,15 +1,179 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "11:53:24",
-  "last_sitewise_test_at": "2026-12-15 11:53:25",
+  "scanned_at": "12:01:18",
+  "last_sitewise_test_at": "2026-12-15 12:01:19",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 5,
+  "matched_count": 6,
   "matched_deals": [
+    {
+      "post_id": "mydealz_de/2895827",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2895827",
+      "timestamp": "2026-12-15T09:07:23+00:00",
+      "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
+      "head_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 369.00 €",
+      "raw_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 - Amazon - 369.00 €",
+      "price_brl": 369.0,
+      "raw_price_brl": 438.32,
+      "discount_applied": 69.32,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2895827",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.9,
+      "matched_kind": "mobo",
+      "matched_slug": "asus-prime-x870-p",
+      "matched_name": "ASUS PRIME X870-P",
+      "hb_price_brl": 274.0,
+      "savings_vs_hb_brl": -95.0,
+      "item_specs": {
+        "brand": "ASUS",
+        "socket": "AM5",
+        "platform": "AMD",
+        "memory_type": "DDR5",
+        "memory_type_ambiguous": false,
+        "chipset": "X870E",
+        "chip_base": "x870"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 369.0,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+    },
+    {
+      "post_id": "mydealz_de/2895681",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "AliExpress",
+      "post_url": "https://www.mydealz.de/share-deal/2895681",
+      "timestamp": "2026-12-15T01:48:57+00:00",
+      "title": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray)",
+      "head_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) 133.44 €",
+      "raw_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) - AliExpress - 133.44 €",
+      "price_brl": 133.44,
+      "raw_price_brl": 159.99,
+      "discount_applied": 26.55,
+      "coupon_code": "IFPOMHIX",
+      "coupon_info": "Code: IFPOMHIX",
+      "buy_url": "https://www.mydealz.de/share-deal/2895681",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 10.2,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-5-9600x",
+      "matched_name": "Ryzen 5 9600X",
+      "hb_price_brl": 264.0,
+      "savings_vs_hb_brl": 130.56,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM5",
+        "ddr": "DDR5"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 133.44,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "dealabs_fr/3486200",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "AliExpress",
+      "post_url": "https://www.dealabs.com/share-deal/3486200",
+      "timestamp": "2026-12-15T05:58:32+00:00",
+      "title": "Processeur Ryzen 5 5600",
+      "head_text": "Processeur Ryzen 5 5600 105.84 €",
+      "raw_text": "Processeur Ryzen 5 5600 - AliExpress - 105.84 €",
+      "price_brl": 105.84,
+      "raw_price_brl": 105.84,
+      "discount_applied": 0.0,
+      "coupon_code": "SNFR13",
+      "coupon_info": "Code: SNFR13",
+      "buy_url": "https://www.dealabs.com/share-deal/3486200",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 6.0,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-5-5600",
+      "matched_name": "Ryzen 5 5600",
+      "hb_price_brl": 204.9,
+      "savings_vs_hb_brl": 99.06,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM4",
+        "ddr": "DDR4"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 105.84,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "mydealz_de/2895134",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2895134",
+      "timestamp": "2026-12-14T08:53:23+00:00",
+      "title": "ASUS X870 MAX Gaming WIFI7 W Mainboard (AMD AM5, ATX, DDR5 bis 256 GB, PCIe 5.0, WiFi 7 mit 2,9 Gbit/s, USB4 mit 40 Gbit/s, Aura Sync)",
+      "head_text": "ASUS X870 MAX Gaming WIFI7 W Mainboard (AMD AM5, ATX, DDR5 bis 256 GB, PCIe 5.0, WiFi 7 mit 2,9 Gbit/s, USB4 mit 40 Gbit/s, Aura Sync) 189.90 €",
+      "raw_text": "ASUS X870 MAX Gaming WIFI7 W Mainboard (AMD AM5, ATX, DDR5 bis 256 GB, PCIe 5.0, WiFi 7 mit 2,9 Gbit/s, USB4 mit 40 Gbit/s, Aura Sync) - Amazon - 189.90 €",
+      "price_brl": 189.9,
+      "raw_price_brl": 230.22,
+      "discount_applied": 40.32,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2895134",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 27.1,
+      "matched_kind": "mobo",
+      "matched_slug": "asus-prime-x870-p",
+      "matched_name": "ASUS PRIME X870-P",
+      "hb_price_brl": 274.0,
+      "savings_vs_hb_brl": 84.1,
+      "item_specs": {
+        "brand": "ASUS",
+        "socket": "AM5",
+        "platform": "AMD",
+        "memory_type": "DDR5",
+        "memory_type_ambiguous": false,
+        "chipset": "X870",
+        "chip_base": "x870"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 189.9,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
+    },
     {
       "post_id": "mydealz_de/2894732",
       "channel_id": "mydealz_de",
@@ -30,7 +194,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.2,
+      "age_hours": 45.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-pro-b760m-c-csm-intel-b760-motherboard-socket-1700-ddr5",
       "matched_name": "ASUS PRO B760M-C-CSM, Intel B760 motherboard, Socket 1700, DDR5",
@@ -54,88 +218,6 @@
       "deal_status_reason": "Oferta antiga (45.2h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
-      "post_id": "mydealz_de/2895134",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2895134",
-      "timestamp": "2026-12-14T08:53:23+00:00",
-      "title": "ASUS X870 MAX Gaming WIFI7 W Mainboard (AMD AM5, ATX, DDR5 bis 256 GB, PCIe 5.0, WiFi 7 mit 2,9 Gbit/s, USB4 mit 40 Gbit/s, Aura Sync)",
-      "head_text": "ASUS X870 MAX Gaming WIFI7 W Mainboard (AMD AM5, ATX, DDR5 bis 256 GB, PCIe 5.0, WiFi 7 mit 2,9 Gbit/s, USB4 mit 40 Gbit/s, Aura Sync) 189.90 €",
-      "raw_text": "ASUS X870 MAX Gaming WIFI7 W Mainboard (AMD AM5, ATX, DDR5 bis 256 GB, PCIe 5.0, WiFi 7 mit 2,9 Gbit/s, USB4 mit 40 Gbit/s, Aura Sync) - Amazon - 189.90 €",
-      "price_brl": 189.9,
-      "raw_price_brl": 230.22,
-      "discount_applied": 40.32,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2895134",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 27.0,
-      "matched_kind": "mobo",
-      "matched_slug": "asus-prime-x870-p",
-      "matched_name": "ASUS PRIME X870-P",
-      "hb_price_brl": 245.0,
-      "savings_vs_hb_brl": 55.1,
-      "item_specs": {
-        "brand": "ASUS",
-        "socket": "AM5",
-        "platform": "AMD",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "X870",
-        "chip_base": "x870"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 189.9,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR"
-    },
-    {
-      "post_id": "mydealz_de/2895681",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "AliExpress",
-      "post_url": "https://www.mydealz.de/share-deal/2895681",
-      "timestamp": "2026-12-15T01:48:57+00:00",
-      "title": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray)",
-      "head_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) 133.44 €",
-      "raw_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) - AliExpress - 133.44 €",
-      "price_brl": 133.44,
-      "raw_price_brl": 159.99,
-      "discount_applied": 26.55,
-      "coupon_code": "IFPOMHIX",
-      "coupon_info": "Code: IFPOMHIX",
-      "buy_url": "https://www.mydealz.de/share-deal/2895681",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 10.1,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-5-9600x",
-      "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 169.9,
-      "savings_vs_hb_brl": 36.46,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM5",
-        "ddr": "DDR5"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 133.44,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na AliExpress"
-    },
-    {
       "post_id": "dealabs_fr/3485603",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -155,7 +237,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.2,
+      "age_hours": 26.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -172,45 +254,6 @@
       "is_coupon_expired": false,
       "coupon_status": "none",
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na PcComponentes"
-    },
-    {
-      "post_id": "dealabs_fr/3486200",
-      "channel_id": "dealabs_fr",
-      "channel_name": "Dealabs FR",
-      "store_name": "AliExpress",
-      "post_url": "https://www.dealabs.com/share-deal/3486200",
-      "timestamp": "2026-12-15T05:58:32+00:00",
-      "title": "Processeur Ryzen 5 5600",
-      "head_text": "Processeur Ryzen 5 5600 105.84 €",
-      "raw_text": "Processeur Ryzen 5 5600 - AliExpress - 105.84 €",
-      "price_brl": 105.84,
-      "raw_price_brl": 105.84,
-      "discount_applied": 0.0,
-      "coupon_code": "SNFR13",
-      "coupon_info": "Code: SNFR13",
-      "buy_url": "https://www.dealabs.com/share-deal/3486200",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 5.9,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-5-5600",
-      "matched_name": "Ryzen 5 5600",
-      "hb_price_brl": 139.9,
-      "savings_vs_hb_brl": 34.06,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM4",
-        "ddr": "DDR4"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 105.84,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na AliExpress"
     }
   ],
   "best_by_slug": {},
@@ -235,7 +278,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.1,
+      "age_hours": 19.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -273,7 +316,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.1,
+      "age_hours": 29.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -314,7 +357,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 4.9,
+      "age_hours": 5.0,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -366,7 +409,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.5,
+      "age_hours": 13.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -418,7 +461,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.5,
+      "age_hours": 19.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -470,7 +513,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.1,
+      "age_hours": 35.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -522,7 +565,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.6,
+      "age_hours": 39.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -627,7 +670,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.8,
+      "age_hours": 0.9,
       "requires_coupon": true,
       "promo_price_brl": 84.84,
       "is_expired": false
@@ -652,7 +695,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.5,
+      "age_hours": 1.7,
       "requires_coupon": false,
       "promo_price_brl": 28.99,
       "is_expired": false
@@ -677,10 +720,53 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.0,
+      "age_hours": 2.1,
       "requires_coupon": true,
       "promo_price_brl": 297.71,
       "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2895827",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.mydealz.de/share-deal/2895827",
+      "timestamp": "2026-12-15T09:07:23+00:00",
+      "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
+      "head_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 369.00 €",
+      "raw_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 - Amazon - 369.00 €",
+      "price_brl": 369.0,
+      "raw_price_brl": 438.32,
+      "discount_applied": 69.32,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2895827",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.9,
+      "matched_kind": "mobo",
+      "matched_slug": "asus-prime-x870-p",
+      "matched_name": "ASUS PRIME X870-P",
+      "hb_price_brl": 274.0,
+      "savings_vs_hb_brl": -95.0,
+      "item_specs": {
+        "brand": "ASUS",
+        "socket": "AM5",
+        "platform": "AMD",
+        "memory_type": "DDR5",
+        "memory_type_ambiguous": false,
+        "chipset": "X870E",
+        "chip_base": "x870"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 369.0,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
     },
     {
       "post_id": "dealabs_fr/3482605",
@@ -702,7 +788,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 4.9,
+      "age_hours": 5.0,
       "requires_coupon": false,
       "promo_price_brl": 94.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -729,12 +815,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.9,
+      "age_hours": 6.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-5600",
       "matched_name": "Ryzen 5 5600",
-      "hb_price_brl": 139.9,
-      "savings_vs_hb_brl": 34.06,
+      "hb_price_brl": 204.9,
+      "savings_vs_hb_brl": 99.06,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM4",
@@ -768,12 +854,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 10.1,
+      "age_hours": 10.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 169.9,
-      "savings_vs_hb_brl": 36.46,
+      "hb_price_brl": 264.0,
+      "savings_vs_hb_brl": 130.56,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -807,7 +893,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.5,
+      "age_hours": 13.7,
       "requires_coupon": true,
       "promo_price_brl": 169.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -834,7 +920,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.1,
+      "age_hours": 19.2,
       "requires_coupon": false,
       "promo_price_brl": 799.0,
       "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Boulanger",
@@ -861,7 +947,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 19.5,
+      "age_hours": 19.6,
       "requires_coupon": false,
       "promo_price_brl": 39.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -888,7 +974,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 21.3,
+      "age_hours": 21.4,
       "requires_coupon": true,
       "promo_price_brl": 12.8,
       "is_expired": false
@@ -913,7 +999,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 22.8,
+      "age_hours": 22.9,
       "requires_coupon": false,
       "promo_price_brl": 696.0,
       "is_expired": false
@@ -938,7 +1024,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.0,
+      "age_hours": 26.1,
       "requires_coupon": false,
       "promo_price_brl": 430.76,
       "is_expired": false
@@ -963,7 +1049,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.2,
+      "age_hours": 26.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3060-12gb",
       "matched_name": "RTX 3060 12GB",
@@ -1001,12 +1087,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 27.0,
+      "age_hours": 27.1,
       "matched_kind": "mobo",
       "matched_slug": "asus-prime-x870-p",
       "matched_name": "ASUS PRIME X870-P",
-      "hb_price_brl": 245.0,
-      "savings_vs_hb_brl": 55.1,
+      "hb_price_brl": 274.0,
+      "savings_vs_hb_brl": 84.1,
       "item_specs": {
         "brand": "ASUS",
         "socket": "AM5",
@@ -1044,7 +1130,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.7,
+      "age_hours": 28.9,
       "requires_coupon": false,
       "promo_price_brl": 785.99,
       "is_expired": false
@@ -1069,7 +1155,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.1,
+      "age_hours": 29.2,
       "requires_coupon": true,
       "promo_price_brl": 266.0,
       "deal_status_reason": "Oferta antiga (10.4h) sem confirmação de estoque ativo na Lenovo",
@@ -1096,7 +1182,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.2,
+      "age_hours": 30.3,
       "requires_coupon": true,
       "promo_price_brl": 389.0,
       "is_expired": false
@@ -1121,7 +1207,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.5,
+      "age_hours": 30.7,
       "requires_coupon": false,
       "promo_price_brl": 399.0,
       "is_expired": false
@@ -1146,7 +1232,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.1,
+      "age_hours": 35.2,
       "requires_coupon": false,
       "promo_price_brl": 99.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Darty",
@@ -1173,7 +1259,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 39.6,
+      "age_hours": 39.7,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Auchan",
@@ -1200,7 +1286,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 41.5,
+      "age_hours": 41.7,
       "requires_coupon": true,
       "promo_price_brl": 646.95,
       "is_expired": false
@@ -1225,7 +1311,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 44.2,
+      "age_hours": 44.3,
       "requires_coupon": false,
       "promo_price_brl": 4666.68,
       "is_expired": false
@@ -1250,7 +1336,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 44.3,
+      "age_hours": 44.5,
       "requires_coupon": false,
       "promo_price_brl": 85.0,
       "is_expired": false
@@ -1275,7 +1361,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.2,
+      "age_hours": 45.4,
       "matched_kind": "mobo",
       "matched_slug": "asus-pro-b760m-c-csm-intel-b760-motherboard-socket-1700-ddr5",
       "matched_name": "ASUS PRO B760M-C-CSM, Intel B760 motherboard, Socket 1700, DDR5",
@@ -1318,7 +1404,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.4,
+      "age_hours": 47.5,
       "requires_coupon": false,
       "promo_price_brl": 159.9,
       "is_expired": false
@@ -8097,8 +8183,8 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-proart-x870e-creator-wifi-mainboard-sockel-am5-2895827",
-        "tested_ts": 1797334555.1909475,
-        "updated_at": "2026-12-15 11:35:55"
+        "tested_ts": 1797336079.1545415,
+        "updated_at": "2026-12-15 12:01:19"
       },
       "https://www.mydealz.de/share-deal/2895827": {
         "status": "untested",
@@ -8109,8 +8195,8 @@
         "coupon_status": "unverified",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/asus-proart-x870e-creator-wifi-mainboard-sockel-am5-2895827",
-        "tested_ts": 1797334555.1909475,
-        "updated_at": "2026-12-15 11:35:55"
+        "tested_ts": 1797336079.1545415,
+        "updated_at": "2026-12-15 12:01:19"
       },
       "mydealz_de/2894732": {
         "status": "expired",
@@ -8137,7 +8223,7 @@
         "updated_at": "2026-12-15 11:53:25"
       }
     },
-    "updated_at": "2026-12-15 11:53:25",
+    "updated_at": "2026-12-15 12:01:19",
     "group_coupons": {
       "5AM3AD": {
         "store_key": null,
@@ -8157,11 +8243,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 584,
+        "seen_count": 585,
         "first_seen_ts": 1796656134.0,
         "last_seen_ts": 1797187979.0,
         "sample_info": "Code: MTSPAR-75FZG",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "FRCS39": {
         "store_key": null,
@@ -8385,11 +8471,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 185,
+        "seen_count": 186,
         "first_seen_ts": 1797226954.0,
         "last_seen_ts": 1797226954.0,
         "sample_info": "Code: FIREFLY80",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "DECS55": {
         "store_key": null,
@@ -8409,11 +8495,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 135,
+        "seen_count": 136,
         "first_seen_ts": 1797258989.0,
         "last_seen_ts": 1797258989.0,
         "sample_info": "Code: FIDUTRUST56",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "CB-CODE VERWENDEN": {
         "store_key": null,
@@ -8421,11 +8507,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 120,
+        "seen_count": 121,
         "first_seen_ts": 1797230944.0,
         "last_seen_ts": 1797230944.0,
         "sample_info": "Code: CB-Code verwenden",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "FLASH20": {
         "store_key": null,
@@ -8433,11 +8519,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 88,
+        "seen_count": 89,
         "first_seen_ts": 1797286899.0,
         "last_seen_ts": 1797286899.0,
         "sample_info": "Code: FLASH20",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "IFPOMHIX": {
         "store_key": null,
@@ -8445,11 +8531,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 65,
+        "seen_count": 66,
         "first_seen_ts": 1797299337.0,
         "last_seen_ts": 1797299337.0,
         "sample_info": "Code: IFPOMHIX",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "SNFR13": {
         "store_key": null,
@@ -8457,11 +8543,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 36,
+        "seen_count": 37,
         "first_seen_ts": 1797314312.0,
         "last_seen_ts": 1797314312.0,
         "sample_info": "Code: SNFR13",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "SNFR29": {
         "store_key": null,
@@ -8469,11 +8555,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 12,
+        "seen_count": 13,
         "first_seen_ts": 1797328475.0,
         "last_seen_ts": 1797328475.0,
         "sample_info": "Code: SNFR29",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       },
       "SNFR07": {
         "store_key": null,
@@ -8481,11 +8567,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 5,
+        "seen_count": 6,
         "first_seen_ts": 1797332671.0,
         "last_seen_ts": 1797332671.0,
         "sample_info": "Code: SNFR07",
-        "updated_at": "2026-12-15 11:53:24"
+        "updated_at": "2026-12-15 12:01:18"
       }
     }
   }
