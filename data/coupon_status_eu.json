@@ -6763,28 +6763,28 @@
       "updated_at": "2026-12-15 09:17:36"
     },
     "mydealz_de/2895827": {
-      "status": "untested",
-      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "status": "expired",
+      "reason": "Oferta antiga (5.0h) sem confirmação de estoque ativo na Amazon BR",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
       "final_url": "https://www.mydealz.de/deals/asus-proart-x870e-creator-wifi-mainboard-sockel-am5-2895827",
-      "tested_ts": 1797336079.1545415,
-      "updated_at": "2026-12-15 12:01:19"
+      "tested_ts": 1797343605.7896042,
+      "updated_at": "2026-12-15 14:06:45"
     },
     "https://www.mydealz.de/share-deal/2895827": {
-      "status": "untested",
-      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "status": "expired",
+      "reason": "Oferta antiga (5.0h) sem confirmação de estoque ativo na Amazon BR",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "unverified",
       "store_name": "Amazon BR",
       "final_url": "https://www.mydealz.de/deals/asus-proart-x870e-creator-wifi-mainboard-sockel-am5-2895827",
-      "tested_ts": 1797336079.1545415,
-      "updated_at": "2026-12-15 12:01:19"
+      "tested_ts": 1797343605.7896042,
+      "updated_at": "2026-12-15 14:06:45"
     },
     "mydealz_de/2894732": {
       "status": "expired",
@@ -6843,8 +6843,8 @@
       "coupon_status": "unverified",
       "store_name": "PcComponentes",
       "final_url": "https://www.chollometro.com/ofertas/zotac-gaming-geforce-rtx-3050-twin-edge-oc-6gb-gddr6-2117932",
-      "tested_ts": 1797342394.0737202,
-      "updated_at": "2026-12-15 13:46:34"
+      "tested_ts": 1797343604.9641106,
+      "updated_at": "2026-12-15 14:06:44"
     },
     "https://www.chollometro.com/share-deal/2117932": {
       "status": "untested",
@@ -6855,8 +6855,8 @@
       "coupon_status": "unverified",
       "store_name": "PcComponentes",
       "final_url": "https://www.chollometro.com/ofertas/zotac-gaming-geforce-rtx-3050-twin-edge-oc-6gb-gddr6-2117932",
-      "tested_ts": 1797342394.0737202,
-      "updated_at": "2026-12-15 13:46:34"
+      "tested_ts": 1797343604.9641106,
+      "updated_at": "2026-12-15 14:06:44"
     },
     "https://www.caseking.de/en/gainward-geforce-rtx-5050-ghost-8192-mb-gddr6/GCGW-156.html": {
       "status": "out_of_stock",
@@ -6871,19 +6871,43 @@
       "updated_at": "2026-12-15 13:46:32"
     },
     "https://www.alternate.de/Patriot/DIMM-16-GB-DDR5-6000-Arbeitsspeicher/html/product/100216119": {
-      "status": "out_of_stock",
-      "reason": "Oferta encerrada na Loja — menor preço em estoque hoje: R$ 299.00 (era R$ 279.00)",
+      "status": "active",
+      "reason": "Confirmado em estoque na Loja por R$ 279.00 (sem depender de cupom)",
       "source": "live_test",
-      "live_price": 299.0,
-      "stock_verified": false,
-      "coupon_status": null,
+      "live_price": 279.0,
+      "stock_verified": true,
+      "coupon_status": "none",
       "store_name": "Loja",
       "final_url": "https://www.alternate.de/Patriot/DIMM-16-GB-DDR5-6000-Arbeitsspeicher/html/product/100216119",
-      "tested_ts": 1797342911.1815264,
-      "updated_at": "2026-12-15 13:55:11"
+      "tested_ts": 1797343603.8629687,
+      "updated_at": "2026-12-15 14:06:43"
+    },
+    "dealabs_fr/3486562": {
+      "status": "untested",
+      "reason": "Estoque/preço na SharkNinja não pôde ser confirmado automaticamente",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "unverified",
+      "store_name": "SharkNinja",
+      "final_url": "https://www.dealabs.com/bons-plans/air-fryer-ninja-double-stack-xl-95-l-sl500eu-ceramique-sans-pfas-thermosonde-smart-cook-offre-membre-3486562",
+      "tested_ts": 1797343604.7987676,
+      "updated_at": "2026-12-15 14:06:44"
+    },
+    "https://www.dealabs.com/share-deal/3486562": {
+      "status": "untested",
+      "reason": "Estoque/preço na SharkNinja não pôde ser confirmado automaticamente",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "unverified",
+      "store_name": "SharkNinja",
+      "final_url": "https://www.dealabs.com/bons-plans/air-fryer-ninja-double-stack-xl-95-l-sl500eu-ceramique-sans-pfas-thermosonde-smart-cook-offre-membre-3486562",
+      "tested_ts": 1797343604.7987676,
+      "updated_at": "2026-12-15 14:06:44"
     }
   },
-  "updated_at": "2026-12-15 13:55:11",
+  "updated_at": "2026-12-15 14:06:45",
   "group_coupons": {
     "5AM3AD": {
       "store_key": null,
@@ -6903,11 +6927,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 597,
+      "seen_count": 598,
       "first_seen_ts": 1796656134.0,
       "last_seen_ts": 1797187979.0,
       "sample_info": "Code: MTSPAR-75FZG",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "FRCS39": {
       "store_key": null,
@@ -7131,11 +7155,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 198,
+      "seen_count": 199,
       "first_seen_ts": 1797226954.0,
       "last_seen_ts": 1797226954.0,
       "sample_info": "Code: FIREFLY80",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "DECS55": {
       "store_key": null,
@@ -7155,11 +7179,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 148,
+      "seen_count": 149,
       "first_seen_ts": 1797258989.0,
       "last_seen_ts": 1797258989.0,
       "sample_info": "Code: FIDUTRUST56",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "CB-CODE VERWENDEN": {
       "store_key": null,
@@ -7167,11 +7191,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 133,
+      "seen_count": 134,
       "first_seen_ts": 1797230944.0,
       "last_seen_ts": 1797230944.0,
       "sample_info": "Code: CB-Code verwenden",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "FLASH20": {
       "store_key": null,
@@ -7179,11 +7203,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 101,
+      "seen_count": 102,
       "first_seen_ts": 1797286899.0,
       "last_seen_ts": 1797286899.0,
       "sample_info": "Code: FLASH20",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "IFPOMHIX": {
       "store_key": null,
@@ -7191,11 +7215,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 78,
+      "seen_count": 79,
       "first_seen_ts": 1797299337.0,
       "last_seen_ts": 1797299337.0,
       "sample_info": "Code: IFPOMHIX",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "SNFR13": {
       "store_key": null,
@@ -7203,11 +7227,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 49,
+      "seen_count": 50,
       "first_seen_ts": 1797314312.0,
       "last_seen_ts": 1797314312.0,
       "sample_info": "Code: SNFR13",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "SNFR29": {
       "store_key": null,
@@ -7215,11 +7239,11 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 25,
+      "seen_count": 26,
       "first_seen_ts": 1797328475.0,
       "last_seen_ts": 1797328475.0,
       "sample_info": "Code: SNFR29",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
     },
     "SNFR07": {
       "store_key": null,
@@ -7227,11 +7251,23 @@
       "channels": [
         "dealabs_fr"
       ],
-      "seen_count": 18,
+      "seen_count": 19,
       "first_seen_ts": 1797332671.0,
       "last_seen_ts": 1797332671.0,
       "sample_info": "Code: SNFR07",
-      "updated_at": "2026-12-15 13:55:10"
+      "updated_at": "2026-12-15 14:06:42"
+    },
+    "DSSN8": {
+      "store_key": null,
+      "store_name": "SharkNinja",
+      "channels": [
+        "dealabs_fr"
+      ],
+      "seen_count": 1,
+      "first_seen_ts": 1797343037.0,
+      "last_seen_ts": 1797343037.0,
+      "sample_info": "Code: DSSN8",
+      "updated_at": "2026-12-15 14:06:42"
     }
   }
 }
