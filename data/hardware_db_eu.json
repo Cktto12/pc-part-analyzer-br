@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-15 15:46:43",
+  "updated_at": "2026-12-15 15:58:03",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -1247,6 +1247,57 @@
           "date": "2026-12-15",
           "price": 488.0,
           "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "rtx-5050",
+      "name": "RTX 5050",
+      "href": "https://www.caseking.de/en/gigabyte-geforce-rtx-5050-windforce-oc-8g-8192-mb-gddr6/GCGB-592.html",
+      "brand": "NVIDIA",
+      "arch": "Blackwell",
+      "vram_gb": 8,
+      "memory_type": "GDDR6",
+      "bus_bits": 128,
+      "bandwidth_gbs": 320,
+      "fp16_tflops": 28.0,
+      "tdp_w": 130,
+      "price_brl": 509.0,
+      "regular_price_brl": 509.0,
+      "coupon_price_brl": null,
+      "installment_price_brl": 509.0,
+      "coupon": null,
+      "coupon_label": null,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/gigabyte-geforce-rtx-5050-windforce-oc-8g-8192-mb-gddr6/GCGB-592.html",
+      "offer_title": "GIGABYTE GeForce RTX 5050 WINDFORCE OC 8G, 8192 MB GDDR6",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw0004ceb2/images/data/product/GCGB/GCGB-592/GCGB-592_06520adfc7efc8c650797203b81bf9d2295d1481.png?sw=500",
+      "hb_cb_score": 73,
+      "gaming_score": 2317,
+      "ai_score": 2007,
+      "local_inf_score": 2319,
+      "software_score": 5234,
+      "llm_8b_tok_s": 46.7,
+      "llm_14b_tok_s": 8.8,
+      "llm_32b_tok_s": 0,
+      "price_stats": {
+        "target_price": 468.28,
+        "min_all_time": 509.0,
+        "min_90d": 509.0,
+        "avg_30d": 509.0,
+        "avg_90d": 509.0,
+        "median_180d": 509.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 40.72,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 509.0,
+          "store": "Caseking DE",
           "eu_live": true
         }
       ]
@@ -12288,72 +12339,6 @@
   ],
   "motherboards": [
     {
-      "slug": "msi-a520m-a-pro-motherboard-socket-am4-amd-a520-micro-atx-ddr4",
-      "name": "MSI A520M-A Pro motherboard, Socket AM4, AMD A520, Micro-ATX, DDR4",
-      "brand": "MSI",
-      "socket": "AM4",
-      "memory_type": "DDR4",
-      "tdp_w": 40,
-      "price_brl": 59.9,
-      "regular_price_brl": 59.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/msi-a520m-a-pro-motherboard-socket-am4-amd-a520-micro-atx-ddr4/MBMC-410.html",
-      "href": "https://www.caseking.de/en/msi-a520m-a-pro-motherboard-socket-am4-amd-a520-micro-atx-ddr4/MBMC-410.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw50af4f8a/images/data/product/MBMC/MBMC-410/MBMC-410_0fe4585337cb7b9b12a5354bf7039250daa56479.jpg?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 55.11,
-        "min_all_time": 59.9,
-        "min_90d": 59.9,
-        "avg_30d": 59.9,
-        "avg_90d": 59.9,
-        "median_180d": 59.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 4.79,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-10",
-          "price": 59.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-11",
-          "price": 59.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-12",
-          "price": 59.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-13",
-          "price": 59.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-14",
-          "price": 59.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 59.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
       "slug": "asus-prime-a520m-k",
       "name": "ASUS PRIME A520M-K",
       "brand": "ASUS",
@@ -13050,6 +13035,42 @@
         {
           "date": "2026-12-15",
           "price": 112.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "asus-prime-b860m-k-motherboard-socket-lga-1851-intel-b860-micro-atx-ddr5",
+      "name": "ASUS Prime B860M-K Motherboard, Socket LGA 1851, Intel B860, Micro-ATX, DDR5",
+      "brand": "ASUS",
+      "socket": "LGA1851",
+      "memory_type": "DDR5",
+      "tdp_w": 40,
+      "price_brl": 114.9,
+      "regular_price_brl": 114.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/asus-prime-b860m-k-motherboard-socket-lga-1851-intel-b860-micro-atx-ddr5/MBAS-823.html",
+      "href": "https://www.caseking.de/en/asus-prime-b860m-k-motherboard-socket-lga-1851-intel-b860-micro-atx-ddr5/MBAS-823.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw73122835/images/data/product/MBAS/MBAS-823/MBAS-823_9e9e2b34ac200ce64f48636b2594667fe49ac2e3.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 105.71,
+        "min_all_time": 114.9,
+        "min_90d": 114.9,
+        "avg_30d": 114.9,
+        "avg_90d": 114.9,
+        "median_180d": 114.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 9.19,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 114.9,
           "store": "Caseking DE",
           "eu_live": true
         }
@@ -32717,9 +32738,9 @@
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 60,
-      "panel_type": "IPS / WVA",
-      "srgb_pct": 63,
-      "brightness_nits": 250,
+      "panel_type": "IPS 100% sRGB",
+      "srgb_pct": 100,
+      "brightness_nits": 350,
       "weight_kg": 1.62,
       "thickness_mm": 18.0,
       "width_mm": 358.0,
@@ -32752,7 +32773,7 @@
       "local_inf_score": 305,
       "ai_score": 245,
       "software_score": 4246,
-      "display_score": 45,
+      "display_score": 54,
       "portability_score": 82,
       "battery_score": 45,
       "connectivity_score": 93,
@@ -34492,193 +34513,6 @@
         {
           "date": "2026-12-15",
           "price": 821.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "asus-expertbook-p1-p1503cva-s72116x-notebook",
-      "zoom_product_id": "",
-      "name": "ASUS ExpertBook P1 (P1503CVA-S72116X), Notebook",
-      "brand": "Asus",
-      "line": "Asus",
-      "category": "ultrabook",
-      "href": "https://www.alternate.de/ASUS/ExpertBook-P1-P1503CVA-S72116X-Notebook/html/product/100217122",
-      "offer_url": "https://www.alternate.de/ASUS/ExpertBook-P1-P1503CVA-S72116X-Notebook/html/product/100217122",
-      "offer_title": "ASUS ExpertBook P1 (P1503CVA-S72116X), Notebook",
-      "image": "https://www.alternate.de/p/200x200/2/2/ASUS_ExpertBook_P1__P1503CVA_S72116X___Notebook@@100217122.jpg",
-      "store_name": "Alternate DE",
-      "price_brl": 829.0,
-      "regular_price_brl": 899.0,
-      "installment_price_brl": 829.0,
-      "installments": 1,
-      "coupon": null,
-      "coupon_label": null,
-      "cpu_name": "Intel Core 7 240H",
-      "cpu_cores": 10,
-      "cpu_threads": 16,
-      "cpu_boost_ghz": 5.2,
-      "cpu_cache_mb": 24,
-      "cpu_tdp_w": 45,
-      "cpu_single_score": 87,
-      "cpu_multi_score": 14800,
-      "cpu_arch": "Raptor Lake Refresh",
-      "has_npu": false,
-      "gpu_name": "Intel Iris Xe / AMD Radeon Graphics (Integrada)",
-      "gpu_vram_gb": 2,
-      "gpu_tgp_w": 15,
-      "gpu_bw_gbs": 68,
-      "gpu_fp16_tflops": 2.2,
-      "gpu_brand": "Intel",
-      "gpu_arch": "Integrated iGPU",
-      "gpu_is_dedicated": false,
-      "is_apple_unified": false,
-      "ram_gb": 16,
-      "ram_type": "DDR5",
-      "ram_max_gb": 64,
-      "ram_soldered": false,
-      "ram_slots": 2,
-      "storage_gb": 512,
-      "storage_type": "SSD NVMe Gen3",
-      "extra_m2_slots": 0,
-      "screen_inches": 15.6,
-      "screen_res": "1920x1080",
-      "screen_hz": 60,
-      "panel_type": "IPS / WVA",
-      "srgb_pct": 63,
-      "brightness_nits": 250,
-      "weight_kg": 1.62,
-      "thickness_mm": 18.0,
-      "width_mm": 358.0,
-      "depth_mm": 245.0,
-      "battery_wh": 56,
-      "battery_hours_light": 4.1,
-      "battery_hours_heavy": 1.2,
-      "charger_w": 65,
-      "usb_c_pd": true,
-      "ports": [
-        "HDMI",
-        "USB-C",
-        "USB-A 3.2",
-        "Áudio"
-      ],
-      "usb_count": 3,
-      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
-      "keyboard_layout": "QWERTZ (DE)",
-      "keyboard_backlit": true,
-      "keyboard_numpad": true,
-      "os": "Windows 11",
-      "gaming_score": 366,
-      "workstation_render_score": 8382,
-      "workstation_editing_score": 12908,
-      "workstation_compile_score": 16331,
-      "workstation_score": 12124,
-      "llm_8b_tok_s": 4.2,
-      "llm_14b_tok_s": 2.9,
-      "llm_32b_tok_s": 0.0,
-      "local_inf_score": 295,
-      "ai_score": 239,
-      "software_score": 5910,
-      "display_score": 45,
-      "portability_score": 82,
-      "battery_score": 38,
-      "connectivity_score": 98,
-      "upgradeability_score": 80,
-      "price_stats": {
-        "target_price": 762.68,
-        "min_all_time": 829.0,
-        "min_90d": 829.0,
-        "avg_30d": 829.0,
-        "avg_90d": 829.0,
-        "median_180d": 829.0,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 66.32,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-08",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-09",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-10",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-11",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-12",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-13",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-14",
-          "price": 829.0,
-          "store": "Alternate DE",
-          "eu_live": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 829.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -45407,6 +45241,115 @@
         {
           "date": "2026-12-15",
           "price": 2199.0,
+          "store": "Alternate DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
+      "slug": "msi-creator-a16-ai-a3hvgg-047-notebook",
+      "zoom_product_id": "",
+      "name": "MSI Creator A16 AI+ A3HVGG-047, Notebook",
+      "brand": "MSI",
+      "line": "MSI",
+      "category": "gaming_pro",
+      "href": "https://www.alternate.de/MSI/Creator-A16-AIplus-A3HVGG-047-Notebook/html/product/100189871",
+      "offer_url": "https://www.alternate.de/MSI/Creator-A16-AIplus-A3HVGG-047-Notebook/html/product/100189871",
+      "offer_title": "MSI Creator A16 AI+ A3HVGG-047, Notebook",
+      "image": "https://www.alternate.de/p/200x200/1/7/MSI_Creator_A16_AI__A3HVGG_047__Notebook@@100189871.jpg",
+      "store_name": "Alternate DE",
+      "price_brl": 2243.0,
+      "regular_price_brl": 2799.0,
+      "installment_price_brl": 2243.0,
+      "installments": 1,
+      "coupon": null,
+      "coupon_label": null,
+      "cpu_name": "Processador Mobile",
+      "cpu_cores": 8,
+      "cpu_threads": 12,
+      "cpu_boost_ghz": 4.4,
+      "cpu_cache_mb": 12,
+      "cpu_tdp_w": 28,
+      "cpu_single_score": 75,
+      "cpu_multi_score": 9000,
+      "cpu_arch": "Mobile SoC",
+      "has_npu": false,
+      "gpu_name": "NVIDIA GeForce RTX 4070 (8GB • 104W TGP)",
+      "gpu_vram_gb": 8,
+      "gpu_tgp_w": 104,
+      "gpu_bw_gbs": 256,
+      "gpu_fp16_tflops": 29.1,
+      "gpu_brand": "NVIDIA",
+      "gpu_arch": "Ada Mobile",
+      "gpu_is_dedicated": true,
+      "is_apple_unified": false,
+      "ram_gb": 32,
+      "ram_type": "DDR5",
+      "ram_max_gb": 64,
+      "ram_soldered": false,
+      "ram_slots": 2,
+      "storage_gb": 1024,
+      "storage_type": "SSD NVMe Gen4",
+      "extra_m2_slots": 1,
+      "screen_inches": 15.6,
+      "screen_res": "1920x1080",
+      "screen_hz": 144,
+      "panel_type": "IPS / WVA",
+      "srgb_pct": 63,
+      "brightness_nits": 250,
+      "weight_kg": 2.25,
+      "thickness_mm": 23.5,
+      "width_mm": 358.0,
+      "depth_mm": 245.0,
+      "battery_wh": 68,
+      "battery_hours_light": 5.0,
+      "battery_hours_heavy": 1.0,
+      "charger_w": 170,
+      "usb_c_pd": false,
+      "ports": [
+        "HDMI",
+        "USB-C",
+        "USB-A 3.2",
+        "Áudio"
+      ],
+      "usb_count": 3,
+      "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
+      "keyboard_layout": "QWERTZ (DE)",
+      "keyboard_backlit": true,
+      "keyboard_numpad": true,
+      "os": "Windows 11",
+      "gaming_score": 3106,
+      "workstation_render_score": 11934,
+      "workstation_editing_score": 13240,
+      "workstation_compile_score": 13375,
+      "workstation_score": 12758,
+      "llm_8b_tok_s": 35.7,
+      "llm_14b_tok_s": 10.8,
+      "llm_32b_tok_s": 0.0,
+      "local_inf_score": 2384,
+      "ai_score": 2166,
+      "software_score": 10793,
+      "display_score": 62,
+      "portability_score": 56,
+      "battery_score": 46,
+      "connectivity_score": 98,
+      "upgradeability_score": 100,
+      "price_stats": {
+        "target_price": 2063.56,
+        "min_all_time": 2243.0,
+        "min_90d": 2243.0,
+        "avg_30d": 2243.0,
+        "avg_90d": 2243.0,
+        "median_180d": 2243.0,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 179.44,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 2243.0,
           "store": "Alternate DE",
           "eu_live": true
         }
@@ -69933,6 +69876,51 @@
         "cb_score": 72.4
       },
       {
+        "slug": "babylove-windeln-gr-3-midi-4-9-kg-monatspack-144-st",
+        "category_id": "diapers",
+        "name": "babylove Windeln Gr. 3 midi (4-9 kg) Monatspack, 144 St",
+        "brand": "babylove",
+        "price_brl": 21.45,
+        "regular_price_brl": 21.45,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/1575775/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
+        "href": "https://www.dm.de/p/d/1575775/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565219/assets/pas/images/aaae7f42-f36e-424c-9f43-ea41538a0e54/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565219/assets/pas/images/aaae7f42-f36e-424c-9f43-ea41538a0e54/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
+        "specs": {
+          "brand": "babylove",
+          "size": "Gr. 3",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 144,
+          "price_per_unit": 0.15,
+          "summary": "babylove • Gr. 3 • Tape (Classic) • 144 St • € 0.15/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-15",
+            "price": 21.45,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 19.3,
+          "min_all_time": 21.45,
+          "min_90d": 21.45,
+          "avg_30d": 21.45,
+          "avg_90d": 21.45,
+          "median_180d": 21.45,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 2.15,
+          "status": "normal"
+        },
+        "overall_score": 85.7,
+        "cb_score": 75.2
+      },
+      {
         "slug": "babylove-windeln-premium-gr-5-junior-10-16-kg-monatspack-144-st",
         "category_id": "diapers",
         "name": "babylove Windeln Premium Gr. 5 junior (10-16 kg) Monatspack, 144 St",
@@ -72133,59 +72121,14 @@
         },
         "overall_score": 76.3,
         "cb_score": 66.0
-      },
-      {
-        "slug": "lillydoo-windeln-gr-3-6-kg-monatsbox-174-st",
-        "category_id": "diapers",
-        "name": "LILLYDOO Windeln Gr. 3 (6+ kg) Monatsbox, 174 St",
-        "brand": "LILLYDOO",
-        "price_brl": 40.95,
-        "regular_price_brl": 40.95,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3067190/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "href": "https://www.dm.de/p/d/3067190/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1774658584/assets/pas/images/31eb2844-c6e8-41f0-a493-21ca0eeb6651/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1774658584/assets/pas/images/31eb2844-c6e8-41f0-a493-21ca0eeb6651/lillydoo-windeln-gr-3-6-kg-monatsbox",
-        "specs": {
-          "brand": "LILLYDOO",
-          "size": "Gr. 3",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 174,
-          "price_per_unit": 0.24,
-          "summary": "LILLYDOO • Gr. 3 • Tape (Classic) • 174 St • € 0.24/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-15",
-            "price": 40.95,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 36.86,
-          "min_all_time": 40.95,
-          "min_90d": 40.95,
-          "avg_30d": 40.95,
-          "avg_90d": 40.95,
-          "median_180d": 40.95,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 4.09,
-          "status": "normal"
-        },
-        "overall_score": 83.5,
-        "cb_score": 69.6
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "15:46:46",
-    "last_sitewise_test_at": "2026-12-15 15:46:47",
+    "scanned_at": "15:58:06",
+    "last_sitewise_test_at": "2026-12-15 15:58:07",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -72213,7 +72156,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -72252,7 +72195,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.2,
+        "age_hours": 2.4,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -72290,7 +72233,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.9,
+        "age_hours": 31.1,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p",
         "matched_name": "ASUS PRIME X870-P",
@@ -72333,7 +72276,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.0,
+        "age_hours": 14.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -72372,7 +72315,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.1,
+        "age_hours": 30.3,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -72410,7 +72353,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.8,
+        "age_hours": 10.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -72452,7 +72395,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.0,
+        "age_hours": 23.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -72490,7 +72433,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.0,
+        "age_hours": 33.2,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -72531,7 +72474,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.8,
+        "age_hours": 2.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -72583,7 +72526,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.8,
+        "age_hours": 9.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -72635,7 +72578,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.4,
+        "age_hours": 17.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -72687,7 +72630,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.3,
+        "age_hours": 23.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -72739,7 +72682,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 38.9,
+        "age_hours": 39.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -72791,7 +72734,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.7,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -72877,6 +72820,31 @@
     ],
     "recent_feed": [
       {
+        "post_id": "mydealz_de/2896053",
+        "channel_id": "mydealz_de",
+        "channel_name": "MyDealz DE",
+        "store_name": "Conrad",
+        "post_url": "https://www.mydealz.de/share-deal/2896053",
+        "timestamp": "2026-12-15T15:51:57+00:00",
+        "title": "[CB] Raspberry Pi Essentials Kit Raspberry Pi 5 B 8 GB inkl. Netzteil, inkl. Gehäuse bei Conrad für 186,97 EUR mit CB 200,97 EUR ohne CB",
+        "head_text": "[CB] Raspberry Pi Essentials Kit Raspberry Pi 5 B 8 GB inkl. Netzteil, inkl. Gehäuse bei Conrad für 186,97 EUR mit CB 200,97 EUR ohne CB 186.97 €",
+        "raw_text": "[CB] Raspberry Pi Essentials Kit Raspberry Pi 5 B 8 GB inkl. Netzteil, inkl. Gehäuse bei Conrad für 186,97 EUR mit CB 200,97 EUR ohne CB - Conrad - 186.97 €",
+        "price_brl": 186.97,
+        "raw_price_brl": 204.47,
+        "discount_applied": 17.5,
+        "coupon_code": "FINAL26",
+        "coupon_info": "Code: FINAL26",
+        "buy_url": "https://www.mydealz.de/share-deal/2896053",
+        "coupon_url": null,
+        "deal_status": "active",
+        "stock_verified": true,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "requires_coupon": true,
+        "promo_price_brl": 186.97,
+        "is_expired": false
+      },
+      {
         "post_id": "dealabs_fr/3486624",
         "channel_id": "dealabs_fr",
         "channel_name": "Dealabs FR",
@@ -72896,7 +72864,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.5,
+        "age_hours": 0.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -72935,7 +72903,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 1.8,
+        "age_hours": 2.0,
         "requires_coupon": true,
         "promo_price_brl": 140.79,
         "deal_status_reason": "Estoque/preço na SharkNinja não pôde ser confirmado automaticamente",
@@ -72962,7 +72930,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 2.2,
+        "age_hours": 2.4,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -73000,7 +72968,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.4,
+        "age_hours": 2.6,
         "requires_coupon": false,
         "promo_price_brl": 2506.65,
         "is_expired": false
@@ -73025,7 +72993,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.7,
+        "age_hours": 4.9,
         "requires_coupon": true,
         "promo_price_brl": 84.84,
         "is_expired": false
@@ -73050,7 +73018,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.4,
+        "age_hours": 5.6,
         "requires_coupon": false,
         "promo_price_brl": 28.99,
         "is_expired": false
@@ -73075,7 +73043,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.9,
+        "age_hours": 6.1,
         "requires_coupon": true,
         "promo_price_brl": 297.71,
         "is_expired": false
@@ -73100,7 +73068,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 8.8,
+        "age_hours": 9.0,
         "requires_coupon": false,
         "promo_price_brl": 94.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -73127,7 +73095,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 9.8,
+        "age_hours": 10.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -73166,7 +73134,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 14.0,
+        "age_hours": 14.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -73205,7 +73173,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 17.4,
+        "age_hours": 17.6,
         "requires_coupon": true,
         "promo_price_brl": 169.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -73232,7 +73200,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.0,
+        "age_hours": 23.2,
         "requires_coupon": false,
         "promo_price_brl": 799.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Boulanger",
@@ -73259,7 +73227,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.3,
+        "age_hours": 23.5,
         "requires_coupon": false,
         "promo_price_brl": 39.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -73286,7 +73254,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 25.2,
+        "age_hours": 25.4,
         "requires_coupon": true,
         "promo_price_brl": 12.8,
         "is_expired": false
@@ -73311,7 +73279,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.6,
+        "age_hours": 26.8,
         "requires_coupon": false,
         "promo_price_brl": 696.0,
         "is_expired": false
@@ -73336,7 +73304,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.1,
+        "age_hours": 30.3,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -73374,7 +73342,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.9,
+        "age_hours": 31.1,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p",
         "matched_name": "ASUS PRIME X870-P",
@@ -73417,7 +73385,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 32.6,
+        "age_hours": 32.8,
         "requires_coupon": false,
         "promo_price_brl": 785.99,
         "is_expired": false
@@ -73442,7 +73410,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 33.0,
+        "age_hours": 33.2,
         "requires_coupon": true,
         "promo_price_brl": 266.0,
         "deal_status_reason": "Oferta antiga (10.4h) sem confirmação de estoque ativo na Lenovo",
@@ -73469,7 +73437,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 34.1,
+        "age_hours": 34.3,
         "requires_coupon": true,
         "promo_price_brl": 389.0,
         "is_expired": false
@@ -73494,7 +73462,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 34.4,
+        "age_hours": 34.6,
         "requires_coupon": false,
         "promo_price_brl": 399.0,
         "is_expired": false
@@ -73519,7 +73487,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 38.9,
+        "age_hours": 39.1,
         "requires_coupon": false,
         "promo_price_brl": 99.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Darty",
@@ -73546,7 +73514,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 43.5,
+        "age_hours": 43.7,
         "requires_coupon": false,
         "promo_price_brl": 59.99,
         "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Auchan",
@@ -73573,7 +73541,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.4,
+        "age_hours": 45.6,
         "requires_coupon": true,
         "promo_price_brl": 646.95,
         "is_expired": false
@@ -80424,8 +80392,8 @@
           "coupon_status": "unverified",
           "store_name": "PcComponentes",
           "final_url": "https://www.chollometro.com/ofertas/zotac-gaming-geforce-rtx-3050-twin-edge-oc-6gb-gddr6-2117932",
-          "tested_ts": 1797349607.9213715,
-          "updated_at": "2026-12-15 15:46:47"
+          "tested_ts": 1797350287.5981956,
+          "updated_at": "2026-12-15 15:58:07"
         },
         "https://www.chollometro.com/share-deal/2117932": {
           "status": "untested",
@@ -80436,8 +80404,8 @@
           "coupon_status": "unverified",
           "store_name": "PcComponentes",
           "final_url": "https://www.chollometro.com/ofertas/zotac-gaming-geforce-rtx-3050-twin-edge-oc-6gb-gddr6-2117932",
-          "tested_ts": 1797349607.9213715,
-          "updated_at": "2026-12-15 15:46:47"
+          "tested_ts": 1797350287.5981956,
+          "updated_at": "2026-12-15 15:58:07"
         },
         "https://www.caseking.de/en/gainward-geforce-rtx-5050-ghost-8192-mb-gddr6/GCGW-156.html": {
           "status": "out_of_stock",
@@ -80472,8 +80440,8 @@
           "coupon_status": "unverified",
           "store_name": "SharkNinja",
           "final_url": "https://www.dealabs.com/bons-plans/air-fryer-ninja-double-stack-xl-95-l-sl500eu-ceramique-sans-pfas-thermosonde-smart-cook-offre-membre-3486562",
-          "tested_ts": 1797349607.8541148,
-          "updated_at": "2026-12-15 15:46:47"
+          "tested_ts": 1797350287.6545503,
+          "updated_at": "2026-12-15 15:58:07"
         },
         "https://www.dealabs.com/share-deal/3486562": {
           "status": "untested",
@@ -80484,8 +80452,8 @@
           "coupon_status": "unverified",
           "store_name": "SharkNinja",
           "final_url": "https://www.dealabs.com/bons-plans/air-fryer-ninja-double-stack-xl-95-l-sl500eu-ceramique-sans-pfas-thermosonde-smart-cook-offre-membre-3486562",
-          "tested_ts": 1797349607.8541148,
-          "updated_at": "2026-12-15 15:46:47"
+          "tested_ts": 1797350287.6545503,
+          "updated_at": "2026-12-15 15:58:07"
         },
         "dealabs_fr/3486624": {
           "status": "untested",
@@ -80496,8 +80464,8 @@
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-jusqua-52-ghz-socket-am5-sans-ventirad-3486624",
-          "tested_ts": 1797349607.6799545,
-          "updated_at": "2026-12-15 15:46:47"
+          "tested_ts": 1797350287.867284,
+          "updated_at": "2026-12-15 15:58:07"
         },
         "https://www.dealabs.com/share-deal/3486624": {
           "status": "untested",
@@ -80508,11 +80476,11 @@
           "coupon_status": "unverified",
           "store_name": "AliExpress",
           "final_url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-jusqua-52-ghz-socket-am5-sans-ventirad-3486624",
-          "tested_ts": 1797349607.6799545,
-          "updated_at": "2026-12-15 15:46:47"
+          "tested_ts": 1797350287.867284,
+          "updated_at": "2026-12-15 15:58:07"
         }
       },
-      "updated_at": "2026-12-15 15:46:47",
+      "updated_at": "2026-12-15 15:58:07",
       "group_coupons": {
         "5AM3AD": {
           "store_key": null,
@@ -80532,11 +80500,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 608,
+          "seen_count": 609,
           "first_seen_ts": 1796656134.0,
           "last_seen_ts": 1797187979.0,
           "sample_info": "Code: MTSPAR-75FZG",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "FRCS39": {
           "store_key": null,
@@ -80760,11 +80728,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 209,
+          "seen_count": 210,
           "first_seen_ts": 1797226954.0,
           "last_seen_ts": 1797226954.0,
           "sample_info": "Code: FIREFLY80",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "DECS55": {
           "store_key": null,
@@ -80784,11 +80752,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 159,
+          "seen_count": 160,
           "first_seen_ts": 1797258989.0,
           "last_seen_ts": 1797258989.0,
           "sample_info": "Code: FIDUTRUST56",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "CB-CODE VERWENDEN": {
           "store_key": null,
@@ -80796,11 +80764,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 144,
+          "seen_count": 145,
           "first_seen_ts": 1797230944.0,
           "last_seen_ts": 1797230944.0,
           "sample_info": "Code: CB-Code verwenden",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "FLASH20": {
           "store_key": null,
@@ -80808,11 +80776,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 112,
+          "seen_count": 113,
           "first_seen_ts": 1797286899.0,
           "last_seen_ts": 1797286899.0,
           "sample_info": "Code: FLASH20",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "IFPOMHIX": {
           "store_key": null,
@@ -80820,11 +80788,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 89,
+          "seen_count": 90,
           "first_seen_ts": 1797299337.0,
           "last_seen_ts": 1797299337.0,
           "sample_info": "Code: IFPOMHIX",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "SNFR13": {
           "store_key": null,
@@ -80832,11 +80800,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 60,
+          "seen_count": 61,
           "first_seen_ts": 1797314312.0,
           "last_seen_ts": 1797314312.0,
           "sample_info": "Code: SNFR13",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "SNFR29": {
           "store_key": null,
@@ -80844,11 +80812,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 36,
+          "seen_count": 37,
           "first_seen_ts": 1797328475.0,
           "last_seen_ts": 1797328475.0,
           "sample_info": "Code: SNFR29",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "SNFR07": {
           "store_key": null,
@@ -80856,11 +80824,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 29,
+          "seen_count": 30,
           "first_seen_ts": 1797332671.0,
           "last_seen_ts": 1797332671.0,
           "sample_info": "Code: SNFR07",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "DSSN8": {
           "store_key": null,
@@ -80868,11 +80836,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 11,
+          "seen_count": 12,
           "first_seen_ts": 1797343037.0,
           "last_seen_ts": 1797343037.0,
           "sample_info": "Code: DSSN8",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
         },
         "SNFR39": {
           "store_key": null,
@@ -80880,11 +80848,23 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 3,
+          "seen_count": 4,
           "first_seen_ts": 1797347784.0,
           "last_seen_ts": 1797347784.0,
           "sample_info": "Code: SNFR39",
-          "updated_at": "2026-12-15 15:46:46"
+          "updated_at": "2026-12-15 15:58:06"
+        },
+        "FINAL26": {
+          "store_key": null,
+          "store_name": "Conrad",
+          "channels": [
+            "mydealz_de"
+          ],
+          "seen_count": 1,
+          "first_seen_ts": 1797349917.0,
+          "last_seen_ts": 1797349917.0,
+          "sample_info": "Code: FINAL26",
+          "updated_at": "2026-12-15 15:58:06"
         }
       }
     }
