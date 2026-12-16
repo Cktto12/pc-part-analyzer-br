@@ -138,20 +138,47 @@ function _fmtMonPct(v) {
   return Number.isFinite(n) && n > 0 ? `${Math.round(n * 10) / 10}%` : '--';
 }
 
+const MON_BUILDER_STORAGE_KEY = 'gca_monitor_builder_v1';
+
+function _saveMonitorBuilderPrefs(b) {
+  if (!b) return;
+  try {
+    localStorage.setItem(MON_BUILDER_STORAGE_KEY, JSON.stringify({
+      budget: Number(b.budget) || 4800,
+      useCase: b.useCase || 'mixed',
+      roomLight: b.roomLight || 'mixed',
+      deskDepth: b.deskDepth || 'normal',
+      burnInComfort: b.burnInComfort || 'balanced'
+    }));
+  } catch (_) {}
+}
+
 function _ensureMonState() {
   if (typeof STATE !== 'undefined') {
+    if (!STATE.monitorBuilder) {
+      let saved = null;
+      try {
+        saved = JSON.parse(localStorage.getItem(MON_BUILDER_STORAGE_KEY) || 'null');
+      } catch (_) {}
+      const rawBudget = saved && Number(saved.budget);
+      const validBudget = Number.isFinite(rawBudget) && rawBudget >= 400 ? rawBudget : 4800;
+      const validUse = (saved && MON_USAGE_PROFILES[saved.useCase]) ? saved.useCase : 'mixed';
+      const validLight = (saved && ['bright', 'mixed', 'dark'].includes(saved.roomLight)) ? saved.roomLight : 'mixed';
+      const validDesk = (saved && ['compact', 'normal', 'deep'].includes(saved.deskDepth)) ? saved.deskDepth : 'normal';
+      const validBurn = (saved && ['strict', 'balanced', 'carefree'].includes(saved.burnInComfort)) ? saved.burnInComfort : 'balanced';
+      STATE.monitorBuilder = {
+        budget: validBudget,
+        useCase: validUse,
+        roomLight: validLight,
+        deskDepth: validDesk,
+        burnInComfort: validBurn
+      };
+      _monUsageProfile = validUse;
+      STATE.monitorUsageProfile = validUse;
+    }
     if (!STATE.monitorUsageProfile) STATE.monitorUsageProfile = _monUsageProfile || 'mixed';
     if (!STATE.monitorRefSlug) {
       try { STATE.monitorRefSlug = localStorage.getItem('gca_monitor_ref_slug') || ''; } catch (_) {}
-    }
-    if (!STATE.monitorBuilder) {
-      STATE.monitorBuilder = {
-        budget: 4800,
-        useCase: 'mixed',
-        roomLight: 'mixed',
-        deskDepth: 'normal',
-        burnInComfort: 'balanced'
-      };
     }
     if (!STATE.monitorSim) {
       STATE.monitorSim = {
@@ -1273,9 +1300,15 @@ function setMonitorUsageProfile(prof) {
   _monUsageProfile = prof;
   const st = _ensureMonState();
   st.monitorUsageProfile = prof;
+  if (st.monitorBuilder) {
+    st.monitorBuilder.useCase = prof;
+    _saveMonitorBuilderPrefs(st.monitorBuilder);
+  }
   enrichMonitorsWithContextualMetrics(prof);
   if (typeof renderMonitorCBTable === 'function') renderMonitorCBTable();
   if (typeof renderMonitorDuelAnalysis === 'function') renderMonitorDuelAnalysis();
+  if (typeof renderMonitorBuilder === 'function') renderMonitorBuilder();
+  if (typeof renderConfigMonitorSection === 'function') renderConfigMonitorSection();
 }
 
 function toggleMonitorCBFeature(featKey) {
@@ -1510,9 +1543,64 @@ function renderMonitorCBTable() {
 function updateMonitorBuilderField(field, val) {
   const st = _ensureMonState();
   const b = st.monitorBuilder;
-  if (field === 'budget') b.budget = Math.max(400, parseFloat(val) || 400);
-  else b[field] = val;
+  if (field === 'budget') {
+    b.budget = Math.max(400, parseFloat(val) || 400);
+  } else {
+    b[field] = val;
+  }
+  _saveMonitorBuilderPrefs(b);
+  if (field === 'useCase' && MON_USAGE_PROFILES[val]) {
+    _monUsageProfile = val;
+    st.monitorUsageProfile = val;
+    enrichMonitorsWithContextualMetrics(val);
+    if (typeof renderMonitorCBTable === 'function') renderMonitorCBTable();
+    if (typeof renderMonitorDuelAnalysis === 'function') renderMonitorDuelAnalysis();
+  }
   renderMonitorBuilder();
+  renderConfigMonitorSection();
+}
+
+function _renderMonitorGoalFieldsHTML(b, idPrefix) {
+  const sym = (typeof STATE !== 'undefined' && STATE.market && STATE.market.monetary && STATE.market.monetary.currency_symbol) || 'R$';
+  const pfx = _escMonHtml(idPrefix || 'mon-goal');
+  return `
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+      <div class="space-y-1 text-xs">
+        <label for="${pfx}-budget" class="text-slate-400 font-semibold block">Orçamento Máximo (${_escMonHtml(sym)})</label>
+        <input id="${pfx}-budget" type="number" min="400" step="200" value="${Number(b.budget) || 4800}" onchange="updateMonitorBuilderField('budget', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white ui-mono" />
+      </div>
+      <div class="space-y-1 text-xs">
+        <label for="${pfx}-useCase" class="text-slate-400 font-semibold block">Uso Principal</label>
+        <select id="${pfx}-useCase" onchange="updateMonitorBuilderField('useCase', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+          ${Object.entries(MON_USAGE_PROFILES).map(([k, p]) => `<option value="${k}" ${b.useCase === k ? 'selected' : ''}>${_escMonHtml(p.label)}</option>`).join('')}
+        </select>
+      </div>
+      <div class="space-y-1 text-xs">
+        <label for="${pfx}-roomLight" class="text-slate-400 font-semibold block">Iluminação da Sala</label>
+        <select id="${pfx}-roomLight" onchange="updateMonitorBuilderField('roomLight', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+          <option value="bright" ${b.roomLight === 'bright' ? 'selected' : ''}>Sala Clara / Janela Direta</option>
+          <option value="mixed" ${b.roomLight === 'mixed' ? 'selected' : ''}>Iluminação Controlada</option>
+          <option value="dark" ${b.roomLight === 'dark' ? 'selected' : ''}>Quarto Escuro / Cinema</option>
+        </select>
+      </div>
+      <div class="space-y-1 text-xs">
+        <label for="${pfx}-deskDepth" class="text-slate-400 font-semibold block">Profundidade da Mesa</label>
+        <select id="${pfx}-deskDepth" onchange="updateMonitorBuilderField('deskDepth', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+          <option value="compact" ${b.deskDepth === 'compact' ? 'selected' : ''}>Compacta (&lt; 60 cm · Ideal 24-27")</option>
+          <option value="normal" ${b.deskDepth === 'normal' ? 'selected' : ''}>Média (60–80 cm)</option>
+          <option value="deep" ${b.deskDepth === 'deep' ? 'selected' : ''}>Funda (&gt; 80 cm · Ideal 32–45")</option>
+        </select>
+      </div>
+      <div class="space-y-1 text-xs">
+        <label for="${pfx}-burnInComfort" class="text-slate-400 font-semibold block">Tolerância a Burn-In</label>
+        <select id="${pfx}-burnInComfort" onchange="updateMonitorBuilderField('burnInComfort', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+          <option value="strict" ${b.burnInComfort === 'strict' ? 'selected' : ''}>Zero Risco (Prefiro LCD / Mini-LED)</option>
+          <option value="balanced" ${b.burnInComfort === 'balanced' ? 'selected' : ''}>Equilibrado (OLED c/ garantia/cuidados)</option>
+          <option value="carefree" ${b.burnInComfort === 'carefree' ? 'selected' : ''}>Foco em Imagem Máxima</option>
+        </select>
+      </div>
+    </div>
+  `;
 }
 
 function renderMonitorBuilder() {
@@ -1525,6 +1613,9 @@ function renderMonitorBuilder() {
 
   const withinBudget = pool.filter(m => Number(m._effectivePrice || m.price_brl) <= b.budget);
   const candidates = (withinBudget.length ? withinBudget : pool.slice().sort((a, b2) => a.price_brl - b2.price_brl).slice(0, 12));
+  const budgetBadge = withinBudget.length
+    ? `${withinBudget.length} modelos até ${_fmtMonMoney(b.budget)}`
+    : `0 até ${_fmtMonMoney(b.budget)} (12 mais baratos)`;
 
   const ranked = candidates.map(m => {
     let fit = m._compositeScore * 0.65 + m._myCBScore * 0.25;
@@ -1558,44 +1649,9 @@ function renderMonitorBuilder() {
           <span class="ui-label">Recomendador Guiado</span>
           <h2 class="ui-title-xl">Qual Monitor Ideal para Meu Objetivo & Ambiente?</h2>
         </div>
-        <span class="ui-badge ui-badge--a">${candidates.length} modelos até ${_fmtMonMoney(b.budget)}</span>
+        <span class="ui-badge ui-badge--a">${_escMonHtml(budgetBadge)}</span>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-        <label class="space-y-1 text-xs">
-          <span class="text-slate-400 font-semibold block">Orçamento Máximo (R$)</span>
-          <input type="number" min="400" step="200" value="${b.budget}" onchange="updateMonitorBuilderField('budget', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white ui-mono" />
-        </label>
-        <label class="space-y-1 text-xs">
-          <span class="text-slate-400 font-semibold block">Uso Principal</span>
-          <select onchange="updateMonitorBuilderField('useCase', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
-            ${Object.entries(MON_USAGE_PROFILES).map(([k, p]) => `<option value="${k}" ${b.useCase === k ? 'selected' : ''}>${_escMonHtml(p.label)}</option>`).join('')}
-          </select>
-        </label>
-        <label class="space-y-1 text-xs">
-          <span class="text-slate-400 font-semibold block">Iluminação da Sala</span>
-          <select onchange="updateMonitorBuilderField('roomLight', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
-            <option value="bright" ${b.roomLight === 'bright' ? 'selected' : ''}>Sala Clara / Janela Direta</option>
-            <option value="mixed" ${b.roomLight === 'mixed' ? 'selected' : ''}>Iluminação Controlada</option>
-            <option value="dark" ${b.roomLight === 'dark' ? 'selected' : ''}>Quarto Escuro / Cinema</option>
-          </select>
-        </label>
-        <label class="space-y-1 text-xs">
-          <span class="text-slate-400 font-semibold block">Profundidade da Mesa</span>
-          <select onchange="updateMonitorBuilderField('deskDepth', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
-            <option value="compact" ${b.deskDepth === 'compact' ? 'selected' : ''}>Compacta (&lt; 60 cm · Ideal 24-27")</option>
-            <option value="normal" ${b.deskDepth === 'normal' ? 'selected' : ''}>Média (60–80 cm)</option>
-            <option value="deep" ${b.deskDepth === 'deep' ? 'selected' : ''}>Funda (&gt; 80 cm · Ideal 32–45")</option>
-          </select>
-        </label>
-        <label class="space-y-1 text-xs">
-          <span class="text-slate-400 font-semibold block">Tolerância a Burn-In</span>
-          <select onchange="updateMonitorBuilderField('burnInComfort', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
-            <option value="strict" ${b.burnInComfort === 'strict' ? 'selected' : ''}>Zero Risco (Prefiro LCD / Mini-LED)</option>
-            <option value="balanced" ${b.burnInComfort === 'balanced' ? 'selected' : ''}>Equilibrado (OLED c/ garantia/cuidados)</option>
-            <option value="carefree" ${b.burnInComfort === 'carefree' ? 'selected' : ''}>Foco em Imagem Máxima</option>
-          </select>
-        </label>
-      </div>
+      ${_renderMonitorGoalFieldsHTML(b, 'bld-mon-goal')}
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 pt-2">
         ${top3.map(({ m, fit, notes }, idx) => {
           const safeOffer = _safeMonUrl(m.offer_url);
@@ -2012,10 +2068,12 @@ function renderConfigMonitorSection() {
   const st = _ensureMonState();
   const ref = findMonitorBySlug(st.monitorRefSlug) || pool[0];
   st.monitorRefSlug = ref.slug;
+  const b = st.monitorBuilder;
+  const withinCount = pool.filter(m => Number(m._effectivePrice || m.price_brl) <= b.budget).length;
   host.innerHTML = `
     <label class="space-y-1 block text-xs">
       <span class="text-slate-400">Monitor Atual / Base para Comparativos (% relativo na tabela Custo-Benefício)</span>
-      <select onchange="onCfgMonitorSelect(this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white">
+      <select id="cfg-ref-monitor-select" onchange="onCfgMonitorSelect(this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white">
         ${_buildGroupedMonitorOptionsHTML(pool, ref.slug)}
       </select>
     </label>
@@ -2025,6 +2083,20 @@ function renderConfigMonitorSection() {
         <span class="block text-slate-400 ui-mono">${_escMonHtml(ref.panel_tech_label)} • ${ref.sdr_peak_nits}/${ref.hdr_peak_nits} nits • ${_escMonHtml(ref.subpixel_layout)}</span>
       </div>
       <button type="button" onclick="sendMonitorToDuel('${_escMonHtml(ref.slug)}','base')" class="ui-btn ui-btn--sm">Definir como A no Duelo</button>
+    </div>
+
+    <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
+        <div>
+          <span class="text-xs font-bold text-slate-200 block">Objetivo de Compra &amp; Perfil do Monitor Ideal</span>
+          <span class="text-xs text-slate-400">Define orçamento, uso, ambiente e burn-in (salvo automaticamente e sincronizado com a aba Objetivo).</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="cfg-mon-goal-count-badge" class="ui-badge ui-badge--a">${withinCount} modelo(s) até ${_fmtMonMoney(b.budget)}</span>
+          <button type="button" onclick="switchTab('builder')" class="ui-btn ui-btn--sm">Ver Top 3 (Objetivo) →</button>
+        </div>
+      </div>
+      ${_renderMonitorGoalFieldsHTML(b, 'cfg-mon-goal')}
     </div>
   `;
 }
