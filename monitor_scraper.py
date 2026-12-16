@@ -14,6 +14,7 @@ import os
 import re
 import statistics
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -50,6 +51,7 @@ ZOOM_MONITOR_SHELVES = [
     "/monitor",
     "/monitor?page=2",
     "/monitor?page=3",
+    "/monitor?page=4",
     "/monitor/oled",
     "/monitor/lg",
     "/monitor/samsung",
@@ -58,6 +60,19 @@ ZOOM_MONITOR_SHELVES = [
     "/monitor/aoc",
     "/monitor/acer",
     "/monitor/gigabyte",
+    "/monitor/asrock",
+    "/monitor/philips",
+    "/monitor/benq",
+    "/monitor/superframe",
+    "/monitor/husky",
+    "/monitor/cooler-master",
+    "/monitor/xiaomi",
+    "/monitor/redragon",
+    "/monitor/corsair",
+    "/monitor/tcl",
+    "/monitor/concordia",
+    "/monitor/aitek",
+    "/monitor/gamemax",
     "/search?q=monitor+oled",
     "/search?q=monitor+qd-oled",
     "/search?q=monitor+mini+led",
@@ -67,6 +82,8 @@ ZOOM_MONITOR_SHELVES = [
     "/search?q=monitor+ultrasharp",
     "/search?q=monitor+proart",
     "/search?q=monitor+zowie",
+    "/search?q=monitor+asrock",
+    "/search?q=monitor+xiaomi",
     "/search?q=monitor+MO27Q28G",
     "/search?q=monitor+AW3425DW",
     "/search?q=monitor+AW2725Q",
@@ -87,6 +104,7 @@ ZOOM_MONITOR_SHELVES = [
     "/search?q=monitor+CQ32G4E",
     "/search?q=monitor+XL2546X",
     "/search?q=monitor+XL2566X",
+    "/search?q=monitor+XL2586X",
     "/search?q=monitor+M27Q",
 ]
 
@@ -95,25 +113,49 @@ KABUM_MONITOR_SHELVES = [
     "/busca/monitor-oled?page_number=2&page_size=40",
     "/busca/monitor-mini-led?page_number=1&page_size=30",
     "/computadores/monitores/monitor-gamer?page_number=1&page_size=60",
+    "/computadores/monitores/monitor-gamer?page_number=2&page_size=60",
+    "/computadores/monitores/monitor-gamer?page_number=3&page_size=60",
+    "/computadores/monitores/monitor-gamer?page_number=4&page_size=60",
     "/computadores/monitores?page_number=1&page_size=40",
     "/busca/monitor-4k?page_number=1&page_size=30",
     "/busca/monitor-qhd?page_number=1&page_size=30",
+    "/busca/monitor-qhd?page_number=2&page_size=30",
+    "/busca/monitor-asrock?page_number=1&page_size=40",
+    "/busca/monitor-msi?page_number=1&page_size=40",
+    "/busca/monitor-philips-evnia?page_number=1&page_size=30",
+    "/busca/monitor-husky?page_number=1&page_size=40",
+    "/busca/monitor-kbm?page_number=1&page_size=20",
+    "/busca/monitor-cooler-master?page_number=1&page_size=40",
+    "/busca/monitor-xiaomi?page_number=1&page_size=30",
+    "/busca/monitor-duex?page_number=1&page_size=40",
+    "/busca/monitor-concordia?page_number=1&page_size=40",
+    "/busca/monitor-redragon?page_number=1&page_size=20",
+    "/busca/monitor-alienware?page_number=1&page_size=20",
+    "/busca/monitor-benq?page_number=1&page_size=20",
+    "/busca/monitor-aitek?page_number=1&page_size=25",
+    "/busca/monitor-gamemax?page_number=1&page_size=20",
     "/busca/monitor-ultrasharp?page_number=1&page_size=15",
     "/busca/monitor-proart?page_number=1&page_size=15",
     "/busca/monitor-zowie?page_number=1&page_size=15",
+    "/busca/xl2586x?page_number=1&page_size=10",
 ]
 
 EXCLUDE_NON_MONITOR_RE = re.compile(
-    r"\b(suporte|bra[cç]o\s*articulad|pel[ií]cula|cabo\s*(?:hdmi|display|dp|usb|vga)|"
-    r"adaptador|conversor|limpa\s*tela|light\s*bar|barra\s*de\s*luz|base\s*girat|"
-    r"capa\s*(?:protetora|para)|filtro\s*de\s*privacidade|smart\s*tv\b|televisor|"
-    r"hotel\s*tv|pro\s*centric|v[ií]deo\s*wall|sinaliza[çc][ãa]o|signage|\blfd\b|standalone|"
-    r"monitor\s*profissional[^\n]{0,40}\b(?:outdoor|v[ií]deo\s*wall|standalone|qb\d{2}|qm\d{2}|lh\d{2}|ul5q)|"
+    r"\b(?:suporte|bra[cç]o\s*articulad[oa]?|pel[ií]cula|cabo\s*(?:hdmi|display|dp|usb|vga)|"
+    r"adaptador|vesafix|fonte\s*para\s*monitor|conversor|limpa\s*tela|light\s*bar|barra\s*de\s*luz|base\s*girat[óo]ria|"
+    r"amplificado\s*para\s*teclado|impressora\s*3d|ox[íi]metro|controle\s*remoto|"
+    r"microfone|teclado\s*gamer|headset|cadeira\s*gamer|gabinete|water\s*cooler|air\s*cooler|"
+    r"placa[- ]m[ãa]e|processador|mem[óo]ria\s*ram|ssd|"
+    r"capa\s*(?:protetora?|para)|filtro\s*de\s*privacidade|smart\s*tv|televisor|"
+    r"hotel\s*tv|pro\s*centric|v[ií]deo\s*wall|sinaliza[çc][ãa]o|signage|lfd|standalone|"
+    r"monitor\s*profissional[^\n]{0,40}(?:outdoor|v[ií]deo\s*wall|standalone|qb\d{2}|qm\d{2}|lh\d{2}|ul5q)|"
     r"lh\d{2}[a-z]{2}|q[mb]\d{2}[a-z]|\d{2}ul[35][jq]|\d{2}um7\d{2}h|ls32betbl|e1920h|e2020h|m19xw|"
-    r"monitor\s*card[ií]ac|monitor\s*fetal|bab[aá]\s*eletr[ôo]nic|monitor\s*de\s*[áa]udio|"
-    r"monitor\s*de\s*refer[êe]ncia|caixa\s*de\s*som|notebook|laptop|pc\s*gamer\s*complet|"
-    r"computador\s*complet|recondicionado|reembalado|seminovo|usado\b|vitrine|open\s*box|"
-    r"suporte\s*de\s*parede|controlador|placa\s*de\s*v[ií]deo|rtx\s*[2-5]\d{3})\b",
+    r"smartwatch|rel[óo]gio|pulseira|mi\s*band|amazfit|galaxy\s*watch|apple\s*watch|watch\s*s\d+|"
+    r"monitoramento|monitor\s*card[ií]ac[oa]s?|monitor\s*fetal|press[ãa]o\s*arterial|bab[aá]\s*eletr[ôo]nic[oa]?|"
+    r"monitor\s*de\s*[áa]udio|monitor\s*de\s*refer[êe]ncia|caixa\s*de\s*som|notebook|laptop|"
+    r"pc\s*gamer\s*complet[oa]?|computador\s*complet[oa]?|recondicionado|reembalado|seminovo|usad[oa]|vitrine|open\s*box|"
+    r"suporte\s*de\s*parede|controlador|placa\s*de\s*v[ií]deo|rtx\s*[2-5]\d{3}|rx\s*[5-9]\d{3}|i[3579]-\d{4}|ryzen\s*[3579])\b|"
+    r"\+\s*(?:suporte|microfone|cadeira|kit\s*perif[ée]ric[oa]?|mouse|teclado|headset|webcam)\b",
     re.IGNORECASE,
 )
 
@@ -143,7 +185,15 @@ MONITOR_KNOWN_BRANDS = [
     ("KBM!", r"\bkbm!?|\bkabum\b"),
     ("SuperFrame", r"\bsuperframe\b"),
     ("Pichau", r"\bpichau\b"),
+    ("Mancer", r"\bmancer\b"),
     ("Concórdia", r"\bconc[óo]rdia\b"),
+    ("Redragon", r"\bredragon\b"),
+    ("Duex", r"\bduex\b"),
+    ("GameMax", r"\bgamemax\b"),
+    ("Ninja", r"\bninja\b"),
+    ("ViewSonic", r"\bviewsonic\b"),
+    ("KTC", r"\bktc\b"),
+    ("Target", r"\btarget\b"),
     ("Aitek", r"\baitek\b"),
     ("ASRock", r"\basrock\b"),
     ("Corsair", r"\bcorsair\b"),
@@ -1929,18 +1979,496 @@ MONITOR_CURATED_SPECS = {
             {"source": "RTINGS / Samsung", "status": "Publicado", "rating_tier": "Ultrawide VA Curvo 1000R", "summary": "Imersão 34\" 1000R acessível com bom contraste VA, mas tempo de resposta escuro lento.", "url": "https://www.rtings.com/monitor/reviews/samsung/odyssey-g5-c34g55t"},
         ],
     },
+    "PG27QFT1B": {
+        "brand": "ASRock", "line": "Phantom Gaming",
+        "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 180, "response_gtg_ms": 1.0,
+        "panel_family": "LCD", "panel_subtype": "ips", "is_miniled": False,
+        "panel_tech_label": "IPS 180Hz (DisplayHDR 400)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 400, "sdr_min_nits": 42, "hdr_peak_nits": 420, "hdr_10_nits": 400, "hdr_100_nits": 380,
+        "hdr_cert": "VESA DisplayHDR 400", "abl_aggressiveness": "Nenhum",
+        "contrast_native": "~1000:1", "contrast_ratio_num": 1000,
+        "gamut_srgb_pct": 99.0, "gamut_dci_p3_pct": 90.0, "gamut_adobe_rgb_pct": 82.0, "gamut_rec2020_pct": 64.0,
+        "color_depth_bits": "8-bit", "factory_calibrated": False, "delta_e_srgb_avg": 2.3, "delta_e_max": 4.4, "srgb_clamp_mode": True,
+        "calibration_notes": "IPS 27\" QHD 180Hz popular no Brasil pelo ótimo equilíbrio QHD + 180Hz; base simples com inclinação apenas.",
+        "motion_clarity_score": 8.0, "overshoot_level": "Baixo", "input_lag_native_ms": 4.2, "input_lag_60hz_ms": 8.8,
+        "vrr_support": True, "vrr_formats": "AMD FreeSync Premium (48–180Hz + LFC)", "vrr_min_hz": 48, "vrr_max_hz": 180, "lfc_support": True,
+        "vrr_flicker": "Nenhum", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RGB Stripe (IPS)", "text_fringing": "Nenhum (~109 PPI RGB)", "text_clarity_score": 8.4,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 8.0, "viewing_angle_notes": "Bons ângulos IPS.",
+        "panel_quality_score": 81, "build_quality_score": 7.6, "cooling_type": "Convencional",
+        "qc_notes": "Sem ajuste de altura na base (usa VESA 100x100 para braço articulado); mesma célula QHD 180Hz IPS do PG27QFT2A.",
+        "burn_in_risk": "Nulo (LCD IPS)", "burn_in_risk_score": 100,
+        "burn_in_history": "Zero risco de burn-in.",
+        "warranty_years": 3, "burn_in_warranty_years": 0,
+        "burn_in_protections": ["Imune a Burn-In (LCD)"],
+        "power_sdr_w": 28, "power_hdr_max_w": 45, "power_standby_w": 0.5,
+        "has_speakers": True, "speaker_watts": "2x 2W", "speaker_quality_score": 3.0, "audio_notes": "Alto-falantes básicos integrados + P2.",
+        "hdmi_ports": "2x HDMI 2.0", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": False, "has_pivot": False, "has_swivel": False,
+        "vesa_mount": "100x100 mm", "weight_kg": 4.9, "smart_os": "Não",
+        "extra_features": ["QHD 180Hz IPS", "DisplayHDR 400", "FreeSync Premium", "Som 2x 2W"],
+        "reviews": [
+            {"source": "ASRock Oficial", "status": "Ficha Oficial", "rating_tier": "Custo-Benefício QHD 180Hz", "summary": "Painel IPS QHD 180Hz com DisplayHDR 400, FreeSync Premium e 2x HDMI 2.0 + DP 1.4.", "url": _displayspec_search_url("ASRock PG27QFT1B")},
+        ],
+    },
+    "PG27QFT2A": {
+        "brand": "ASRock", "line": "Phantom Gaming",
+        "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 180, "response_gtg_ms": 1.0,
+        "panel_family": "LCD", "panel_subtype": "ips", "is_miniled": False,
+        "panel_tech_label": "IPS 180Hz (Antena Wi-Fi)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 400, "sdr_min_nits": 42, "hdr_peak_nits": 420, "hdr_10_nits": 400, "hdr_100_nits": 380,
+        "hdr_cert": "VESA DisplayHDR 400", "abl_aggressiveness": "Nenhum",
+        "contrast_native": "~1000:1", "contrast_ratio_num": 1000,
+        "gamut_srgb_pct": 99.0, "gamut_dci_p3_pct": 90.0, "gamut_adobe_rgb_pct": 82.0, "gamut_rec2020_pct": 64.0,
+        "color_depth_bits": "8-bit", "factory_calibrated": False, "delta_e_srgb_avg": 2.2, "delta_e_max": 4.2, "srgb_clamp_mode": True,
+        "calibration_notes": "Versão completa do PG27QFT1B: adiciona base ergonômica completa (altura/pivô/giro) e antena Wi-Fi integrada na base.",
+        "motion_clarity_score": 8.0, "overshoot_level": "Baixo", "input_lag_native_ms": 4.2, "input_lag_60hz_ms": 8.8,
+        "vrr_support": True, "vrr_formats": "AMD FreeSync Premium (48–180Hz + LFC)", "vrr_min_hz": 48, "vrr_max_hz": 180, "lfc_support": True,
+        "vrr_flicker": "Nenhum", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RGB Stripe (IPS)", "text_fringing": "Nenhum (~109 PPI RGB)", "text_clarity_score": 8.4,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 8.0, "viewing_angle_notes": "Bons ângulos IPS.",
+        "panel_quality_score": 82, "build_quality_score": 8.2, "cooling_type": "Convencional",
+        "qc_notes": "Diferencial exclusivo da base com antena Wi-Fi integrada (RP-SMA) além do ajuste ergonômico completo.",
+        "burn_in_risk": "Nulo (LCD IPS)", "burn_in_risk_score": 100,
+        "burn_in_history": "Zero risco de burn-in.",
+        "warranty_years": 3, "burn_in_warranty_years": 0,
+        "burn_in_protections": ["Imune a Burn-In (LCD)"],
+        "power_sdr_w": 28, "power_hdr_max_w": 45, "power_standby_w": 0.5,
+        "has_speakers": True, "speaker_watts": "2x 2W", "speaker_quality_score": 3.0, "audio_notes": "Alto-falantes básicos 2x 2W + P2.",
+        "hdmi_ports": "2x HDMI 2.0", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 6.1, "smart_os": "Não",
+        "extra_features": ["Antena Wi-Fi na Base", "QHD 180Hz IPS", "DisplayHDR 400", "Ergonomia Completa"],
+        "reviews": [
+            {"source": "ASRock / TechPowerUp", "status": "Ficha Oficial", "rating_tier": "QHD 180Hz Ergonomia + Wi-Fi", "summary": "IPS QHD 180Hz com DisplayHDR 400, suporte completo e antena Wi-Fi embutida na haste.", "url": _displayspec_search_url("ASRock PG27QFT2A")},
+        ],
+    },
+    "PG27Q15R2A": {
+        "brand": "ASRock", "line": "Phantom Gaming",
+        "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "1500R", "refresh_hz": 165, "response_gtg_ms": 1.0,
+        "panel_family": "LCD", "panel_subtype": "va", "is_miniled": False,
+        "panel_tech_label": "VA Curvo 1500R QHD 165Hz", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 400, "sdr_min_nits": 38, "hdr_peak_nits": 420, "hdr_10_nits": 400, "hdr_100_nits": 370,
+        "hdr_cert": "VESA DisplayHDR 400", "abl_aggressiveness": "Nenhum",
+        "contrast_native": "~3500–4000:1", "contrast_ratio_num": 3800,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 85.0, "gamut_adobe_rgb_pct": 78.0, "gamut_rec2020_pct": 60.0,
+        "color_depth_bits": "8-bit", "factory_calibrated": False, "delta_e_srgb_avg": 2.4, "delta_e_max": 4.8, "srgb_clamp_mode": True,
+        "calibration_notes": "Versão VA curva 1500R QHD 165Hz com alto contraste nativo e antena Wi-Fi integrada.",
+        "motion_clarity_score": 6.6, "overshoot_level": "Moderado (VA)", "input_lag_native_ms": 4.9, "input_lag_60hz_ms": 9.5,
+        "vrr_support": True, "vrr_formats": "AMD FreeSync Premium (48–165Hz + LFC)", "vrr_min_hz": 48, "vrr_max_hz": 165, "lfc_support": True,
+        "vrr_flicker": "Leve-Moderado (VA)", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RGB Stripe (VA)", "text_fringing": "Nenhum (~109 PPI RGB)", "text_clarity_score": 8.2,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 6.2, "viewing_angle_notes": "Curva 1500R compensa o ângulo estreito VA.",
+        "panel_quality_score": 78, "build_quality_score": 8.0, "cooling_type": "Convencional",
+        "qc_notes": "Bom contraste para quarto escuro, mas VA tem black smearing perceptível vs PG27QFT1B IPS.",
+        "burn_in_risk": "Nulo (LCD VA)", "burn_in_risk_score": 100,
+        "burn_in_history": "Zero risco de burn-in.",
+        "warranty_years": 3, "burn_in_warranty_years": 0,
+        "burn_in_protections": ["Imune a Burn-In (LCD)"],
+        "power_sdr_w": 29, "power_hdr_max_w": 46, "power_standby_w": 0.5,
+        "has_speakers": True, "speaker_watts": "2x 2W", "speaker_quality_score": 3.0, "audio_notes": "Som básico 2x 2W + P2.",
+        "hdmi_ports": "2x HDMI 2.0", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": False, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 6.0, "smart_os": "Não",
+        "extra_features": ["VA Curvo 1500R", "Antena Wi-Fi na Base", "QHD 165Hz", "DisplayHDR 400"],
+        "reviews": [
+            {"source": "ASRock Oficial", "status": "Ficha Oficial", "rating_tier": "VA Curvo QHD Acessível", "summary": "Alto contraste VA ~4000:1 curvo 1500R com HDR400 e antena Wi-Fi integrada.", "url": _displayspec_search_url("ASRock PG27Q15R2A")},
+        ],
+    },
+    "PG27FFX1B": {
+        "brand": "ASRock", "line": "Phantom Gaming",
+        "screen_inches": 27.0, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 520, "response_gtg_ms": 1.0,
+        "panel_family": "LCD", "panel_subtype": "fast_ips", "is_miniled": False,
+        "panel_tech_label": "Fast IPS 520Hz (eSports)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 400, "sdr_min_nits": 40, "hdr_peak_nits": 420, "hdr_10_nits": 400, "hdr_100_nits": 380,
+        "hdr_cert": "VESA DisplayHDR 400", "abl_aggressiveness": "Nenhum",
+        "contrast_native": "~1000:1", "contrast_ratio_num": 1000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 94.0, "gamut_adobe_rgb_pct": 84.0, "gamut_rec2020_pct": 66.0,
+        "color_depth_bits": "8-bit + FRC", "factory_calibrated": True, "delta_e_srgb_avg": 2.0, "delta_e_max": 4.0, "srgb_clamp_mode": True,
+        "calibration_notes": "Painel IPS ultrarrápido de 520Hz focado em FPS competitivo com 94% P3 e HDMI 2.1.",
+        "motion_clarity_score": 9.1, "overshoot_level": "Baixo", "input_lag_native_ms": 1.8, "input_lag_60hz_ms": 8.0,
+        "vrr_support": True, "vrr_formats": "FreeSync Premium + Adaptive-Sync (48–520Hz + LFC)", "vrr_min_hz": 48, "vrr_max_hz": 520, "lfc_support": True,
+        "vrr_flicker": "Nenhum", "bfi_strobing": "Sim (MPRT)", "dsc_required": "DSC em DP 1.4 para 520Hz",
+        "subpixel_layout": "RGB Stripe (Fast IPS)", "text_fringing": "Nenhum (~82 PPI FHD 27\")", "text_clarity_score": 7.4,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 8.0, "viewing_angle_notes": "Ângulos IPS amplos.",
+        "panel_quality_score": 84, "build_quality_score": 7.8, "cooling_type": "Convencional",
+        "qc_notes": "520Hz em IPS 27\" sem risco de burn-in, embora OLEDs 480-500Hz entreguem resposta pixel-a-pixel mais nítida.",
+        "burn_in_risk": "Nulo (LCD Fast IPS)", "burn_in_risk_score": 100,
+        "burn_in_history": "Zero risco de burn-in.",
+        "warranty_years": 3, "burn_in_warranty_years": 0,
+        "burn_in_protections": ["Imune a Burn-In (LCD)"],
+        "power_sdr_w": 32, "power_hdr_max_w": 52, "power_standby_w": 0.5,
+        "has_speakers": True, "speaker_watts": "2x 2W", "speaker_quality_score": 3.0, "audio_notes": "Som básico integrado + P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": False, "has_pivot": False, "has_swivel": False,
+        "vesa_mount": "100x100 mm", "weight_kg": 5.2, "smart_os": "Não",
+        "extra_features": ["520Hz Fast IPS", "DisplayHDR 400", "2x HDMI 2.1", "Zero Burn-In"],
+        "reviews": [
+            {"source": "ASRock / DisplaySpecs", "status": "Ficha Oficial", "rating_tier": "eSports 520Hz IPS", "summary": "520Hz FHD Fast IPS com 2x HDMI 2.1, FreeSync Premium e HDR400.", "url": _displayspec_search_url("ASRock PG27FFX1B")},
+        ],
+    },
+    "PGO27QFS": {
+        "brand": "ASRock", "line": "Phantom Gaming OLED",
+        "screen_inches": 26.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 240, "response_gtg_ms": 0.03,
+        "panel_family": "OLED", "panel_subtype": "woled", "is_tandem": False,
+        "panel_tech_label": "WOLED 240Hz", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 275, "sdr_min_nits": 20, "hdr_peak_nits": 1000, "hdr_10_nits": 500, "hdr_100_nits": 265,
+        "hdr_cert": "VESA DisplayHDR True Black 400", "abl_aggressiveness": "Moderado",
+        "contrast_native": "∞ (Pixel Auto-emissivo)", "contrast_ratio_num": 1000000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 99.0, "gamut_adobe_rgb_pct": 90.0, "gamut_rec2020_pct": 75.0,
+        "color_depth_bits": "10-bit", "factory_calibrated": True, "delta_e_srgb_avg": 1.6, "delta_e_max": 3.4, "srgb_clamp_mode": True,
+        "calibration_notes": "Monitor WOLED 240Hz QHD da ASRock com USB-C, som 2x 5W e base com ajuste completo.",
+        "motion_clarity_score": 9.8, "overshoot_level": "Mínimo (~0%)", "input_lag_native_ms": 1.9, "input_lag_60hz_ms": 7.9,
+        "vrr_support": True, "vrr_formats": "FreeSync Premium Pro + G-Sync Compatible (48–240Hz)", "vrr_min_hz": 48, "vrr_max_hz": 240, "lfc_support": True,
+        "vrr_flicker": "Moderado", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RWBG WOLED", "text_fringing": "Moderado (~111 PPI)", "text_clarity_score": 7.0,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Excelente (Matte)",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 9.3, "viewing_angle_notes": "Ângulos amplos OLED.",
+        "panel_quality_score": 89, "build_quality_score": 8.4, "cooling_type": "Heatsink Passivo + OLED Care",
+        "qc_notes": "Um dos OLEDs 240Hz com melhor preço recorrente no BR via Terabyte.",
+        "burn_in_risk": "Baixo-Moderado (WOLED + OLED Care 3a)", "burn_in_risk_score": 75,
+        "burn_in_history": "Painel LG Display WOLED 240Hz 0.03ms com rotinas Pixel Care.",
+        "warranty_years": 3, "burn_in_warranty_years": 3,
+        "burn_in_protections": ["Pixel Shift", "Pixel Cleaning", "Logo Dimming"],
+        "power_sdr_w": 36, "power_hdr_max_w": 80, "power_standby_w": 0.5,
+        "has_speakers": True, "speaker_watts": "2x 5W", "speaker_quality_score": 5.0, "audio_notes": "Alto-falantes 2x 5W integrados + P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 15, "usb_hub_ports": 2,
+        "has_kvm": False, "has_pip_pbp": True, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 6.4, "smart_os": "Não",
+        "extra_features": ["WOLED 240Hz 0.03ms", "True Black 400", "2x HDMI 2.1", "Som 2x 5W", "Antena Wi-Fi"],
+        "reviews": [
+            {"source": "ASRock / DisplaySpecs", "status": "Ficha Oficial", "rating_tier": "WOLED 240Hz Custo-Benefício", "summary": "27\" QHD WOLED 240Hz 0.03ms com True Black 400, HDMI 2.1 e base completa.", "url": _rtings_search_url("ASRock PGO27QFS")},
+        ],
+    },
+    "PGO32UFS": {
+        "brand": "ASRock", "line": "Phantom Gaming OLED",
+        "screen_inches": 31.5, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 240, "dual_mode": "4K 240Hz / FHD 480Hz", "dual_mode_hz": 480,
+        "response_gtg_ms": 0.03, "panel_family": "OLED", "panel_subtype": "mla_woled", "is_tandem": False,
+        "panel_tech_label": "MLA+ WOLED Dual-Mode (4K/480Hz)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 275, "sdr_min_nits": 20, "hdr_peak_nits": 1300, "hdr_10_nits": 600, "hdr_100_nits": 275,
+        "hdr_cert": "VESA DisplayHDR True Black 400", "abl_aggressiveness": "Moderado",
+        "contrast_native": "∞ (Pixel Auto-emissivo)", "contrast_ratio_num": 1000000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 99.0, "gamut_adobe_rgb_pct": 90.0, "gamut_rec2020_pct": 75.0,
+        "color_depth_bits": "10-bit", "factory_calibrated": True, "delta_e_srgb_avg": 1.5, "delta_e_max": 3.2, "srgb_clamp_mode": True,
+        "calibration_notes": "Dual-mode WOLED 32\" 4K 240Hz / FHD 480Hz com USB-C 65W PD, KVM e antena Wi-Fi.",
+        "motion_clarity_score": 9.9, "overshoot_level": "Mínimo (~0%)", "input_lag_native_ms": 1.6, "input_lag_60hz_ms": 7.5,
+        "vrr_support": True, "vrr_formats": "FreeSync Premium Pro + G-Sync Compatible", "vrr_min_hz": 48, "vrr_max_hz": 240, "lfc_support": True,
+        "vrr_flicker": "Moderado", "bfi_strobing": "Não", "dsc_required": "Opcional em DP 1.4 / HDMI 2.1",
+        "subpixel_layout": "RGWB WOLED (4K 140 PPI)", "text_fringing": "Mínimo (~140 PPI 4K)", "text_clarity_score": 8.4,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Excelente (Matte)",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 9.3, "viewing_angle_notes": "Ângulos amplos OLED.",
+        "panel_quality_score": 92, "build_quality_score": 8.7, "cooling_type": "Heatsink Passivo + OLED Care",
+        "qc_notes": "Mesma célula Dual-Mode LG do 32GX850A/32GS95UE com KVM + USB-C 65W PD.",
+        "burn_in_risk": "Baixo-Moderado (WOLED 3a)", "burn_in_risk_score": 76,
+        "burn_in_history": "Painel LG MLA+ WOLED com proteções térmicas e garantia ASRock.",
+        "warranty_years": 3, "burn_in_warranty_years": 3,
+        "burn_in_protections": ["Pixel Shift", "Pixel Cleaning", "Logo Dimming"],
+        "power_sdr_w": 46, "power_hdr_max_w": 115, "power_standby_w": 0.5,
+        "has_speakers": True, "speaker_watts": "2x 5W", "speaker_quality_score": 5.0, "audio_notes": "Som estéreo 2x 5W integrado + P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 65, "usb_hub_ports": 2,
+        "has_kvm": True, "has_pip_pbp": True, "has_height_adjust": True, "has_pivot": False, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 8.3, "smart_os": "Não",
+        "extra_features": ["Dual-Mode 4K 240Hz / 480Hz", "USB-C 65W PD", "KVM Integrado", "True Black 400", "Antena Wi-Fi"],
+        "reviews": [
+            {"source": "ASRock / DisplaySpecs", "status": "Ficha Oficial", "rating_tier": "Dual-Mode 4K OLED Completo", "summary": "WOLED 32\" Dual-Mode 4K 240Hz / FHD 480Hz com KVM, USB-C 65W e True Black 400.", "url": _rtings_search_url("ASRock PGO32UFS")},
+        ],
+    },
+    "CEPHEUS_P1_OLED": {
+        "brand": "Pichau", "line": "Cepheus OLED",
+        "screen_inches": 26.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 240, "response_gtg_ms": 0.1,
+        "panel_family": "OLED", "panel_subtype": "woled", "is_tandem": False,
+        "panel_tech_label": "OLED 240Hz (Pichau Cepheus)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 200, "sdr_min_nits": 18, "hdr_peak_nits": 400, "hdr_10_nits": 380, "hdr_100_nits": 195,
+        "hdr_cert": "HDR10 / OLED", "abl_aggressiveness": "Moderado",
+        "contrast_native": "∞ (Pixel Auto-emissivo)", "contrast_ratio_num": 1000000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 99.0, "gamut_adobe_rgb_pct": 99.0, "gamut_rec2020_pct": 75.0,
+        "color_depth_bits": "10-bit", "factory_calibrated": True, "delta_e_srgb_avg": 1.8, "delta_e_max": 3.5, "srgb_clamp_mode": True,
+        "calibration_notes": "Monitor OLED white-label nacional da linha Pichau Cepheus (PG-CFVP1OLED-BL01) com 99% DCI-P3 e ΔE < 2.",
+        "motion_clarity_score": 9.7, "overshoot_level": "Mínimo (~0%)", "input_lag_native_ms": 2.4, "input_lag_60hz_ms": 8.2,
+        "vrr_support": True, "vrr_formats": "FreeSync (48–240Hz)", "vrr_min_hz": 48, "vrr_max_hz": 240, "lfc_support": True,
+        "vrr_flicker": "Moderado", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RWBG WOLED", "text_fringing": "Moderado (~111 PPI)", "text_clarity_score": 6.8,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 9.2, "viewing_angle_notes": "Ângulos amplos OLED.",
+        "panel_quality_score": 84, "build_quality_score": 7.8, "cooling_type": "Dissipador Passivo",
+        "qc_notes": "Cheque cobertura de burn-in na garantia nacional Pichau (padrão 12 meses vs 36 meses em marcas globais).",
+        "burn_in_risk": "Moderado (Garantia padrão 1 ano)", "burn_in_risk_score": 66,
+        "burn_in_history": "Primeiro OLED marca própria Pichau Gaming (27\" QHD 240Hz).",
+        "warranty_years": 1, "burn_in_warranty_years": 1,
+        "burn_in_protections": ["Pixel Refresh", "Screen Saver"],
+        "power_sdr_w": 36, "power_hdr_max_w": 75, "power_standby_w": 0.5,
+        "has_speakers": True, "speaker_watts": "2x 5W", "speaker_quality_score": 5.0, "audio_notes": "Caixas estéreo 2x 5W + saída P2.",
+        "hdmi_ports": "2x HDMI 2.0/2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 6.1, "smart_os": "Não",
+        "extra_features": ["OLED 240Hz Pichau", "99% DCI-P3 / AdobeRGB", "Som 2x 5W", "Delta E < 2"],
+        "reviews": [
+            {"source": "Pichau Gaming Oficial", "status": "Ficha Oficial", "rating_tier": "OLED White-Label BR", "summary": "27\" QHD OLED 240Hz 0.1ms com 99% DCI-P3, som 2x 5W e ΔE < 2.", "url": _rtings_search_url("Pichau Cepheus P1 OLED")},
+        ],
+    },
+    "QUANTUM_X_360": {
+        "brand": "Pichau", "line": "Quantum X Mini-LED",
+        "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 360, "response_gtg_ms": 1.0,
+        "panel_family": "LCD", "panel_subtype": "ips_miniled", "is_miniled": True, "local_dimming_zones": 1152,
+        "panel_tech_label": "IPS Mini-LED (1152 zonas 360Hz)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 450, "sdr_min_nits": 40, "hdr_peak_nits": 1000, "hdr_10_nits": 900, "hdr_100_nits": 450,
+        "hdr_cert": "HDR1000 (1152 Zonas Mini-LED)", "abl_aggressiveness": "Nenhum",
+        "contrast_native": "~1100:1 / ~20000:1 c/ dimming", "contrast_ratio_num": 18000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 98.0, "gamut_adobe_rgb_pct": 92.0, "gamut_rec2020_pct": 72.0,
+        "color_depth_bits": "10-bit (8-bit + FRC)", "factory_calibrated": True, "delta_e_srgb_avg": 2.0, "delta_e_max": 4.0, "srgb_clamp_mode": True,
+        "calibration_notes": "IPS Mini-LED nacional de 1152 zonas e 360Hz QHD sem risco de burn-in.",
+        "motion_clarity_score": 8.6, "overshoot_level": "Leve-Moderado", "input_lag_native_ms": 2.8, "input_lag_60hz_ms": 8.2,
+        "vrr_support": True, "vrr_formats": "FreeSync + Adaptive-Sync (48–360Hz + LFC)", "vrr_min_hz": 48, "vrr_max_hz": 360, "lfc_support": True,
+        "vrr_flicker": "Mínimo", "bfi_strobing": "Não", "dsc_required": "Opcional",
+        "subpixel_layout": "RGB Stripe (IPS)", "text_fringing": "Nenhum (~109 PPI RGB)", "text_clarity_score": 8.4,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 8.0, "viewing_angle_notes": "Bons ângulos IPS.",
+        "panel_quality_score": 85, "build_quality_score": 8.0, "cooling_type": "Convencional LCD",
+        "qc_notes": "1152 zonas reduzem blooming frente a Mini-LEDs de entrada com zero preocupação com burn-in.",
+        "burn_in_risk": "Nulo (LCD Mini-LED)", "burn_in_risk_score": 100,
+        "burn_in_history": "Zero risco de burn-in.",
+        "warranty_years": 1, "burn_in_warranty_years": 0,
+        "burn_in_protections": ["Imune a Burn-In (LCD)"],
+        "power_sdr_w": 42, "power_hdr_max_w": 115, "power_standby_w": 0.5,
+        "has_speakers": False, "speaker_watts": "Não possui", "speaker_quality_score": 0, "audio_notes": "Saída P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 6.2, "smart_os": "Não",
+        "extra_features": ["1152 Zonas Mini-LED", "QHD 360Hz IPS", "HDR1000", "Zero Burn-In"],
+        "reviews": [
+            {"source": "Pichau / BenchPromos", "status": "Lançamento BR", "rating_tier": "Mini-LED Nacional 360Hz", "summary": "27\" QHD IPS Mini-LED 1152 zonas com 360Hz focado em HDR forte sem burn-in.", "url": _rtings_search_url("Pichau Quantum X 360Hz")},
+        ],
+    },
+    "QUANTUM_X_200": {
+        "brand": "Pichau", "line": "Quantum X Mini-LED",
+        "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 200, "response_gtg_ms": 1.0,
+        "panel_family": "LCD", "panel_subtype": "ips_miniled", "is_miniled": True, "local_dimming_zones": 1152,
+        "panel_tech_label": "IPS Mini-LED (1152 zonas 200Hz)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 450, "sdr_min_nits": 40, "hdr_peak_nits": 1000, "hdr_10_nits": 900, "hdr_100_nits": 450,
+        "hdr_cert": "HDR1000 (1152 Zonas Mini-LED)", "abl_aggressiveness": "Nenhum",
+        "contrast_native": "~1100:1 / ~20000:1 c/ dimming", "contrast_ratio_num": 18000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 98.0, "gamut_adobe_rgb_pct": 92.0, "gamut_rec2020_pct": 72.0,
+        "color_depth_bits": "10-bit (8-bit + FRC)", "factory_calibrated": True, "delta_e_srgb_avg": 2.0, "delta_e_max": 4.0, "srgb_clamp_mode": True,
+        "calibration_notes": "Versão 200Hz mais barata do Quantum X mantendo 1152 zonas Mini-LED em painel IPS QHD.",
+        "motion_clarity_score": 8.1, "overshoot_level": "Baixo", "input_lag_native_ms": 3.8, "input_lag_60hz_ms": 8.4,
+        "vrr_support": True, "vrr_formats": "FreeSync + Adaptive-Sync (48–200Hz + LFC)", "vrr_min_hz": 48, "vrr_max_hz": 200, "lfc_support": True,
+        "vrr_flicker": "Mínimo", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RGB Stripe (IPS)", "text_fringing": "Nenhum (~109 PPI RGB)", "text_clarity_score": 8.4,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 8.0, "viewing_angle_notes": "Bons ângulos IPS.",
+        "panel_quality_score": 84, "build_quality_score": 8.0, "cooling_type": "Convencional LCD",
+        "qc_notes": "Custo-benefício Mini-LED 1152 zonas muito agressivo (~R$ 2.500 no lançamento BR).",
+        "burn_in_risk": "Nulo (LCD Mini-LED)", "burn_in_risk_score": 100,
+        "burn_in_history": "Zero risco de burn-in.",
+        "warranty_years": 1, "burn_in_warranty_years": 0,
+        "burn_in_protections": ["Imune a Burn-In (LCD)"],
+        "power_sdr_w": 38, "power_hdr_max_w": 110, "power_standby_w": 0.5,
+        "has_speakers": False, "speaker_watts": "Não possui", "speaker_quality_score": 0, "audio_notes": "Saída P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 6.0, "smart_os": "Não",
+        "extra_features": ["1152 Zonas Mini-LED", "QHD 200Hz IPS", "HDR1000", "Zero Burn-In"],
+        "reviews": [
+            {"source": "Pichau / BenchPromos", "status": "Lançamento BR", "rating_tier": "Mini-LED Nacional Custo-Benefício", "summary": "Mesmas 1152 zonas Mini-LED HDR1000 do Quantum X em versão QHD 200Hz bem mais em conta.", "url": _rtings_search_url("Pichau Quantum X 200Hz")},
+        ],
+    },
+    "SUPERFRAME_CYBER_OLED": {
+        "brand": "SuperFrame", "line": "Cyber OLED",
+        "screen_inches": 26.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 240, "response_gtg_ms": 0.03,
+        "panel_family": "OLED", "panel_subtype": "woled", "is_tandem": False,
+        "panel_tech_label": "OLED 240Hz (SuperFrame Cyber)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 250, "sdr_min_nits": 20, "hdr_peak_nits": 850, "hdr_10_nits": 440, "hdr_100_nits": 220,
+        "hdr_cert": "HDR10 / OLED", "abl_aggressiveness": "Moderado",
+        "contrast_native": "∞ (Pixel Auto-emissivo)", "contrast_ratio_num": 1000000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 98.5, "gamut_adobe_rgb_pct": 89.0, "gamut_rec2020_pct": 74.0,
+        "color_depth_bits": "10-bit", "factory_calibrated": False, "delta_e_srgb_avg": 2.1, "delta_e_max": 4.2, "srgb_clamp_mode": True,
+        "calibration_notes": "Monitor OLED marca própria da Terabyte (SFCFB-27240-QHD): entrega painel OLED 240Hz 0.03ms em faixa de entrada.",
+        "motion_clarity_score": 9.8, "overshoot_level": "Mínimo (~0%)", "input_lag_native_ms": 2.1, "input_lag_60hz_ms": 8.0,
+        "vrr_support": True, "vrr_formats": "FreeSync + G-Sync Compatible (48–240Hz)", "vrr_min_hz": 48, "vrr_max_hz": 240, "lfc_support": True,
+        "vrr_flicker": "Moderado", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RWBG WOLED", "text_fringing": "Moderado (~111 PPI)", "text_clarity_score": 6.8,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 9.2, "viewing_angle_notes": "Ângulos amplos OLED.",
+        "panel_quality_score": 85, "build_quality_score": 7.8, "cooling_type": "Dissipador Passivo",
+        "qc_notes": "Garantia nacional padrão Terabyte (1 ano vs 3 anos em marcas internacionais); excelente preço em promoções.",
+        "burn_in_risk": "Moderado (Garantia menor de 1 ano)", "burn_in_risk_score": 66,
+        "burn_in_history": "OLED white-label 27\" QHD 240Hz com célula de alta velocidade 0.03ms.",
+        "warranty_years": 1, "burn_in_warranty_years": 1,
+        "burn_in_protections": ["Pixel Refresh", "Screen Saver"],
+        "power_sdr_w": 36, "power_hdr_max_w": 75, "power_standby_w": 0.5,
+        "has_speakers": False, "speaker_watts": "Não possui", "speaker_quality_score": 0, "audio_notes": "Saída P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 6.1, "smart_os": "Não",
+        "extra_features": ["OLED 240Hz 0.03ms", "SuperFrame White-Label BR", "RGB Traseiro", "HDMI 2.1"],
+        "reviews": [
+            {"source": "Terabyte / BenchPromos", "status": "Ficha Oficial BR", "rating_tier": "OLED White-Label Entrada BR", "summary": "27\" QHD OLED 240Hz 0.03ms da linha própria Terabyte (~R$ 3.299–3.899).", "url": _rtings_search_url("OLED 27 QHD 240Hz")},
+        ],
+    },
+    "27GX790B": {
+        "brand": "LG", "line": "UltraGear OLED",
+        "screen_inches": 26.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 540, "dual_mode": "QHD 540Hz / HD 720Hz", "dual_mode_hz": 720,
+        "response_gtg_ms": 0.02, "panel_family": "OLED", "panel_subtype": "tandem_woled", "is_tandem": True,
+        "panel_tech_label": "Tandem WOLED Dual-Mode (540/720Hz)", "coating": "Matte Anti-Glare",
+        "sdr_peak_nits": 345, "sdr_min_nits": 20, "hdr_peak_nits": 1500, "hdr_10_nits": 790, "hdr_100_nits": 340,
+        "hdr_cert": "VESA DisplayHDR True Black 500", "abl_aggressiveness": "Leve-Moderado",
+        "contrast_native": "∞ (Pixel Auto-emissivo)", "contrast_ratio_num": 1000000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 99.5, "gamut_adobe_rgb_pct": 94.0, "gamut_rec2020_pct": 81.0,
+        "color_depth_bits": "10-bit", "factory_calibrated": True, "delta_e_srgb_avg": 1.4, "delta_e_max": 3.0, "srgb_clamp_mode": True,
+        "calibration_notes": "4ª Ger. Primary RGB Tandem WOLED da LG (não confundir com 27GX790A 480Hz MLA+) com Dual-Mode 540Hz QHD / 720Hz HD.",
+        "motion_clarity_score": 10.0, "overshoot_level": "Mínimo (~0%)", "input_lag_native_ms": 1.0, "input_lag_60hz_ms": 7.1,
+        "vrr_support": True, "vrr_formats": "FreeSync Premium Pro + G-Sync Compatible (48–540Hz)", "vrr_min_hz": 48, "vrr_max_hz": 540, "lfc_support": True,
+        "vrr_flicker": "Moderado", "bfi_strobing": "Não", "dsc_required": "DP 2.1 / HDMI 2.1",
+        "subpixel_layout": "RGWB Tandem WOLED (4ª Ger.)", "text_fringing": "Leve-Moderado (~111 PPI)", "text_clarity_score": 7.5,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Excelente (Matte Anti-Glare)",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 9.3, "viewing_angle_notes": "Ângulos amplos OLED.",
+        "panel_quality_score": 96, "build_quality_score": 9.0, "cooling_type": "Heatsink + LG OLED Care",
+        "qc_notes": "Sucessor Tandem do 27GX790A com True Black 500 e Dual-Mode 720Hz.",
+        "burn_in_risk": "Baixo (Tandem 4ª Ger.)", "burn_in_risk_score": 83,
+        "burn_in_history": "Arquitetura Primary RGB Tandem de 4ª geração suporta 540Hz com maior vida útil e brilho.",
+        "warranty_years": 2, "burn_in_warranty_years": 2,
+        "burn_in_protections": ["Pixel Cleaning", "Screen Move", "LG OLED Care"],
+        "power_sdr_w": 42, "power_hdr_max_w": 92, "power_standby_w": 0.5,
+        "has_speakers": False, "speaker_watts": "Não possui", "speaker_quality_score": 0, "audio_notes": "Saída P2 DTS Headphone:X.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 2.1", "usbc_pd_w": 0, "usb_hub_ports": 2,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 7.1, "smart_os": "Não",
+        "extra_features": ["4ª Ger. Tandem WOLED", "Dual-Mode QHD 540Hz / 720Hz", "True Black 500", "DisplayPort 2.1"],
+        "reviews": [
+            {"source": "LG / RTINGS Busca", "status": "Lançamento Oficial BR", "rating_tier": "Topo eSports Tandem 540Hz", "summary": "Painel 4ª Ger. Tandem WOLED QHD 540Hz com Dual-Mode HD 720Hz e DisplayHDR True Black 500.", "url": _rtings_search_url("LG 27GX790B")},
+        ],
+    },
+    "XIAOMI_GPRO27QI": {
+        "brand": "Xiaomi", "line": "G Pro Mini-LED",
+        "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 180, "response_gtg_ms": 1.0,
+        "panel_family": "LCD", "panel_subtype": "ips_miniled", "is_miniled": True, "local_dimming_zones": 1152,
+        "panel_tech_label": "IPS QD-Mini LED (1152 zonas HDR1000)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 420, "sdr_min_nits": 38, "hdr_peak_nits": 1000, "hdr_10_nits": 920, "hdr_100_nits": 480,
+        "hdr_cert": "VESA DisplayHDR 1000", "abl_aggressiveness": "Nenhum",
+        "contrast_native": "~1100:1 / ~22000:1 c/ dimming", "contrast_ratio_num": 20000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 99.0, "gamut_adobe_rgb_pct": 97.0, "gamut_rec2020_pct": 75.0,
+        "color_depth_bits": "10-bit (8-bit + FRC)", "factory_calibrated": True, "delta_e_srgb_avg": 1.6, "delta_e_max": 3.4, "srgb_clamp_mode": True,
+        "calibration_notes": "Famoso HDR1000 real com 1152 zonas Mini-LED e 99% DCI-P3 / 97% AdobeRGB.",
+        "motion_clarity_score": 8.0, "overshoot_level": "Leve-Moderado", "input_lag_native_ms": 4.2, "input_lag_60hz_ms": 8.9,
+        "vrr_support": True, "vrr_formats": "FreeSync (48–180Hz + LFC)", "vrr_min_hz": 48, "vrr_max_hz": 180, "lfc_support": True,
+        "vrr_flicker": "Leve", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RGB Stripe (IPS)", "text_fringing": "Nenhum (~109 PPI RGB)", "text_clarity_score": 8.4,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Bom",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 7.9, "viewing_angle_notes": "Bons ângulos IPS.",
+        "panel_quality_score": 86, "build_quality_score": 8.2, "cooling_type": "Convencional LCD",
+        "qc_notes": "Lotes iniciais tinham leve tint avermelhado em SDR que é resolvido atualizando firmware/perfil sRGB.",
+        "burn_in_risk": "Nulo (LCD Mini-LED)", "burn_in_risk_score": 100,
+        "burn_in_history": "Zero risco de burn-in.",
+        "warranty_years": 1, "burn_in_warranty_years": 0,
+        "burn_in_protections": ["Imune a Burn-In (LCD)"],
+        "power_sdr_w": 36, "power_hdr_max_w": 110, "power_standby_w": 0.5,
+        "has_speakers": False, "speaker_watts": "Não possui", "speaker_quality_score": 0, "audio_notes": "Saída P2.",
+        "hdmi_ports": "2x HDMI 2.0", "dp_ports": "2x DisplayPort 1.4", "usbc_pd_w": 0, "usb_hub_ports": 0,
+        "has_kvm": False, "has_pip_pbp": False, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "75x75 mm", "weight_kg": 6.8, "smart_os": "Não",
+        "extra_features": ["1152 Zonas Mini-LED", "DisplayHDR 1000", "99% P3 / 97% AdobeRGB", "Zero Burn-In"],
+        "reviews": [
+            {"source": "RTINGS (G Pro 27i)", "status": "Publicado", "rating_tier": "Melhor HDR Mini-LED Custo-Benefício", "summary": "1152 zonas QD-Mini LED com HDR1000 real por menos que rivais premium.", "url": "https://www.rtings.com/monitor/reviews/xiaomi/g-pro-27i"},
+        ],
+    },
+    "27QHD240": {
+        "brand": "Corsair", "line": "Xeneon OLED",
+        "screen_inches": 26.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p",
+        "aspect_ratio": "16:9", "curvature": "Plano", "refresh_hz": 240, "response_gtg_ms": 0.03,
+        "panel_family": "OLED", "panel_subtype": "woled", "is_tandem": False,
+        "panel_tech_label": "WOLED 240Hz (Garantia Zero Burn-In 3a)", "coating": "Matte Anti-Reflexo",
+        "sdr_peak_nits": 205, "sdr_min_nits": 18, "hdr_peak_nits": 820, "hdr_10_nits": 440, "hdr_100_nits": 200,
+        "hdr_cert": "HDR10 / OLED", "abl_aggressiveness": "Moderado",
+        "contrast_native": "∞ (Pixel Auto-emissivo)", "contrast_ratio_num": 1000000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 98.5, "gamut_adobe_rgb_pct": 90.0, "gamut_rec2020_pct": 74.0,
+        "color_depth_bits": "10-bit", "factory_calibrated": True, "delta_e_srgb_avg": 1.5, "delta_e_max": 3.2, "srgb_clamp_mode": True,
+        "calibration_notes": "Painel LG WOLED 240Hz com foco de garantia estendida Zero Burn-In de 3 anos Corsair e hub USB-C.",
+        "motion_clarity_score": 9.8, "overshoot_level": "Mínimo (~0%)", "input_lag_native_ms": 2.0, "input_lag_60hz_ms": 8.0,
+        "vrr_support": True, "vrr_formats": "FreeSync Premium + G-Sync Compatible (48–240Hz)", "vrr_min_hz": 48, "vrr_max_hz": 240, "lfc_support": True,
+        "vrr_flicker": "Moderado", "bfi_strobing": "Não", "dsc_required": "Não",
+        "subpixel_layout": "RWBG WOLED", "text_fringing": "Moderado (~111 PPI)", "text_clarity_score": 6.9,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Excelente (Matte)",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 9.3, "viewing_angle_notes": "Ângulos amplos OLED.",
+        "panel_quality_score": 88, "build_quality_score": 8.9, "cooling_type": "Dissipador Passivo Custom",
+        "qc_notes": "Brilho SDR mais conservador para priorizar longevidade; excelente construção e garantia Corsair Zero Burn-In.",
+        "burn_in_risk": "Baixo-Moderado (Garantia 3a Zero Burn-In)", "burn_in_risk_score": 78,
+        "burn_in_history": "Garantia dedicada Corsair de 3 anos contra Zero Dead Pixel e Zero Burn-In.",
+        "warranty_years": 3, "burn_in_warranty_years": 3,
+        "burn_in_protections": ["Orbit", "Image Retention Refresh", "Garantia Zero Burn-In 3a"],
+        "power_sdr_w": 34, "power_hdr_max_w": 75, "power_standby_w": 0.5,
+        "has_speakers": False, "speaker_watts": "Não possui", "speaker_quality_score": 0, "audio_notes": "Saída P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 15, "usb_hub_ports": 4,
+        "has_kvm": True, "has_pip_pbp": True, "has_height_adjust": True, "has_pivot": True, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 7.6, "smart_os": "Não",
+        "extra_features": ["Garantia 3a Zero Burn-In", "WOLED 240Hz", "2x HDMI 2.1", "Hub USB 4 Portas + KVM"],
+        "reviews": [
+            {"source": "RTINGS", "status": "Publicado", "rating_tier": "Garantia Zero Burn-In", "summary": "Movimento OLED instantâneo com construção robusta, 2x HDMI 2.1 e cobertura burn-in de 3 anos.", "url": "https://www.rtings.com/monitor/reviews/corsair/xeneon-27qhd240"},
+        ],
+    },
+    "34WQHD240": {
+        "brand": "Corsair", "line": "Xeneon QD-OLED",
+        "screen_inches": 34.0, "resolution_w": 3440, "resolution_h": 1440, "resolution_label": "UW 1440p",
+        "aspect_ratio": "21:9", "curvature": "1800R", "refresh_hz": 240, "response_gtg_ms": 0.03,
+        "panel_family": "OLED", "panel_subtype": "qd_oled", "is_tandem": False,
+        "panel_tech_label": "QD-OLED Ultrawide 240Hz", "coating": "Semi-Glossy Anti-Reflexo",
+        "sdr_peak_nits": 250, "sdr_min_nits": 18, "hdr_peak_nits": 1000, "hdr_10_nits": 465, "hdr_100_nits": 250,
+        "hdr_cert": "VESA DisplayHDR True Black 400", "abl_aggressiveness": "Moderado",
+        "contrast_native": "∞ (Quarto escuro)", "contrast_ratio_num": 1000000,
+        "gamut_srgb_pct": 100.0, "gamut_dci_p3_pct": 99.0, "gamut_adobe_rgb_pct": 94.0, "gamut_rec2020_pct": 80.0,
+        "color_depth_bits": "10-bit", "factory_calibrated": True, "delta_e_srgb_avg": 1.3, "delta_e_max": 2.9, "srgb_clamp_mode": True,
+        "calibration_notes": "Ultrawide QD-OLED 240Hz 1800R Corsair com USB-C 65W PD e garantia de 3 anos contra burn-in.",
+        "motion_clarity_score": 9.8, "overshoot_level": "Mínimo (~0%)", "input_lag_native_ms": 1.9, "input_lag_60hz_ms": 7.8,
+        "vrr_support": True, "vrr_formats": "FreeSync Premium + G-Sync Compatible (48–240Hz)", "vrr_min_hz": 48, "vrr_max_hz": 240, "lfc_support": True,
+        "vrr_flicker": "Moderado", "bfi_strobing": "Não", "dsc_required": "Opcional",
+        "subpixel_layout": "Triangular QD-OLED (2ª/3ª Ger.)", "text_fringing": "Moderado (~110 PPI)", "text_clarity_score": 7.0,
+        "flicker_free": True, "low_blue_light": True, "reflection_handling": "Regular sob luz direta",
+        "viewing_angle_h": 178, "viewing_angle_v": 178, "viewing_angle_score": 9.5, "viewing_angle_notes": "Ângulos amplos QD-OLED.",
+        "panel_quality_score": 92, "build_quality_score": 9.0, "cooling_type": "Dissipador Passivo Custom",
+        "qc_notes": "Excelente pacote ultrawide QD-OLED 240Hz com USB-C 65W e garantia 3 anos Corsair.",
+        "burn_in_risk": "Baixo-Moderado (Garantia 3a Zero Burn-In)", "burn_in_risk_score": 78,
+        "burn_in_history": "Painel Samsung QD-OLED 34\" 240Hz com garantia Zero Burn-In Corsair 3 anos.",
+        "warranty_years": 3, "burn_in_warranty_years": 3,
+        "burn_in_protections": ["Orbit", "Image Retention Refresh", "Garantia Zero Burn-In 3a"],
+        "power_sdr_w": 45, "power_hdr_max_w": 115, "power_standby_w": 0.5,
+        "has_speakers": False, "speaker_watts": "Não possui", "speaker_quality_score": 0, "audio_notes": "Saída P2.",
+        "hdmi_ports": "2x HDMI 2.1", "dp_ports": "1x DisplayPort 1.4", "usbc_pd_w": 65, "usb_hub_ports": 4,
+        "has_kvm": True, "has_pip_pbp": True, "has_height_adjust": True, "has_pivot": False, "has_swivel": True,
+        "vesa_mount": "100x100 mm", "weight_kg": 8.9, "smart_os": "Não",
+        "extra_features": ["QD-OLED Ultrawide 240Hz", "USB-C 65W PD", "KVM Integrado", "Garantia 3a Zero Burn-In"],
+        "reviews": [
+            {"source": "RTINGS / Corsair", "status": "Publicado", "rating_tier": "Ultrawide QD-OLED 240Hz", "summary": "34\" QD-OLED 240Hz 0.03ms com USB-C 65W PD e garantia 3 anos Zero Burn-In.", "url": _rtings_search_url("Corsair Xeneon 34WQHD240")},
+        ],
+    },
 }
 
 # Map canonical code patterns to MONITOR_CURATED_SPECS keys + canonical code normalization
 CANONICAL_CODE_RULES = [
     ("MO27Q28G", r"\bmo27q28g(?:r)?\b"),
+    ("MO34WQC36", r"\bmo34wqc36\b"),
     ("XG27AQWMG", r"\bxg27aqwmg\b"),
     ("PG27AQWP", r"\bpg27aqwp(?:-?[wg])?\b"),
     ("27GX700A", r"\b27gx700a(?:-?b)?\b"),
     ("39GX950B", r"\b39gx950[ab](?:-?b)?\b"),
     ("32GX850A", r"\b32gx850a(?:-?b)?\b"),
     ("45GX950A", r"\b45gx950a(?:-?b)?\b"),
-    ("27GX790A", r"\b27gx790[ab](?:-?b)?\b"),
+    ("27GX790B", r"\b27gx790b(?:-?b)?\b|540\s*hz\s*/\s*(?:hd\s*)?720\s*hz"),
+    ("27GX790A", r"\b27gx790a(?:-?b)?\b"),
     ("AW3225QF", r"\baw3225qf\b"),
     ("AW2725DF", r"\baw2725df\b"),
     ("AW2725Q", r"\baw2725q\b(?!f|df)"),
@@ -1981,6 +2509,7 @@ CANONICAL_CODE_RULES = [
     ("XG27ACS", r"\bxg27acs\b"),
     ("XL2546X", r"\bxl2546x\+?\b"),
     ("XL2566X", r"\bxl2566[xk]\+?|\bxl2566\b"),
+    ("XL2586X", r"\bxl2586x\+?\b"),
     ("CQ32G4E", r"\bcq32g4e\b"),
     ("27GS60F", r"\b27gs60f(?:-?b)?\b"),
     ("24G4P", r"\b24g4/?p\b|aoc[^\n]{0,25}\b24[^\n]{0,15}\bg4/p\b"),
@@ -1993,7 +2522,7 @@ CANONICAL_CODE_RULES = [
     ("ASUSTUF34WQHD", r"\bvg34wqml5a\b"),
     ("24G54", r"\b24g54\b"),
     ("57R94", r"\b57r94\b"),
-    ("HUSKY_OLED", r"\bhusky\s*boreal\s*oled\b"),
+    ("HUSKY_OLED", r"\bhusky\s*boreal\s*oled\b|\bhmg00727\b"),
     ("LU32J590", r"\b(?:lu32j590[a-z0-9]*|uj590)\b"),
     ("LS34C500", r"\bls34c500[a-z0-9]*\b|viewfinity\s*s5[^\n]{0,20}34\b"),
     ("G32QCA", r"\bg32qc(?:\s*-?\s*a)?\b"),
@@ -2020,6 +2549,64 @@ CANONICAL_CODE_RULES = [
     ("27U731SB", r"\b27u731sb\b"),
     ("GMX32C165Q", r"\bgmx32c165q\b"),
     ("S22E18", r"\bs22e-?18\b"),
+    # ASRock Phantom & Challenger series (place PG27QFT2A before PG27QFT1B!)
+    ("PG27QFT2A", r"\bpg27qft2a\b"),
+    ("PG27QFT1B", r"\bpg27qft1b\b|(?!.*curv)asrock\s*phantom[^\n]{0,20}27[^\n]{0,16}qhd[^\n]{0,16}180\s*hz"),
+    ("PG27Q15R2A", r"\bpg27q15r2a\b|asrock\s*phantom[^\n]{0,20}27[^\n]{0,16}curv[oa][^\n]{0,16}qhd"),
+    ("PG27FFX1B", r"\bpg27ffx[12][ab]\b|asrock\s*phantom[^\n]{0,20}27[^\n]{0,16}(?:fhd|full\s*hd)[^\n]{0,16}520\s*hz"),
+    ("PG27FRS1A", r"\bpg27frs1a\b|asrock\s*phantom[^\n]{0,20}27[^\n]{0,16}(?:fhd|full\s*hd)[^\n]{0,16}280\s*hz"),
+    ("PG27FFS1A", r"\bpg27ffs1a\b"),
+    ("PG27FFS2E", r"\bpg27ffs2e(?:-?w)?\b"),
+    ("PG27FFT1B", r"\bpg27fft1b\b|asrock\s*phantom[^\n]{0,20}27[^\n]{0,16}(?:fhd|full\s*hd)[^\n]{0,16}180\s*hz"),
+    ("PG25FFT", r"\bpg25fft\b|asrock\s*phantom[^\n]{0,20}25[^\n]{0,16}(?:fhd|full\s*hd)[^\n]{0,16}180\s*hz"),
+    ("PG32QFT", r"\bpg32qft\b"),
+    ("PG32QF2B", r"\bpg32qf2b\b|asrock[^\n]{0,20}phantom[^\n]{0,20}31[.,]5[^\n]{0,25}(?:2560|qhd)[^\n]{0,20}165\s*hz"),
+    ("PG34QRT3A", r"\bpg34qrt3a\b"),
+    ("CL27FFA", r"\bcl27ffa\b"),
+    ("CL27FFB", r"\bcl27ffb\b"),
+    ("PGO27QFS", r"\bpgo27qfs\b"),
+    ("PGO32UFS", r"\bpgo32ufs\b"),
+    # Pichau & Mancer & SuperFrame lines
+    ("CEPHEUS_P1_OLED", r"\bpg-?cfvp1oled\b|pichau\s*cepheus\s*p1\s*oled"),
+    ("QUANTUM_X_360", r"pichau\s*quantum(?:\s*x)?[^\n]{0,40}360\s*hz"),
+    ("QUANTUM_X_200", r"pichau\s*quantum\s*x[^\n]{0,40}200\s*hz"),
+    ("QUANTUM_180", r"\bpg-?qutm01\b|pichau\s*quantum[^\n]{0,40}(?:180\s*hz|miniled,\s*27\s*pol,\s*ips,\s*qhd)"),
+    ("ATHEN_V3H", r"pichau\s*athen\s*v3h"),
+    ("CEPHEUS_V4S", r"\bpg-?cfv4s\b|pichau\s*cepheus\s*v4s"),
+    ("PERSEUS_V2", r"pichau\s*perseus\s*v2"),
+    ("CENTAURI_PULSE27", r"pichau\s*centauri\s*pulse\s*27"),
+    ("SUPERFRAME_CYBER_OLED", r"\bsfcfb-?27240\b|superframe\s*cyber[^\n]{0,25}oled"),
+    ("SUPERFRAME_WING_4K", r"superframe\s*wing[^\n]{0,45}dual\s*mode"),
+    ("SUPERFRAME_WING_180", r"\bsfwgfb-?27180\b|superframe\s*wing[^\n]{0,50}(?:180\s*hz|miniled)"),
+    ("SUPERFRAME_ACE_27", r"superframe\s*ace[^\n]{0,20}27"),
+    ("SUPERFRAME_EPIC_27", r"superframe\s*epic[^\n]{0,20}27"),
+    ("SUPERFRAME_UW29", r"superframe[^\n]{0,20}29[^\n]{0,20}ultrawide"),
+    ("SUPERFRAME_VIEW_27", r"superframe\s*view|27\s*superframe\s*view|superframe[^\n]{0,20}27[^\n]{0,20}view"),
+    ("SUPERFRAME_PRECISION_24", r"superframe\s*precision"),
+    ("SUPERFRAME_VISION_24", r"superframe\s*vision"),
+    ("VALAK_Z3HS", r"mancer\s*valak\s*z3hs"),
+    ("VALAK_UZ3", r"mancer\s*valak\s*uz3"),
+    ("VALAK_ZX240H", r"\bmcr-?vzx240h\b|mancer\s*valak\s*zx240h"),
+    ("HORIZON_Z4PRO", r"\bmcr-?hz4pro27\b|mancer\s*horizon\s*z4\s*pro"),
+    ("HORIZON_ZX201", r"mancer\s*horizon\s*zx201"),
+    ("HORIZON_GT3", r"mancer\s*horizon\s*gt3"),
+    ("HORIZON_ZPRO", r"mancer\s*horizon\s*z\s*pro"),
+    ("HORIZON_Z3B", r"mancer\s*horizon\s*z3b"),
+    ("HORIZON_Z2", r"\bmcr-?hzn27\b|mancer\s*horizon\s*z2\b"),
+    # Xiaomi, Corsair, Dell Alienware & BenQ/MSI models on KaBuM/Zoom
+    ("XIAOMI_GPRO27QI", r"\bxiaomi\s*g\s*pro\s*27q?i\b"),
+    ("G34WQI", r"\bg34wqi\b|xiaomi[^\n]{0,30}(?:86[.,]4\s*cm[^\n]{0,25}180\s*hz|curv[oa][^\n]{0,25}34[^\n]{0,25}180\s*hz)"),
+    ("27QHD240", r"\bxeneon\s*27qhd240\b|\b27qhd240\b"),
+    ("34WQHD240", r"\bxeneon[^\n]{0,25}34[^\n]{0,20}240\s*hz|\b34wqhd240\b"),
+    ("315QHD165", r"\b315qhd165\b|corsair\s*xeneon\s*31[.,]5\s*qhd\s*165\s*hz"),
+    ("32UHD144A", r"\b32uhd144(?:-?a)?\b"),
+    ("HQ34C16", r"\bhq34c16\b|34[^\n]{0,12}curv[oa][^\n]{0,15}165\s*hz[^\n]{0,20}ultrawide[^\n]{0,20}\bhq\b"),
+    ("HQ32C180", r"\bhq32c180\b|hq\s*ultra[^\n]{0,15}32[^\n]{0,25}2560x1440[^\n]{0,15}180\s*hz"),
+    ("AW2525HM", r"\baw2525hm\b"),
+    ("AW2726DL", r"\baw2726dl\b"),
+    ("EX271Q", r"\bex271q(?:-?[a-z])?\b"),
+    ("MAG272PF", r"\bmag\s*272pf\b"),
+    ("MAG245F", r"\bmag\s*245f\b"),
 ]
 
 # Aliases mapping near-identical sub-models to curated baselines when not separately listed
@@ -2127,6 +2714,17 @@ VERIFIED_BASIC_SPECS = {
     "PA329CRV": {"screen_inches": 31.5, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 60, "panel_subtype": "ips", "usbc_pd_w": 96},
     "27U731SB": {"screen_inches": 27.0, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 60, "panel_subtype": "ips", "usbc_pd_w": 65},
     "GMX32C165Q": {"screen_inches": 31.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "aspect_ratio": "16:9", "curvature": "1500R", "refresh_hz": 165, "panel_subtype": "va"},
+    "XL2586X": {"screen_inches": 24.1, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 600, "panel_subtype": "tn", "panel_tech_label": "Fast TN (600Hz + DyAc 2)", "bfi_strobing": "DyAc 2", "response_gtg_ms": 0.4, "motion_clarity_score": 9.9, "overshoot_level": "Baixo"},
+    "G24I": {"screen_inches": 23.8, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 180, "panel_subtype": "fast_ips"},
+    "G34WQI": {"screen_inches": 34.0, "resolution_w": 3440, "resolution_h": 1440, "resolution_label": "UW 1440p", "aspect_ratio": "21:9", "curvature": "1500R", "refresh_hz": 180, "panel_subtype": "fast_va"},
+    "32UHD144A": {"screen_inches": 32.0, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 144, "panel_subtype": "fast_ips", "hdr_peak_nits": 600, "hdr_cert": "VESA DisplayHDR 600", "usbc_pd_w": 30},
+    "PG32QF2B": {"screen_inches": 31.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "refresh_hz": 165, "panel_subtype": "ips", "hdr_peak_nits": 400, "hdr_cert": "VESA DisplayHDR 400", "has_speakers": True, "speaker_watts": "2x 2W"},
+    "QUANTUM_180": {"brand": "Pichau", "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "refresh_hz": 180, "panel_subtype": "ips_miniled", "is_miniled": True, "local_dimming_zones": 576, "hdr_peak_nits": 1000, "hdr_cert": "VESA DisplayHDR 1000"},
+    "SUPERFRAME_WING_180": {"brand": "SuperFrame", "screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "refresh_hz": 180, "panel_subtype": "va_miniled", "is_miniled": True, "local_dimming_zones": 1152, "sdr_peak_nits": 400, "hdr_peak_nits": 1400, "hdr_cert": "HDR 1400"},
+    "SUPERFRAME_WING_4K": {"brand": "SuperFrame", "screen_inches": 27.0, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 160, "panel_subtype": "ips_miniled", "is_miniled": True, "local_dimming_zones": 1152, "sdr_peak_nits": 400, "hdr_peak_nits": 1400, "hdr_cert": "HDR 1400"},
+    "AG275QX": {"screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "refresh_hz": 165, "panel_subtype": "fast_ips", "hdr_peak_nits": 400, "hdr_cert": "VESA DisplayHDR 400"},
+    "24B35HM2": {"screen_inches": 23.8, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 100, "panel_subtype": "va"},
+    "LS24D300GALM": {"screen_inches": 24.0, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 100, "panel_subtype": "ips"},
 }
 
 
@@ -2178,15 +2776,19 @@ def fetch_zoom_12m_history(pid):
 
 
 def _extract_canonical_code(name, url=""):
-    txt = html.unescape(f"{name} {url}").lower()
+    clean_url = ""
+    if url and (url.startswith("/") or re.search(r"zoom\.com\.br|kabum\.com\.br|pichau\.com\.br|terabyteshop\.com\.br", url, re.I)):
+        clean_url = url
+    txt = html.unescape(f"{name} {clean_url}").lower()
     for code, pat in CANONICAL_CODE_RULES:
         if re.search(pat, txt, re.I):
             return code
-    # Generic SKU fallback (e.g. P2725QE, 25G3ZM, QG240Y, M27F, 221V8, LS24D300, etc.)
+    # Generic SKU fallback ONLY on product title (never on redirect/shortlink URLs)
+    name_low = html.unescape(str(name or "")).lower()
     for m in re.finditer(
         r"\b((?:aw|pg|xg|pa|vg|mpg|mag|meg|fo|mo|ag|cq|xl|qg|kg|ek|ka|cb|rl|sa|ls|se|pd|cz|go|xv|hq|gmx|gs|ed|hgmt|hmg|[supmgbvc])\d{2,4}[a-z0-9]{0,12}|"
         r"\d{2,3}[a-z]{1,3}\d{1,4}[a-z0-9]{0,8})\b",
-        txt,
+        name_low,
         re.I,
     ):
         cand = re.sub(r"[^A-Z0-9]", "", m.group(1).upper())
@@ -2200,7 +2802,11 @@ def _extract_canonical_code(name, url=""):
 
 def _clean_monitor_title(raw_name):
     txt = html.unescape(str(raw_name or "")).strip()
-    txt = re.sub(r"\s+", " ", txt)
+    txt = txt.replace('""', '"')
+    txt = re.sub(r"^\s*(?:[➡🆘⭐️🔥📣🇧🇷📍✅⚠️🚨💎🟣🎮📺🔴🟢🟣⚡🎁]+|#\w+\s*[-–—:]\s*)+", "", txt)
+    txt = re.sub(r"\s+(?:por|a\s+partir\s+de)\s*[-–—:]?\s*$", "", txt, flags=re.I)
+    txt = re.sub(r"\s*[-–—:]\s*$", "", txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
     # Fix duplicated Alienware/Lenovo strings from Zoom catalog (even with slight punctuation diffs)
     half = len(txt) // 2
     if len(txt) > 36 and txt[:half].strip().lower() == txt[half:].strip().lower():
@@ -2219,19 +2825,34 @@ def _clean_monitor_title(raw_name):
     return txt[:135]
 
 
+BRAND_CANON = {
+    "asus": "ASUS", "aoc": "AOC", "asrock": "ASRock", "msi": "MSI", "lg": "LG",
+    "hp": "HP", "tcl": "TCL", "concordia": "Concórdia", "concórdia": "Concórdia",
+    "superframe": "SuperFrame", "kbm": "KBM!", "kbm!": "KBM!", "kbm! gaming": "KBM!",
+    "kabum": "KBM!", "kabum!": "KBM!", "redragon": "Redragon", "gamemax": "GameMax",
+    "viewsonic": "ViewSonic", "benq": "BenQ", "zowie": "BenQ", "pichau": "Pichau", "pichau gaming": "Pichau",
+    "mancer": "Mancer", "husky": "Husky", "duex": "Duex", "xiaomi": "Xiaomi",
+    "corsair": "Corsair", "dell": "Dell", "acer": "Acer", "samsung": "Samsung",
+    "gigabyte": "Gigabyte", "philips": "Philips", "alienware": "Alienware",
+    "cooler master": "Cooler Master", "aitek": "Aitek", "lenovo": "Lenovo",
+    "ktc": "KTC", "ninja": "Ninja", "target": "Target",
+}
+
+
 def _detect_brand(name, attrs=None, manufacturer_name=""):
-    if manufacturer_name:
-        mf = html.unescape(manufacturer_name).strip()
-        if mf and mf.lower() not in ("outros", "generico"):
-            return mf
-    if attrs and attrs.get("Marca"):
-        b = str(attrs["Marca"][0]).strip()
-        if b:
-            return b
     low = name.lower()
+    # Trust explicit brand in product title before KaBuM marketplace manufacturer field (often noisy/swapped)
     for label, pat in MONITOR_KNOWN_BRANDS:
         if re.search(pat, low, re.I):
             return label
+    if manufacturer_name:
+        mf = html.unescape(manufacturer_name).strip()
+        if mf and mf.lower() not in ("outros", "generico", "genérico"):
+            return BRAND_CANON.get(mf.lower(), mf)
+    if attrs and attrs.get("Marca"):
+        b = str(attrs["Marca"][0]).strip()
+        if b:
+            return BRAND_CANON.get(b.lower(), b)
     return "Monitor BR"
 
 
@@ -2298,6 +2919,12 @@ def _parse_resolution_and_size(text, attrs=None):
             if 19.0 <= v <= 60.0:
                 inches = v
     if not inches:
+        m_cm = re.search(r"\b(\d{2,3}(?:[.,]\d)?)\s*cm\b", low)
+        if m_cm:
+            cm_val = float(m_cm.group(1).replace(",", "."))
+            if 50.0 <= cm_val <= 145.0:
+                inches = round(cm_val / 2.54, 1)
+    if not inches:
         m_24 = re.search(r"\b(21[.,]5|23[.,]8|24[.,]5|24|26[.,]5|27|31[.,]5|32|34|39|42|44[.,]5|45|49|57)\b(?![a-z0-9])", low)
         inches = float(m_24.group(1).replace(",", ".")) if m_24 else 27.0
 
@@ -2330,7 +2957,7 @@ def _parse_resolution_and_size(text, attrs=None):
     return round(inches, 1), rw, rh, r_label, aspect, ppi
 
 
-def _parse_hz_and_curve(text, attrs=None):
+def _parse_hz_and_curve(text, attrs=None, url=""):
     attr_txt = json.dumps(attrs or {}, ensure_ascii=False)
     combo = f"{text} {attr_txt}".lower()
     hz_vals = [int(x) for x in re.findall(r"\b([6-9]\d|[1-7]\d{2})\s*hz\b", combo)]
@@ -2338,6 +2965,8 @@ def _parse_hz_and_curve(text, attrs=None):
         m = re.search(r"(\d{2,3})", str(attrs["Frequência"][0]))
         if m:
             hz_vals.append(int(m.group(1)))
+    if not hz_vals and url and ("zoom.com.br/monitor/" in url or "kabum.com.br/produto/" in url):
+        hz_vals.extend(int(x) for x in re.findall(r"(?:^|[^0-9])([6-9]\d|[1-7]\d{2})hz(?:[^a-z0-9]|$)", url.lower()))
     hz = max([v for v in hz_vals if 60 <= v <= 720], default=75)
 
     # Dual mode detection
@@ -2681,7 +3310,7 @@ def enrich_monitor(raw):
 
     brand = (cur and cur.get("brand")) or _detect_brand(name, attrs=attrs, manufacturer_name=raw.get("manufacturer") or "")
     inches, rw, rh, res_lbl, aspect, ppi = _parse_resolution_and_size(name, attrs=attrs)
-    hz, dual_mode, dual_hz, curve = _parse_hz_and_curve(name, attrs=attrs)
+    hz, dual_mode, dual_hz, curve = _parse_hz_and_curve(name, attrs=attrs, url=raw.get("offer_url") or "")
     p_fam, p_sub, is_tandem, is_miniled = _infer_panel_from_text(name, brand=brand)
 
     if cur:
@@ -2689,6 +3318,7 @@ def enrich_monitor(raw):
         prof = dict(cur)
         if c_code in CURATED_ALIAS_OVERRIDES:
             prof.update(CURATED_ALIAS_OVERRIDES[c_code])
+            brand = prof.get("brand") or brand
         inches = prof.get("screen_inches", inches)
         rw = prof.get("resolution_w", rw)
         rh = prof.get("resolution_h", rh)
@@ -2721,6 +3351,10 @@ def enrich_monitor(raw):
                 p_fam = "OLED"
             else:
                 p_fam = "LCD"
+        if not v_ov and not attrs and hz == 75 and not re.search(r"\b75\s*hz\b", low):
+            prev_hz = int(raw.get("_prev_refresh_hz") or 0)
+            if 60 <= prev_hz <= 720 and prev_hz != 75:
+                hz = prev_hz
         prof = _baseline_profile_for_panel(p_fam, p_sub, hz, inches, rw, rh, ppi, is_miniled, is_tandem, low, attrs)
         if v_ov:
             prof.update(v_ov)
@@ -2923,19 +3557,29 @@ def _is_valid_monitor_listing(name, price_f, url=""):
 def fetch_zoom_monitor_hits():
     def _fetch_shelf(path):
         url = ZOOM_BASE_URL + path
-        req = urllib.request.Request(url, headers=SCRAPER_HEADERS)
-        try:
-            html_str = urllib.request.urlopen(req, timeout=12).read().decode("utf-8", errors="ignore")
-            m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_str, re.S)
-            if not m:
+        for attempt in range(3):
+            req = urllib.request.Request(url, headers=SCRAPER_HEADERS)
+            try:
+                html_str = urllib.request.urlopen(req, timeout=12).read().decode("utf-8", errors="ignore")
+                m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_str, re.S)
+                if not m:
+                    return []
+                redux = json.loads(m.group(1)).get("props", {}).get("initialReduxState", {})
+                hits_obj = redux.get("hits", {})
+                return hits_obj.get("hits") or hits_obj.get("results") or []
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(1.0 * (attempt + 1))
+                    continue
                 return []
-            redux = json.loads(m.group(1)).get("props", {}).get("initialReduxState", {})
-            hits_obj = redux.get("hits", {})
-            return hits_obj.get("hits") or hits_obj.get("results") or []
-        except Exception:
-            return []
+            except Exception:
+                if attempt < 2:
+                    time.sleep(1.0 * (attempt + 1))
+                    continue
+                return []
+        return []
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
         all_lists = list(ex.map(_fetch_shelf, ZOOM_MONITOR_SHELVES))
 
     out = []
@@ -3052,31 +3696,41 @@ def _fetch_zoom_detail_and_history(cand):
     ph_days = []
 
     if url and "zoom.com.br/monitor/" in url:
-        try:
-            html_str = urllib.request.urlopen(urllib.request.Request(url, headers=SCRAPER_HEADERS), timeout=10).read().decode("utf-8", errors="ignore")
-            m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_str, re.S)
-            if m:
-                d = json.loads(m.group(1))
-                props = d.get("props", {})
-                redux = props.get("initialReduxState", {})
-                if not pid:
-                    pid = str(props.get("pageProps", {}).get("page", {}).get("productID") or "")
-                prod_root = redux.get("products", {}).get("product", {}) or {}
-                attrs = _flatten_zoom_attributes(prod_root.get("attributes"))
-                best_offer = redux.get("offers", {}).get("bestOffer") or {}
-                if best_offer.get("sellerName") and not cand.get("prefer_kabum_offer"):
-                    store_name = best_offer["sellerName"]
-                if best_offer.get("numParcels") and not cand.get("prefer_kabum_offer"):
-                    num_parcels = int(best_offer["numParcels"])
-                if best_offer.get("totalParceledValue") and not cand.get("prefer_kabum_offer"):
-                    total_parc = float(best_offer["totalParceledValue"])
-                if not img_url and prod_root.get("images"):
-                    img_url = prod_root["images"][0]
-                ph_map = redux.get("priceHistory", {}).get("priceHistory", {})
-                ph_entry = ph_map.get(pid) or (list(ph_map.values())[0] if ph_map else {})
-                ph_days = ph_entry.get("days") or []
-        except Exception:
-            pass
+        for attempt in range(3):
+            try:
+                html_str = urllib.request.urlopen(urllib.request.Request(url, headers=SCRAPER_HEADERS), timeout=12).read().decode("utf-8", errors="ignore")
+                m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_str, re.S)
+                if m:
+                    d = json.loads(m.group(1))
+                    props = d.get("props", {})
+                    redux = props.get("initialReduxState", {})
+                    if not pid:
+                        pid = str(props.get("pageProps", {}).get("page", {}).get("productID") or "")
+                    prod_root = redux.get("products", {}).get("product", {}) or {}
+                    attrs = _flatten_zoom_attributes(prod_root.get("attributes"))
+                    best_offer = redux.get("offers", {}).get("bestOffer") or {}
+                    if best_offer.get("sellerName") and not cand.get("prefer_kabum_offer"):
+                        store_name = best_offer["sellerName"]
+                    if best_offer.get("numParcels") and not cand.get("prefer_kabum_offer"):
+                        num_parcels = int(best_offer["numParcels"])
+                    if best_offer.get("totalParceledValue") and not cand.get("prefer_kabum_offer"):
+                        total_parc = float(best_offer["totalParceledValue"])
+                    if not img_url and prod_root.get("images"):
+                        img_url = prod_root["images"][0]
+                    ph_map = redux.get("priceHistory", {}).get("priceHistory", {})
+                    ph_entry = ph_map.get(pid) or (list(ph_map.values())[0] if ph_map else {})
+                    ph_days = ph_entry.get("days") or []
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(1.0 * (attempt + 1))
+                    continue
+                break
+            except Exception:
+                if attempt < 2:
+                    time.sleep(1.0 * (attempt + 1))
+                    continue
+                break
 
     ph_12m = fetch_zoom_12m_history(pid) if pid else []
     cand["zoom_product_id"] = pid
@@ -3089,9 +3743,170 @@ def _fetch_zoom_detail_and_history(cand):
     return cand
 
 
-def _merge_monitor_candidates(zoom_hits, kabum_hits, existing_monitors=None):
+TELEGRAM_MONITOR_CHANNELS = [
+    "benchpromos",
+    "ofertasadrenaline",
+    "peperaiohardware",
+    "iskandarsouza",
+    "nerdofertas",
+]
+
+TELEGRAM_MONITOR_QUERIES = [
+    "monitor pichau",
+    "monitor mancer",
+    "monitor superframe",
+    "pgo27qfs",
+    "pgo32ufs",
+    "superframe cyber",
+    "cepheus oled",
+    "27gx790b",
+    "xiaomi g pro",
+    "corsair xeneon",
+    "pg27qft1b",
+    "pg27qft2a",
+    "quantum x",
+    "athen v3h",
+]
+
+
+def _parse_brl_price_from_tg(text):
+    for m in re.finditer(r"r\$\s*([\d.]{2,7}(?:,\d{1,2})?)", text, re.I):
+        prefix = text[max(0, m.start() - 24):m.start()].lower()
+        if re.search(r"(?:\d{1,2}\s*x\s*(?:de\s*)?|cupom\s*(?:de\s*)?|desconto\s*(?:de\s*)?|off\s*)$", prefix):
+            continue
+        raw = m.group(1).strip(".")
+        if "," in raw:
+            val_str = raw.replace(".", "").replace(",", ".")
+        elif raw.count(".") == 1 and len(raw.split(".")[1]) == 3:
+            val_str = raw.replace(".", "")
+        elif raw.count(".") >= 2:
+            val_str = raw.replace(".", "")
+        else:
+            val_str = raw
+        try:
+            pr = float(val_str)
+            if 380.0 <= pr <= 25000.0:
+                return round(pr, 2)
+        except ValueError:
+            continue
+    return 0.0
+
+
+def fetch_telegram_monitor_hits():
+    """Fetch public Telegram BR promo references for stores blocked by Cloudflare (Pichau/Terabyte/white-label)."""
+    tasks = [(ch, q) for ch in TELEGRAM_MONITOR_CHANNELS for q in TELEGRAM_MONITOR_QUERIES]
+    today_dt = datetime.now()
+
+    def _fetch_one(arg):
+        ch, q = arg
+        url = f"https://t.me/s/{ch}?q={urllib.parse.quote_plus(q)}"
+        req = urllib.request.Request(url, headers=SCRAPER_HEADERS)
+        try:
+            html_str = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", errors="ignore")
+        except Exception:
+            return []
+        blocks = re.split(r'data-post="', html_str)[1:]
+        items = []
+        for blk in blocks:
+            pid = blk.split('"', 1)[0]
+            m_dt = re.search(r'datetime="(\d{4}-\d{2}-\d{2})', blk)
+            if not m_dt:
+                continue
+            seen_date = m_dt.group(1)
+            try:
+                age_days = (today_dt - datetime.strptime(seen_date, "%Y-%m-%d")).days
+            except ValueError:
+                continue
+            if age_days < -1 or age_days > 480:
+                continue
+
+            m_msg = re.search(r'class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', blk, re.S)
+            if not m_msg:
+                continue
+            raw_html = re.sub(r"<br\s*/?>", "\n", m_msg.group(1), flags=re.I)
+            links = [
+                html.unescape(u) for u in re.findall(r'href="(https?://[^"]+)"', raw_html)
+                if not re.search(r"t\.me/|whatsapp\.com|instagram\.com|youtube\.com", u, re.I)
+            ]
+            body = html.unescape(re.sub(r"<[^>]+>", " ", raw_html))
+            body = re.sub(r"[ \t]+", " ", body)
+            body = re.sub(r"\n{2,}", "\n", body).strip()
+            low_body = body.lower()
+
+            if "lista de op" in low_body or re.search(r"cupom\s+para\s+toda", low_body):
+                continue
+
+            # Title sits before the price / CTA markers
+            head = re.split(
+                r"(?:\br\$\s*\d|💰|💵|💸|\bcompre\s+aqui\b|\blink\s*(?:do\s*produto)?\b|#an[úu]ncio|\n)",
+                body,
+                maxsplit=1,
+                flags=re.I,
+            )[0]
+            head = re.sub(r"[➡️➡🆘⭐⭐️🔥📣🇧🇷📍✅⚠️🚨💎🟣🎮📺]+", " ", head)
+            head = re.sub(r"^\s*(?:lan[çc]amento!?|baixou!?|pre[çc]o!?|oferta!?|#\w+)\s*[:\-–]*\s*", "", head, flags=re.I)
+            clean_title = _clean_monitor_title(head)
+            if len(clean_title) < 14 or "monitor" not in clean_title.lower():
+                continue
+
+            pr = _parse_brl_price_from_tg(body[:400])
+            if not pr or not _is_valid_monitor_listing(clean_title, pr, ""):
+                continue
+            if EXCLUDE_NON_MONITOR_RE.search(body[:220]) or TINY_MONITOR_RE.search(body[:220]):
+                continue
+
+            code = _extract_canonical_code(f"{clean_title} {body[:160]}", links[0] if links else "")
+            has_target_brand = bool(re.search(r"\b(?:pichau|mancer|superframe)\b", clean_title, re.I))
+            has_sz_hz = bool(re.search(r"\b(?:2[1-9]|[3-4]\d)\s*(?:\"|''|pol)", clean_title, re.I) and re.search(r"\b\d{2,3}\s*hz\b", clean_title, re.I))
+            if not code and not (has_target_brand and has_sz_hz):
+                continue
+
+            is_special = (code in MONITOR_CURATED_SPECS) or bool(re.search(r"\b(?:oled|mini-?\s*led)\b", clean_title, re.I))
+            if age_days > (480 if is_special else 240):
+                continue
+
+            probe_store = f"{clean_title} {links[0] if links else ''} {body[:200]}".lower()
+            if "pichau" in probe_store or "mancer" in probe_store:
+                st_lbl = "Pichau"
+            elif "superframe" in probe_store or "terabyte" in probe_store:
+                st_lbl = "Terabyte"
+            elif "husky" in probe_store or "kbm" in probe_store or "kabum" in probe_store:
+                st_lbl = "KaBuM!"
+            else:
+                st_lbl = "Promo BR"
+
+            items.append({
+                "source": "telegram_ref",
+                "seen_date": seen_date,
+                "name": clean_title,
+                "price_brl": pr,
+                "regular_price_brl": pr,
+                "offer_url": links[0] if links else f"https://t.me/{pid}",
+                "image_url": "",
+                "store_name": f"{st_lbl} (ref. {seen_date[5:7]}/{seen_date[:4]})",
+                "manufacturer": "",
+                "is_product_page": False,
+                "model_code": code,
+            })
+        return items
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        batches = list(ex.map(_fetch_one, tasks))
+
+    # Deduplicate same (model_code/name, seen_date), keeping lowest valid price per day
+    by_day = {}
+    for batch in batches:
+        for it in batch:
+            k_id = it["model_code"] or re.sub(r"[^a-z0-9]+", "", it["name"].lower())[:38]
+            k = (k_id, it["seen_date"])
+            if k not in by_day or it["price_brl"] < by_day[k]["price_brl"]:
+                by_day[k] = it
+    return list(by_day.values())
+
+
+def _merge_monitor_candidates(zoom_hits, kabum_hits, existing_monitors=None, tg_hits=None):
     groups = {}
-    all_raw = zoom_hits + kabum_hits
+    all_raw = zoom_hits + kabum_hits + (tg_hits or [])
     for h in all_raw:
         code = h.get("model_code") or ""
         if code:
@@ -3103,25 +3918,45 @@ def _merge_monitor_candidates(zoom_hits, kabum_hits, existing_monitors=None):
 
     prev_hist_map = {}
     prev_code_hist = {}
+    prev_hz_map = {}
+    prev_code_hz = {}
     for pm in (existing_monitors or []):
         if pm.get("history"):
             if pm.get("slug"):
                 prev_hist_map[pm["slug"]] = pm["history"]
             if pm.get("model_code"):
                 prev_code_hist[pm["model_code"]] = pm["history"]
+        try:
+            phz = int(pm.get("refresh_hz") or 0)
+        except (TypeError, ValueError):
+            phz = 0
+        if 60 <= phz <= 720:
+            if pm.get("slug"):
+                prev_hz_map[pm["slug"]] = phz
+            if pm.get("model_code"):
+                prev_code_hz[pm["model_code"]] = phz
 
     merged = []
     for gkey, items in groups.items():
-        # Filter outlier overpriced third-party listings when >1 listing exists
-        prices = sorted(it["price_brl"] for it in items if it.get("price_brl", 0) > 0)
-        if not prices:
+        live_items = [it for it in items if it.get("source") != "telegram_ref"]
+        tg_items = [it for it in items if it.get("source") == "telegram_ref"]
+        if live_items:
+            prices = sorted(it["price_brl"] for it in live_items if it.get("price_brl", 0) > 0)
+            if not prices:
+                continue
+            low_p = prices[0]
+            sane = [it for it in live_items if it["price_brl"] <= low_p * 2.1]
+            best = sorted(sane or live_items, key=lambda x: (x["price_brl"], 0 if x["source"] == "zoom" else 1))[0]
+        elif tg_items:
+            best = sorted(tg_items, key=lambda x: x.get("seen_date") or "", reverse=True)[0]
+            latest_dt = best.get("seen_date") or ""
+            same_day = [it for it in tg_items if it.get("seen_date") == latest_dt]
+            best = sorted(same_day, key=lambda x: x["price_brl"])[0]
+        else:
             continue
-        low_p = prices[0]
-        sane = [it for it in items if it["price_brl"] <= low_p * 2.1]
-        best = sorted(sane or items, key=lambda x: (x["price_brl"], 0 if x["source"] == "zoom" else 1))[0]
 
-        zoom_match = next((x for x in items if x.get("zoom_product_id")), None)
-        kb_match = next((x for x in items if x.get("kabum_code")), None)
+        zoom_match = next((x for x in live_items if x.get("zoom_product_id")), None)
+        kb_match = next((x for x in live_items if x.get("kabum_code")), None)
 
         cand = dict(best)
         cand["prefer_kabum_offer"] = best["source"] == "kabum"
@@ -3134,53 +3969,66 @@ def _merge_monitor_candidates(zoom_hits, kabum_hits, existing_monitors=None):
             cand["source"] = "zoom+kabum"
         if kb_match and not cand.get("kabum_code"):
             cand["kabum_code"] = kb_match["kabum_code"]
+        cand["_tg_hist_rows"] = [
+            {"date": it["seen_date"], "price": it["price_brl"], "store": it.get("store_name") or "Promo BR"}
+            for it in tg_items if it.get("seen_date")
+        ]
 
-        # Clean slug (prevent double monitor-monitor- prefix & guarantee uniqueness)
+        # Clean slug (ASCII accent-folded, prevent double monitor-monitor- prefix)
         code = cand.get("model_code") or ""
         brand_probe = _detect_brand(cand["name"], manufacturer_name=cand.get("manufacturer") or "")
         if code:
             slug_raw = f"monitor-{brand_probe}-{code}"
         else:
             slug_raw = cand.get("zoom_slug") or f"monitor-{cand['name'][:52]}"
-        clean_slug = re.sub(r"[^a-z0-9]+", "-", slug_raw.lower()).strip("-")
+        slug_ascii = unicodedata.normalize("NFKD", slug_raw).encode("ascii", "ignore").decode("ascii").lower()
+        clean_slug = re.sub(r"[^a-z0-9]+", "-", slug_ascii).strip("-")
         clean_slug = re.sub(r"^(?:monitor-)+", "monitor-", clean_slug)
         if not clean_slug.startswith("monitor-"):
             clean_slug = f"monitor-{clean_slug}"
         cand["slug"] = clean_slug[:72].rstrip("-")
         cand["_prev_history"] = prev_hist_map.get(cand["slug"]) or (prev_code_hist.get(code) if code else None) or []
+        cand["_prev_refresh_hz"] = int(prev_hz_map.get(cand["slug"]) or (prev_code_hz.get(code) if code else 0) or 0)
         merged.append(cand)
 
-    # Prioritize curated, OLED, Mini-LED, QHD/4K/UW, Zoom-with-history, and popular brands up to 140
+    # Prioritize curated, OLED, Mini-LED, live store listings, high-Hz/brand models up to 300
     def _rank_key(c):
         code = c.get("model_code") or ""
-        is_cur = code in MONITOR_CURATED_SPECS or code in CURATED_FALLBACK_ALIAS
+        is_cur = code in MONITOR_CURATED_SPECS or code in CURATED_FALLBACK_ALIAS or code in VERIFIED_BASIC_SPECS
         nm = c["name"].lower()
         is_ol = "oled" in nm
         is_ml = bool(re.search(r"mini-?\s*led", nm))
+        is_live = c.get("source") != "telegram_ref"
         has_zoom_pid = bool(c.get("zoom_product_id"))
-        known_b = _detect_brand(c["name"], manufacturer_name=c.get("manufacturer") or "") != "Monitor BR"
+        b_lbl = _detect_brand(c["name"], manufacturer_name=c.get("manufacturer") or "")
+        is_priority = b_lbl in ("Pichau", "Mancer", "SuperFrame", "ASRock") or bool(re.search(r"\b(?:1[468]0|2[0458]0|3[016]0|4[08]0|5[024]0|600)\s*hz|qhd|wqhd|4k|uhd|5k2k\b", nm))
+        known_b = b_lbl != "Monitor BR"
         return (
             0 if is_cur else 1,
             0 if is_ol else (1 if is_ml else 2),
+            0 if is_live else 1,
             0 if has_zoom_pid else 1,
+            0 if is_priority else 1,
             0 if known_b else 1,
             -c["price_brl"],
         )
 
     merged.sort(key=_rank_key)
-    return merged[:140]
+    return merged[:300]
 
 
 def build_monitors_catalog(existing_monitors=None):
-    print("Fetching live Brazilian monitor catalog from Zoom BR & Kabum BR...")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+    print("Fetching live Brazilian monitor catalog from Zoom BR, Kabum BR & Telegram Refs...")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
         f_zoom = ex.submit(fetch_zoom_monitor_hits)
         f_kb = ex.submit(fetch_kabum_monitor_hits)
+        f_tg = ex.submit(fetch_telegram_monitor_hits)
         zoom_hits = f_zoom.result()
         kabum_hits = f_kb.result()
+        tg_hits = f_tg.result()
 
-    print(f"Fetched {len(zoom_hits)} Zoom monitor listings and {len(kabum_hits)} Kabum monitor listings.")
-    candidates = _merge_monitor_candidates(zoom_hits, kabum_hits, existing_monitors=existing_monitors)
+    print(f"Fetched {len(zoom_hits)} Zoom, {len(kabum_hits)} Kabum & {len(tg_hits)} Telegram ref monitor listings.")
+    candidates = _merge_monitor_candidates(zoom_hits, kabum_hits, existing_monitors=existing_monitors, tg_hits=tg_hits)
     print(f"Deduplicated into {len(candidates)} unique monitor models. Fetching 12-month histories & details...")
 
     # Temporarily point detail URL if zoom hist URL comes from paired zoom listing
@@ -3213,6 +4061,16 @@ def build_monitors_catalog(existing_monitors=None):
                 pv = 0.0
             if d_str and pv >= floor_valid:
                 hist_by_date[d_str] = {"date": d_str, "price": round(pv, 2), "store": h.get("store") or "zoom"}
+        for h in (fetch_cand.get("_tg_hist_rows") or []):
+            d_str = str(h.get("date") or "")[:10]
+            try:
+                pv = float(h.get("price") or 0)
+            except (TypeError, ValueError):
+                pv = 0.0
+            if d_str and pv >= floor_valid:
+                cur_pt = hist_by_date.get(d_str)
+                if not cur_pt or pv < cur_pt["price"]:
+                    hist_by_date[d_str] = {"date": d_str, "price": round(pv, 2), "store": h.get("store") or "Promo BR"}
         for h in (fetch_cand.get("_raw_hist_rows") or []):
             d_str = str(h.get("date") or "")[:10]
             try:
@@ -3223,7 +4081,7 @@ def build_monitors_catalog(existing_monitors=None):
                 hist_by_date[d_str] = {"date": d_str, "price": round(pv, 2), "store": "zoom"}
 
         today_str = datetime.now().strftime("%Y-%m-%d")
-        if price_brl >= floor_valid:
+        if fetch_cand.get("source") != "telegram_ref" and price_brl >= floor_valid:
             cur_pt = hist_by_date.get(today_str)
             if not cur_pt or price_brl < cur_pt["price"]:
                 hist_by_date[today_str] = {"date": today_str, "price": round(price_brl, 2), "store": fetch_cand.get("store_name") or "Loja BR"}
@@ -3231,10 +4089,25 @@ def build_monitors_catalog(existing_monitors=None):
         fetch_cand["history"] = sorted(hist_by_date.values(), key=lambda x: x["date"])[-600:]
         return enrich_monitor(fetch_cand)
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
         monitors = [m for m in ex.map(_worker, candidates) if m and m.get("price_brl", 0) >= 380]
 
-    # Ensure unique slugs across final output (disambiguate distinct models if truncated slug collides)
+    # Ensure unique model_code & slugs across final output (disambiguate distinct models if truncated slug collides)
+    by_code_seen = {}
+    deduped_monitors = []
+    for m in monitors:
+        mc = m.get("model_code") or ""
+        if mc:
+            if mc in by_code_seen:
+                prev = by_code_seen[mc]
+                if m["price_brl"] < prev["price_brl"]:
+                    by_code_seen[mc] = m
+                continue
+            by_code_seen[mc] = m
+        else:
+            deduped_monitors.append(m)
+    monitors = list(by_code_seen.values()) + deduped_monitors
+
     by_slug = {}
     for m in monitors:
         sl = m["slug"]
