@@ -351,9 +351,13 @@ function enrichMonitorsWithContextualMetrics(profileOverride = null) {
     const hz = Number(m.refresh_hz || 60);
     const dualHz = Number(m.dual_mode_hz || 0);
     const effHz = Math.max(hz, dualHz * 0.85);
-    const gtg = Number(m.response_gtg_ms || (m.is_oled ? 0.03 : 4));
+    const gtg = m.is_oled ? 0.03 : Number(m.response_gtg_ms || 4);
     const motionPts = Number(m.motion_clarity_score || 6);
     const lagMs = Number(m.input_lag_native_ms || 6);
+    const ghostEval = typeof evaluateMonitorGhosting === 'function' ? evaluateMonitorGhosting(m, effHz, effHz, 'mixed') : null;
+    m._ghosting = ghostEval;
+    const flickerTxt = String(m.vrr_flicker || '');
+    const flickerPenalty = /moderado/i.test(flickerTxt) && !/leve-moderado/i.test(flickerTxt) ? 2 : (/leve-moderado/i.test(flickerTxt) ? 1 : 0);
     const sMotion = Math.max(15, Math.min(100,
       motionPts * 5.8 +
       (Math.log2(Math.max(60, effHz) / 60) * 11.5) +
@@ -361,7 +365,9 @@ function enrichMonitorsWithContextualMetrics(profileOverride = null) {
       (m.lfc_support ? 4 : 0) +
       (m.bfi_strobing && !/^não/i.test(String(m.bfi_strobing)) ? 5 : 0) +
       Math.max(0, 8 - gtg * 1.2) -
-      Math.max(0, (lagMs - 5) * 1.2)
+      Math.max(0, (lagMs - 5) * 1.2) +
+      (ghostEval ? ghostEval.sMotionDelta : 0) -
+      flickerPenalty
     ));
 
     const hdrPeak = Number(m.hdr_peak_nits || 300);
@@ -1748,6 +1754,9 @@ function renderMonitorBuilder() {
         ${top3.map(({ m, fit, notes, pcFits, primaryPcFit }, idx) => {
           const safeOffer = _safeMonUrl(m.offer_url);
           const pcPills = _renderMonitorPcFitBadgesCompact(pcFits);
+          const extraTags = (primaryPcFit && typeof renderMonitorFitExtraTagsHtml === 'function')
+            ? renderMonitorFitExtraTagsHtml(primaryPcFit)
+            : '';
           return `
             <div class="p-4 rounded-xl bg-slate-950 border ${idx === 0 ? 'border-emerald-500/60' : 'border-slate-800'} space-y-3 flex flex-col justify-between">
               <div class="space-y-2">
@@ -1765,6 +1774,7 @@ function renderMonitorBuilder() {
                   <div>✓ Subpixel: <span class="text-white">${_escMonHtml(m.subpixel_layout)}</span> (${_escMonHtml(m.text_fringing)})</div>
                   <div>✓ Cores: P3 ${_fmtMonPct(m.gamut_dci_p3_pct)} • ΔE ${m.delta_e_srgb_avg}</div>
                   ${primaryPcFit && primaryPcFit.tier !== 'ideal' ? `<div class="${primaryPcFit.tone === 'sky' ? 'text-sky-300' : (primaryPcFit.tone === 'bad' ? 'text-rose-300' : 'text-amber-300')} leading-snug">🖥️ ${_escMonHtml(primaryPcFit.reason)}</div>` : ''}
+                  ${extraTags ? `<div class="flex flex-wrap items-center gap-1 mt-1">${extraTags}</div>` : ''}
                   ${notes.length ? `<div class="text-amber-300">• ${_escMonHtml(notes[0])}</div>` : ''}
                 </div>
               </div>
@@ -1950,6 +1960,9 @@ function _calcMonitorSimTelemetry(m, simCfg) {
 
 function _renderMonitorSimCardHtml(m, tel, label, accentClass, distanceCm) {
   const pcFits = _evalMonitorAgainstTargets(m, _monUsageProfile);
+  const simExtraTags = (pcFits.length && typeof renderMonitorFitExtraTagsHtml === 'function')
+    ? renderMonitorFitExtraTagsHtml(pcFits[0].fit)
+    : '';
   const pcFitBlock = pcFits.length && typeof renderMonitorFitPillHtml === 'function'
     ? `
       <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1 text-xs">
@@ -1961,6 +1974,7 @@ function _renderMonitorSimCardHtml(m, tel, label, accentClass, distanceCm) {
             <span class="ui-mono text-slate-200">Esp ~${fit.espFps}${fit.usedDualMode ? ' (1080p)' : ''} (CPU ~${fit.espPeakCpu}) • AAA ~${fit.aaaSr} FPS</span>
           </div>
         `).join('')}
+        ${simExtraTags ? `<div class="flex flex-wrap items-center gap-1 pt-1">${simExtraTags}</div>` : ''}
       </div>
     `
     : '';

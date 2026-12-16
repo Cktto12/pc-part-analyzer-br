@@ -1598,13 +1598,16 @@ function getActiveTargetMonitorForGpu() {
     const m = findMonitorBySlug(savedSlug);
     if (m) {
       const mName = typeof shortMonitorName === 'function' ? shortMonitorName(m) : m.name;
+      const hzStr = `${m.refresh_hz}Hz`;
       const dualTxt = Number(m.dual_mode_hz || 0) > Number(m.refresh_hz || 0) ? ` / ${m.dual_mode_hz}Hz` : '';
       const resTxt = m.resolution_label || `${m.resolution_w}×${m.resolution_h}`;
+      const dualSuffix = dualTxt && !mName.includes(dualTxt.trim()) ? ` (${dualTxt.trim()})` : '';
+      const label = mName.includes(hzStr) ? `${mName}${dualSuffix}` : `${mName} (${resTxt} ${hzStr}${dualTxt})`;
       return {
         monitor: m,
         source: 'catalog',
         uncapped: false,
-        label: `${mName} (${resTxt} ${m.refresh_hz}Hz${dualTxt})`
+        label
       };
     }
   }
@@ -1647,6 +1650,185 @@ function getGpuDisplayBandwidthGbps(gpu) {
     return { cap: 42.0 * 2.6, hasDsc: true, iface: 'HDMI 2.1 / DP 1.4 + DSC' };
   }
   return { cap: 25.92 * 2.6, hasDsc: true, iface: 'DP 1.4 + DSC' };
+}
+
+function evaluateMonitorGhosting(monitor, effectiveHz, estimatedFps, profile = 'mixed') {
+  if (!monitor || monitor.slug === '__virtual__') return null;
+  const sub = String(monitor.panel_subtype || '').toLowerCase();
+  const slug = String(monitor.slug || '').toLowerCase();
+  const isOled = Boolean(monitor.is_oled) || sub.includes('oled');
+  const ov = String(monitor.overshoot_level || '');
+  const bfi = String(monitor.bfi_strobing || '');
+  const extra = String(monitor.extra_features || '');
+  const hasVarOd = /variable overdrive|g-sync (nativo|ultimate|module)/i.test(ov + ' ' + String(monitor.vrr_formats || '') + ' ' + extra);
+  const hasEliteBfi = /dyac|ulmb\s*2/i.test(bfi + ' ' + extra) || /xl25[468]6/i.test(slug);
+  const mot = Number(monitor.motion_clarity_score || (isOled ? 9.8 : 6.8));
+  const specGtg = isOled ? 0.03 : Number(monitor.response_gtg_ms || 4);
+  const hz = Math.max(60, Number(effectiveHz || monitor.refresh_hz || 60));
+  const frameWinMs = 1000 / hz;
+
+  let realGtgMs = 4.0;
+  if (isOled) realGtgMs = 0.3;
+  else if (sub === 'tn') realGtgMs = Math.max(1.8, 3.6 - (mot - 8.0) * 0.65);
+  else if (sub === 'fast_ips') realGtgMs = Math.max(2.9, 4.6 - (mot - 7.5) * 0.55);
+  else if (sub === 'ips_miniled') realGtgMs = Math.max(3.1, 4.8 - (mot - 7.5) * 0.55);
+  else if (sub === 'ips') realGtgMs = specGtg >= 4 ? Math.max(5.5, specGtg * 1.45) : Math.max(3.8, 5.8 - (mot - 6.8) * 0.7);
+  else if (sub === 'ips_black') realGtgMs = specGtg >= 4 ? 8.2 : 6.8;
+  else if (sub === 'fast_va') realGtgMs = Math.max(4.5, 6.8 - (mot - 7.0) * 0.8);
+  else if (sub === 'va_miniled') realGtgMs = Math.max(4.8, 7.2 - (mot - 7.0) * 0.8);
+  else if (sub === 'va') realGtgMs = Math.max(7.2, 10.5 - (mot - 6.0) * 1.2);
+  else realGtgMs = Math.max(3.5, specGtg * 1.6);
+  realGtgMs = Math.round(realGtgMs * 10) / 10;
+
+  if (isOled) {
+    const bd = profile === 'competitive_fps' ? 4 : (profile === 'hdr_gaming' ? 3 : (profile === 'mixed' ? 2 : 0));
+    return {
+      level: 'none',
+      tone: 'good',
+      label: 'Ghosting nulo (OLED)',
+      realGtgMs: 0.3,
+      frameWinMs,
+      isBlackSmearing: false,
+      lowFpsOvershoot: false,
+      sMotionDelta: 4,
+      builderDelta: bd,
+      note: 'OLED (~0,3ms real): praticamente zero ghosting em qualquer FPS.'
+    };
+  }
+
+  const isPlainVa = sub === 'va';
+  const isAnyVa = sub === 'va' || sub === 'fast_va' || sub === 'va_miniled';
+  const ovHigh = /\balto\b|percept[ií]vel|forte/i.test(ov);
+  const ovMod = /moderado/i.test(ov) && !/baixo-moderado/i.test(ov);
+  const ovMild = /leve|baixo-moderado/i.test(ov);
+  const isBlackSmearing = isAnyVa && (/black smear|preto|escur/i.test(ov) || isPlainVa);
+
+  const ratio = realGtgMs / frameWinMs;
+  let risk = ratio >= 1.8 ? 48 : (ratio >= 1.35 ? 36 : (ratio >= 1.0 ? 24 : (ratio >= 0.72 ? 12 : 4)));
+  risk += isPlainVa ? 32 : (isAnyVa ? 16 : (sub === 'ips_black' && hz >= 100 ? 18 : 0));
+  risk += ovHigh ? 24 : (ovMod ? (isPlainVa ? 12 : 8) : (ovMild ? 4 : 0));
+  if (hasEliteBfi) risk -= 18;
+  if (hasVarOd) risk -= 10;
+
+  const estFps = Number(estimatedFps || 0);
+  const lowFpsOvershoot = hz >= 180 && !hasVarOd && estFps > 0 && estFps < hz * 0.55 && ['mixed', 'hdr_gaming', 'competitive_fps'].includes(profile);
+  const level = risk >= 64 ? 'high' : (risk >= 36 ? 'moderate' : (risk >= 18 ? 'low' : 'minimal'));
+  const sMotionDelta = level === 'high' ? (isPlainVa && hz >= 180 ? -16 : -14) : (level === 'moderate' ? -6 : (level === 'low' ? -1 : 1));
+
+  let builderDelta = 0;
+  if (profile === 'competitive_fps') {
+    builderDelta = { minimal: 1, low: -1, moderate: -6, high: -14 }[level] || 0;
+  } else if (profile === 'hdr_gaming') {
+    builderDelta = { minimal: 0, low: -1, moderate: isBlackSmearing ? -6 : -3, high: isBlackSmearing ? -12 : -8 }[level] || 0;
+  } else if (profile === 'mixed') {
+    builderDelta = { minimal: 0, low: 0, moderate: -3, high: -8 }[level] || 0;
+  }
+  if (lowFpsOvershoot && (level === 'moderate' || level === 'high')) builderDelta -= 2;
+
+  const tone = level === 'high' ? 'bad' : (level === 'moderate' ? 'warn' : 'good');
+  const label = level === 'high'
+    ? (isBlackSmearing ? 'Black smearing alto' : 'Ghosting alto')
+    : (level === 'moderate'
+        ? (isBlackSmearing ? 'Ghosting moderado (VA)' : 'Ghosting moderado')
+        : (level === 'low' ? 'Ghosting baixo' : 'Ghosting mínimo'));
+
+  const gtgStr = String(realGtgMs).replace('.', ',');
+  const winStr = frameWinMs.toFixed(1).replace('.', ',');
+  let note = '';
+  if (level === 'high') {
+    note = isBlackSmearing
+      ? `Black smearing alto (~${gtgStr}ms real em transições escuras vs ${winStr}ms/frame) — gera rastro notável em ${hz}Hz.`
+      : `Ghosting alto (~${gtgStr}ms real vs ${winStr}ms/frame) — pixels não acompanham ${hz}Hz com nitidez.`;
+  } else if (level === 'moderate') {
+    note = isBlackSmearing
+      ? `Ghosting/smearing moderado (${sub.toUpperCase()} ~${gtgStr}ms vs ${winStr}ms/frame) — cenas escuras borram mais que IPS/OLED.`
+      : `Ghosting moderado (~${gtgStr}ms real vs ${winStr}ms/frame em ${hz}Hz) — ${hz >= 360 ? 'LCD ainda deixa leve rastro perto de OLED' : 'nitidez boa, inferior a OLED'}.`;
+  } else {
+    note = `Ghosting ${level === 'low' ? 'baixo' : 'mínimo'} (~${gtgStr}ms real vs ${winStr}ms/frame em ${hz}Hz).`;
+  }
+  if (hasEliteBfi && (level === 'low' || level === 'minimal')) {
+    note += ' DyAc / strobe atenua o rastro em FPS competitivo.';
+  }
+  if (lowFpsOvershoot) {
+    note += ` Sem Variable Overdrive: abaixo de ~${Math.round(hz * 0.55)} FPS em ${hz}Hz pode ocorrer inverse ghosting.`;
+  }
+
+  return {
+    level, tone, label, realGtgMs, frameWinMs,
+    isBlackSmearing, lowFpsOvershoot, sMotionDelta, builderDelta, note
+  };
+}
+
+function evaluateMonitorVrrCushion(monitor, activeFps, targetHz, tier, legacyCpu, bwBlocked, profile = 'mixed') {
+  if (!monitor || monitor.slug === '__virtual__' || profile === 'office_text' || profile === 'creator_color') return null;
+  const supported = Boolean(monitor.vrr_support);
+  const minHz = Number(monitor.vrr_min_hz || 48);
+  const rawMax = Number(monitor.vrr_max_hz || monitor.refresh_hz || targetHz || 60);
+  const maxHz = Number(monitor.dual_mode_hz || 0) === targetHz ? Math.max(rawMax, targetHz) : (rawMax || targetHz || 60);
+  const hasLfc = Boolean(monitor.lfc_support) || (supported && maxHz >= minHz * 2.05);
+
+  const flickerTxt = String(monitor.vrr_flicker || 'Nenhum');
+  const flickerMod = /moderado/i.test(flickerTxt) && !/leve-moderado/i.test(flickerTxt);
+  const flickerMild = /leve|m[ií]nimo/i.test(flickerTxt);
+  const flickerNone = /nenhum/i.test(flickerTxt) || (!flickerMod && !flickerMild);
+
+  const shortfall = activeFps < targetHz * 0.90;
+  if (!shortfall || tier === 'overkill_gpu' || tier === 'warn_bw') {
+    return {
+      supported, hasLfc,
+      inRange: supported && activeFps >= minHz && activeFps <= maxHz,
+      lfcActive: false, belowRangeNoLfc: false, shortfall: false,
+      flicker: flickerTxt, builderDelta: 0, badge: '', tone: 'sky', note: ''
+    };
+  }
+
+  const inRange = supported && activeFps >= minHz && activeFps <= maxHz;
+  const lfcActive = supported && activeFps < minHz && activeFps >= 28 && hasLfc;
+  const belowRangeNoLfc = supported && activeFps < minHz && !hasLfc;
+
+  let builderDelta = 0;
+  let tone = 'sky';
+  let badge = '';
+  let note = '';
+
+  if (!supported) {
+    builderDelta = targetHz >= 75 ? -5 : -4;
+    tone = 'warn';
+    badge = 'Sem VRR';
+    note = `Monitor sem VRR: abaixo de ${targetHz}Hz (~${activeFps} FPS) haverá tearing ou engasgos de V-Sync.`;
+  } else if (tier === 'bad') {
+    builderDelta = (inRange && !bwBlocked && activeFps >= 35) ? 1 : 0;
+    tone = 'warn';
+    badge = inRange ? 'VRR (parcial)' : 'Fora do VRR';
+    note = bwBlocked
+      ? `Sem DSC para ${targetHz}Hz, o VRR não compensa o gargalo de saída/hardware.`
+      : (inRange
+          ? `VRR (${minHz}–${maxHz}Hz) evita tearing em ~${activeFps} FPS, mas não justifica pagar por ${targetHz}Hz.`
+          : `~${activeFps} FPS fica abaixo da faixa VRR (${minHz}Hz) e ${hasLfc ? 'exige LFC constante' : 'desativa o VRR'}.`);
+  } else if (belowRangeNoLfc) {
+    builderDelta = -2;
+    tone = 'warn';
+    badge = 'Abaixo do VRR';
+    note = `~${activeFps} FPS cai abaixo da faixa VRR mínima (${minHz}Hz) e o monitor não possui LFC para compensar.`;
+  } else if (inRange || lfcActive) {
+    const isComp = profile === 'competitive_fps';
+    let pts = isComp ? (inRange ? 3 : 1) : (inRange ? 5 : 3);
+    if (!isComp && hasLfc && activeFps < minHz + 18) pts += 1;
+    if (flickerNone && !isComp && inRange) pts += 1;
+    if (flickerMild) pts -= 1;
+    if (flickerMod) pts -= (legacyCpu || activeFps < minHz + 10) ? 3 : 2;
+    builderDelta = Math.max(1, Math.min(6, pts));
+    tone = flickerMod ? 'sky' : 'good';
+    badge = lfcActive ? `VRR+LFC +${builderDelta}` : `VRR +${builderDelta}`;
+    note = lfcActive
+      ? `LFC ativo mantém VRR fluido mesmo abaixo de ${minHz}Hz (~${activeFps} FPS)${flickerMod ? ', apesar de leve VRR flicker possível' : ''}.`
+      : `VRR (${minHz}–${maxHz}Hz) absorve quedas para ~${activeFps} FPS sem tearing${flickerMod ? ' (atenção: VRR flicker moderado em oscilações)' : ''}.`;
+  }
+
+  return {
+    supported, hasLfc, inRange, lfcActive, belowRangeNoLfc, shortfall: true,
+    flicker: flickerTxt, builderDelta, badge, tone, note
+  };
 }
 
 function evaluateMonitorPcFit(monitor, gpu, cpu = null, opts = {}) {
@@ -1810,7 +1992,7 @@ function evaluateMonitorPcFit(monitor, gpu, cpu = null, opts = {}) {
   let tip = '';
 
   const dualPrefix = usedDualMode ? `Modo Dual 1080p ${compHz}Hz: ` : '';
-  const dscNote = bwLim8 && !bw.hasDsc ? `${bw.iface} sem DSC não atinge ${gbps8.toFixed(0)} Gbps (${resTag} ${hz}Hz). ` : '';
+  const dscNote = bwLim8 && !bw.hasDsc ? `${bw.iface} não atinge ${gbps8.toFixed(0)} Gbps (${resTag} ${hz}Hz). ` : '';
   const legacyNote = legacyCpu ? `${cpuTag} tem arquitetura antiga com 1% lows baixos em ${compHz}Hz. ` : '';
 
   if (tier === 'ideal') {
@@ -1879,35 +2061,81 @@ function evaluateMonitorPcFit(monitor, gpu, cpu = null, opts = {}) {
     }
   }
 
+  const activeFps = profile === 'competitive_fps' ? espFps : aaaDisp;
+  const activeHz = profile === 'competitive_fps' ? compHz : hz;
+  const ghosting = evaluateMonitorGhosting(monitor, activeHz, activeFps, profile);
+  const vrr = evaluateMonitorVrrCushion(monitor, activeFps, activeHz, tier, legacyCpu, bwLim8 && !bw.hasDsc, profile);
+
+  if ((tier === 'ideal' || tier === 'valid_comp') && ghosting && ghosting.level === 'high' &&
+      (profile === 'competitive_fps' || (profile === 'hdr_gaming' && ghosting.isBlackSmearing))) {
+    tier = 'warn_ghost';
+    tone = 'warn';
+    badge = ghosting.isBlackSmearing ? 'Black smearing' : 'Ghosting alto';
+    shortBadge = 'Ghosting';
+    builderDelta = 0;
+    reason = `Seu PC (${gpu.name} + ${cpuTag}) empurra ${activeHz}Hz, mas este painel tem ${ghosting.label.toLowerCase()} (~${ghosting.realGtgMs}ms real vs ${ghosting.frameWinMs.toFixed(1)}ms/frame) — o rastro prejudica a clareza de movimento.`;
+  }
+
+  if (ghosting) builderDelta += ghosting.builderDelta;
+  if (vrr) builderDelta += vrr.builderDelta;
+
   return {
     tier, tone, badge, shortBadge, reason, tip, builderDelta,
     espFps, espPeakFps, espPeakCpu, aaaSr, aaaDisp,
     compHz, usedDualMode, bwLim8, bwLim10, gbps8, gbps10, bwIface: bw.iface,
-    hasCpu, profile, gpuName: gpu.name, cpuName: cpuTag
+    hasCpu, profile, gpuName: gpu.name, cpuName: cpuTag,
+    ghosting, vrr
   };
 }
 
+const MON_FIT_CLS_MAP = {
+  good: 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40',
+  sky: 'bg-sky-500/20 text-sky-300 border border-sky-500/40',
+  warn: 'bg-amber-500/20 text-amber-300 border border-amber-500/40',
+  bad: 'bg-rose-500/20 text-rose-300 border border-rose-500/40'
+};
+
 function renderMonitorFitPillHtml(fit, prefixLabel = '') {
   if (!fit) return '';
-  const clsMap = {
-    good: 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40',
-    sky: 'bg-sky-500/20 text-sky-300 border border-sky-500/40',
-    warn: 'bg-amber-500/20 text-amber-300 border border-amber-500/40',
-    bad: 'bg-rose-500/20 text-rose-300 border border-rose-500/40'
-  };
   const icon = (fit.tone === 'good' || fit.tone === 'sky') ? '✓' : (fit.tone === 'warn' ? '⚠' : '✗');
-  const cls = clsMap[fit.tone] || clsMap.warn;
+  const cls = MON_FIT_CLS_MAP[fit.tone] || MON_FIT_CLS_MAP.warn;
   const pfx = prefixLabel ? `${_escFitHtml(prefixLabel)}` : '';
-  return `<span class="px-1.5 py-0.5 rounded font-mono text-xs inline-flex items-center gap-1 ${cls}" title="${_escFitHtml(fit.reason)}">${icon} ${pfx}${_escFitHtml(fit.badge)}</span>`;
+  const tooltip = [fit.reason, fit.ghosting && fit.ghosting.note, fit.vrr && fit.vrr.note].filter(Boolean).join(' | ');
+  return `<span class="px-1.5 py-0.5 rounded font-mono text-xs inline-flex items-center gap-1 ${cls}" title="${_escFitHtml(tooltip)}">${icon} ${pfx}${_escFitHtml(fit.badge)}</span>`;
+}
+
+function renderMonitorFitExtraTagsHtml(fit) {
+  if (!fit) return '';
+  const tags = [];
+  const g = fit.ghosting;
+  if (g && (g.level === 'none' || g.level === 'moderate' || g.level === 'high')) {
+    const gIcon = g.tone === 'good' ? '✓' : (g.tone === 'warn' ? '⚠' : '✗');
+    const gCls = MON_FIT_CLS_MAP[g.tone] || MON_FIT_CLS_MAP.warn;
+    tags.push(`<span class="px-1.5 py-0.5 rounded font-mono text-xs inline-flex items-center gap-1 ${gCls}" title="${_escFitHtml(g.note)}">${gIcon} ${_escFitHtml(g.label)}</span>`);
+  }
+  const v = fit.vrr;
+  if (v && v.shortfall && v.badge) {
+    const vIcon = v.tone === 'good' ? '✓' : (v.tone === 'sky' ? '•' : '⚠');
+    const vCls = MON_FIT_CLS_MAP[v.tone] || MON_FIT_CLS_MAP.sky;
+    tags.push(`<span class="px-1.5 py-0.5 rounded font-mono text-xs inline-flex items-center gap-1 ${vCls}" title="${_escFitHtml(v.note)}">${vIcon} ${_escFitHtml(v.badge)}</span>`);
+  }
+  if (g && g.lowFpsOvershoot) {
+    tags.push(`<span class="px-1.5 py-0.5 rounded font-mono text-xs inline-flex items-center gap-1 ${MON_FIT_CLS_MAP.warn}" title="${_escFitHtml('Sem Variable Overdrive em FPS baixo: pode gerar inverse ghosting/halo.')}">⚠ Overdrive fixo</span>`);
+  }
+  return tags.join(' ');
 }
 
 function renderMonitorFitRowHtml(label, fit, showReason = true) {
   if (!fit) return '';
   const pill = renderMonitorFitPillHtml(fit, '');
+  const extraTags = showReason ? renderMonitorFitExtraTagsHtml(fit) : '';
   const reasonHtml = showReason
     ? `<span class="text-xs text-slate-300 leading-snug">${_escFitHtml(fit.reason)}</span>`
     : '';
-  return `<div class="flex flex-wrap items-center gap-1.5"><span class="text-xs font-mono text-slate-400 shrink-0">${_escFitHtml(label)}:</span>${pill}${reasonHtml}</div>`;
+  const extraLine = extraTags
+    ? `<div class="flex flex-wrap items-center gap-1 w-full mt-1">${extraTags}</div>`
+    : '';
+  return `<div class="flex flex-wrap items-center gap-1.5"><span class="text-xs font-mono text-slate-400 shrink-0">${_escFitHtml(label)}:</span>${pill}${reasonHtml}${extraLine}</div>`;
 }
 
 const MON_FIT_PROFILE_SHORT = {
@@ -1997,8 +2225,11 @@ window.getActiveMonitorPcSource = getActiveMonitorPcSource;
 window.getMonitorCrossRefTargetPCs = getMonitorCrossRefTargetPCs;
 window.getActiveTargetMonitorForGpu = getActiveTargetMonitorForGpu;
 window.getGpuDisplayBandwidthGbps = getGpuDisplayBandwidthGbps;
+window.evaluateMonitorGhosting = evaluateMonitorGhosting;
+window.evaluateMonitorVrrCushion = evaluateMonitorVrrCushion;
 window.evaluateMonitorPcFit = evaluateMonitorPcFit;
 window.renderMonitorFitPillHtml = renderMonitorFitPillHtml;
+window.renderMonitorFitExtraTagsHtml = renderMonitorFitExtraTagsHtml;
 window.renderMonitorFitRowHtml = renderMonitorFitRowHtml;
 window.renderGpuDuelMonitorCalloutHtml = renderGpuDuelMonitorCalloutHtml;
 window.renderPcMonitorBannerRowHtml = renderPcMonitorBannerRowHtml;
