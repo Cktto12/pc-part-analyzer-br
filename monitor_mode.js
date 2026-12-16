@@ -231,11 +231,13 @@ function monitorMatchesPanelFilter(m, filterKey) {
 function _getActiveMonitorPromoForItem(m) {
   if (!m || typeof PROMO_STATE === 'undefined' || !PROMO_STATE.lastData) return null;
   const list = Array.isArray(PROMO_STATE.lastData.monitor_deals) ? PROMO_STATE.lastData.monitor_deals : [];
+  const catPrice = Number(m.price_brl || 0);
   let best = null;
   for (const d of list) {
     if (!d || d.is_expired || d.matched_slug !== m.slug) continue;
     const p = Number(d.price_brl || 0);
     if (p <= 0) continue;
+    if (catPrice > 0 && (p < catPrice * 0.42 || p > catPrice * 2.2)) continue;
     if (!best || p < Number(best.price_brl || Infinity)) best = d;
   }
   return best;
@@ -1379,7 +1381,7 @@ function renderMonitorCBTable() {
             <div class="flex items-center gap-2.5">
               ${safeImg ? `<img src="${_escMonHtml(safeImg)}" alt="" class="w-9 h-9 rounded-lg object-contain bg-slate-950 border border-slate-800 p-0.5 shrink-0" loading="lazy" onerror="this.classList.add('hidden')">` : ''}
               <div class="min-w-0">
-                <div class="font-bold text-slate-100 text-xs sm:text-sm truncate max-w-[230px]" title="${_escMonHtml(m.name)}">${_escMonHtml(shortMonitorName(m))}</div>
+                <div class="font-bold text-slate-100 text-xs sm:text-sm truncate max-w-[195px]" title="${_escMonHtml(m.name)}">${_escMonHtml(shortMonitorName(m))}</div>
                 <div class="text-xs ui-mono ${panelTag}">${_escMonHtml(m.panel_tech_label || m.panel_family)}</div>
                 ${m._activePromo ? `<span class="ui-badge ui-badge--good text-[10px] mt-0.5">Promo ${_fmtMonMoney(m._activePromo.price_brl)}</span>` : ''}
               </div>

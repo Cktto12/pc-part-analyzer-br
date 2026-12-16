@@ -1665,36 +1665,51 @@ def classify_monitor_deal(title_and_text, price_brl, db, region_id="br"):
         return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
     norm_txt = _norm(low)
+    has_oled_kw = bool(re.search(r"\b(oled|qd[\s-]?oled|woled|tandem)\b", low))
+    explicit_codes = {
+        _norm(tok) for tok in re.findall(
+            r"\b([a-z]{1,4}[-]?\d{2,4}[a-z]{0,5}\d?|\d{2}[a-z]{1,4}\d{2,4}[a-z]{0,4})\b",
+            low,
+        )
+        if not re.fullmatch(r"(?:\d{2,4}(?:hz|ms|w|gb|tb|mm|cm|fps|nits|bits|p)|[x]\d+|hdr\d*|usb\d*|hdmi\d*|dp\d*|1080p|1440p|2160p|360hz|240hz|180hz|165hz|144hz)", tok)
+        and len(_norm(tok)) >= 4
+    }
     monitors = (db or {}).get("monitors") or []
     best_item = None
     best_score = 0
     for mon in monitors:
+        if bool(mon.get("is_oled")) != has_oled_kw:
+            continue
+        mon_price = float(mon.get("price_brl") or 0)
+        if mon_price > 0 and (price_brl < mon_price * 0.42 or price_brl > mon_price * 2.2):
+            continue
         code = (mon.get("model_code") or "").strip()
+        nc = _norm(code)
         score = 0
-        if code and len(code) >= 4:
-            nc = _norm(code)
-            if nc and len(nc) >= 4 and nc in norm_txt:
-                score = 100 + len(nc)
-        if score == 0:
+        if nc and len(nc) >= 4 and nc in norm_txt:
+            score = 120 + len(nc)
+        elif not explicit_codes:
             brand_tok = (mon.get("brand") or "").lower()
             name_toks = [
                 t for t in re.split(r"[^a-z0-9]+", (mon.get("name") or "").lower())
-                if len(t) >= 3 and t not in ("monitor", "gamer", "tela", "led", "lcd", "oled", "com", "para", "preto", "hdmi", "fhd", "qhd", "uhd")
+                if len(t) >= 3 and t not in ("monitor", "gamer", "tela", "led", "lcd", "oled", "com", "para", "preto", "hdmi", "displayport", "freesync", "gsync", "ips", "fhd", "qhd", "uhd", "full", "antirreflexo", "bivolt")
             ]
             hits = sum(1 for t in name_toks if re.search(r"\b" + re.escape(t) + r"\b", low))
-            if hits >= 2 and (not brand_tok or brand_tok in low):
-                score = hits * 14 + (10 if str(mon.get("refresh_hz") or "") in low else 0)
+            if hits >= 3 and (not brand_tok or brand_tok in low):
+                sz_match = False
                 if mon.get("screen_inches"):
                     sz_str = str(int(round(float(mon["screen_inches"]))))
-                    if re.search(r"\b" + sz_str + r'(?:\s*["\u2033]|\s*pol)', low):
-                        score += 18
-                if bool(mon.get("is_oled")) == bool(re.search(r"\b(oled|qd-oled|woled)\b", low)):
-                    score += 12
+                    sz_match = bool(re.search(r"\b" + sz_str + r'(?:\s*["\u2033]|\s*pol)', low))
+                    m_post_sz = re.search(r'\b(2[1-9]|3[0-9]|4[0-9])(?:\.\d)?(?:\s*["\u2033]|\s*pol)\b', low)
+                    if m_post_sz and abs(float(m_post_sz.group(1)) - float(mon["screen_inches"])) > 2.0:
+                        continue
+                if sz_match:
+                    score = hits * 14 + (15 if str(mon.get("refresh_hz") or "") in low else 0) + 18
         if score > best_score:
             best_score = score
             best_item = mon
 
-    matched = best_item is not None and best_score >= 28
+    matched = best_item is not None and best_score >= 60
 
     inferred_brand = best_item.get("brand") if matched else None
     if not inferred_brand:
