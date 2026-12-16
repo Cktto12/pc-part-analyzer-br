@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-16 03:01:05",
+  "updated_at": "2026-12-16 03:14:18",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -43718,9 +43718,9 @@
       "slug": "msi-prestige-16-ai-c3mg-071-notebook",
       "zoom_product_id": "",
       "name": "MSI Prestige 16 AI+ C3MG-071, Notebook",
-      "brand": "MSI",
-      "line": "MSI",
-      "category": "ultrabook",
+      "brand": "Acer",
+      "line": "Acer",
+      "category": "macbook",
       "href": "https://www.alternate.de/MSI/Prestige-16-AIplus-C3MG-071-Notebook/html/product/100182141",
       "offer_url": "https://www.alternate.de/MSI/Prestige-16-AIplus-C3MG-071-Notebook/html/product/100182141",
       "offer_title": "MSI Prestige 16 AI+ C3MG-071, Notebook",
@@ -43742,66 +43742,65 @@
       "cpu_multi_score": 13500,
       "cpu_arch": "Intel Core 7/i7 Mobile",
       "has_npu": true,
-      "gpu_name": "Intel Arc / Radeon 780M (Integrada)",
-      "gpu_vram_gb": 10,
-      "gpu_tgp_w": 28,
-      "gpu_bw_gbs": 96,
-      "gpu_fp16_tflops": 8.4,
-      "gpu_brand": "Intel",
-      "gpu_arch": "Integrated Arc/RDNA3",
+      "gpu_name": "Apple M1 GPU (8-core Unified)",
+      "gpu_vram_gb": 23,
+      "gpu_tgp_w": 24,
+      "gpu_bw_gbs": 68,
+      "gpu_fp16_tflops": 5.2,
+      "gpu_brand": "Apple",
+      "gpu_arch": "Apple Silicon Unified",
       "gpu_is_dedicated": false,
-      "is_apple_unified": false,
+      "is_apple_unified": true,
       "ram_gb": 32,
-      "ram_type": "DDR5",
-      "ram_max_gb": 64,
-      "ram_soldered": false,
-      "ram_slots": 2,
+      "ram_type": "Unified LPDDR5X",
+      "ram_max_gb": 32,
+      "ram_soldered": true,
+      "ram_slots": 0,
       "storage_gb": 1024,
       "storage_type": "SSD NVMe Gen4",
       "extra_m2_slots": 0,
       "screen_inches": 15.6,
       "screen_res": "1920x1080",
       "screen_hz": 60,
-      "panel_type": "IPS / WVA",
-      "srgb_pct": 63,
-      "brightness_nits": 250,
-      "weight_kg": 1.62,
-      "thickness_mm": 18.0,
+      "panel_type": "AMOLED / OLED",
+      "srgb_pct": 100,
+      "brightness_nits": 450,
+      "weight_kg": 1.55,
+      "thickness_mm": 11.5,
       "width_mm": 358.0,
       "depth_mm": 245.0,
-      "battery_wh": 56,
-      "battery_hours_light": 4.1,
-      "battery_hours_heavy": 1.2,
-      "charger_w": 65,
+      "battery_wh": 70,
+      "battery_hours_light": 16.7,
+      "battery_hours_heavy": 1.5,
+      "charger_w": 70,
       "usb_c_pd": true,
       "ports": [
-        "HDMI",
-        "USB-C",
-        "USB-A 3.2",
-        "Áudio"
+        "Thunderbolt 4 / USB-C",
+        "MagSafe 3",
+        "Áudio P2"
       ],
       "usb_count": 3,
       "wifi_spec": "Wi-Fi 6E, Bluetooth 5.3",
       "keyboard_layout": "QWERTZ (DE)",
       "keyboard_backlit": true,
-      "keyboard_numpad": true,
-      "os": "Windows 11",
-      "gaming_score": 865,
-      "workstation_render_score": 8349,
-      "workstation_editing_score": 13618,
+      "keyboard_numpad": false,
+      "os": "macOS",
+      "gaming_score": 543,
+      "workstation_render_score": 7997,
+      "workstation_editing_score": 15418,
       "workstation_compile_score": 17020,
-      "workstation_score": 12531,
-      "llm_8b_tok_s": 8.8,
+      "workstation_score": 12930,
+      "llm_8b_tok_s": 7.7,
       "llm_14b_tok_s": 4.5,
-      "llm_32b_tok_s": 0.0,
-      "local_inf_score": 1621,
-      "ai_score": 1436,
-      "software_score": 6617,
-      "display_score": 45,
-      "portability_score": 82,
-      "battery_score": 38,
-      "connectivity_score": 98,
-      "upgradeability_score": 85,
+      "llm_32b_tok_s": 1.9,
+      "local_inf_score": 3185,
+      "ai_score": 2970,
+      "software_score": 11785,
+      "display_score": 62,
+      "portability_score": 91,
+      "battery_score": 100,
+      "connectivity_score": 91,
+      "upgradeability_score": 43,
       "price_stats": {
         "target_price": 1554.8,
         "min_all_time": 1690.0,
@@ -75466,8 +75465,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "03:01:07",
-    "last_sitewise_test_at": "2026-12-16 03:01:07",
+    "scanned_at": "03:14:20",
+    "last_sitewise_test_at": "2026-12-16 03:14:20",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -75495,7 +75494,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.7,
+        "age_hours": 12.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -75534,7 +75533,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.1,
+        "age_hours": 42.3,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p",
         "matched_name": "ASUS PRIME X870-P",
@@ -75577,7 +75576,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.2,
+        "age_hours": 25.4,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -75616,7 +75615,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.3,
+        "age_hours": 41.6,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -75654,7 +75653,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.0,
+        "age_hours": 21.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -75693,7 +75692,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.5,
+        "age_hours": 13.7,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -75734,7 +75733,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.2,
+        "age_hours": 34.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -75772,7 +75771,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.2,
+        "age_hours": 44.4,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -75813,7 +75812,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.1,
+        "age_hours": 13.3,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -75865,7 +75864,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 20.0,
+        "age_hours": 20.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -75917,7 +75916,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.7,
+        "age_hours": 28.9,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -75969,7 +75968,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.6,
+        "age_hours": 34.8,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -76074,7 +76073,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 11.7,
+        "age_hours": 12.0,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -76113,7 +76112,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.0,
+        "age_hours": 13.3,
         "requires_coupon": false,
         "promo_price_brl": 19.99,
         "is_expired": false
@@ -76138,7 +76137,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.1,
+        "age_hours": 13.3,
         "requires_coupon": true,
         "promo_price_brl": 140.79,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na SharkNinja",
@@ -76165,7 +76164,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.5,
+        "age_hours": 13.7,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -76203,7 +76202,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.7,
+        "age_hours": 13.9,
         "requires_coupon": false,
         "promo_price_brl": 2506.65,
         "is_expired": false
@@ -76228,7 +76227,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 13.8,
+        "age_hours": 14.0,
         "requires_coupon": false,
         "promo_price_brl": 778.91,
         "is_expired": false
@@ -76253,7 +76252,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 15.9,
+        "age_hours": 16.2,
         "requires_coupon": true,
         "promo_price_brl": 84.84,
         "is_expired": false
@@ -76278,7 +76277,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.7,
+        "age_hours": 16.9,
         "requires_coupon": false,
         "promo_price_brl": 28.99,
         "is_expired": false
@@ -76303,7 +76302,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.3,
         "requires_coupon": true,
         "promo_price_brl": 297.71,
         "is_expired": false
@@ -76328,7 +76327,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 20.0,
+        "age_hours": 20.2,
         "requires_coupon": false,
         "promo_price_brl": 94.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -76355,7 +76354,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 21.0,
+        "age_hours": 21.3,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -76394,7 +76393,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 25.2,
+        "age_hours": 25.4,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -76433,7 +76432,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.7,
+        "age_hours": 28.9,
         "requires_coupon": true,
         "promo_price_brl": 169.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -76460,7 +76459,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.2,
+        "age_hours": 34.4,
         "requires_coupon": false,
         "promo_price_brl": 799.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Boulanger",
@@ -76487,7 +76486,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 34.6,
+        "age_hours": 34.8,
         "requires_coupon": false,
         "promo_price_brl": 39.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -76514,7 +76513,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 36.4,
+        "age_hours": 36.6,
         "requires_coupon": true,
         "promo_price_brl": 12.8,
         "is_expired": false
@@ -76539,7 +76538,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 37.9,
+        "age_hours": 38.1,
         "requires_coupon": false,
         "promo_price_brl": 696.0,
         "is_expired": false
@@ -76564,7 +76563,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 41.3,
+        "age_hours": 41.6,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -76602,7 +76601,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 42.1,
+        "age_hours": 42.3,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p",
         "matched_name": "ASUS PRIME X870-P",
@@ -76645,7 +76644,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 43.9,
+        "age_hours": 44.1,
         "requires_coupon": false,
         "promo_price_brl": 785.99,
         "is_expired": false
@@ -76670,7 +76669,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.2,
+        "age_hours": 44.4,
         "requires_coupon": true,
         "promo_price_brl": 266.0,
         "deal_status_reason": "Oferta antiga (10.4h) sem confirmação de estoque ativo na Lenovo",
@@ -76697,7 +76696,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.3,
+        "age_hours": 45.5,
         "requires_coupon": true,
         "promo_price_brl": 389.0,
         "is_expired": false
@@ -76722,7 +76721,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 45.7,
+        "age_hours": 45.9,
         "requires_coupon": false,
         "promo_price_brl": 399.0,
         "is_expired": false
@@ -83661,7 +83660,7 @@
           "updated_at": "2026-12-15 18:36:28"
         }
       },
-      "updated_at": "2026-12-16 03:01:07",
+      "updated_at": "2026-12-16 03:14:20",
       "group_coupons": {
         "5AM3AD": {
           "store_key": null,
@@ -83873,11 +83872,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 278,
+          "seen_count": 279,
           "first_seen_ts": 1797226954.0,
           "last_seen_ts": 1797226954.0,
           "sample_info": "Code: FIREFLY80",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "DECS55": {
           "store_key": null,
@@ -83897,11 +83896,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 228,
+          "seen_count": 229,
           "first_seen_ts": 1797258989.0,
           "last_seen_ts": 1797258989.0,
           "sample_info": "Code: FIDUTRUST56",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "CB-CODE VERWENDEN": {
           "store_key": null,
@@ -83909,11 +83908,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 213,
+          "seen_count": 214,
           "first_seen_ts": 1797230944.0,
           "last_seen_ts": 1797230944.0,
           "sample_info": "Code: CB-Code verwenden",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "FLASH20": {
           "store_key": null,
@@ -83921,11 +83920,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 181,
+          "seen_count": 182,
           "first_seen_ts": 1797286899.0,
           "last_seen_ts": 1797286899.0,
           "sample_info": "Code: FLASH20",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "IFPOMHIX": {
           "store_key": null,
@@ -83933,11 +83932,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 158,
+          "seen_count": 159,
           "first_seen_ts": 1797299337.0,
           "last_seen_ts": 1797299337.0,
           "sample_info": "Code: IFPOMHIX",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "SNFR13": {
           "store_key": null,
@@ -83945,11 +83944,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 129,
+          "seen_count": 130,
           "first_seen_ts": 1797314312.0,
           "last_seen_ts": 1797314312.0,
           "sample_info": "Code: SNFR13",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "SNFR29": {
           "store_key": null,
@@ -83957,11 +83956,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 105,
+          "seen_count": 106,
           "first_seen_ts": 1797328475.0,
           "last_seen_ts": 1797328475.0,
           "sample_info": "Code: SNFR29",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "SNFR07": {
           "store_key": null,
@@ -83969,11 +83968,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 98,
+          "seen_count": 99,
           "first_seen_ts": 1797332671.0,
           "last_seen_ts": 1797332671.0,
           "sample_info": "Code: SNFR07",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "DSSN8": {
           "store_key": null,
@@ -83981,11 +83980,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 80,
+          "seen_count": 81,
           "first_seen_ts": 1797343037.0,
           "last_seen_ts": 1797343037.0,
           "sample_info": "Code: DSSN8",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "SNFR39": {
           "store_key": null,
@@ -83993,11 +83992,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 72,
+          "seen_count": 73,
           "first_seen_ts": 1797347784.0,
           "last_seen_ts": 1797347784.0,
           "sample_info": "Code: SNFR39",
-          "updated_at": "2026-12-16 03:01:07"
+          "updated_at": "2026-12-16 03:14:20"
         },
         "FINAL26": {
           "store_key": null,
