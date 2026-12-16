@@ -3125,8 +3125,12 @@ function renderDuelAnalysis() {
     if (candEval && candEval.badgesHtml) {
       duelTechNotes.push(`<div class="flex flex-wrap items-center gap-1.5"><span class="text-xs ui-mono text-slate-400">B (${candGpu.name}):</span>${candEval.badgesHtml}</div>`);
     }
-    const duelTechCalloutHtml = duelTechNotes.length
-      ? `<div class="p-3 rounded-lg bg-slate-950/75 border border-slate-800 space-y-1.5">${duelTechNotes.join('')}</div>`
+    const duelMonitorHtml = typeof renderGpuDuelMonitorCalloutHtml === 'function'
+      ? renderGpuDuelMonitorCalloutHtml(baseGpu, candGpu, duelTechNotes.length > 0)
+      : '';
+    const duelCalloutInner = [...duelTechNotes, duelMonitorHtml].filter(Boolean);
+    const duelTechCalloutHtml = duelCalloutInner.length
+      ? `<div class="p-3 rounded-lg bg-slate-950 border border-slate-800 space-y-1.5">${duelCalloutInner.join('')}</div>`
       : '';
 
     vBox.className = `ui-verdict ui-verdict--${tone} space-y-4`;
@@ -4331,6 +4335,8 @@ function renderCBTable() {
   });
 
   const cols = STATE.cbColumns || { target: true, trend: true, hb_cb: false, rel_verdict: true, actions: true };
+  const cbMonTarget = typeof getActiveTargetMonitorForGpu === 'function' ? getActiveTargetMonitorForGpu() : null;
+  const cbPairedCpu = typeof getActivePairedCpu === 'function' ? getActivePairedCpu() : null;
   const tbody = document.getElementById('cb-table-body');
   tbody.innerHTML = rows.map((g, idx) => {
     const rel = g.slug === baseGpu.slug
@@ -4478,6 +4484,12 @@ function renderCBTable() {
     const cbTone = g._myCBScore >= 80 ? 'ui-badge--good' : (g._myCBScore >= 65 ? 'ui-badge--brand' : 'ui-badge--warn');
     const effGaming = typeof getEffectiveGamingScore === 'function' ? getEffectiveGamingScore(g) : g.gaming_score;
     const techEvalBadges = (g._techEval && g._techEval.badgesHtml) ? g._techEval.badgesHtml : '';
+    const cbMonFit = (cbMonTarget && cbMonTarget.monitor && typeof evaluateMonitorPcFit === 'function')
+      ? evaluateMonitorPcFit(cbMonTarget.monitor, g, cbPairedCpu, { perspective: 'gpu', uncapped: cbMonTarget.uncapped, mobo: STATE.refPC?.mobo })
+      : null;
+    const cbMonFitBadge = (cbMonFit && cbMonFit.tier !== 'ideal' && typeof renderMonitorFitPillHtml === 'function')
+      ? renderMonitorFitPillHtml(cbMonFit, 'Monitor: ')
+      : '';
 
     return `
       <tr>
@@ -4487,7 +4499,7 @@ function renderCBTable() {
             <span>${g.name}</span>
             <span class="ui-badge ui-mono">${g.vram_gb} GB ${g.memory_type}</span>
           </div>
-          ${(techBadge || techEvalBadges || livePromoBadgesHtml) ? `<div class="flex flex-wrap items-center gap-1.5 mt-1.5">${techBadge} ${techEvalBadges} ${livePromoBadgesHtml}</div>` : ''}
+          ${(techBadge || techEvalBadges || cbMonFitBadge || livePromoBadgesHtml) ? `<div class="flex flex-wrap items-center gap-1.5 mt-1.5">${techBadge} ${techEvalBadges} ${cbMonFitBadge} ${livePromoBadgesHtml}</div>` : ''}
           <div class="text-xs text-slate-400 ui-mono mt-1">
             ${g.brand} • Jogos <strong class="text-slate-200">${effGaming}</strong> • IA 14B <strong class="text-slate-200">${g.llm_14b_tok_s} tok/s</strong>
           </div>
@@ -5274,15 +5286,19 @@ function updateBuilderPowerAndDiagnostics() {
     }
   }
 
-  // Builder Socket & VRM Compatibility Banner
+  // Builder Socket & VRM Compatibility Banner (+ Monitor target fit)
   const compatEl = document.getElementById('builder-compat-banner');
   if (compatEl) {
     const comp = checkCpuMoboCompatibility(cpu, mobo);
+    const monCompatRow = typeof renderPcMonitorBannerRowHtml === 'function'
+      ? renderPcMonitorBannerRowHtml(gpu, cpu, mobo)
+      : '';
     compatEl.innerHTML = `
       <div class="flex items-center gap-3">
         <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg ${comp.badgeClass}">[${comp.flag}] ${comp.label}</span>
         <span class="text-xs text-slate-300 leading-snug">${comp.message}</span>
       </div>
+      ${monCompatRow}
     `;
   }
 
@@ -6182,11 +6198,15 @@ function renderConfigRefCompatBanner() {
   const el = document.getElementById('cfg-ref-compat-banner');
   if (!el) return;
   const comp = checkCpuMoboCompatibility(STATE.refPC.cpu, STATE.refPC.mobo);
+  const monCompatRow = typeof renderPcMonitorBannerRowHtml === 'function'
+    ? renderPcMonitorBannerRowHtml(STATE.refPC.gpu, STATE.refPC.cpu, STATE.refPC.mobo)
+    : '';
   el.innerHTML = `
     <div class="flex items-center gap-3">
       <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg ${comp.badgeClass}">[${comp.flag}] ${comp.label}</span>
       <span class="text-xs text-slate-300 leading-snug">${comp.message}</span>
     </div>
+    ${monCompatRow}
   `;
 }
 
@@ -6382,22 +6402,24 @@ function onCfgPartSelect(part, slug) {
     }
   }
   saveUserRefPrefs();
-  if (part === 'cpu' && typeof enrichGPUsWithContextualMetrics === 'function') {
+  if ((part === 'cpu' || part === 'gpu') && typeof enrichGPUsWithContextualMetrics === 'function') {
     enrichGPUsWithContextualMetrics();
   }
   renderConfigTab();
+  if (typeof renderConfigMonitorSection === 'function') renderConfigMonitorSection();
 }
 
 function onCfgCustomInput(part, field, value) {
   if (!STATE.refPC[part]) STATE.refPC[part] = {};
   STATE.refPC[part][field] = value;
   saveUserRefPrefs();
-  if (part === 'cpu' || part === 'mobo') {
+  if (part === 'cpu' || part === 'mobo' || part === 'gpu') {
     renderConfigRefCompatBanner();
     if (part === 'cpu') {
       if (typeof updateTechPairedCpuStatusUI === 'function') updateTechPairedCpuStatusUI();
       if (typeof enrichGPUsWithContextualMetrics === 'function') enrichGPUsWithContextualMetrics();
     }
+    if (typeof renderConfigMonitorSection === 'function') renderConfigMonitorSection();
   }
 }
 
@@ -6412,6 +6434,7 @@ function clearUserReferencePC() {
   saveUserRefPrefs();
   if (typeof enrichGPUsWithContextualMetrics === 'function') enrichGPUsWithContextualMetrics();
   renderConfigTab();
+  if (typeof renderConfigMonitorSection === 'function') renderConfigMonitorSection();
   if (typeof showToast === 'function') showToast('Meu PC de Referência limpo (todas as caixas vazias).');
 }
 

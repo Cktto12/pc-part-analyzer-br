@@ -148,7 +148,8 @@ function _saveMonitorBuilderPrefs(b) {
       useCase: b.useCase || 'mixed',
       roomLight: b.roomLight || 'mixed',
       deskDepth: b.deskDepth || 'normal',
-      burnInComfort: b.burnInComfort || 'balanced'
+      burnInComfort: b.burnInComfort || 'balanced',
+      pcSource: ['both', 'current', 'build', 'off'].includes(b.pcSource) ? b.pcSource : 'both'
     }));
   } catch (_) {}
 }
@@ -166,12 +167,14 @@ function _ensureMonState() {
       const validLight = (saved && ['bright', 'mixed', 'dark'].includes(saved.roomLight)) ? saved.roomLight : 'mixed';
       const validDesk = (saved && ['compact', 'normal', 'deep'].includes(saved.deskDepth)) ? saved.deskDepth : 'normal';
       const validBurn = (saved && ['strict', 'balanced', 'carefree'].includes(saved.burnInComfort)) ? saved.burnInComfort : 'balanced';
+      const validPc = (saved && ['both', 'current', 'build', 'off'].includes(saved.pcSource)) ? saved.pcSource : 'both';
       STATE.monitorBuilder = {
         budget: validBudget,
         useCase: validUse,
         roomLight: validLight,
         deskDepth: validDesk,
-        burnInComfort: validBurn
+        burnInComfort: validBurn,
+        pcSource: validPc
       };
       _monUsageProfile = validUse;
       STATE.monitorUsageProfile = validUse;
@@ -194,6 +197,56 @@ function _ensureMonState() {
     return STATE;
   }
   return {};
+}
+
+function _evalMonitorAgainstTargets(m, profileOverride = null) {
+  if (!m || typeof getMonitorCrossRefTargetPCs !== 'function' || typeof evaluateMonitorPcFit !== 'function') return [];
+  const prof = profileOverride || _monUsageProfile || 'mixed';
+  return getMonitorCrossRefTargetPCs().map(t => ({
+    target: t,
+    fit: evaluateMonitorPcFit(m, t.gpu, t.cpu, { profile: prof, perspective: 'monitor', mobo: t.mobo })
+  })).filter(x => !!x.fit);
+}
+
+function _renderMonitorPcFitBadgesCompact(fits) {
+  if (!fits || !fits.length || typeof renderMonitorFitPillHtml !== 'function') return '';
+  if (fits.length === 1) return renderMonitorFitPillHtml(fits[0].fit, '');
+  if (fits[0].fit.tier === fits[1].fit.tier) return renderMonitorFitPillHtml(fits[0].fit, '');
+  return fits.map(x => renderMonitorFitPillHtml(x.fit, `${x.target.shortLabel}: `)).join(' ');
+}
+
+function _renderMonitorPcCrossRefBarHTML(b, idPrefix) {
+  const pfx = _escMonHtml(idPrefix || 'mon-pc');
+  const pcSrc = ['both', 'current', 'build', 'off'].includes(b?.pcSource) ? b.pcSource : 'both';
+  const targets = typeof getMonitorCrossRefTargetPCs === 'function' ? getMonitorCrossRefTargetPCs(pcSrc) : [];
+  const chipsHtml = pcSrc === 'off'
+    ? '<span class="text-slate-400">Cruzamento com GPU/CPU desativado</span>'
+    : (targets.length
+        ? targets.map(t => {
+            const cpuTxt = t.cpu ? (typeof shortCpuLabel === 'function' ? shortCpuLabel(t.cpu) : t.cpu.name) : '';
+            const pairTxt = cpuTxt ? `${t.gpu.name} + ${cpuTxt}` : t.gpu.name;
+            return `<span class="ui-badge"><strong class="text-slate-300">${_escMonHtml(t.label)}:</strong> <span class="text-white">${_escMonHtml(pairTxt)}</span></span>`;
+          }).join(' ')
+        : '<span class="text-slate-400">Nenhuma GPU configurada em Meu PC ou Montagem.</span>');
+
+  return `
+    <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+        <span class="font-semibold text-slate-300">🖥️ PC cruzado:</span>
+        ${chipsHtml}
+      </div>
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <select id="${pfx}-pcSource" onchange="updateMonitorBuilderField('pcSource', this.value)" class="bg-slate-950 border border-slate-700 rounded-lg px-2 py-1 text-xs text-white" title="Escolher qual PC cruzar nos monitores">
+          <option value="both" ${pcSrc === 'both' ? 'selected' : ''}>PC Atual + Objetivo</option>
+          <option value="current" ${pcSrc === 'current' ? 'selected' : ''}>Só PC Atual</option>
+          <option value="build" ${pcSrc === 'build' ? 'selected' : ''}>Só PC Objetivo</option>
+          <option value="off" ${pcSrc === 'off' ? 'selected' : ''}>Não cruzar c/ PC</option>
+        </select>
+        <button type="button" onclick="if(typeof setMainContext==='function'){setMainContext('gpu',false);}if(typeof switchTab==='function'){switchTab('config');}" class="ui-btn ui-btn--sm">Editar PC</button>
+        <button type="button" onclick="if(typeof setMainContext==='function'){setMainContext('gpu',false);}if(typeof switchTab==='function'){switchTab('builder');}" class="ui-btn ui-btn--sm">Montagem</button>
+      </div>
+    </div>
+  `;
 }
 
 function getMonitorPool() {
@@ -803,6 +856,29 @@ function renderMonitorDuelAnalysis() {
                   : `Margem estreita: pagar ${deltaFmt} traz ${pSign}${rel.perfGainPct.toFixed(0)}% no perfil ${_escMonHtml(profObj.label)}.`))
           : `Custo elevado: ${deltaFmt} para ${pSign}${rel.perfGainPct.toFixed(0)}% no índice ${_escMonHtml(profObj.label)}.`);
 
+    const fitsA = _evalMonitorAgainstTargets(baseM, _monUsageProfile);
+    const fitsB = _evalMonitorAgainstTargets(candM, _monUsageProfile);
+    const pcFitCalloutHtml = (fitsA.length || fitsB.length) && typeof renderMonitorFitRowHtml === 'function'
+      ? `
+        <div class="p-3 rounded-lg bg-slate-950 border border-slate-800 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-semibold text-slate-200">🖥️ Compatibilidade c/ seu PC (GPU + CPU)</span>
+            <span class="text-slate-400 ui-mono">Perfil: ${_escMonHtml(profObj.label)}</span>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 text-xs">
+            <div class="space-y-1">
+              <div class="font-bold text-slate-200">A · ${_escMonHtml(bShort)}</div>
+              ${fitsA.map(x => renderMonitorFitRowHtml(x.target.label, x.fit, true)).join('')}
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-slate-200">B · ${_escMonHtml(cShort)}</div>
+              ${fitsB.map(x => renderMonitorFitRowHtml(x.target.label, x.fit, true)).join('')}
+            </div>
+          </div>
+        </div>
+      `
+      : '';
+
     verdictEl.className = `ui-verdict ui-verdict--${tone} space-y-4`;
     verdictEl.innerHTML = `
       <div class="ui-verdict-grid">
@@ -827,6 +903,7 @@ function renderMonitorDuelAnalysis() {
           </div>
         </div>
       </div>
+      ${pcFitCalloutHtml}
       <details class="ui-details">
         <summary>Ver síntese técnica do comparativo</summary>
         <div class="ui-details-body"><p class="text-slate-200 leading-relaxed">${_escMonHtml(rel.summary)}</p></div>
@@ -1308,6 +1385,7 @@ function setMonitorUsageProfile(prof) {
   if (typeof renderMonitorCBTable === 'function') renderMonitorCBTable();
   if (typeof renderMonitorDuelAnalysis === 'function') renderMonitorDuelAnalysis();
   if (typeof renderMonitorBuilder === 'function') renderMonitorBuilder();
+  if (typeof renderMonitorSimulator === 'function' && document.getElementById('sim-monitor-root')) renderMonitorSimulator();
   if (typeof renderConfigMonitorSection === 'function') renderConfigMonitorSection();
 }
 
@@ -1444,6 +1522,9 @@ function renderMonitorCBTable() {
       const panelTag = m.is_tandem ? 'text-purple-300' : (m.is_oled ? 'text-sky-300' : (m.is_miniled ? 'text-amber-300' : 'text-slate-300'));
       const safeImg = _safeMonUrl(m.image_url);
       const safeOffer = _safeMonUrl(m.offer_url);
+      const pcFits = _evalMonitorAgainstTargets(m, _monUsageProfile);
+      const pcFitPillsHtml = _renderMonitorPcFitBadgesCompact(pcFits);
+      const promoBadgeHtml = m._activePromo ? `<span class="ui-badge ui-badge--good">Promo ${_fmtMonMoney(m._activePromo.price_brl)}</span>` : '';
       return `
         <tr>
           <td data-label="#" class="ui-mono text-xs text-slate-400">${idx + 1}</td>
@@ -1453,7 +1534,7 @@ function renderMonitorCBTable() {
               <div class="min-w-0">
                 <div class="font-bold text-slate-100 text-sm truncate mon-name-trunc" title="${_escMonHtml(m.name)}">${_escMonHtml(shortMonitorName(m))}</div>
                 <div class="text-xs ui-mono ${panelTag}">${_escMonHtml(m.panel_tech_label || m.panel_family)}</div>
-                ${m._activePromo ? `<span class="ui-badge ui-badge--good mt-0.5">Promo ${_fmtMonMoney(m._activePromo.price_brl)}</span>` : ''}
+                ${(promoBadgeHtml || pcFitPillsHtml) ? `<div class="flex flex-wrap items-center gap-1 mt-1">${promoBadgeHtml} ${pcFitPillsHtml}</div>` : ''}
               </div>
             </div>
           </td>
@@ -1555,6 +1636,11 @@ function updateMonitorBuilderField(field, val) {
     enrichMonitorsWithContextualMetrics(val);
     if (typeof renderMonitorCBTable === 'function') renderMonitorCBTable();
     if (typeof renderMonitorDuelAnalysis === 'function') renderMonitorDuelAnalysis();
+    if (typeof renderMonitorSimulator === 'function' && document.getElementById('sim-monitor-root')) renderMonitorSimulator();
+  } else if (field === 'pcSource') {
+    if (typeof renderMonitorCBTable === 'function') renderMonitorCBTable();
+    if (typeof renderMonitorDuelAnalysis === 'function') renderMonitorDuelAnalysis();
+    if (typeof renderMonitorSimulator === 'function' && document.getElementById('sim-monitor-root')) renderMonitorSimulator();
   }
   renderMonitorBuilder();
   renderConfigMonitorSection();
@@ -1620,6 +1706,11 @@ function renderMonitorBuilder() {
   const ranked = candidates.map(m => {
     let fit = m._compositeScore * 0.65 + m._myCBScore * 0.25;
     const notes = [];
+    const pcFits = _evalMonitorAgainstTargets(m, b.useCase || 'mixed');
+    const primaryPcFit = (pcFits.find(x => x.target.key === 'build') || pcFits[0])?.fit || null;
+    if (primaryPcFit) {
+      fit += primaryPcFit.builderDelta;
+    }
     // Room light compatibility
     const isGlossyQD = m.panel_subtype === 'qd_oled' && /glossy|semi/i.test(String(m.coating || ''));
     if (b.roomLight === 'bright') {
@@ -1638,7 +1729,7 @@ function renderMonitorBuilder() {
     if (b.burnInComfort === 'strict' && m.is_oled) fit -= 22;
     else if (b.burnInComfort === 'strict' && !m.is_oled) fit += 8;
     if (b.burnInComfort !== 'strict' && m.is_tandem) fit += 6;
-    return { m, fit: Math.round(fit), notes };
+    return { m, fit: Math.round(fit), notes, pcFits, primaryPcFit };
   }).sort((a, b2) => b2.fit - a.fit);
 
   const top3 = ranked.slice(0, 3);
@@ -1652,22 +1743,28 @@ function renderMonitorBuilder() {
         <span class="ui-badge ui-badge--a">${_escMonHtml(budgetBadge)}</span>
       </div>
       ${_renderMonitorGoalFieldsHTML(b, 'bld-mon-goal')}
+      ${_renderMonitorPcCrossRefBarHTML(b, 'bld-mon-pc')}
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 pt-2">
-        ${top3.map(({ m, fit, notes }, idx) => {
+        ${top3.map(({ m, fit, notes, pcFits, primaryPcFit }, idx) => {
           const safeOffer = _safeMonUrl(m.offer_url);
+          const pcPills = _renderMonitorPcFitBadgesCompact(pcFits);
           return `
             <div class="p-4 rounded-xl bg-slate-950 border ${idx === 0 ? 'border-emerald-500/60' : 'border-slate-800'} space-y-3 flex flex-col justify-between">
               <div class="space-y-2">
-                <div class="flex items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center justify-between gap-2">
                   <span class="ui-badge ${idx === 0 ? 'ui-badge--good' : 'ui-badge--a'}">#${idx + 1} Fit ${fit} pts</span>
-                  <span class="ui-mono text-xs text-slate-400">C/B ${m._myCBScore}/100</span>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    ${pcPills}
+                    <span class="ui-mono text-xs text-slate-400">C/B ${m._myCBScore}/100</span>
+                  </div>
                 </div>
                 <div class="text-base font-bold text-white">${_escMonHtml(shortMonitorName(m))}</div>
-                <div class="text-xs text-sky-300 ui-mono">${_escMonHtml(m.panel_tech_label)} • ${m.refresh_hz}Hz • ${m.hdr_peak_nits || m.sdr_peak_nits} nits</div>
+                <div class="text-xs text-sky-300 ui-mono">${_escMonHtml(m.panel_tech_label)} • ${m.refresh_hz}Hz${m.dual_mode_hz > m.refresh_hz ? ` / ${m.dual_mode_hz}Hz` : ''} • ${m.hdr_peak_nits || m.sdr_peak_nits} nits</div>
                 <div class="text-lg font-black ui-mono text-emerald-400">${_fmtMonMoney(m._effectivePrice)}</div>
                 <div class="text-xs text-slate-300 space-y-1">
                   <div>✓ Subpixel: <span class="text-white">${_escMonHtml(m.subpixel_layout)}</span> (${_escMonHtml(m.text_fringing)})</div>
                   <div>✓ Cores: P3 ${_fmtMonPct(m.gamut_dci_p3_pct)} • ΔE ${m.delta_e_srgb_avg}</div>
+                  ${primaryPcFit && primaryPcFit.tier !== 'ideal' ? `<div class="${primaryPcFit.tone === 'sky' ? 'text-sky-300' : (primaryPcFit.tone === 'bad' ? 'text-rose-300' : 'text-amber-300')} leading-snug">🖥️ ${_escMonHtml(primaryPcFit.reason)}</div>` : ''}
                   ${notes.length ? `<div class="text-amber-300">• ${_escMonHtml(notes[0])}</div>` : ''}
                 </div>
               </div>
@@ -1852,6 +1949,21 @@ function _calcMonitorSimTelemetry(m, simCfg) {
 }
 
 function _renderMonitorSimCardHtml(m, tel, label, accentClass, distanceCm) {
+  const pcFits = _evalMonitorAgainstTargets(m, _monUsageProfile);
+  const pcFitBlock = pcFits.length && typeof renderMonitorFitPillHtml === 'function'
+    ? `
+      <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1 text-xs">
+        <div class="text-slate-400 font-semibold">Estimativa de FPS &amp; Fit c/ seu PC</div>
+        ${pcFits.map(({ target, fit }) => `
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-slate-400 ui-mono">${_escMonHtml(target.shortLabel)}:</span>
+            ${renderMonitorFitPillHtml(fit)}
+            <span class="ui-mono text-slate-200">Esp ~${fit.espFps}${fit.usedDualMode ? ' (1080p)' : ''} (CPU ~${fit.espPeakCpu}) • AAA ~${fit.aaaSr} FPS</span>
+          </div>
+        `).join('')}
+      </div>
+    `
+    : '';
   return `
     <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
       <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
@@ -1882,6 +1994,7 @@ function _renderMonitorSimCardHtml(m, tel, label, accentClass, distanceCm) {
           `).join('')}
         </div>
       </div>
+      ${pcFitBlock}
       <div class="text-xs text-slate-300 pt-1 border-t border-slate-800/80">
         <strong>Subpixel & Texto (${distanceCm}cm):</strong> ${_escMonHtml(m.subpixel_layout)} — ${_escMonHtml(m.text_fringing)}
       </div>
@@ -2048,13 +2161,59 @@ function renderMonitorSimulator() {
 // ============================================================================
 // SECTION H: CONFIG REFERENCE MONITOR
 // ============================================================================
+function syncRefMonitorToGpuTarget(slug) {
+  const st = _ensureMonState();
+  const m = findMonitorBySlug(slug || st.monitorRefSlug);
+  if (!m) return;
+  const w = Number(m.resolution_w || 1920);
+  const h = Number(m.resolution_h || 1080);
+  let resKey = '1080p';
+  if (w >= 3840) resKey = '4k';
+  else if (w >= 3400 && h >= 1400) resKey = 'uw1440p';
+  else if (w >= 2500 && h >= 1400) resKey = '1440p';
+  else if (w >= 2500) resKey = 'uw1080p';
+  else if (w >= 1900) resKey = '1080p';
+  else if (w >= 1600) resKey = '900p';
+  else resKey = '768p';
+
+  const targetHz = Math.max(30, Math.min(999, Number(m.refresh_hz || 144)));
+  st.monitorRefSlug = m.slug;
+  st.monitorRes = resKey;
+  st.monitorMaxFps = targetHz;
+  try {
+    localStorage.setItem('gca_monitor_ref_slug', m.slug);
+    localStorage.setItem('gca_gpu_monitor_source', 'catalog');
+  } catch (_) {}
+
+  const selRes = document.getElementById('global-select-monitor');
+  if (selRes) selRes.value = resKey;
+  const inpHz = document.getElementById('global-input-maxfps');
+  if (inpHz) inpHz.value = String(targetHz);
+  const selHz = document.getElementById('global-select-maxfps');
+  if (selHz && [...selHz.options].some(o => +o.value === targetHz)) selHz.value = String(targetHz);
+
+  if (typeof saveUserPrefs === 'function') saveUserPrefs();
+  if (typeof enrichGPUsWithContextualMetrics === 'function') enrichGPUsWithContextualMetrics();
+  if (typeof updateTopContextSummary === 'function') updateTopContextSummary();
+  if (typeof renderConfigRefCompatBanner === 'function') renderConfigRefCompatBanner();
+  renderConfigMonitorSection();
+  if (typeof showToast === 'function') {
+    showToast(`Alvo da GPU sincronizado com ${shortMonitorName(m)} (${resKey.toUpperCase()} @ ${targetHz}Hz)!`);
+  }
+}
+
 function onCfgMonitorSelect(slug) {
   const st = _ensureMonState();
   st.monitorRefSlug = slug || '';
   st.monitorCbRelBaseSlug = st.monitorRefSlug;
-  try { localStorage.setItem('gca_monitor_ref_slug', st.monitorRefSlug); } catch (_) {}
+  try {
+    localStorage.setItem('gca_monitor_ref_slug', st.monitorRefSlug);
+    localStorage.setItem('gca_gpu_monitor_source', 'catalog');
+  } catch (_) {}
   renderConfigMonitorSection();
   if (typeof renderMonitorCBTable === 'function') renderMonitorCBTable();
+  if (typeof renderMonitorDuelAnalysis === 'function') renderMonitorDuelAnalysis();
+  if (typeof renderConfigRefCompatBanner === 'function') renderConfigRefCompatBanner();
 }
 
 function renderConfigMonitorSection() {
@@ -2070,19 +2229,29 @@ function renderConfigMonitorSection() {
   st.monitorRefSlug = ref.slug;
   const b = st.monitorBuilder;
   const withinCount = pool.filter(m => Number(m._effectivePrice || m.price_brl) <= b.budget).length;
+  const refFits = _evalMonitorAgainstTargets(ref, b.useCase || 'mixed');
+  const refFitRows = (refFits.length && typeof renderMonitorFitRowHtml === 'function')
+    ? `<div class="pt-2 border-t border-slate-800 space-y-1">${refFits.map(x => renderMonitorFitRowHtml(x.target.label, x.fit, true)).join('')}</div>`
+    : '';
   host.innerHTML = `
     <label class="space-y-1 block text-xs">
-      <span class="text-slate-400">Monitor Atual / Base para Comparativos (% relativo na tabela Custo-Benefício)</span>
+      <span class="text-slate-400">Monitor Atual / Base para Comparativos (% relativo na tabela Custo-Benefício &amp; cruzamento c/ GPU)</span>
       <select id="cfg-ref-monitor-select" onchange="onCfgMonitorSelect(this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white">
         ${_buildGroupedMonitorOptionsHTML(pool, ref.slug)}
       </select>
     </label>
-    <div class="p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <span class="font-bold text-white">${_escMonHtml(shortMonitorName(ref))}</span>
-        <span class="block text-slate-400 ui-mono">${_escMonHtml(ref.panel_tech_label)} • ${ref.sdr_peak_nits}/${ref.hdr_peak_nits} nits • ${_escMonHtml(ref.subpixel_layout)}</span>
+    <div class="p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs space-y-2">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span class="font-bold text-white">${_escMonHtml(shortMonitorName(ref))}</span>
+          <span class="block text-slate-400 ui-mono">${_escMonHtml(ref.panel_tech_label)} • ${ref.sdr_peak_nits}/${ref.hdr_peak_nits} nits • ${_escMonHtml(ref.subpixel_layout)}</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="syncRefMonitorToGpuTarget('${_escMonHtml(ref.slug)}')" class="ui-btn ui-btn--sm" title="Copia resolução e Hz deste monitor para o filtro de exibição da GPU">Sincronizar Res/Hz p/ GPU</button>
+          <button type="button" onclick="sendMonitorToDuel('${_escMonHtml(ref.slug)}','base')" class="ui-btn ui-btn--sm">Definir como A no Duelo</button>
+        </div>
       </div>
-      <button type="button" onclick="sendMonitorToDuel('${_escMonHtml(ref.slug)}','base')" class="ui-btn ui-btn--sm">Definir como A no Duelo</button>
+      ${refFitRows}
     </div>
 
     <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
@@ -2097,6 +2266,7 @@ function renderConfigMonitorSection() {
         </div>
       </div>
       ${_renderMonitorGoalFieldsHTML(b, 'cfg-mon-goal')}
+      ${_renderMonitorPcCrossRefBarHTML(b, 'cfg-mon-pc')}
     </div>
   `;
 }
@@ -2130,4 +2300,5 @@ window.updateMonitorSimField = updateMonitorSimField;
 window.swapSimulatorMonitors = swapSimulatorMonitors;
 window.renderMonitorSimulator = renderMonitorSimulator;
 window.onCfgMonitorSelect = onCfgMonitorSelect;
+window.syncRefMonitorToGpuTarget = syncRefMonitorToGpuTarget;
 window.renderConfigMonitorSection = renderConfigMonitorSection;

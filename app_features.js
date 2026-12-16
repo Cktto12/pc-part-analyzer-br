@@ -304,9 +304,13 @@ function onMonitorOrMaxFPSChange() {
   STATE.monitorMaxFps = isNaN(typed) ? 144 : Math.max(30, Math.min(999, typed));
   const preset = document.getElementById('global-select-maxfps');
   if ([...preset.options].some(o => +o.value === STATE.monitorMaxFps)) preset.value = String(STATE.monitorMaxFps);
+  // Explicit res/Hz choice becomes the active GPU target unless the user syncs a catalog monitor
+  try { localStorage.setItem('gca_gpu_monitor_source', 'res'); } catch (_) {}
   saveUserPrefs();
   enrichGPUsWithContextualMetrics();
   if (typeof updateTopContextSummary === 'function') updateTopContextSummary();
+  if (typeof renderConfigRefCompatBanner === 'function') renderConfigRefCompatBanner();
+  if (typeof renderConfigMonitorSection === 'function' && STATE.activeTab === 'config') renderConfigMonitorSection();
   renderActiveTab();
 }
 
@@ -744,9 +748,9 @@ function isCompetitiveEsportsGame(game) {
   return /^(cs2|valorant|warzone|fortnite)$/i.test(game.id || '') || /competitivo|cs2|valorant/i.test(game.title || '');
 }
 
-// Pure-GPU Base Rendered FPS (before Frame Generation interpolation) at the selected monitor resolution
-function estimateGpuBaseFps(gpu, game, useSR = false, extraVramGB = 0, pairedCpu = undefined) {
-  const px = getMonitorPixels();
+// Pure-GPU Base Rendered FPS (before Frame Generation interpolation) at the selected or overridden monitor resolution
+function estimateGpuBaseFps(gpu, game, useSR = false, extraVramGB = 0, pairedCpu = undefined, overridePixels = null, overrideMobo = undefined) {
+  const px = (overridePixels && overridePixels > 0) ? overridePixels : getMonitorPixels();
   const tech = getGpuTechProfile(gpu);
   const ratio = (gpu.gaming_score || 1500) / 3138.0;          // RTX 5060 = reference
   const resMult = Math.pow(REF_PIXELS / px, 0.8);             // FPS scales sub-linearly with pixels
@@ -759,7 +763,7 @@ function estimateGpuBaseFps(gpu, game, useSR = false, extraVramGB = 0, pairedCpu
 
   let pciePenalty = 1.0;
   const activeCpu = pairedCpu !== undefined ? pairedCpu : ((typeof getSimCpu === 'function') ? getSimCpu() : STATE.refPC?.cpu);
-  const activeMobo = STATE.refPC?.mobo || STATE.build?.mobo;
+  const activeMobo = overrideMobo !== undefined ? overrideMobo : (STATE.refPC?.mobo || STATE.build?.mobo);
   if (activeCpu && typeof isPlatformPCIe3 === 'function' && isPlatformPCIe3(activeCpu, activeMobo)) {
     const isX4 = typeof PCIE_X4_GPUS !== 'undefined' && PCIE_X4_GPUS.has(gpu.slug);
     const isX8 = typeof PCIE_X8_GPUS !== 'undefined' && PCIE_X8_GPUS.has(gpu.slug);
@@ -1488,6 +1492,516 @@ function evaluateGpuTechAndCpuProfile(gpu, pairedCpuOverride = undefined) {
   };
 }
 window.evaluateGpuTechAndCpuProfile = evaluateGpuTechAndCpuProfile;
+
+// ============================================================================
+// 2D. BIDIRECTIONAL MONITOR <-> GPU/CPU CROSS-REFERENCE ENGINE
+// ============================================================================
+function _escFitHtml(v) {
+  return String(v == null ? '' : v)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function resolveFullGpu(ref) {
+  if (!ref || !ref.slug || !window.DB || !Array.isArray(DB.gpus)) return null;
+  return DB.gpus.find(g => g.slug === ref.slug) || null;
+}
+
+function resolveFullCpu(ref) {
+  if (!ref || (!ref.slug && !ref.name)) return null;
+  if (ref.slug && window.DB && Array.isArray(DB.cpus)) {
+    const found = DB.cpus.find(c => c.slug === ref.slug);
+    if (found) return found;
+  }
+  return ref;
+}
+
+function shortCpuLabel(cpu) {
+  if (!cpu) return '';
+  return String(cpu.name || cpu.slug || '')
+    .replace(/AMD\s+Ryzen\s+/i, 'R')
+    .replace(/Intel\s+Core\s+/i, '')
+    .replace(/\([^)]*\)/g, '')
+    .trim();
+}
+
+const VALID_MON_USAGE_PROFILES = ['mixed', 'competitive_fps', 'hdr_gaming', 'office_text', 'creator_color'];
+const VALID_MON_PC_SOURCES = ['both', 'current', 'build', 'off'];
+
+function _readSavedMonBuilderPrefs() {
+  try {
+    return JSON.parse(localStorage.getItem('gca_monitor_builder_v1') || 'null');
+  } catch (_) {
+    return null;
+  }
+}
+
+function getActiveMonitorUsageProfile() {
+  if (typeof STATE !== 'undefined') {
+    if (STATE.monitorUsageProfile && VALID_MON_USAGE_PROFILES.includes(STATE.monitorUsageProfile)) {
+      return STATE.monitorUsageProfile;
+    }
+    if (STATE.monitorBuilder && VALID_MON_USAGE_PROFILES.includes(STATE.monitorBuilder.useCase)) {
+      return STATE.monitorBuilder.useCase;
+    }
+  }
+  const saved = _readSavedMonBuilderPrefs();
+  if (saved && VALID_MON_USAGE_PROFILES.includes(saved.useCase)) return saved.useCase;
+  return 'mixed';
+}
+
+function getActiveMonitorPcSource() {
+  if (typeof STATE !== 'undefined' && STATE.monitorBuilder && VALID_MON_PC_SOURCES.includes(STATE.monitorBuilder.pcSource)) {
+    return STATE.monitorBuilder.pcSource;
+  }
+  const saved = _readSavedMonBuilderPrefs();
+  if (saved && VALID_MON_PC_SOURCES.includes(saved.pcSource)) return saved.pcSource;
+  return 'both';
+}
+
+function getMonitorCrossRefTargetPCs(sourceOverride = null) {
+  const src = VALID_MON_PC_SOURCES.includes(sourceOverride) ? sourceOverride : getActiveMonitorPcSource();
+  if (src === 'off' || typeof STATE === 'undefined') return [];
+
+  const curGpu = resolveFullGpu(STATE.refPC?.gpu);
+  const curCpu = resolveFullCpu(STATE.refPC?.cpu);
+  const bldGpu = resolveFullGpu(STATE.build?.gpu);
+  const bldCpu = resolveFullCpu(STATE.build?.cpu);
+
+  const cur = curGpu ? { gpu: curGpu, cpu: curCpu, mobo: STATE.refPC?.mobo } : null;
+  const bld = bldGpu ? { gpu: bldGpu, cpu: bldCpu, mobo: STATE.build?.mobo } : null;
+  const same = !!(cur && bld && cur.gpu.slug === bld.gpu.slug && (cur.cpu?.slug || '') === (bld.cpu?.slug || ''));
+
+  if (src === 'current') return cur ? [{ ...cur, key: 'current', label: 'PC Atual', shortLabel: 'PC Atual' }] : [];
+  if (src === 'build') return bld ? [{ ...bld, key: 'build', label: 'PC Objetivo', shortLabel: 'Objetivo' }] : [];
+  if (same) return [{ ...cur, key: 'both', label: 'Seu PC', shortLabel: 'Seu PC' }];
+  return [
+    cur ? { ...cur, key: 'current', label: 'PC Atual', shortLabel: 'PC Atual' } : null,
+    bld ? { ...bld, key: 'build', label: 'PC Objetivo', shortLabel: 'Objetivo' } : null
+  ].filter(Boolean);
+}
+
+function getActiveTargetMonitorForGpu() {
+  let savedSlug = '';
+  let src = '';
+  try {
+    savedSlug = localStorage.getItem('gca_monitor_ref_slug') || '';
+    src = localStorage.getItem('gca_gpu_monitor_source') || '';
+  } catch (_) {}
+  if (!src) src = savedSlug ? 'catalog' : 'res';
+
+  // Only bind to a catalog monitor when explicitly chosen & persisted (never auto-pick pool[0])
+  if (src === 'catalog' && savedSlug && typeof findMonitorBySlug === 'function') {
+    const m = findMonitorBySlug(savedSlug);
+    if (m) {
+      const mName = typeof shortMonitorName === 'function' ? shortMonitorName(m) : m.name;
+      const dualTxt = Number(m.dual_mode_hz || 0) > Number(m.refresh_hz || 0) ? ` / ${m.dual_mode_hz}Hz` : '';
+      const resTxt = m.resolution_label || `${m.resolution_w}×${m.resolution_h}`;
+      return {
+        monitor: m,
+        source: 'catalog',
+        uncapped: false,
+        label: `${mName} (${resTxt} ${m.refresh_hz}Hz${dualTxt})`
+      };
+    }
+  }
+
+  const resKey = (typeof STATE !== 'undefined' && STATE.monitorRes) || '1440p';
+  const r = MONITOR_RES[resKey] || MONITOR_RES['1440p'];
+  const rawHz = Number((typeof STATE !== 'undefined' && STATE.monitorMaxFps) || 144);
+  const uncapped = rawHz >= 999;
+  const hz = uncapped ? 165 : Math.max(30, rawHz);
+  return {
+    monitor: {
+      slug: '__virtual__',
+      name: r.label,
+      resolution_w: r.w,
+      resolution_h: r.h,
+      resolution_label: r.label,
+      refresh_hz: hz,
+      dual_mode_hz: 0
+    },
+    source: 'res',
+    uncapped,
+    label: `${r.label} @ ${uncapped ? 'sem teto' : `${hz}Hz`}`
+  };
+}
+
+function getGpuDisplayBandwidthGbps(gpu) {
+  const s = String(gpu?.slug || '').toLowerCase();
+  const a = String(gpu?.arch || '').toLowerCase();
+  if (/rtx-50/.test(s) || a.includes('blackwell')) {
+    return { cap: 77.37 * 2.6, hasDsc: true, iface: 'DP 2.1b + DSC' };
+  }
+  if (/rx-(7|90)/.test(s) || a.includes('rdna 3') || a.includes('rdna 4')) {
+    return { cap: 52.2 * 2.6, hasDsc: true, iface: 'DP 2.1 + DSC' };
+  }
+  // Polaris (RX 580/570/590) and Pascal (GTX 10) lack DP 1.4 DSC compression (25.92 Gbps raw ceiling)
+  if (/rx-(580|570|590|560|550|480|470)/.test(s) || a.includes('polaris') || /gtx-10|gtx-9|gt-10|gt-7/.test(s) || a.includes('pascal')) {
+    return { cap: 25.92, hasDsc: false, iface: 'DP 1.4 (sem DSC)' };
+  }
+  if (/rtx-(30|40)|rx-6|arc-/.test(s)) {
+    return { cap: 42.0 * 2.6, hasDsc: true, iface: 'HDMI 2.1 / DP 1.4 + DSC' };
+  }
+  return { cap: 25.92 * 2.6, hasDsc: true, iface: 'DP 1.4 + DSC' };
+}
+
+function evaluateMonitorPcFit(monitor, gpu, cpu = null, opts = {}) {
+  if (!monitor || !gpu) return null;
+  const profile = VALID_MON_USAGE_PROFILES.includes(opts.profile) ? opts.profile : getActiveMonitorUsageProfile();
+  const perspective = opts.perspective === 'gpu' ? 'gpu' : 'monitor';
+  const uncapped = !!opts.uncapped;
+  const mobo = opts.mobo;
+
+  const w = Number(monitor.resolution_w || 1920);
+  const h = Number(monitor.resolution_h || 1080);
+  const hz = Number(monitor.refresh_hz || 60);
+  const dualHz = Number(monitor.dual_mode_hz || 0);
+  const px = Math.max(1, w * h);
+  const resTag = monitor.resolution_label || `${w}×${h}`;
+
+  const hasCpu = !!(cpu && (cpu.slug || cpu.name));
+  const cpuEff = hasCpu ? cpu : { slug: '', name: 'CPU neutra', benchmark: 9500 };
+  const cIdx = hasCpu ? getCpuGamingIndex(cpuEff) : 82;
+  const cpuTag = hasCpu ? shortCpuLabel(cpuEff) : 'CPU média';
+  const legacyCpu = hasCpu && isLegacyArchitecture(cpuEff);
+  const gScore = Number(gpu.gaming_score || 1500);
+
+  const gbps8 = (w * h * hz * 24 * 1.08) / 1e9;
+  const gbps10 = (w * h * hz * 30 * 1.08) / 1e9;
+  const bw = getGpuDisplayBandwidthGbps(gpu);
+  const bwLim8 = gbps8 > bw.cap * 1.02;
+  const bwLim10 = gbps10 > bw.cap * 1.02;
+
+  const findGame = (id, fbFps, fbCpu, fbVram) =>
+    (Array.isArray(DEFAULT_GAMES) && DEFAULT_GAMES.find(g => g.id === id)) ||
+    { id, fps1440: fbFps, cpuFps: fbCpu, vramReq: fbVram };
+
+  const valGame = findGame('valorant', 330, 750, 4);
+  const cs2Game = findGame('cs2', 260, 600, 4);
+  const aaaGames = [
+    findGame('cyberpunk', 48, 160, 10),
+    findGame('wukong', 54, 170, 10),
+    findGame('rdr2', 88, 190, 8),
+    findGame('bg3', 80, 130, 8)
+  ];
+
+  // Dual-mode screens drop to 1080p at dual_mode_hz for competitive shooters
+  const usedDualMode = dualHz > hz;
+  const compPx = usedDualMode ? (1920 * 1080) : px;
+  const compHz = usedDualMode ? dualHz : hz;
+
+  const presetSensVal = getGameSimProfile(valGame).presetSens ?? 0.55;
+  const presetSensCs2 = getGameSimProfile(cs2Game).presetSens ?? 0.70;
+  const effPresetVal = 1 + (1.88 - 1) * presetSensVal;
+  const effPresetCs2 = 1 + (1.88 - 1) * presetSensCs2;
+
+  const valCpu = (valGame.cpuFps || 750) * (cIdx / 100) * 1.08;
+  const cs2Cpu = (cs2Game.cpuFps || 600) * (cIdx / 100) * 1.08;
+  const valGpu = estimateGpuBaseFps(gpu, valGame, false, 0, cpuEff, compPx, mobo) * effPresetVal;
+  const cs2Gpu = estimateGpuBaseFps(gpu, cs2Game, false, 0, cpuEff, compPx, mobo) * effPresetCs2;
+
+  const useCompScale = gScore < 2600;
+  const valGpuC = useCompScale ? estimateGpuBaseFps(gpu, valGame, true, 0, cpuEff, compPx, mobo) * effPresetVal : valGpu;
+  const cs2GpuC = useCompScale ? estimateGpuBaseFps(gpu, cs2Game, true, 0, cpuEff, compPx, mobo) * effPresetCs2 : cs2Gpu;
+
+  const espFps = Math.round(0.55 * combineFps(valGpu, valCpu) + 0.45 * combineFps(cs2Gpu, cs2Cpu));
+  const espPeakCpu = Math.round(valCpu);
+  const espPeakFps = Math.round(Math.max(combineFps(valGpuC, valCpu), combineFps(cs2GpuC, cs2Cpu)));
+
+  const sSlug = String(gpu.slug || '').toLowerCase();
+  const sArch = String(gpu.arch || '').toLowerCase();
+  let fgMult = 1.0;
+  if ((/rtx-50/.test(sSlug) || sArch.includes('blackwell')) && !sSlug.includes('5050')) fgMult = 1.85;
+  else if (/rtx-40/.test(sSlug) || sArch.includes('ada')) fgMult = 1.42;
+  else if (/rx-(90|7)/.test(sSlug) || sArch.includes('rdna 4') || sArch.includes('rdna 3')) fgMult = 1.32;
+  else if (/rtx-30|rx-6/.test(sSlug)) fgMult = 1.22;
+
+  const aaaPm = profile === 'hdr_gaming' ? 1.0 : 1.12;
+  let aaaSrSum = 0;
+  let aaaDispSum = 0;
+  aaaGames.forEach(gm => {
+    const sens = getGameSimProfile(gm).presetSens ?? 0.85;
+    const gBase = estimateGpuBaseFps(gpu, gm, true, 0, cpuEff, px, mobo) * (1 + (aaaPm - 1) * sens);
+    const cCap = (gm.cpuFps || 160) * (cIdx / 100);
+    const combined = combineFps(gBase, cCap);
+    aaaSrSum += combined;
+    aaaDispSum += combined * (combined >= 40 ? fgMult : 1.0);
+  });
+  const aaaSr = Math.round(aaaSrSum / aaaGames.length);
+  const aaaDisp = Math.round(aaaDispSum / aaaGames.length);
+
+  let tier = 'ideal';
+  const cpuCov = espPeakCpu / Math.max(60, compHz);
+  const fpsCov = espFps / Math.max(60, compHz);
+  const peakCov = espPeakFps / Math.max(60, compHz);
+
+  if (profile === 'office_text' || profile === 'creator_color') {
+    if (bwLim8 || (profile === 'creator_color' && bwLim10)) {
+      tier = 'warn_bw';
+    } else if (profile === 'creator_color' && px >= 3840 * 2160 && Number(gpu.vram_gb || 8) < 8 && gScore < 1200) {
+      tier = 'warn_gpu';
+    } else {
+      tier = 'ideal';
+    }
+  } else {
+    const ovHz = profile === 'competitive_fps' ? compHz : hz;
+    const isOverkill = !uncapped && (
+      (ovHz <= 75 && ((px <= 1920 * 1080 && gScore >= 2200) || (px <= 2560 * 1440 && gScore >= 4500) || gScore >= 8200)) ||
+      (ovHz <= 165 && ((px <= 1920 * 1080 && gScore >= 6000) || (px <= 2560 * 1440 && gScore >= 11000)))
+    );
+    if (isOverkill) {
+      tier = 'overkill_gpu';
+    } else if (profile === 'competitive_fps') {
+      if (compHz >= 240) {
+        if (bwLim8 && !bw.hasDsc && (fpsCov < 0.70 || legacyCpu)) tier = 'bad';
+        else if ((legacyCpu && compHz >= 300) || (fpsCov < 0.50 && cpuCov < 0.80)) tier = 'bad';
+        else if (!legacyCpu && cpuCov >= 0.92 && peakCov >= 0.75 && !bwLim8) tier = fpsCov >= 0.85 ? 'ideal' : 'valid_comp';
+        else if (!legacyCpu && cpuCov >= 0.92 && peakCov >= 0.55 && !bwLim8) tier = 'warn_gpu';
+        else if (bwLim8) tier = 'warn_bw';
+        else if (fpsCov < 0.55) tier = 'bad';
+        else if (legacyCpu || (cpuCov < 0.92 && peakCov >= 0.75)) tier = 'warn_cpu';
+        else tier = cpuCov < 0.92 ? 'warn_both' : 'warn_gpu';
+      } else {
+        if (bwLim8) tier = 'warn_bw';
+        else if (fpsCov >= 0.85) tier = 'ideal';
+        else if (fpsCov >= 0.60) tier = 'warn_gpu';
+        else tier = 'bad';
+      }
+    } else {
+      const isHdr = profile === 'hdr_gaming';
+      let minOk = hz <= 75 ? 60 : (hz <= 165 ? 72 : (hz <= 280 ? 88 : 100));
+      let minBad = hz <= 75 ? 42 : (hz <= 165 ? 50 : (hz <= 280 ? 62 : 72));
+      if (!isHdr) {
+        minOk = Math.round(minOk * 0.85);
+        minBad = Math.round(minBad * 0.85);
+      }
+      if (bwLim8 && !bw.hasDsc) {
+        tier = 'bad';
+      } else if (bwLim8) {
+        tier = 'warn_bw';
+      } else if (hz >= 360) {
+        if (legacyCpu || (fpsCov < 0.55 && aaaDisp < minBad)) tier = 'bad';
+        else if (isHdr) tier = aaaDisp >= minOk ? 'ideal' : (aaaDisp >= minBad ? 'warn_gpu' : 'bad');
+        else if (fpsCov >= 0.80 && aaaDisp >= minOk) tier = 'ideal';
+        else if (!legacyCpu && cpuCov >= 0.92 && peakCov >= 0.75) tier = 'valid_comp';
+        else if (aaaDisp >= minOk && cpuCov < 0.92) tier = 'warn_cpu';
+        else if (aaaDisp < minBad) tier = 'bad';
+        else tier = 'warn_gpu';
+      } else if (!isHdr && hz <= 180 && px <= 1920 * 1080 && espFps >= hz * 0.90 && aaaSr >= 30) {
+        tier = aaaDisp >= minOk ? 'ideal' : 'warn_gpu';
+      } else {
+        if (aaaDisp < minBad || (aaaSr < 38 && px >= 2560 * 1440 && aaaDisp < 48)) tier = 'bad';
+        else if (aaaDisp < minOk || aaaSr < 50) tier = 'warn_gpu';
+        else if (legacyCpu && hz >= 240) tier = 'warn_cpu';
+        else tier = 'ideal';
+      }
+    }
+  }
+
+  let tone = 'good';
+  let badge = perspective === 'gpu' ? 'Monitor OK' : 'PC OK';
+  let shortBadge = badge;
+  let builderDelta = 4;
+  let reason = '';
+  let tip = '';
+
+  const dualPrefix = usedDualMode ? `Modo Dual 1080p ${compHz}Hz: ` : '';
+  const dscNote = bwLim8 && !bw.hasDsc ? `${bw.iface} sem DSC não atinge ${gbps8.toFixed(0)} Gbps (${resTag} ${hz}Hz). ` : '';
+  const legacyNote = legacyCpu ? `${cpuTag} tem arquitetura antiga com 1% lows baixos em ${compHz}Hz. ` : '';
+
+  if (tier === 'ideal') {
+    if (profile === 'office_text' || profile === 'creator_color') {
+      reason = `${gpu.name} entrega ${resTag} @ ${hz}Hz sem limitações para uso profissional/texto.`;
+    } else if (profile === 'competitive_fps') {
+      reason = `${dualPrefix}${gpu.name} + ${cpuTag} empurram ~${espFps} FPS em Valorant/CS2 (teto CPU ~${espPeakCpu}) para ${compHz}Hz.`;
+    } else {
+      reason = `Conjunto equilibrado com ${gpu.name} + ${cpuTag}: ~${aaaSr} FPS AAA (${aaaDisp} c/ FG) e ~${espFps} FPS em e-sports.`;
+    }
+  } else if (tier === 'valid_comp') {
+    tone = 'sky';
+    badge = 'Válido (Comp.)';
+    shortBadge = 'Comp. OK';
+    builderDelta = 0;
+    reason = `${dualPrefix}Investimento válido: ${cpuTag} sobra para ${compHz}Hz (teto ~${espPeakCpu} FPS) e ${gpu.name} já entrega ~${espFps} FPS (até ~${espPeakFps} em escala competitiva), com ótima base para upgrade futuro de GPU.`;
+  } else if (tier === 'warn_gpu') {
+    tone = 'warn';
+    badge = 'GPU limita';
+    shortBadge = 'GPU limita';
+    builderDelta = -7;
+    if (profile === 'creator_color') {
+      reason = `${gpu.name} (${gpu.vram_gb}GB VRAM) é básica para edição/cor pesada em ${resTag}.`;
+    } else if (cpuCov >= 0.92 && compHz >= 300) {
+      reason = `CPU (${cpuTag}) acompanha ${compHz}Hz (~${espPeakCpu} FPS), mas ${gpu.name} limita em ${resTag} (~${espFps} FPS, pico ~${espPeakFps}) — considere 1080p ou upgrade de GPU.`;
+    } else {
+      reason = `${gpu.name} fica justa para ${resTag} ${hz}Hz (~${aaaSr} FPS AAA, ${aaaDisp} c/ FG; e-sports ~${espFps} FPS) — exigirá upscaling ou redução gráfica.`;
+    }
+  } else if (tier === 'warn_cpu') {
+    tone = 'warn';
+    badge = 'CPU limita';
+    shortBadge = 'CPU limita';
+    builderDelta = -7;
+    reason = `${legacyNote}${cpuTag} tem teto de ~${espPeakCpu} FPS em e-sports e limita ${compHz}Hz, apesar da ${gpu.name}.`;
+  } else if (tier === 'warn_both') {
+    tone = 'warn';
+    badge = 'Parcial';
+    shortBadge = 'Parcial';
+    builderDelta = -8;
+    reason = `${gpu.name} + ${cpuTag} ficam abaixo do teto de ${compHz}Hz (~${espFps} FPS; CPU ~${espPeakCpu}) — aproveita só parte do monitor.`;
+  } else if (tier === 'warn_bw') {
+    tone = 'warn';
+    badge = 'Saída limita';
+    shortBadge = 'Banda/DSC';
+    builderDelta = -18;
+    reason = `${resTag} ${hz}Hz exige ~${gbps10.toFixed(0)} Gbps (10-bit) e excede ${bw.iface} da ${gpu.name} — reduzirá Hz ou croma.`;
+  } else if (tier === 'overkill_gpu') {
+    tone = 'warn';
+    badge = perspective === 'gpu' ? 'Monitor limita GPU' : 'Monitor subdimensionado';
+    shortBadge = 'Limita GPU';
+    builderDelta = -10;
+    reason = `${gpu.name} entrega ~${aaaSr} FPS AAA (${espFps} FPS e-sports) e sobra demais para ${resTag} @ ${hz}Hz — o monitor gargala esta GPU.`;
+  } else {
+    tone = 'bad';
+    badge = 'Não recomendado';
+    shortBadge = 'Não rec.';
+    builderDelta = -22;
+    if (profile === 'competitive_fps' || (hz >= 360 && !legacyCpu && fpsCov < 0.65)) {
+      reason = `${dscNote}${legacyNote}${gpu.name} + ${cpuTag} atingem apenas ~${espFps} FPS (teto CPU ~${espPeakCpu}) — longe de justificar ${compHz}Hz.`;
+    } else {
+      reason = `${dscNote}${legacyNote}${gpu.name} + ${cpuTag} ficam em ~${aaaSr} FPS AAA (${aaaDisp} c/ FG) e ~${espFps} FPS e-sports — insuficientes para ${resTag} ${hz}Hz.`;
+      if (profile === 'hdr_gaming' && !legacyCpu && cpuCov >= 0.92 && compHz >= 240) {
+        tip = 'Dica: para Valorant/CS2 neste monitor, altere o perfil para FPS Competitivo.';
+        reason += ` ${tip}`;
+      }
+    }
+  }
+
+  return {
+    tier, tone, badge, shortBadge, reason, tip, builderDelta,
+    espFps, espPeakFps, espPeakCpu, aaaSr, aaaDisp,
+    compHz, usedDualMode, bwLim8, bwLim10, gbps8, gbps10, bwIface: bw.iface,
+    hasCpu, profile, gpuName: gpu.name, cpuName: cpuTag
+  };
+}
+
+function renderMonitorFitPillHtml(fit, prefixLabel = '') {
+  if (!fit) return '';
+  const clsMap = {
+    good: 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40',
+    sky: 'bg-sky-500/20 text-sky-300 border border-sky-500/40',
+    warn: 'bg-amber-500/20 text-amber-300 border border-amber-500/40',
+    bad: 'bg-rose-500/20 text-rose-300 border border-rose-500/40'
+  };
+  const icon = (fit.tone === 'good' || fit.tone === 'sky') ? '✓' : (fit.tone === 'warn' ? '⚠' : '✗');
+  const cls = clsMap[fit.tone] || clsMap.warn;
+  const pfx = prefixLabel ? `${_escFitHtml(prefixLabel)}` : '';
+  return `<span class="px-1.5 py-0.5 rounded font-mono text-xs inline-flex items-center gap-1 ${cls}" title="${_escFitHtml(fit.reason)}">${icon} ${pfx}${_escFitHtml(fit.badge)}</span>`;
+}
+
+function renderMonitorFitRowHtml(label, fit, showReason = true) {
+  if (!fit) return '';
+  const pill = renderMonitorFitPillHtml(fit, '');
+  const reasonHtml = showReason
+    ? `<span class="text-xs text-slate-300 leading-snug">${_escFitHtml(fit.reason)}</span>`
+    : '';
+  return `<div class="flex flex-wrap items-center gap-1.5"><span class="text-xs font-mono text-slate-400 shrink-0">${_escFitHtml(label)}:</span>${pill}${reasonHtml}</div>`;
+}
+
+const MON_FIT_PROFILE_SHORT = {
+  mixed: 'Equilibrado',
+  competitive_fps: 'FPS Competitivo',
+  hdr_gaming: 'HDR / AAA',
+  office_text: 'Texto / Office',
+  creator_color: 'Edição / Cor'
+};
+
+function renderGpuDuelMonitorCalloutHtml(baseGpu, candGpu, withTopDivider = false) {
+  if (!baseGpu || !candGpu) return '';
+  const tgt = getActiveTargetMonitorForGpu();
+  if (!tgt || !tgt.monitor) return '';
+  const prof = getActiveMonitorUsageProfile();
+  const profLbl = MON_FIT_PROFILE_SHORT[prof] || 'Equilibrado';
+
+  const curCpu = resolveFullCpu(typeof STATE !== 'undefined' ? STATE.refPC?.cpu : null);
+  const bldCpu = resolveFullCpu(typeof STATE !== 'undefined' ? STATE.build?.cpu : null);
+  const sameCpu = (!curCpu && !bldCpu) || (curCpu && bldCpu && (curCpu.slug || curCpu.name) === (bldCpu.slug || bldCpu.name));
+  let cpuSlots = [];
+  if (sameCpu) {
+    cpuSlots = [{ cpu: curCpu || bldCpu, mobo: STATE?.refPC?.mobo || STATE?.build?.mobo, pfx: '' }];
+  } else {
+    if (curCpu) cpuSlots.push({ cpu: curCpu, mobo: STATE?.refPC?.mobo, pfx: 'PC Atual' });
+    if (bldCpu) cpuSlots.push({ cpu: bldCpu, mobo: STATE?.build?.mobo, pfx: 'Objetivo' });
+    if (!cpuSlots.length) cpuSlots = [{ cpu: null, mobo: undefined, pfx: '' }];
+  }
+
+  const renderGpuRows = (tag, gpu) => {
+    const items = cpuSlots.map(sl => {
+      const fit = evaluateMonitorPcFit(tgt.monitor, gpu, sl.cpu, {
+        profile: prof,
+        perspective: 'gpu',
+        uncapped: tgt.uncapped,
+        mobo: sl.mobo
+      });
+      if (!fit) return '';
+      const pfxTxt = sl.pfx ? `${sl.pfx} · ` : '';
+      const detail = fit.tier !== 'ideal'
+        ? `<span class="text-xs text-slate-300 leading-snug">${_escFitHtml(fit.reason)}</span>`
+        : `<span class="text-xs text-slate-400 ui-mono">e-Sports ~${fit.espFps} FPS • AAA ~${fit.aaaSr} FPS</span>`;
+      return `<div class="flex flex-wrap items-center gap-1.5"><span class="text-xs ui-mono text-slate-400">${_escFitHtml(tag)} (${_escFitHtml(gpu.name)})${pfxTxt ? ` • ${_escFitHtml(sl.pfx)}` : ''}:</span>${renderMonitorFitPillHtml(fit)}${detail}</div>`;
+    }).filter(Boolean);
+    return items.join('');
+  };
+
+  return `
+    <div class="${withTopDivider ? 'pt-2 border-t border-slate-800 ' : ''}space-y-1.5">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span class="font-semibold text-slate-300">🖥️ Compatibilidade c/ Monitor-alvo: <strong class="text-white">${_escFitHtml(tgt.label)}</strong></span>
+        <span class="ui-badge">Perfil Monitor: ${_escFitHtml(profLbl)}</span>
+      </div>
+      ${renderGpuRows('A', baseGpu)}
+      ${renderGpuRows('B', candGpu)}
+    </div>
+  `;
+}
+
+function renderPcMonitorBannerRowHtml(gpuRef, cpuRef, moboRef) {
+  const fullGpu = resolveFullGpu(gpuRef);
+  if (!fullGpu) return '';
+  const tgt = getActiveTargetMonitorForGpu();
+  if (!tgt || !tgt.monitor) return '';
+  const fullCpu = resolveFullCpu(cpuRef);
+  const fit = evaluateMonitorPcFit(tgt.monitor, fullGpu, fullCpu, {
+    perspective: 'gpu',
+    uncapped: tgt.uncapped,
+    mobo: moboRef
+  });
+  if (!fit) return '';
+  return `
+    <div class="mt-2 pt-2 border-t border-slate-800 flex flex-wrap items-center gap-2">
+      <span class="text-xs font-mono text-slate-400">🖥️ ${_escFitHtml(tgt.label)}:</span>
+      ${renderMonitorFitPillHtml(fit)}
+      <span class="text-xs text-slate-300 leading-snug">${_escFitHtml(fit.reason)}</span>
+    </div>
+  `;
+}
+
+window._escFitHtml = _escFitHtml;
+window.resolveFullGpu = resolveFullGpu;
+window.resolveFullCpu = resolveFullCpu;
+window.shortCpuLabel = shortCpuLabel;
+window.getActiveMonitorUsageProfile = getActiveMonitorUsageProfile;
+window.getActiveMonitorPcSource = getActiveMonitorPcSource;
+window.getMonitorCrossRefTargetPCs = getMonitorCrossRefTargetPCs;
+window.getActiveTargetMonitorForGpu = getActiveTargetMonitorForGpu;
+window.getGpuDisplayBandwidthGbps = getGpuDisplayBandwidthGbps;
+window.evaluateMonitorPcFit = evaluateMonitorPcFit;
+window.renderMonitorFitPillHtml = renderMonitorFitPillHtml;
+window.renderMonitorFitRowHtml = renderMonitorFitRowHtml;
+window.renderGpuDuelMonitorCalloutHtml = renderGpuDuelMonitorCalloutHtml;
+window.renderPcMonitorBannerRowHtml = renderPcMonitorBannerRowHtml;
 
 // Gaming score used in Duelo, Custo-Benefício & Upgrade Planner:
 // Respects monitor resolution, VRAM needs, Hz cap (when applicable), selected DLSS 5 / FSR / RT / PT sliders,
