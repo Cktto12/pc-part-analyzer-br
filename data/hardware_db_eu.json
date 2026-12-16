@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-16 13:29:22",
+  "updated_at": "2026-12-16 13:37:38",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -1890,7 +1890,7 @@
     {
       "slug": "rtx-5060-ti-16gb",
       "name": "RTX 5060 Ti 16GB",
-      "href": "https://www.alternate.de/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Grafikkarte/html/product/100124310",
+      "href": "https://www.alternate.de/Gainward/GeForce-RTX-5060-Ti-Ghost-OC-16GB-Grafikkarte/html/product/100151911",
       "brand": "NVIDIA",
       "arch": "Blackwell",
       "vram_gb": 16,
@@ -1899,16 +1899,16 @@
       "bandwidth_gbs": 448,
       "fp16_tflops": 44.0,
       "tdp_w": 180,
-      "price_brl": 887.0,
-      "regular_price_brl": 887.0,
+      "price_brl": 849.0,
+      "regular_price_brl": 849.0,
       "coupon_price_brl": null,
-      "installment_price_brl": 887.0,
+      "installment_price_brl": 849.0,
       "coupon": null,
       "coupon_label": null,
       "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Grafikkarte/html/product/100124310",
-      "offer_title": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Grafikkarte",
-      "image": "https://www.alternate.de/p/200x200/0/1/ASUS_GeForce_RTX_5060_Ti_DUAL_OC_16GB__Grafikkarte@@100124310.jpg",
+      "offer_url": "https://www.alternate.de/Gainward/GeForce-RTX-5060-Ti-Ghost-OC-16GB-Grafikkarte/html/product/100151911",
+      "offer_title": "Gainward GeForce RTX 5060 Ti Ghost OC 16GB, Grafikkarte",
+      "image": "https://www.alternate.de/p/200x200/1/1/Gainward_GeForce_RTX_5060_Ti_Ghost_OC_16GB__Grafikkarte@@100151911.jpg",
       "hb_cb_score": 59,
       "gaming_score": 3563,
       "ai_score": 5807,
@@ -1918,15 +1918,15 @@
       "llm_14b_tok_s": 40.2,
       "llm_32b_tok_s": 14.4,
       "price_stats": {
-        "target_price": 778.52,
+        "target_price": 777.0,
         "min_all_time": 840.0,
         "min_90d": 840.0,
-        "avg_30d": 846.22,
-        "avg_90d": 846.22,
+        "avg_30d": 844.57,
+        "avg_90d": 844.57,
         "median_180d": 844.0,
-        "vs_avg_90d_pct": 4.8,
-        "vs_min_90d_pct": 5.6,
-        "vs_target_brl": 108.48,
+        "vs_avg_90d_pct": 0.5,
+        "vs_min_90d_pct": 1.1,
+        "vs_target_brl": 72.0,
         "status": "normal"
       },
       "history": [
@@ -12971,6 +12971,42 @@
       ]
     },
     {
+      "slug": "asrock-b550m-pro4-amd-b550-motherboard-socket-am4",
+      "name": "ASRock B550M Pro4, AMD B550 motherboard - Socket AM4",
+      "brand": "ASRock",
+      "socket": "AM4",
+      "memory_type": "DDR4",
+      "tdp_w": 40,
+      "price_brl": 92.9,
+      "regular_price_brl": 92.9,
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/asrock-b550m-pro4-amd-b550-motherboard-socket-am4/MBAR-339.html",
+      "href": "https://www.caseking.de/en/asrock-b550m-pro4-amd-b550-motherboard-socket-am4/MBAR-339.html",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw33bd4d4c/images/data/product/MBAR/MBAR-339/MBAR-339_2b434a37ebbd896d29d35356e2d094ad3f379fe5.jpg?sw=500",
+      "coupon": null,
+      "coupon_label": null,
+      "price_stats": {
+        "target_price": 85.47,
+        "min_all_time": 92.9,
+        "min_90d": 92.9,
+        "avg_30d": 92.9,
+        "avg_90d": 92.9,
+        "median_180d": 92.9,
+        "vs_avg_90d_pct": 0.0,
+        "vs_min_90d_pct": 0.0,
+        "vs_target_brl": 7.43,
+        "status": "normal"
+      },
+      "history": [
+        {
+          "date": "2026-12-16",
+          "price": 92.9,
+          "store": "Caseking DE",
+          "eu_live": true
+        }
+      ]
+    },
+    {
       "slug": "asrock-b650m-hdv-m-2-amd-b650-motherboard-socket-am5-ddr5",
       "name": "ASRock B650M-HDV/M.2, AMD B650 motherboard - Socket AM5, DDR5",
       "brand": "ASRock",
@@ -17009,42 +17045,6 @@
       "offer_url": "https://www.caseking.de/en/asrock-b850i-lightning-wifi-motherboard-socket-am5-amd-b850-mini-itx-ddr5/MBAR-513.html",
       "href": "https://www.caseking.de/en/asrock-b850i-lightning-wifi-motherboard-socket-am5-amd-b850-mini-itx-ddr5/MBAR-513.html",
       "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw9b4fb2ce/images/data/product/MBAR/MBAR-513/MBAR-513_96e1e46b0f77811a36a6ac2cbbed85454c572d8b.png?sw=500",
-      "coupon": null,
-      "coupon_label": null,
-      "price_stats": {
-        "target_price": 183.91,
-        "min_all_time": 199.9,
-        "min_90d": 199.9,
-        "avg_30d": 199.9,
-        "avg_90d": 199.9,
-        "median_180d": 199.9,
-        "vs_avg_90d_pct": 0.0,
-        "vs_min_90d_pct": 0.0,
-        "vs_target_brl": 15.99,
-        "status": "normal"
-      },
-      "history": [
-        {
-          "date": "2026-12-16",
-          "price": 199.9,
-          "store": "Caseking DE",
-          "eu_live": true
-        }
-      ]
-    },
-    {
-      "slug": "asus-prime-z790-p-intel-z790-motherboard-socket-1700-ddr5",
-      "name": "ASUS Prime Z790-P, Intel Z790 motherboard - Socket 1700, DDR5",
-      "brand": "ASUS",
-      "socket": "LGA1700",
-      "memory_type": "DDR5",
-      "tdp_w": 40,
-      "price_brl": 199.9,
-      "regular_price_brl": 199.9,
-      "store_name": "Caseking DE",
-      "offer_url": "https://www.caseking.de/en/asus-prime-z790-p-intel-z790-motherboard-socket-1700-ddr5/MBAS-649.html",
-      "href": "https://www.caseking.de/en/asus-prime-z790-p-intel-z790-motherboard-socket-1700-ddr5/MBAS-649.html",
-      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw891e47bf/images/data/product/MBAS/MBAS-649/MBAS-649_78c2c28f42911d77ded891747f78460024103c18.jpg?sw=500",
       "coupon": null,
       "coupon_label": null,
       "price_stats": {
@@ -71378,51 +71378,6 @@
         "cb_score": 70.7
       },
       {
-        "slug": "babylove-windeln-premium-tag-nacht-gr-4-8-14-kg-38-st",
-        "category_id": "diapers",
-        "name": "babylove Windeln Premium Tag & Nacht Gr. 4+ (8-14 kg), 38 St",
-        "brand": "babylove",
-        "price_brl": 5.55,
-        "regular_price_brl": 5.55,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/3165469/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "href": "https://www.dm.de/p/d/3165469/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1789561374/assets/pas/images/2c8fe8a8-4aec-4b4d-af44-a6f5a25e8af3/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1789561374/assets/pas/images/2c8fe8a8-4aec-4b4d-af44-a6f5a25e8af3/babylove-windeln-premium-tag-und-nacht-gr-4-8-14-kg",
-        "specs": {
-          "brand": "babylove",
-          "size": "Gr. 4",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 38,
-          "price_per_unit": 0.15,
-          "summary": "babylove • Gr. 4 • Tape (Classic) • 38 St • € 0.15/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-16",
-            "price": 5.55,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 5.0,
-          "min_all_time": 5.55,
-          "min_90d": 5.55,
-          "avg_30d": 5.55,
-          "avg_90d": 5.55,
-          "median_180d": 5.55,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 0.55,
-          "status": "normal"
-        },
-        "overall_score": 77.5,
-        "cb_score": 71.1
-      },
-      {
         "slug": "babylove-windeln-premium-gr-5-junior-10-16-kg-jumbopack-72-st",
         "category_id": "diapers",
         "name": "babylove Windeln Premium Gr.5 junior (10-16 kg) Jumbopack, 72 St",
@@ -71508,51 +71463,6 @@
         },
         "overall_score": 80.1,
         "cb_score": 72.4
-      },
-      {
-        "slug": "babylove-windeln-gr-3-midi-4-9-kg-monatspack-144-st",
-        "category_id": "diapers",
-        "name": "babylove Windeln Gr. 3 midi (4-9 kg) Monatspack, 144 St",
-        "brand": "babylove",
-        "price_brl": 21.45,
-        "regular_price_brl": 21.45,
-        "store_name": "dm.de",
-        "offer_url": "https://www.dm.de/p/d/1575775/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
-        "href": "https://www.dm.de/p/d/1575775/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
-        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565219/assets/pas/images/aaae7f42-f36e-424c-9f43-ea41538a0e54/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
-        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788565219/assets/pas/images/aaae7f42-f36e-424c-9f43-ea41538a0e54/babylove-windeln-gr-3-midi-4-9-kg-monatspack",
-        "specs": {
-          "brand": "babylove",
-          "size": "Gr. 3",
-          "style": "Tape (Classic)",
-          "is_pants": false,
-          "units": 144,
-          "price_per_unit": 0.15,
-          "summary": "babylove • Gr. 3 • Tape (Classic) • 144 St • € 0.15/unit"
-        },
-        "source": "dm_de",
-        "history": [
-          {
-            "date": "2026-12-16",
-            "price": 21.45,
-            "store": "dm.de",
-            "eu_live": true
-          }
-        ],
-        "price_stats": {
-          "target_price": 19.3,
-          "min_all_time": 21.45,
-          "min_90d": 21.45,
-          "avg_30d": 21.45,
-          "avg_90d": 21.45,
-          "median_180d": 21.45,
-          "vs_avg_90d_pct": 0.0,
-          "vs_min_90d_pct": 0.0,
-          "vs_target_brl": 2.15,
-          "status": "normal"
-        },
-        "overall_score": 85.7,
-        "cb_score": 75.2
       },
       {
         "slug": "babylove-windeln-premium-gr-5-junior-10-16-kg-monatspack-144-st",
@@ -73731,14 +73641,104 @@
         },
         "overall_score": 76.3,
         "cb_score": 66.0
+      },
+      {
+        "slug": "lillydoo-windeln-gr-3-6-kg-monatsbox-174-st",
+        "category_id": "diapers",
+        "name": "LILLYDOO Windeln Gr. 3 (6+ kg) Monatsbox, 174 St",
+        "brand": "LILLYDOO",
+        "price_brl": 40.95,
+        "regular_price_brl": 40.95,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3067190/lillydoo-windeln-gr-3-6-kg-monatsbox",
+        "href": "https://www.dm.de/p/d/3067190/lillydoo-windeln-gr-3-6-kg-monatsbox",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1774658584/assets/pas/images/31eb2844-c6e8-41f0-a493-21ca0eeb6651/lillydoo-windeln-gr-3-6-kg-monatsbox",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1774658584/assets/pas/images/31eb2844-c6e8-41f0-a493-21ca0eeb6651/lillydoo-windeln-gr-3-6-kg-monatsbox",
+        "specs": {
+          "brand": "LILLYDOO",
+          "size": "Gr. 3",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 174,
+          "price_per_unit": 0.24,
+          "summary": "LILLYDOO • Gr. 3 • Tape (Classic) • 174 St • € 0.24/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-16",
+            "price": 40.95,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 36.86,
+          "min_all_time": 40.95,
+          "min_90d": 40.95,
+          "avg_30d": 40.95,
+          "avg_90d": 40.95,
+          "median_180d": 40.95,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 4.09,
+          "status": "normal"
+        },
+        "overall_score": 83.5,
+        "cb_score": 69.6
+      },
+      {
+        "slug": "pampers-baby-dry-windeln-gr-3-6-10-kg-36-st",
+        "category_id": "diapers",
+        "name": "Pampers baby-dry Windeln Gr. 3 (6-10 kg), 36 St",
+        "brand": "Pampers baby-dry",
+        "price_brl": 8.95,
+        "regular_price_brl": 8.95,
+        "store_name": "dm.de",
+        "offer_url": "https://www.dm.de/p/d/3117601/pampers-baby-dry-windeln-gr-3-6-10-kg",
+        "href": "https://www.dm.de/p/d/3117601/pampers-baby-dry-windeln-gr-3-6-10-kg",
+        "image_url": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765878922/assets/pas/images/d8fb4fb7-2fe5-459f-878b-0ec840d2698f/pampers-baby-dry-windeln-gr-3-6-10-kg",
+        "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1765878922/assets/pas/images/d8fb4fb7-2fe5-459f-878b-0ec840d2698f/pampers-baby-dry-windeln-gr-3-6-10-kg",
+        "specs": {
+          "brand": "Pampers baby-dry",
+          "size": "Gr. 3",
+          "style": "Tape (Classic)",
+          "is_pants": false,
+          "units": 36,
+          "price_per_unit": 0.25,
+          "summary": "Pampers baby-dry • Gr. 3 • Tape (Classic) • 36 St • € 0.25/unit"
+        },
+        "source": "dm_de",
+        "history": [
+          {
+            "date": "2026-12-16",
+            "price": 8.95,
+            "store": "dm.de",
+            "eu_live": true
+          }
+        ],
+        "price_stats": {
+          "target_price": 8.05,
+          "min_all_time": 8.95,
+          "min_90d": 8.95,
+          "avg_30d": 8.95,
+          "avg_90d": 8.95,
+          "median_180d": 8.95,
+          "vs_avg_90d_pct": 0.0,
+          "vs_min_90d_pct": 0.0,
+          "vs_target_brl": 0.9,
+          "status": "normal"
+        },
+        "overall_score": 71.8,
+        "cb_score": 63.1
       }
     ]
   },
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "13:29:24",
-    "last_sitewise_test_at": "2026-12-16 13:29:25",
+    "scanned_at": "13:37:41",
+    "last_sitewise_test_at": "2026-12-16 13:37:42",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
@@ -73766,7 +73766,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.2,
+        "age_hours": 22.4,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -73805,7 +73805,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.7,
+        "age_hours": 35.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -73844,7 +73844,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.5,
+        "age_hours": 31.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -73883,7 +73883,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.0,
+        "age_hours": 24.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -73924,7 +73924,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.7,
+        "age_hours": 44.8,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -73966,7 +73966,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.5,
+        "age_hours": 7.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -74018,7 +74018,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.1,
+        "age_hours": 13.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -74070,7 +74070,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.5,
+        "age_hours": 23.7,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -74122,7 +74122,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.5,
+        "age_hours": 30.6,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -74174,7 +74174,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.1,
+        "age_hours": 39.3,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -74226,7 +74226,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.1,
+        "age_hours": 45.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -74331,7 +74331,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 2.6,
+        "age_hours": 2.7,
         "requires_coupon": false,
         "promo_price_brl": 2648.99,
         "is_expired": false
@@ -74356,7 +74356,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 4.5,
+        "age_hours": 4.6,
         "requires_coupon": false,
         "promo_price_brl": 59.9,
         "is_expired": false
@@ -74381,7 +74381,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.0,
+        "age_hours": 5.2,
         "requires_coupon": false,
         "promo_price_brl": 159.0,
         "is_expired": false
@@ -74406,7 +74406,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 5.2,
+        "age_hours": 5.4,
         "requires_coupon": false,
         "promo_price_brl": 289.0,
         "is_expired": false
@@ -74431,7 +74431,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 6.0,
+        "age_hours": 6.1,
         "requires_coupon": false,
         "promo_price_brl": 59.99,
         "is_expired": false
@@ -74456,7 +74456,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 7.5,
+        "age_hours": 7.6,
         "requires_coupon": true,
         "promo_price_brl": 141.09,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na SharkNinja",
@@ -74483,7 +74483,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 13.1,
+        "age_hours": 13.2,
         "requires_coupon": true,
         "promo_price_brl": 74.25,
         "deal_status_reason": "Oferta antiga (5.9h) sem confirmação de estoque ativo na Lidl",
@@ -74510,7 +74510,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 22.2,
+        "age_hours": 22.4,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -74549,7 +74549,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 23.5,
+        "age_hours": 23.7,
         "requires_coupon": false,
         "promo_price_brl": 19.99,
         "is_expired": false
@@ -74574,7 +74574,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.5,
+        "age_hours": 23.7,
         "requires_coupon": true,
         "promo_price_brl": 140.79,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na SharkNinja",
@@ -74601,7 +74601,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.0,
+        "age_hours": 24.1,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -74639,7 +74639,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.2,
+        "age_hours": 24.3,
         "requires_coupon": false,
         "promo_price_brl": 2506.65,
         "is_expired": false
@@ -74664,7 +74664,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.3,
+        "age_hours": 24.4,
         "requires_coupon": false,
         "promo_price_brl": 778.91,
         "is_expired": false
@@ -74689,7 +74689,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 24.8,
+        "age_hours": 25.0,
         "requires_coupon": false,
         "promo_price_brl": 238.89,
         "is_expired": false
@@ -74714,7 +74714,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 26.4,
+        "age_hours": 26.6,
         "requires_coupon": true,
         "promo_price_brl": 84.84,
         "is_expired": false
@@ -74739,7 +74739,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.1,
+        "age_hours": 27.3,
         "requires_coupon": false,
         "promo_price_brl": 28.99,
         "is_expired": false
@@ -74764,7 +74764,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 27.6,
+        "age_hours": 27.7,
         "requires_coupon": true,
         "promo_price_brl": 297.71,
         "is_expired": false
@@ -74789,7 +74789,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 30.5,
+        "age_hours": 30.6,
         "requires_coupon": false,
         "promo_price_brl": 94.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -74816,7 +74816,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.5,
+        "age_hours": 31.7,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -74855,7 +74855,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 35.7,
+        "age_hours": 35.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -74894,7 +74894,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 39.1,
+        "age_hours": 39.3,
         "requires_coupon": true,
         "promo_price_brl": 169.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -74921,7 +74921,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.7,
+        "age_hours": 44.8,
         "requires_coupon": false,
         "promo_price_brl": 799.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Boulanger",
@@ -74948,7 +74948,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.1,
+        "age_hours": 45.2,
         "requires_coupon": false,
         "promo_price_brl": 39.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -74975,7 +74975,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 46.9,
+        "age_hours": 47.0,
         "requires_coupon": true,
         "promo_price_brl": 12.8,
         "is_expired": false
@@ -82042,11 +82042,11 @@
           "coupon_status": null,
           "store_name": "Loja",
           "final_url": "https://www.alternate.de/Intel/Core-i5-14600-Prozessor/html/product/100030183",
-          "tested_ts": 1797427765.3388186,
-          "updated_at": "2026-12-16 13:29:25"
+          "tested_ts": 1797428262.7156854,
+          "updated_at": "2026-12-16 13:37:42"
         }
       },
-      "updated_at": "2026-12-16 13:29:25",
+      "updated_at": "2026-12-16 13:37:42",
       "group_coupons": {
         "5AM3AD": {
           "store_key": null,
@@ -82270,11 +82270,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 292,
+          "seen_count": 293,
           "first_seen_ts": 1797258989.0,
           "last_seen_ts": 1797258989.0,
           "sample_info": "Code: FIDUTRUST56",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "CB-CODE VERWENDEN": {
           "store_key": null,
@@ -82294,11 +82294,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 245,
+          "seen_count": 246,
           "first_seen_ts": 1797286899.0,
           "last_seen_ts": 1797286899.0,
           "sample_info": "Code: FLASH20",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "IFPOMHIX": {
           "store_key": null,
@@ -82306,11 +82306,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 222,
+          "seen_count": 223,
           "first_seen_ts": 1797299337.0,
           "last_seen_ts": 1797299337.0,
           "sample_info": "Code: IFPOMHIX",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "SNFR13": {
           "store_key": null,
@@ -82318,11 +82318,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 193,
+          "seen_count": 194,
           "first_seen_ts": 1797314312.0,
           "last_seen_ts": 1797314312.0,
           "sample_info": "Code: SNFR13",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "SNFR29": {
           "store_key": null,
@@ -82330,11 +82330,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 169,
+          "seen_count": 170,
           "first_seen_ts": 1797328475.0,
           "last_seen_ts": 1797328475.0,
           "sample_info": "Code: SNFR29",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "SNFR07": {
           "store_key": null,
@@ -82342,11 +82342,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 162,
+          "seen_count": 163,
           "first_seen_ts": 1797332671.0,
           "last_seen_ts": 1797332671.0,
           "sample_info": "Code: SNFR07",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "DSSN8": {
           "store_key": null,
@@ -82354,11 +82354,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 190,
+          "seen_count": 192,
           "first_seen_ts": 1797343037.0,
           "last_seen_ts": 1797400830.0,
           "sample_info": "Code: DSSN8",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "SNFR39": {
           "store_key": null,
@@ -82366,11 +82366,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 136,
+          "seen_count": 137,
           "first_seen_ts": 1797347784.0,
           "last_seen_ts": 1797347784.0,
           "sample_info": "Code: SNFR39",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "FINAL26": {
           "store_key": null,
@@ -82390,11 +82390,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 45,
+          "seen_count": 46,
           "first_seen_ts": 1797380782.0,
           "last_seen_ts": 1797380782.0,
           "sample_info": "Code: IDEESCADEAUX",
-          "updated_at": "2026-12-16 13:29:24"
+          "updated_at": "2026-12-16 13:37:41"
         },
         "NOEL100": {
           "store_key": null,
