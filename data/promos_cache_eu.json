@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "12:56:24",
-  "last_sitewise_test_at": "2026-12-16 12:56:26",
+  "scanned_at": "13:07:09",
+  "last_sitewise_test_at": "2026-12-16 13:07:10",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 6,
+  "matched_count": 5,
   "matched_deals": [
     {
       "post_id": "dealabs_fr/3485844",
@@ -30,7 +30,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.5,
+      "age_hours": 45.6,
       "matched_kind": "laptop",
       "matched_slug": "asus-tuf-gaming-16-fx610um-tu024w-gaming-notebook",
       "matched_name": "ASUS TUF Gaming 16 (FX610UM-TU024W), Gaming-Notebook",
@@ -48,45 +48,6 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (42.7h) sem confirmação de estoque ativo na Cdiscount"
-    },
-    {
-      "post_id": "mydealz_de/2895681",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "AliExpress",
-      "post_url": "https://www.mydealz.de/share-deal/2895681",
-      "timestamp": "2026-12-15T01:48:57+00:00",
-      "title": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray)",
-      "head_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) 133.44 €",
-      "raw_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) - AliExpress - 133.44 €",
-      "price_brl": 133.44,
-      "raw_price_brl": 159.99,
-      "discount_applied": 26.55,
-      "coupon_code": "IFPOMHIX",
-      "coupon_info": "Code: IFPOMHIX",
-      "buy_url": "https://www.mydealz.de/share-deal/2895681",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 35.1,
-      "matched_kind": "cpu",
-      "matched_slug": "ryzen-5-9600x",
-      "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 264.0,
-      "savings_vs_hb_brl": 130.56,
-      "item_specs": {
-        "brand": "AMD",
-        "socket": "AM5",
-        "ddr": "DDR5"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 133.44,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3486624",
@@ -108,12 +69,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.7,
+      "age_hours": 21.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 439.0,
-      "savings_vs_hb_brl": 115.02,
+      "hb_price_brl": 389.0,
+      "savings_vs_hb_brl": 65.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -126,6 +87,45 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na AliExpress"
+    },
+    {
+      "post_id": "mydealz_de/2895681",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "AliExpress",
+      "post_url": "https://www.mydealz.de/share-deal/2895681",
+      "timestamp": "2026-12-15T01:48:57+00:00",
+      "title": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray)",
+      "head_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) 133.44 €",
+      "raw_text": "AMD Ryzen 5 9600X Prozessor (AM5, 6C/12T, mit iGPU, Tray) - AliExpress - 133.44 €",
+      "price_brl": 133.44,
+      "raw_price_brl": 159.99,
+      "discount_applied": 26.55,
+      "coupon_code": "IFPOMHIX",
+      "coupon_info": "Code: IFPOMHIX",
+      "buy_url": "https://www.mydealz.de/share-deal/2895681",
+      "coupon_url": null,
+      "deal_status": "expired",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 35.3,
+      "matched_kind": "cpu",
+      "matched_slug": "ryzen-5-9600x",
+      "matched_name": "Ryzen 5 9600X",
+      "hb_price_brl": 169.9,
+      "savings_vs_hb_brl": 36.46,
+      "item_specs": {
+        "brand": "AMD",
+        "socket": "AM5",
+        "ddr": "DDR5"
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 133.44,
+      "is_expired": true,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na AliExpress"
     },
     {
       "post_id": "dealabs_fr/3486200",
@@ -147,12 +147,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.0,
+      "age_hours": 31.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-5600",
       "matched_name": "Ryzen 5 5600",
-      "hb_price_brl": 204.9,
-      "savings_vs_hb_brl": 99.06,
+      "hb_price_brl": 139.9,
+      "savings_vs_hb_brl": 34.06,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM4",
@@ -186,7 +186,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.4,
+      "age_hours": 23.6,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3050-6gb",
       "matched_name": "RTX 3050 6GB",
@@ -203,49 +203,6 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes"
-    },
-    {
-      "post_id": "mydealz_de/2895827",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2895827",
-      "timestamp": "2026-12-15T09:07:23+00:00",
-      "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
-      "head_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 369.00 €",
-      "raw_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 - Amazon - 369.00 €",
-      "price_brl": 369.0,
-      "raw_price_brl": 438.32,
-      "discount_applied": 69.32,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2895827",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 27.8,
-      "matched_kind": "mobo",
-      "matched_slug": "asus-prime-x870-p",
-      "matched_name": "ASUS PRIME X870-P",
-      "hb_price_brl": 274.0,
-      "savings_vs_hb_brl": -95.0,
-      "item_specs": {
-        "brand": "ASUS",
-        "socket": "AM5",
-        "platform": "AMD",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "X870E",
-        "chip_base": "x870"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 369.0,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (5.0h) sem confirmação de estoque ativo na Amazon BR"
     }
   ],
   "best_by_slug": {},
@@ -270,7 +227,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.1,
+      "age_hours": 44.3,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -312,7 +269,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.9,
+      "age_hours": 7.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -364,7 +321,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.5,
+      "age_hours": 12.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -416,7 +373,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.2,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -468,7 +425,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.9,
+      "age_hours": 30.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -520,7 +477,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.6,
+      "age_hours": 38.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -572,7 +529,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.5,
+      "age_hours": 44.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -677,7 +634,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.0,
+      "age_hours": 2.2,
       "requires_coupon": false,
       "promo_price_brl": 2648.99,
       "is_expired": false
@@ -702,7 +659,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.9,
+      "age_hours": 4.1,
       "requires_coupon": false,
       "promo_price_brl": 59.9,
       "is_expired": false
@@ -727,7 +684,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.5,
+      "age_hours": 4.7,
       "requires_coupon": false,
       "promo_price_brl": 159.0,
       "is_expired": false
@@ -752,7 +709,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 4.7,
+      "age_hours": 4.8,
       "requires_coupon": false,
       "promo_price_brl": 289.0,
       "is_expired": false
@@ -777,7 +734,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.4,
+      "age_hours": 5.6,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "is_expired": false
@@ -802,7 +759,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.9,
+      "age_hours": 7.1,
       "requires_coupon": true,
       "promo_price_brl": 141.09,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na SharkNinja",
@@ -829,7 +786,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.5,
+      "age_hours": 12.7,
       "requires_coupon": true,
       "promo_price_brl": 74.25,
       "deal_status_reason": "Oferta antiga (5.9h) sem confirmação de estoque ativo na Lidl",
@@ -856,12 +813,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 21.7,
+      "age_hours": 21.8,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 439.0,
-      "savings_vs_hb_brl": 115.02,
+      "hb_price_brl": 389.0,
+      "savings_vs_hb_brl": 65.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -895,7 +852,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.1,
       "requires_coupon": false,
       "promo_price_brl": 19.99,
       "is_expired": false
@@ -920,7 +877,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.0,
+      "age_hours": 23.2,
       "requires_coupon": true,
       "promo_price_brl": 140.79,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na SharkNinja",
@@ -947,7 +904,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.4,
+      "age_hours": 23.6,
       "matched_kind": "gpu",
       "matched_slug": "rtx-3050-6gb",
       "matched_name": "RTX 3050 6GB",
@@ -985,7 +942,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 23.6,
+      "age_hours": 23.8,
       "requires_coupon": false,
       "promo_price_brl": 2506.65,
       "is_expired": false
@@ -1010,7 +967,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 23.7,
+      "age_hours": 23.9,
       "requires_coupon": false,
       "promo_price_brl": 778.91,
       "is_expired": false
@@ -1035,7 +992,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 24.3,
+      "age_hours": 24.5,
       "requires_coupon": false,
       "promo_price_brl": 238.89,
       "is_expired": false
@@ -1060,7 +1017,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 25.9,
+      "age_hours": 26.0,
       "requires_coupon": true,
       "promo_price_brl": 84.84,
       "is_expired": false
@@ -1085,7 +1042,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 26.6,
+      "age_hours": 26.8,
       "requires_coupon": false,
       "promo_price_brl": 28.99,
       "is_expired": false
@@ -1110,53 +1067,10 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 27.0,
+      "age_hours": 27.2,
       "requires_coupon": true,
       "promo_price_brl": 297.71,
       "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2895827",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Amazon BR",
-      "post_url": "https://www.mydealz.de/share-deal/2895827",
-      "timestamp": "2026-12-15T09:07:23+00:00",
-      "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
-      "head_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 369.00 €",
-      "raw_text": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5 - Amazon - 369.00 €",
-      "price_brl": 369.0,
-      "raw_price_brl": 438.32,
-      "discount_applied": 69.32,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2895827",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 27.8,
-      "matched_kind": "mobo",
-      "matched_slug": "asus-prime-x870-p",
-      "matched_name": "ASUS PRIME X870-P",
-      "hb_price_brl": 274.0,
-      "savings_vs_hb_brl": -95.0,
-      "item_specs": {
-        "brand": "ASUS",
-        "socket": "AM5",
-        "platform": "AMD",
-        "memory_type": "DDR5",
-        "memory_type_ambiguous": false,
-        "chipset": "X870E",
-        "chip_base": "x870"
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 369.0,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (5.0h) sem confirmação de estoque ativo na Amazon BR"
     },
     {
       "post_id": "dealabs_fr/3482605",
@@ -1178,7 +1092,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.9,
+      "age_hours": 30.1,
       "requires_coupon": false,
       "promo_price_brl": 94.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -1205,12 +1119,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.0,
+      "age_hours": 31.1,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-5600",
       "matched_name": "Ryzen 5 5600",
-      "hb_price_brl": 204.9,
-      "savings_vs_hb_brl": 99.06,
+      "hb_price_brl": 139.9,
+      "savings_vs_hb_brl": 34.06,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM4",
@@ -1244,12 +1158,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 35.1,
+      "age_hours": 35.3,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 264.0,
-      "savings_vs_hb_brl": 130.56,
+      "hb_price_brl": 169.9,
+      "savings_vs_hb_brl": 36.46,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -1283,7 +1197,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.6,
+      "age_hours": 38.8,
       "requires_coupon": true,
       "promo_price_brl": 169.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -1310,7 +1224,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.1,
+      "age_hours": 44.3,
       "requires_coupon": false,
       "promo_price_brl": 799.0,
       "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Boulanger",
@@ -1337,7 +1251,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 44.5,
+      "age_hours": 44.7,
       "requires_coupon": false,
       "promo_price_brl": 39.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -1364,7 +1278,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 45.5,
+      "age_hours": 45.6,
       "matched_kind": "laptop",
       "matched_slug": "asus-tuf-gaming-16-fx610um-tu024w-gaming-notebook",
       "matched_name": "ASUS TUF Gaming 16 (FX610UM-TU024W), Gaming-Notebook",
@@ -1403,7 +1317,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 46.3,
+      "age_hours": 46.5,
       "requires_coupon": true,
       "promo_price_brl": 12.8,
       "is_expired": false
@@ -1428,7 +1342,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.8,
+      "age_hours": 48.0,
       "requires_coupon": false,
       "promo_price_brl": 696.0,
       "is_expired": false
@@ -8495,11 +8409,11 @@
         "coupon_status": null,
         "store_name": "Loja",
         "final_url": "https://www.alternate.de/Intel/Core-i5-14600-Prozessor/html/product/100030183",
-        "tested_ts": 1797425786.1479146,
-        "updated_at": "2026-12-16 12:56:26"
+        "tested_ts": 1797426430.487184,
+        "updated_at": "2026-12-16 13:07:10"
       }
     },
-    "updated_at": "2026-12-16 12:56:26",
+    "updated_at": "2026-12-16 13:07:10",
     "group_coupons": {
       "5AM3AD": {
         "store_key": null,
@@ -8723,11 +8637,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 289,
+        "seen_count": 290,
         "first_seen_ts": 1797258989.0,
         "last_seen_ts": 1797258989.0,
         "sample_info": "Code: FIDUTRUST56",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "CB-CODE VERWENDEN": {
         "store_key": null,
@@ -8747,11 +8661,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 242,
+        "seen_count": 243,
         "first_seen_ts": 1797286899.0,
         "last_seen_ts": 1797286899.0,
         "sample_info": "Code: FLASH20",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "IFPOMHIX": {
         "store_key": null,
@@ -8759,11 +8673,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 219,
+        "seen_count": 220,
         "first_seen_ts": 1797299337.0,
         "last_seen_ts": 1797299337.0,
         "sample_info": "Code: IFPOMHIX",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "SNFR13": {
         "store_key": null,
@@ -8771,11 +8685,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 190,
+        "seen_count": 191,
         "first_seen_ts": 1797314312.0,
         "last_seen_ts": 1797314312.0,
         "sample_info": "Code: SNFR13",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "SNFR29": {
         "store_key": null,
@@ -8783,11 +8697,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 166,
+        "seen_count": 167,
         "first_seen_ts": 1797328475.0,
         "last_seen_ts": 1797328475.0,
         "sample_info": "Code: SNFR29",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "SNFR07": {
         "store_key": null,
@@ -8795,11 +8709,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 159,
+        "seen_count": 160,
         "first_seen_ts": 1797332671.0,
         "last_seen_ts": 1797332671.0,
         "sample_info": "Code: SNFR07",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "DSSN8": {
         "store_key": null,
@@ -8807,11 +8721,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 184,
+        "seen_count": 186,
         "first_seen_ts": 1797343037.0,
         "last_seen_ts": 1797400830.0,
         "sample_info": "Code: DSSN8",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "SNFR39": {
         "store_key": null,
@@ -8819,11 +8733,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 133,
+        "seen_count": 134,
         "first_seen_ts": 1797347784.0,
         "last_seen_ts": 1797347784.0,
         "sample_info": "Code: SNFR39",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "FINAL26": {
         "store_key": null,
@@ -8843,11 +8757,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 42,
+        "seen_count": 43,
         "first_seen_ts": 1797380782.0,
         "last_seen_ts": 1797380782.0,
         "sample_info": "Code: IDEESCADEAUX",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       },
       "NOEL100": {
         "store_key": null,
@@ -8855,11 +8769,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 18,
+        "seen_count": 19,
         "first_seen_ts": 1797262098.0,
         "last_seen_ts": 1797262098.0,
         "sample_info": "Code: NOEL100",
-        "updated_at": "2026-12-16 12:56:24"
+        "updated_at": "2026-12-16 13:07:09"
       }
     }
   }
