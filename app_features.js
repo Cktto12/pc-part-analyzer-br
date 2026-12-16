@@ -1535,8 +1535,10 @@ function syncSimCompareUI() {
   setToggleState('btn-sim-laptop-mode-compare', compareOn);
   setToggleState('btn-sim-phone-mode-single', !compareOn);
   setToggleState('btn-sim-phone-mode-compare', compareOn);
+  setToggleState('btn-sim-monitor-mode-single', !compareOn);
+  setToggleState('btn-sim-monitor-mode-compare', compareOn);
 
-  ['sim-setup-b-group', 'btn-sim-swap', 'sim-laptop-b-group', 'btn-sim-laptop-swap', 'sim-phone-b-group', 'btn-sim-phone-swap'].forEach(id => {
+  ['sim-setup-b-group', 'btn-sim-swap', 'sim-laptop-b-group', 'btn-sim-laptop-swap', 'sim-phone-b-group', 'btn-sim-phone-swap', 'sim-monitor-b-group', 'btn-sim-monitor-swap'].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.classList.toggle('hidden', !compareOn);
   });
@@ -1550,6 +1552,9 @@ function syncSimCompareUI() {
   const phoneABadge = document.getElementById('sim-phone-a-badge');
   if (phoneABadge) phoneABadge.textContent = compareOn ? 'Celular A' : 'Celular';
 
+  const monABadge = document.getElementById('sim-monitor-a-badge');
+  if (monABadge) monABadge.textContent = compareOn ? 'Monitor A' : 'Monitor';
+
   const radarTitle = document.getElementById('sim-radar-title');
   if (radarTitle) radarTitle.textContent = compareOn ? 'Comparativo Multidimensional: Setup A vs Setup B' : 'Perfil Multidimensional do Setup';
 
@@ -1558,6 +1563,9 @@ function syncSimCompareUI() {
 
   const phoneRadarTitle = document.getElementById('sim-phone-radar-title');
   if (phoneRadarTitle) phoneRadarTitle.textContent = compareOn ? 'Celular A vs Celular B — 6 Dimensões Reais' : 'Perfil Mobile — 6 Dimensões Reais';
+
+  const monRadarTitle = document.getElementById('sim-monitor-radar-title');
+  if (monRadarTitle) monRadarTitle.textContent = compareOn ? 'Monitor A vs Monitor B — Mesa Real, Cabos & Luz' : 'Simulação Completa na Sua Mesa';
 }
 
 function setSimCompareEnabled(enabled) {
@@ -1568,6 +1576,8 @@ function setSimCompareEnabled(enabled) {
     renderLaptopSimulator();
   } else if (STATE.context === 'smartphone' && typeof renderSmartphoneSimulator === 'function') {
     renderSmartphoneSimulator();
+  } else if (STATE.context === 'monitor' && typeof renderMonitorSimulator === 'function') {
+    renderMonitorSimulator();
   } else if (typeof renderSimulator === 'function') {
     renderSimulator();
   }
@@ -3346,6 +3356,32 @@ const BF_FAMILIES = {
     filterFn: s => s.category === 'midrange' || s.category === 'entry'
   },
 
+  // --- MONITOR FAMILIES ---
+  mon_oled: {
+    kind: 'monitor',
+    label: '✨ Monitores OLED (Tandem WOLED, QD-OLED, MLA+ WOLED)',
+    maxItems: 12,
+    filterFn: m => Boolean(m.is_oled)
+  },
+  mon_miniled: {
+    kind: 'monitor',
+    label: '☀️ Monitores Mini-LED & IPS Black (Alto Brilho / Trabalho)',
+    maxItems: 12,
+    filterFn: m => Boolean(m.is_miniled) || m.panel_subtype === 'ips_black'
+  },
+  mon_1440p_4k: {
+    kind: 'monitor',
+    label: '🖥️ Monitores QHD 1440p, Ultrawide & 4K (144Hz+)',
+    maxItems: 12,
+    filterFn: m => !m.is_oled && ['1440p', 'UW 1440p', '4K', '5K2K+'].includes(m.resolution_label)
+  },
+  mon_1080p_budget: {
+    kind: 'monitor',
+    label: '🔥 Monitores Gamer 1080p Full HD Custo-Benefício (144–360Hz)',
+    maxItems: 12,
+    filterFn: m => m.resolution_label === '1080p' && Number(m.refresh_hz || 0) >= 120
+  },
+
   // --- PERIPHERALS FAMILIES ---
   periph_mouse: {
     kind: 'peripherals',
@@ -3406,6 +3442,7 @@ window.getExactBlackFridayDate = getExactBlackFridayDate;
 function _getBFPoolForContext(ctx) {
   if (ctx === 'laptop') return DB.laptops || [];
   if (ctx === 'smartphone') return DB.smartphones || [];
+  if (ctx === 'monitor') return DB.monitors || [];
   if (ctx === 'peripherals' || ctx === 'peripheral') return DB.peripherals || [];
   if (ctx === 'misc' || ctx === 'air_fryer' || ctx === 'diapers') {
     if (typeof getMiscCatalogPool === 'function') {
@@ -3421,6 +3458,7 @@ function _getBFPoolForContext(ctx) {
 function _getBFDefaultFamKey(ctx) {
   if (ctx === 'laptop') return 'laptop_gaming_pro';
   if (ctx === 'smartphone') return 'phone_flagship';
+  if (ctx === 'monitor') return 'mon_oled';
   if (ctx === 'peripherals') return 'periph_mouse';
   if (ctx === 'misc') return 'misc_air_fryer';
   if (ctx === 'cpu') return 'cpu_mid_am4';
@@ -3436,6 +3474,7 @@ function updateBFFamilySelectorOptions() {
     if (k === 'custom') return true;
     if (ctx === 'laptop') return k.startsWith('laptop_');
     if (ctx === 'smartphone') return k.startsWith('phone_');
+    if (ctx === 'monitor') return k.startsWith('mon_');
     if (ctx === 'peripherals') return k.startsWith('periph_');
     if (ctx === 'misc') return k.startsWith('misc_');
     if (ctx === 'cpu') return k.startsWith('cpu_');
@@ -3491,11 +3530,13 @@ function renderBFCustomModelsCheckboxes() {
       ? `${item.ram_gb}G / ${item.gpu_vram_gb}G`
       : (ctx === 'smartphone'
         ? `${item.ram_gb}G / ${item.storage_gb}G`
-        : (ctx === 'peripherals'
+        : (ctx === 'monitor'
+          ? `${item.screen_inches || '?'}" ${item.resolution_label || ''} ${item.refresh_hz || '?'}Hz`
+          : (ctx === 'peripherals'
           ? (item.kind || item.brand || 'Perif.')
           : (ctx === 'misc'
             ? ((item.specs && (item.specs.price_per_unit ? `${_cSym}${Number(item.specs.price_per_unit).toFixed(2)}/u` : (item.specs.price_per_liter ? `${_cSym}${Math.round(item.specs.price_per_liter)}/L` : item.category_id))) || 'Misc')
-            : (ctx === 'cpu' ? (item.socket || 'CPU') : `${item.vram_gb || 8}GB`))));
+            : (ctx === 'cpu' ? (item.socket || 'CPU') : `${item.vram_gb || 8}GB`)))));
     return `
       <label class="flex items-center gap-1.5 p-1.5 rounded-lg bg-slate-950/70 border ${checked ? 'border-sky-500/50 text-sky-200' : 'border-slate-800 text-slate-400'} text-xs font-mono cursor-pointer hover:border-slate-700 transition">
         <input type="checkbox" ${checked ? 'checked' : ''} onchange="onBFCustomModelToggle('${item.slug}', this.checked)" class="rounded border-slate-700 bg-slate-900 text-sky-500 focus:ring-0">
@@ -3608,8 +3649,8 @@ function bfAnalyzeItem(item, kind) {
     ? (typeof getLaptopContextualCompositeScore === 'function' ? getLaptopContextualCompositeScore(item) : ((item.gaming_score || 1000) * 2))
     : (kind === 'gpu'
         ? (typeof getContextualCompositeScore === 'function' ? getContextualCompositeScore(item) : (item.gaming_score || 1))
-        : (['smartphone', 'peripherals', 'peripheral', 'misc', 'air_fryer', 'diapers'].includes(kind)
-            ? Math.max(500, Number(item.overall_score || item.cb_score || item.perf_score || 65) * 100)
+        : (['smartphone', 'monitor', 'peripherals', 'peripheral', 'misc', 'air_fryer', 'diapers'].includes(kind)
+            ? Math.max(500, Number(item.overall_score || item.cb_score || item.contextual_score || item.perf_score || 65) * 100)
             : getCpuGamingIndex(item) * 100));
 
   return {
@@ -3696,7 +3737,7 @@ function toggleBFModel(slug) {
 }
 
 function renderBlackFridayTab() {
-  if (!DB.gpus.length && !DB.cpus.length && !(DB.laptops || []).length && !(DB.smartphones || []).length && !(DB.peripherals || []).length) return;
+  if (!DB.gpus.length && !DB.cpus.length && !(DB.laptops || []).length && !(DB.smartphones || []).length && !(DB.monitors || []).length && !(DB.peripherals || []).length) return;
   const ctx = (typeof STATE !== 'undefined' && STATE.context) || 'gpu';
   const famKey = document.getElementById('bf-select-family').value;
   const defKey = _getBFDefaultFamKey(ctx);
@@ -3860,9 +3901,11 @@ function renderBlackFridayTab() {
                 ? `Score ${Math.round(s.perf)} • ${fmtBRLShort(s.brlPerContextualPerf || s.brlPerPerf)}/1000 pts`
                 : (s.kind === 'smartphone'
                   ? `${s.item.soc_name || 'SoC'} • ${s.item.ram_gb || 8}G/${s.item.storage_gb || 128}G`
-                  : ((s.kind === 'peripherals' || s.kind === 'misc' || s.kind === 'air_fryer' || s.kind === 'diapers')
+                  : (s.kind === 'monitor'
+                    ? `${s.item.panel_tech_label || s.item.panel_family || 'Monitor'} • ${s.item.resolution_label || ''} ${s.item.refresh_hz || '?'}Hz`
+                    : ((s.kind === 'peripherals' || s.kind === 'misc' || s.kind === 'air_fryer' || s.kind === 'diapers')
                     ? `${(s.item.specs && s.item.specs.summary) || s.item.brand || '--'} • C/B ${Math.round(s.item.cb_score || 60)}/100`
-                    : `Índice ${getCpuGamingIndex(s.item)} • ${fmtBRLShort(s.brlPerContextualPerf || s.brlPerPerf)}/1000 pts`)))
+                    : `Índice ${getCpuGamingIndex(s.item)} • ${fmtBRLShort(s.brlPerContextualPerf || s.brlPerPerf)}/1000 pts`))))
           }</div>
         </td>
         <td class="text-right ui-mono font-bold text-white whitespace-nowrap">${fmtBRLShort(s.current)}</td>
@@ -4203,6 +4246,7 @@ function onBFTargetItemChange(silent) {
     const _allLists = [
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.matched_deals)) ? PROMO_STATE.lastData.matched_deals : [],
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.smartphone_deals)) ? PROMO_STATE.lastData.smartphone_deals : [],
+      (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.monitor_deals)) ? PROMO_STATE.lastData.monitor_deals : [],
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.peripheral_deals)) ? PROMO_STATE.lastData.peripheral_deals : [],
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.misc_deals)) ? PROMO_STATE.lastData.misc_deals : []
     ];
@@ -4556,6 +4600,7 @@ window.markDealOutOfStock = function markDealOutOfStock(postId, buyUrl = '', cou
   const allPools = [
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.matched_deals) ? PROMO_STATE.lastData.matched_deals : []),
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.smartphone_deals) ? PROMO_STATE.lastData.smartphone_deals : []),
+    ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.monitor_deals) ? PROMO_STATE.lastData.monitor_deals : []),
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.peripheral_deals) ? PROMO_STATE.lastData.peripheral_deals : []),
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.misc_deals) ? PROMO_STATE.lastData.misc_deals : []),
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.recent_feed) ? PROMO_STATE.lastData.recent_feed : [])
@@ -5983,6 +6028,19 @@ function _smartphoneDealMatchesModelClient(deal, catItem, modelEntry) {
   return true;
 }
 
+function _monitorDealMatchesModelClient(deal, catItem, modelEntry) {
+  const mSlug = (modelEntry && typeof modelEntry === 'object' ? String(modelEntry.slug || '') : '').trim().toLowerCase();
+  const mName = (modelEntry && typeof modelEntry === 'object' ? String(modelEntry.name || '') : String(modelEntry || '')).trim();
+  if (mSlug && String(deal?.matched_slug || '').trim().toLowerCase() === mSlug) return true;
+  const txt = _normalizePhoneStrClient(`${deal?.title || ''} ${deal?.head_text || ''} ${deal?.matched_name || ''} ${catItem?.name || ''} ${catItem?.model_code || ''}`);
+  const normTxt = txt.replace(/[^a-z0-9]/g, '');
+  const qNorm = _normalizePhoneStrClient(mName || mSlug.replace(/^monitor-/, '').replace(/-/g, ' '));
+  const qCompact = qNorm.replace(/[^a-z0-9]/g, '');
+  if (qCompact.length >= 4 && normTxt.includes(qCompact)) return true;
+  const toks = qNorm.split(/[^a-z0-9]+/).filter(t => t.length >= 3 && !['monitor', 'gamer', 'oled', 'led'].includes(t));
+  return toks.length > 0 && toks.every(t => txt.includes(t));
+}
+
 function matchCatalogItemClient(headText, title = '') {
   const titleProbe = (title || headText || '').trim();
   const headProbe = (headText || titleProbe).trim();
@@ -6714,6 +6772,7 @@ let PROMO_STATE = {
     ram: true,
     laptop: false,
     smartphone: false,
+    monitor: false,
     peripheral: false,
     air_fryer: false,
     diapers: false,
@@ -6727,6 +6786,7 @@ let PROMO_STATE = {
     psu: {},
     laptop: {},
     smartphone: {},
+    monitor: {},
     peripheral: {},
     air_fryer: {},
     diapers: {},
@@ -6871,13 +6931,13 @@ try {
       PROMO_STATE.notifyCategories = Object.assign(
         {
           gpu: true, cpu: true, psu: true, mobo: true, ram: true,
-          laptop: false, smartphone: false, peripheral: false, air_fryer: false, diapers: false, misc_custom: false
+          laptop: false, smartphone: false, monitor: false, peripheral: false, air_fryer: false, diapers: false, misc_custom: false
         },
         savedCfg.notifyCategories
       );
     }
     if (savedCfg.specFilters && typeof savedCfg.specFilters === 'object') {
-      ['mobo', 'ram', 'cpu', 'gpu', 'psu', 'laptop', 'smartphone', 'peripheral', 'air_fryer', 'diapers', 'misc_custom'].forEach(cat => {
+      ['mobo', 'ram', 'cpu', 'gpu', 'psu', 'laptop', 'smartphone', 'monitor', 'peripheral', 'air_fryer', 'diapers', 'misc_custom'].forEach(cat => {
         if (savedCfg.specFilters[cat] && typeof savedCfg.specFilters[cat] === 'object') {
           PROMO_STATE.specFilters[cat] = { ...savedCfg.specFilters[cat] };
         }
@@ -6915,6 +6975,7 @@ function _findCatalogItemForDeal(deal) {
     psu: DB.psus,
     laptop: DB.laptops,
     smartphone: DB.smartphones,
+    monitor: DB.monitors,
     peripheral: DB.peripherals,
     air_fryer: mc.air_fryer,
     diapers: mc.diapers
@@ -7020,7 +7081,7 @@ function _periphDealMatchesModelClient(deal, catItem, modelEntry) {
 function dealMatchesPromoPreferences(deal, catItem = null, opts = {}) {
   if (!deal) return false;
   const rawKind = (deal.matched_kind || deal.misc_category || 'gpu').toLowerCase().trim();
-  const knownKinds = new Set(['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone', 'peripheral', 'air_fryer', 'diapers', 'misc_custom']);
+  const knownKinds = new Set(['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone', 'monitor', 'peripheral', 'air_fryer', 'diapers', 'misc_custom']);
   const kind = knownKinds.has(rawKind) ? rawKind : 'misc_custom';
   const cats = PROMO_STATE.notifyCategories || {};
   const catEnabled = cats[kind] !== false;
@@ -7028,6 +7089,7 @@ function dealMatchesPromoPreferences(deal, catItem = null, opts = {}) {
     if (
       !(opts.allowLaptopInLaptopCtx && kind === 'laptop') &&
       !(opts.allowSmartphoneInSmartphoneCtx && kind === 'smartphone') &&
+      !(opts.allowMonitorInMonitorCtx && kind === 'monitor') &&
       !(opts.allowPeripheralInPeriphCtx && kind === 'peripheral') &&
       !(opts.allowMiscInMiscCtx && (kind === 'air_fryer' || kind === 'diapers' || kind === 'misc_custom'))
     ) {
@@ -7158,6 +7220,49 @@ function dealMatchesPromoPreferences(deal, catItem = null, opts = {}) {
     } else if (reqBrands.length) {
       if (!dealBrand || !reqBrands.includes(dealBrand)) return false;
     }
+  } else if (kind === 'monitor') {
+    const monSub = String(specs.panel_subtype || resolvedCat?.panel_subtype || '').trim().toLowerCase();
+    const monFam = String(specs.panel_family || resolvedCat?.panel_family || '').trim().toUpperCase();
+    const monMini = Boolean(specs.is_miniled || resolvedCat?.is_miniled || monSub.includes('miniled'));
+    const monTandem = Boolean(specs.is_tandem || resolvedCat?.is_tandem || monSub.includes('tandem'));
+    const reqPanels = Array.isArray(sf.panel_types) ? sf.panel_types.map(p => String(p).trim().toUpperCase()).filter(Boolean) : [];
+    if (reqPanels.length) {
+      const panelOk = reqPanels.some(rp => {
+        if (rp === 'ALL') return true;
+        if (rp === 'OLED') return monFam === 'OLED' || monSub.includes('oled');
+        if (rp === 'LCD') return monFam === 'LCD' || ['ips', 'fast_ips', 'ips_black', 'ips_miniled', 'va', 'fast_va', 'va_miniled', 'tn'].includes(monSub);
+        if (rp === 'MINI_LED') return monMini || monSub.includes('miniled');
+        if (rp === 'TANDEM' || rp === 'TANDEM_OLED') return monTandem || monSub.includes('tandem');
+        return monSub === rp.toLowerCase();
+      });
+      if (!panelOk) return false;
+    }
+    const reqRes = Array.isArray(sf.resolutions) ? sf.resolutions.map(r => String(r).trim().toLowerCase()).filter(Boolean) : [];
+    if (reqRes.length) {
+      const dRes = String(specs.resolution_label || resolvedCat?.resolution_label || '').trim().toLowerCase();
+      if (!dRes || !reqRes.includes(dRes)) return false;
+    }
+    const minHz = Number(sf.min_hz || 0);
+    if (minHz > 0) {
+      const dHz = Number(specs.refresh_hz || resolvedCat?.refresh_hz || 0);
+      if (dHz > 0 && dHz < minHz) return false;
+    }
+    const dealBrand = String(specs.brand || deal.brand || resolvedCat?.brand || '').trim().toLowerCase();
+    const reqBrands = Array.isArray(sf.brands) ? sf.brands.map(b => String(b).trim().toLowerCase()).filter(Boolean) : [];
+    const reqModels = Array.isArray(sf.models) ? sf.models.filter(m => (m && typeof m === 'object' ? (m.slug || m.name) : String(m || '').trim())) : [];
+    if (reqModels.length) {
+      const modelBrands = new Set();
+      reqModels.forEach(m => {
+        const b = String(typeof m === 'object' ? (m.brand || '') : '').trim().toLowerCase();
+        if (b) modelBrands.add(b);
+      });
+      const openBrands = reqBrands.filter(b => !modelBrands.has(b));
+      const brandOpenHit = Boolean(dealBrand && openBrands.includes(dealBrand));
+      const modelHit = reqModels.some(m => _monitorDealMatchesModelClient(deal, resolvedCat, m));
+      if (!brandOpenHit && !modelHit) return false;
+    } else if (reqBrands.length) {
+      if (!dealBrand || !reqBrands.includes(dealBrand)) return false;
+    }
   } else if (kind === 'peripheral') {
     const reqSubs = Array.isArray(sf.sub_kinds) ? sf.sub_kinds.map(s => String(s).trim().toLowerCase()).filter(Boolean) : [];
     let subK = String(specs.sub_kind || deal.peripheral_kind || resolvedCat?.kind || '').trim().toLowerCase();
@@ -7253,7 +7358,7 @@ function renderPromoActivePrefsBar() {
   const cats = PROMO_STATE.notifyCategories || {};
   const catNames = {
     gpu: 'GPUs', cpu: 'CPUs', ram: 'RAM', mobo: 'Placas-Mãe', psu: 'Fontes',
-    laptop: 'Notebooks', smartphone: 'Smartphones',
+    laptop: 'Notebooks', smartphone: 'Smartphones', monitor: 'Monitores',
     peripheral: 'Periféricos', air_fryer: 'Air Fryer', diapers: 'Fraldas', misc_custom: 'Monitor Livre'
   };
   const enabledCats = Object.keys(catNames).filter(c => cats[c] !== false);
@@ -7264,7 +7369,7 @@ function renderPromoActivePrefsBar() {
   }
   if (!bar) return;
 
-  const optOutDefaultOff = new Set(['laptop', 'smartphone', 'peripheral', 'air_fryer', 'diapers', 'misc_custom']);
+  const optOutDefaultOff = new Set(['laptop', 'smartphone', 'monitor', 'peripheral', 'air_fryer', 'diapers', 'misc_custom']);
   const chips = [];
   if (cats.laptop === false) {
     chips.push(`
@@ -7336,7 +7441,7 @@ function renderPromoActivePrefsBar() {
 
 function syncPromoCategoryCheckboxesFromState() {
   if (!PROMO_STATE.notifyCategories) return;
-  const allCats = ['gpu', 'cpu', 'psu', 'mobo', 'ram', 'laptop', 'smartphone', 'peripheral', 'air_fryer', 'diapers', 'misc_custom'];
+  const allCats = ['gpu', 'cpu', 'psu', 'mobo', 'ram', 'laptop', 'smartphone', 'monitor', 'peripheral', 'air_fryer', 'diapers', 'misc_custom'];
   allCats.forEach(cat => {
     const enabled = PROMO_STATE.notifyCategories[cat] !== false;
     const legacyChk = document.getElementById(`chk-notify-prod-${cat}`);
@@ -7350,6 +7455,7 @@ function syncPromoCategoryCheckboxesFromState() {
       const ctx = (typeof STATE !== 'undefined' && STATE.context) || 'gpu';
       const allowCtxPill = (ctx === 'laptop' && cat === 'laptop')
         || (ctx === 'smartphone' && cat === 'smartphone')
+        || (ctx === 'monitor' && cat === 'monitor')
         || (ctx === 'peripherals' && cat === 'peripheral')
         || (ctx === 'misc' && (cat === 'air_fryer' || cat === 'diapers' || cat === 'misc_custom'));
       const hidePill = !enabled && !allowCtxPill;
@@ -7359,7 +7465,7 @@ function syncPromoCategoryCheckboxesFromState() {
   const lapEnabled = PROMO_STATE.notifyCategories.laptop === true;
   const lapFields = document.getElementById('spec-laptop-fields');
   if (lapFields) lapFields.classList.toggle('hidden', !lapEnabled);
-  ['laptop', 'smartphone', 'peripheral', 'air_fryer', 'diapers', 'misc_custom'].forEach(cat => {
+  ['laptop', 'smartphone', 'monitor', 'peripheral', 'air_fryer', 'diapers', 'misc_custom'].forEach(cat => {
     const en = PROMO_STATE.notifyCategories[cat] === true;
     const tag = document.getElementById(`spec-${cat}-status-tag`);
     const note = document.getElementById(`spec-${cat}-off-note`);
@@ -7412,6 +7518,11 @@ function syncPromoSpecInputsFromState() {
   const sp = sf.smartphone || {};
   setVal('spec-smartphone-max-price', sp.max_price || '');
   renderSmartphoneSelectedModelsChips();
+
+  const mon = sf.monitor || {};
+  setVal('spec-monitor-min-hz', mon.min_hz || '');
+  setVal('spec-monitor-max-price', mon.max_price || '');
+  renderMonitorSelectedModelsChips();
 
   const per = sf.peripheral || {};
   setVal('spec-peripheral-max-price', per.max_price || '');
@@ -7655,12 +7766,168 @@ function renderSmartphoneSelectedModelsChips() {
   }).join('');
 }
 
+let _monSuggestHighlightIdx = -1;
+
+function getMonitorNotifySuggestions(query) {
+  const pool = (typeof DB !== 'undefined' && Array.isArray(DB.monitors)) ? DB.monitors : [];
+  if (!pool.length) return [];
+  const qNorm = _normalizePhoneStrClient(query || '').trim();
+  const qCompact = qNorm.replace(/[^a-z0-9]/g, '');
+  const qTokens = qNorm.split(/[^a-z0-9]+/).filter(Boolean);
+  const sf = (PROMO_STATE.specFilters && PROMO_STATE.specFilters.monitor) || {};
+  const activeBrands = new Set((sf.brands || []).map(b => String(b).toLowerCase()));
+  const selectedSlugs = new Set((sf.models || []).map(m => String((typeof m === 'object' ? m.slug : m) || '').toLowerCase()));
+
+  const scored = [];
+  pool.forEach(mon => {
+    if (!mon || !mon.slug || selectedSlugs.has(mon.slug.toLowerCase())) return;
+    const disp = (typeof shortMonitorName === 'function') ? shortMonitorName(mon) : (mon.name || '');
+    const hay = _normalizePhoneStrClient(`${disp} ${mon.name || ''} ${mon.model_code || ''} ${mon.brand || ''} ${mon.panel_tech_label || ''} ${mon.resolution_label || ''}`);
+    const hayCompact = hay.replace(/[^a-z0-9]/g, '');
+    let score = 0;
+    if (!qNorm) {
+      score = (mon.is_tandem ? 60 : (mon.is_oled ? 45 : (mon.is_miniled ? 35 : 20)));
+      if (activeBrands.has(String(mon.brand || '').toLowerCase())) score += 20;
+    } else {
+      if (qCompact.length >= 3 && hayCompact.includes(qCompact)) score += 90;
+      else if (hay.includes(qNorm)) score += 70;
+      const hitCnt = qTokens.filter(t => hay.includes(t)).length;
+      if (qTokens.length && hitCnt === qTokens.length) score += 60;
+      else if (hitCnt > 0) score += hitCnt * 18;
+      if (score === 0) return;
+      if (activeBrands.has(String(mon.brand || '').toLowerCase())) score += 15;
+    }
+    scored.push({ mon, displayName: disp, score });
+  });
+  scored.sort((a, b) => (b.score - a.score) || (Number(a.mon.price_brl || 0) - Number(b.mon.price_brl || 0)));
+  return scored.slice(0, 8);
+}
+window.getMonitorNotifySuggestions = getMonitorNotifySuggestions;
+
+function _closeMonitorSuggestMenu() {
+  const menu = document.getElementById('spec-monitor-suggestions');
+  const inp = document.getElementById('spec-monitor-model-input');
+  if (menu) menu.classList.add('hidden');
+  if (inp) inp.setAttribute('aria-expanded', 'false');
+  _monSuggestHighlightIdx = -1;
+}
+
+function onMonitorNotifyInput(rawVal) {
+  const menu = document.getElementById('spec-monitor-suggestions');
+  const inp = document.getElementById('spec-monitor-model-input');
+  if (!menu) return;
+  const q = String(rawVal || '').trim();
+  const matches = getMonitorNotifySuggestions(q);
+  window._lastMonitorSuggestMatches = matches;
+  const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  if (!matches.length) {
+    menu.innerHTML = `<div class="px-3 py-2 text-[11px] text-slate-400">Nenhum monitor encontrado${q ? ` para "${esc(q)}"` : ''}.</div>`;
+  } else {
+    menu.innerHTML = matches.map((m, idx) => {
+      const it = m.mon;
+      const meta = `${it.panel_tech_label || it.panel_family || 'Monitor'} • ${it.screen_inches || '?'}" ${it.resolution_label || ''} ${it.refresh_hz || '?'}Hz • ${typeof fmtBRLShort === 'function' ? fmtBRLShort(it.price_brl) : ''}`;
+      return `<button type="button" role="option" data-mon-idx="${idx}" onclick="pickMonitorNotifyOption(${idx})" class="ui-autocomplete-item w-full text-left">${esc(m.displayName)}<span class="block text-[10px] text-slate-400 ui-mono">${esc(meta)}</span></button>`;
+    }).join('');
+  }
+  menu.classList.remove('hidden');
+  if (inp) inp.setAttribute('aria-expanded', 'true');
+  _monSuggestHighlightIdx = matches.length ? 0 : -1;
+}
+window.onMonitorNotifyInput = onMonitorNotifyInput;
+
+function pickMonitorNotifyOption(idx) {
+  const list = Array.isArray(window._lastMonitorSuggestMatches) ? window._lastMonitorSuggestMatches : [];
+  const opt = list[idx];
+  if (opt && opt.mon) pickMonitorNotifyModel(opt.mon.slug, opt.displayName, opt.mon.brand);
+}
+window.pickMonitorNotifyOption = pickMonitorNotifyOption;
+
+function onMonitorNotifyKeydown(ev) {
+  const menu = document.getElementById('spec-monitor-suggestions');
+  if (!menu) return;
+  if (ev.key === 'Escape') { _closeMonitorSuggestMenu(); return; }
+  const items = Array.from(menu.querySelectorAll('button[data-mon-idx]'));
+  if (ev.key === 'ArrowDown') {
+    ev.preventDefault();
+    if (menu.classList.contains('hidden')) { onMonitorNotifyInput(ev.target?.value || ''); return; }
+    if (!items.length) return;
+    _monSuggestHighlightIdx = (_monSuggestHighlightIdx + 1) % items.length;
+    items.forEach((b, i) => b.classList.toggle('is-active', i === _monSuggestHighlightIdx));
+  } else if (ev.key === 'ArrowUp') {
+    ev.preventDefault();
+    if (!items.length) return;
+    _monSuggestHighlightIdx = (_monSuggestHighlightIdx - 1 + items.length) % items.length;
+    items.forEach((b, i) => b.classList.toggle('is-active', i === _monSuggestHighlightIdx));
+  } else if (ev.key === 'Enter' && !menu.classList.contains('hidden') && items.length) {
+    ev.preventDefault();
+    pickMonitorNotifyOption(_monSuggestHighlightIdx >= 0 ? _monSuggestHighlightIdx : 0);
+  }
+}
+window.onMonitorNotifyKeydown = onMonitorNotifyKeydown;
+
+function pickMonitorNotifyModel(slug, name, brand = '') {
+  if (!PROMO_STATE.specFilters) PROMO_STATE.specFilters = {};
+  if (!PROMO_STATE.specFilters.monitor) PROMO_STATE.specFilters.monitor = {};
+  const list = Array.isArray(PROMO_STATE.specFilters.monitor.models) ? [...PROMO_STATE.specFilters.monitor.models] : [];
+  const normSlug = String(slug || '').trim();
+  const normName = String(name || '').trim();
+  const already = list.some(m => {
+    const ms = String((typeof m === 'object' ? m.slug : '') || '').toLowerCase();
+    const mn = String((typeof m === 'object' ? m.name : m) || '').toLowerCase();
+    return (normSlug && ms === normSlug.toLowerCase()) || (normName && mn === normName.toLowerCase());
+  });
+  if (!already && (normSlug || normName)) {
+    list.push({ slug: normSlug, name: normName || normSlug, brand: String(brand || '').trim() });
+    PROMO_STATE.specFilters.monitor.models = list;
+  }
+  if (!PROMO_STATE.notifyCategories) PROMO_STATE.notifyCategories = {};
+  PROMO_STATE.notifyCategories.monitor = true;
+  const inp = document.getElementById('spec-monitor-model-input');
+  if (inp) inp.value = '';
+  _closeMonitorSuggestMenu();
+  syncPromoCategoryCheckboxesFromState();
+  syncPromoSpecInputsFromState();
+  savePromoSettingsToStorage();
+  _refreshAllPromoPreferenceViews();
+}
+window.pickMonitorNotifyModel = pickMonitorNotifyModel;
+
+function removeMonitorNotifyModel(idx) {
+  const mon = PROMO_STATE.specFilters && PROMO_STATE.specFilters.monitor;
+  if (!mon || !Array.isArray(mon.models)) return;
+  mon.models.splice(idx, 1);
+  renderMonitorSelectedModelsChips();
+  renderPromoActivePrefsBar();
+  savePromoSettingsToStorage();
+  _refreshAllPromoPreferenceViews();
+}
+window.removeMonitorNotifyModel = removeMonitorNotifyModel;
+
+function renderMonitorSelectedModelsChips() {
+  const host = document.getElementById('spec-monitor-selected-models');
+  if (!host) return;
+  const models = (PROMO_STATE.specFilters && PROMO_STATE.specFilters.monitor && Array.isArray(PROMO_STATE.specFilters.monitor.models))
+    ? PROMO_STATE.specFilters.monitor.models
+    : [];
+  if (!models.length) { host.innerHTML = ''; return; }
+  const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  host.innerHTML = models.map((m, i) => {
+    const label = typeof m === 'object' ? (m.name || m.slug) : String(m);
+    const brandTag = (typeof m === 'object' && m.brand) ? `<span class="text-slate-400 text-[10px]">${esc(m.brand)}</span>` : '';
+    return `<span class="ui-model-pill"><span>🖥️ ${esc(label)}</span>${brandTag}<button type="button" onclick="removeMonitorNotifyModel(${i})" aria-label="Remover ${esc(label)}" title="Remover ${esc(label)}">✕</button></span>`;
+  }).join('');
+}
+
 if (typeof document !== 'undefined' && !window._spSuggestDocClickBound) {
   window._spSuggestDocClickBound = true;
   document.addEventListener('click', (ev) => {
     const wrap = document.getElementById('spec-smartphone-model-input')?.closest('.ui-autocomplete-wrap');
     if (wrap && !wrap.contains(ev.target)) {
       _closeSmartphoneSuggestMenu();
+    }
+    const monWrap = document.getElementById('spec-monitor-model-input')?.closest('.ui-autocomplete-wrap');
+    if (monWrap && !monWrap.contains(ev.target)) {
+      _closeMonitorSuggestMenu();
     }
     const perWrap = document.getElementById('spec-peripheral-model-input')?.closest('.ui-autocomplete-wrap');
     if (perWrap && !perWrap.contains(ev.target)) {
@@ -7898,7 +8165,7 @@ function onPromoCategoryToggle(cat, checked) {
   if (!PROMO_STATE.notifyCategories) {
     PROMO_STATE.notifyCategories = {
       gpu: true, cpu: true, ram: true, mobo: true, psu: true,
-      laptop: false, smartphone: false, peripheral: false, air_fryer: false, diapers: false, misc_custom: false
+      laptop: false, smartphone: false, monitor: false, peripheral: false, air_fryer: false, diapers: false, misc_custom: false
     };
   }
   PROMO_STATE.notifyCategories[cat] = Boolean(checked);
@@ -7950,6 +8217,7 @@ function onPromoSpecInputChange() {
   PROMO_STATE.specFilters.psu = { ...(PROMO_STATE.specFilters.psu || {}), min_watts: intVal('spec-psu-min-watts'), min_cert: strVal('spec-psu-min-cert'), max_price: numVal('spec-psu-max-price') };
   PROMO_STATE.specFilters.laptop = { ...(PROMO_STATE.specFilters.laptop || {}), min_ram_gb: intVal('spec-laptop-min-ram'), max_price: numVal('spec-laptop-max-price'), dedicated_gpu_only: Boolean(document.getElementById('spec-laptop-dgpu')?.checked) };
   PROMO_STATE.specFilters.smartphone = { ...(PROMO_STATE.specFilters.smartphone || {}), max_price: numVal('spec-smartphone-max-price') };
+  PROMO_STATE.specFilters.monitor = { ...(PROMO_STATE.specFilters.monitor || {}), min_hz: intVal('spec-monitor-min-hz'), max_price: numVal('spec-monitor-max-price') };
   PROMO_STATE.specFilters.peripheral = {
     ...(PROMO_STATE.specFilters.peripheral || {}),
     wireless_only: Boolean(document.getElementById('spec-peripheral-wireless')?.checked),
@@ -7983,6 +8251,9 @@ function onPromoSpecInputChange() {
     if (PROMO_STATE.specFilters.smartphone.max_price > 0 && !PROMO_STATE.notifyCategories.smartphone) {
       PROMO_STATE.notifyCategories.smartphone = true; catAutoEnabled = true;
     }
+    if ((PROMO_STATE.specFilters.monitor.max_price > 0 || PROMO_STATE.specFilters.monitor.min_hz > 0) && !PROMO_STATE.notifyCategories.monitor) {
+      PROMO_STATE.notifyCategories.monitor = true; catAutoEnabled = true;
+    }
     if ((PROMO_STATE.specFilters.peripheral.max_price > 0 || PROMO_STATE.specFilters.peripheral.wireless_only || PROMO_STATE.specFilters.peripheral.gamer_only) && !PROMO_STATE.notifyCategories.peripheral) {
       PROMO_STATE.notifyCategories.peripheral = true; catAutoEnabled = true;
     }
@@ -8007,7 +8278,7 @@ window.onPromoSpecInputChange = onPromoSpecInputChange;
 function clearPromoSpecFilters() {
   PROMO_STATE.specFilters = {
     mobo: {}, ram: {}, cpu: {}, gpu: {}, psu: {}, laptop: {},
-    smartphone: {}, peripheral: {}, air_fryer: {}, diapers: {}, misc_custom: {}
+    smartphone: {}, monitor: {}, peripheral: {}, air_fryer: {}, diapers: {}, misc_custom: {}
   };
   syncPromoSpecInputsFromState();
   savePromoSettingsToStorage();
@@ -8484,6 +8755,7 @@ function onUpdatePromoNotificationSettings() {
     ram: getChk('chk-notify-prod-ram', true),
     laptop: getChk('chk-notify-prod-laptop', false),
     smartphone: getChk('chk-notify-prod-smartphone', false),
+    monitor: getChk('chk-notify-prod-monitor', false),
     peripheral: getChk('chk-notify-prod-peripheral', false),
     air_fryer: getChk('chk-notify-prod-air_fryer', false),
     diapers: getChk('chk-notify-prod-diapers', false),
@@ -8626,6 +8898,16 @@ function evaluateDealsForAlerts() {
       }
     });
   }
+  if (nc.monitor === true && Array.isArray(PROMO_STATE.lastData.monitor_deals)) {
+    PROMO_STATE.lastData.monitor_deals.forEach(mdm => {
+      if (!mdm) return;
+      const monCopy = { ...mdm, matched_kind: 'monitor' };
+      if (!monCopy.post_id || !seenAlertPids.has(monCopy.post_id)) {
+        allEvalDeals.push(monCopy);
+        if (monCopy.post_id) seenAlertPids.add(monCopy.post_id);
+      }
+    });
+  }
   if (nc.peripheral === true && Array.isArray(PROMO_STATE.lastData.peripheral_deals)) {
     PROMO_STATE.lastData.peripheral_deals.forEach(pd => {
       if (!pd) return;
@@ -8693,7 +8975,7 @@ function evaluateDealsForAlerts() {
     }
 
     // 2. Evaluate Black Friday Expected Price & Historical Low
-    if (catalogItem && ['gpu', 'cpu', 'laptop', 'smartphone', 'peripheral', 'air_fryer', 'diapers'].includes(d.matched_kind)) {
+    if (catalogItem && ['gpu', 'cpu', 'laptop', 'smartphone', 'monitor', 'peripheral', 'air_fryer', 'diapers'].includes(d.matched_kind)) {
       const st = bfAnalyzeItem(catalogItem, d.matched_kind);
       const exp = bfExpectedRange(st, 0.10);
       const userSaved = (STATE.bfRanges && STATE.bfRanges[d.matched_slug]) || null;
@@ -8767,6 +9049,9 @@ function evaluateDealsForAlerts() {
     if (dk === 'smartphone' && ((Array.isArray(dSf.models) && dSf.models.length > 0) || Number(dSf.max_price || 0) > 0)) {
       hitDomainWatch = true;
       reasons.push('📱 Smartphone monitorado');
+    } else if (dk === 'monitor' && ((Array.isArray(dSf.models) && dSf.models.length > 0) || (Array.isArray(dSf.brands) && dSf.brands.length > 0) || (Array.isArray(dSf.panel_types) && dSf.panel_types.length > 0) || (Array.isArray(dSf.resolutions) && dSf.resolutions.length > 0) || Number(dSf.min_hz || 0) > 0 || Number(dSf.max_price || 0) > 0)) {
+      hitDomainWatch = true;
+      reasons.push('🖥️ Monitor monitorado');
     } else if (dk === 'peripheral' && ((Array.isArray(dSf.models) && dSf.models.length > 0) || (Array.isArray(dSf.brands) && dSf.brands.length > 0) || (Array.isArray(dSf.sub_kinds) && dSf.sub_kinds.length > 0) || Number(dSf.max_price || 0) > 0)) {
       hitDomainWatch = true;
       reasons.push('🖱️ Periférico monitorado');
@@ -9341,7 +9626,7 @@ function togglePromoRadarPanel() {
 
 function _forEachCatalogItem(fn) {
   if (typeof DB === 'undefined' || !DB || typeof fn !== 'function') return;
-  ['gpus', 'cpus', 'rams', 'motherboards', 'psus', 'laptops', 'smartphones', 'peripherals'].forEach(group => {
+  ['gpus', 'cpus', 'rams', 'motherboards', 'psus', 'laptops', 'smartphones', 'monitors', 'peripherals'].forEach(group => {
     (DB[group] || []).forEach(it => {
       if (it && it.slug) fn(it, group);
     });
@@ -9373,6 +9658,7 @@ function rebuildBestPromoMaps(lastData = PROMO_STATE.lastData) {
   const lists = [
     lastData.matched_deals,
     lastData.smartphone_deals,
+    lastData.monitor_deals,
     lastData.peripheral_deals,
     lastData.misc_deals
   ];
@@ -9606,6 +9892,7 @@ function applyFlashPromosToCatalog(forceRefresh = false) {
   if (typeof enrichCPUsWithContextualMetrics === 'function') enrichCPUsWithContextualMetrics();
   if (typeof enrichLaptopsWithContextualMetrics === 'function') enrichLaptopsWithContextualMetrics();
   if (typeof enrichSmartphonesWithContextualMetrics === 'function') enrichSmartphonesWithContextualMetrics();
+  if (typeof enrichMonitorsWithContextualMetrics === 'function') enrichMonitorsWithContextualMetrics();
   if (typeof STATE !== 'undefined' && STATE.activeTab === 'sim') {
     STATE._selectorsDirty = true;
     return;
@@ -9718,6 +10005,10 @@ function sendPromoToDuelOrBF(kind, slug, price) {
   } else if (kind === 'smartphone') {
     if (typeof setMainContext === 'function') setMainContext('smartphone', false);
     if (typeof setSmartphoneDuelItem === 'function' && slug) setSmartphoneDuelItem(slug, 'cand');
+    else switchTab('versus');
+  } else if (kind === 'monitor') {
+    if (typeof setMainContext === 'function') setMainContext('monitor', false);
+    if (typeof sendMonitorToDuel === 'function' && slug) sendMonitorToDuel(slug, 'cand');
     else switchTab('versus');
   } else if (kind === 'peripheral' || kind === 'peripherals') {
     if (typeof setMainContext === 'function') setMainContext('peripherals', false);
@@ -10507,6 +10798,7 @@ function _applyDealStatusInMemory(postId, buyUrl, couponCode, res, isStatic, not
   const allInMemDeals = [
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.matched_deals) ? PROMO_STATE.lastData.matched_deals : []),
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.smartphone_deals) ? PROMO_STATE.lastData.smartphone_deals : []),
+    ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.monitor_deals) ? PROMO_STATE.lastData.monitor_deals : []),
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.peripheral_deals) ? PROMO_STATE.lastData.peripheral_deals : []),
     ...(PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.misc_deals) ? PROMO_STATE.lastData.misc_deals : [])
   ];
@@ -10621,6 +10913,7 @@ async function testDealCouponNow(postId, buyUrl, couponCode, expectedPrice, slug
     const _findPools = [
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.matched_deals)) ? PROMO_STATE.lastData.matched_deals : [],
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.smartphone_deals)) ? PROMO_STATE.lastData.smartphone_deals : [],
+      (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.monitor_deals)) ? PROMO_STATE.lastData.monitor_deals : [],
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.peripheral_deals)) ? PROMO_STATE.lastData.peripheral_deals : [],
       (PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.misc_deals)) ? PROMO_STATE.lastData.misc_deals : []
     ];
@@ -11037,6 +11330,7 @@ async function pollBFLiveCardsFeed(manual) {
         });
         PROMO_STATE.lastData.matched_deals = [...existingById.values()];
         if (Array.isArray(cloudData.smartphone_deals)) PROMO_STATE.lastData.smartphone_deals = cloudData.smartphone_deals.map(sd => _applyCouponAndExpiryOverlay({ ...sd }));
+        if (Array.isArray(cloudData.monitor_deals)) PROMO_STATE.lastData.monitor_deals = cloudData.monitor_deals.map(mdm => _applyCouponAndExpiryOverlay({ ...mdm }));
         if (Array.isArray(cloudData.peripheral_deals)) PROMO_STATE.lastData.peripheral_deals = cloudData.peripheral_deals.map(pd => _applyCouponAndExpiryOverlay({ ...pd }));
         if (Array.isArray(cloudData.misc_deals)) PROMO_STATE.lastData.misc_deals = cloudData.misc_deals.map(md => _applyCouponAndExpiryOverlay({ ...md }));
         if (Array.isArray(cloudData.recent_feed)) PROMO_STATE.lastData.recent_feed = cloudData.recent_feed.map(rf => _applyCouponAndExpiryOverlay({ ...rf }));
@@ -11208,6 +11502,7 @@ function renderBFPromosCardsTab() {
     const grpByKind = {
       laptop: DB.laptops || [],
       smartphone: DB.smartphones || [],
+      monitor: DB.monitors || [],
       peripheral: DB.peripherals || [],
       air_fryer: mc.air_fryer || [],
       diapers: mc.diapers || [],
@@ -11297,22 +11592,28 @@ function renderBFPromosCardsTab() {
   // 1. Live Telegram group posts across all contexts & user-enabled categories
   const curCtx = (typeof STATE !== 'undefined' && STATE.context) || 'gpu';
   const isPhoneCtx = curCtx === 'smartphone';
+  const isMonCtx = curCtx === 'monitor';
   const isPerCtx = curCtx === 'peripherals';
   const isMiscCtx = curCtx === 'misc';
   const isLapCtx = curCtx === 'laptop';
   const nc = PROMO_STATE.notifyCategories || {};
 
   const phoneAlertsActive = nc.smartphone === true;
+  const monAlertsActive = nc.monitor === true;
   const periphAlertsActive = nc.peripheral === true;
   const miscAlertsActive = (nc.air_fryer === true || nc.diapers === true || nc.misc_custom === true);
 
   const fallbackPromos = (typeof DB !== 'undefined' && DB.live_promos) ? DB.live_promos : {};
   const rawPhoneDeals = (lastData && Array.isArray(lastData.smartphone_deals)) ? lastData.smartphone_deals : (fallbackPromos.smartphone_deals || []);
+  const rawMonitorDeals = (lastData && Array.isArray(lastData.monitor_deals)) ? lastData.monitor_deals : (fallbackPromos.monitor_deals || []);
   const rawPeriphDeals = (lastData && Array.isArray(lastData.peripheral_deals)) ? lastData.peripheral_deals : (fallbackPromos.peripheral_deals || []);
   const rawMiscDeals = (lastData && Array.isArray(lastData.misc_deals)) ? lastData.misc_deals : (fallbackPromos.misc_deals || []);
 
   const phoneGroupCards = (isPhoneCtx || phoneAlertsActive || BF_CARDS_FILTER === 'smartphone')
     ? rawPhoneDeals.map(sd => _enrichCard({ ...sd, matched_kind: 'smartphone', matched_slug: sd.matched_slug || '', matched_name: sd.matched_name || sd.title }))
+    : [];
+  const monitorGroupCards = (isMonCtx || monAlertsActive || BF_CARDS_FILTER === 'monitor')
+    ? rawMonitorDeals.map(mdm => _enrichCard({ ...mdm, matched_kind: 'monitor', matched_slug: mdm.matched_slug || '', matched_name: mdm.matched_name || mdm.title }))
     : [];
   const periphGroupCards = (isPerCtx || periphAlertsActive || BF_CARDS_FILTER === 'peripheral')
     ? rawPeriphDeals.map(pd => _enrichCard({ ...pd, matched_kind: 'peripheral', matched_slug: pd.matched_slug || '', matched_name: pd.matched_name || pd.title }))
@@ -11337,9 +11638,10 @@ function renderBFPromosCardsTab() {
 
   let groupCards = [];
   if (isPhoneCtx) groupCards = phoneGroupCards;
+  else if (isMonCtx) groupCards = monitorGroupCards;
   else if (isPerCtx) groupCards = periphGroupCards;
   else if (isMiscCtx) groupCards = [...miscGroupCards, ...miscFeedExtra];
-  else groupCards = [...matchedDeals.map(_enrichCard), ...phoneGroupCards, ...periphGroupCards, ...miscGroupCards, ...miscFeedExtra];
+  else groupCards = [...matchedDeals.map(_enrichCard), ...phoneGroupCards, ...monitorGroupCards, ...periphGroupCards, ...miscGroupCards, ...miscFeedExtra];
 
   // Deduplication signature set from Telegram groups so identical store/price isn't duplicated
   const seenKeys = new Set();
@@ -11358,6 +11660,7 @@ function renderBFPromosCardsTab() {
     ['cpu', DB.cpus || []],
     ['laptop', DB.laptops || []],
     ['smartphone', DB.smartphones || []],
+    ['monitor', DB.monitors || []],
     ['peripheral', DB.peripherals || []],
     ['air_fryer', mcObj.air_fryer || []],
     ['diapers', mcObj.diapers || []]
@@ -11365,9 +11668,11 @@ function renderBFPromosCardsTab() {
 
   directSources.forEach(([kindName, arr]) => {
     if (isPhoneCtx && kindName !== 'smartphone') return;
+    if (isMonCtx && kindName !== 'monitor') return;
     if (isPerCtx && kindName !== 'peripheral') return;
     if (isMiscCtx && kindName !== 'air_fryer' && kindName !== 'diapers') return;
     if (!isPhoneCtx && kindName === 'smartphone' && !phoneAlertsActive && BF_CARDS_FILTER !== 'smartphone') return;
+    if (!isMonCtx && kindName === 'monitor' && !monAlertsActive && BF_CARDS_FILTER !== 'monitor') return;
     if (!isPerCtx && kindName === 'peripheral' && !periphAlertsActive && BF_CARDS_FILTER !== 'peripheral') return;
     if (!isMiscCtx && (kindName === 'air_fryer' || kindName === 'diapers') && nc[kindName] !== true && BF_CARDS_FILTER !== kindName) return;
 
@@ -11394,6 +11699,7 @@ function renderBFPromosCardsTab() {
       });
       const passes = (baseCard.isInBFPrice || baseCard.isNearBF || baseCard.drop30Pct >= 3) && dealMatchesPromoPreferences(baseCard, it, {
         allowSmartphoneInSmartphoneCtx: isPhoneCtx,
+        allowMonitorInMonitorCtx: isMonCtx,
         allowLaptopInLaptopCtx: isLapCtx,
         allowPeripheralInPeriphCtx: isPerCtx,
         allowMiscInMiscCtx: isMiscCtx
@@ -11452,12 +11758,14 @@ function renderBFPromosCardsTab() {
   // Fonte única da contagem de ofertas ativas respeitando preferências e contexto
   const ctxMatchOpts = {
     allowSmartphoneInSmartphoneCtx: isPhoneCtx,
+    allowMonitorInMonitorCtx: isMonCtx,
     allowLaptopInLaptopCtx: isLapCtx,
     allowPeripheralInPeriphCtx: isPerCtx,
     allowMiscInMiscCtx: isMiscCtx
   };
   const _inActiveContext = (d) => {
     if (isPhoneCtx) return d.matched_kind === 'smartphone';
+    if (isMonCtx) return d.matched_kind === 'monitor';
     if (isPerCtx) return d.matched_kind === 'peripheral';
     if (isMiscCtx) return ['air_fryer', 'diapers', 'misc_custom'].includes(d.matched_kind);
     if (isLapCtx) return d.matched_kind === 'laptop';
@@ -11481,6 +11789,7 @@ function renderBFPromosCardsTab() {
     if (BF_CARDS_FILTER === 'psu' && d.matched_kind !== 'psu') return false;
     if (BF_CARDS_FILTER === 'laptop' && d.matched_kind !== 'laptop') return false;
     if (BF_CARDS_FILTER === 'smartphone' && d.matched_kind !== 'smartphone') return false;
+    if (BF_CARDS_FILTER === 'monitor' && d.matched_kind !== 'monitor') return false;
     if (BF_CARDS_FILTER === 'peripheral' && d.matched_kind !== 'peripheral') return false;
     if (BF_CARDS_FILTER === 'air_fryer' && d.matched_kind !== 'air_fryer') return false;
     if (BF_CARDS_FILTER === 'diapers' && d.matched_kind !== 'diapers') return false;
@@ -11611,6 +11920,10 @@ function renderBFPromosCardsTab() {
     } else if (d.matched_kind === 'smartphone') {
       if (sp.brand) specTagVals.push(sp.brand);
       if (sp.ram_gb > 0 && sp.storage_gb > 0) specTagVals.push(`${sp.ram_gb}GB/${sp.storage_gb}GB`);
+    } else if (d.matched_kind === 'monitor') {
+      if (sp.panel_subtype) specTagVals.push(String(sp.panel_subtype).replace(/_/g, ' ').toUpperCase());
+      if (sp.resolution_label) specTagVals.push(sp.resolution_label);
+      if (sp.refresh_hz > 0) specTagVals.push(`${sp.refresh_hz}Hz`);
     } else if (d.matched_kind === 'peripheral') {
       const kLbl = (d.peripheral_kind || sp.sub_kind || '') === 'mouse' ? 'Mouse' : ((d.peripheral_kind || sp.sub_kind || '') === 'keyboard' ? 'Teclado' : 'Headset');
       specTagVals.push(kLbl);
@@ -11645,7 +11958,7 @@ function renderBFPromosCardsTab() {
     ].filter(Boolean).join('');
     const actionBtnLabel = ['mobo', 'ram', 'psu'].includes(d.matched_kind)
       ? 'Montar'
-      : (['gpu', 'laptop', 'cpu', 'smartphone', 'peripheral', 'air_fryer', 'diapers'].includes(d.matched_kind) ? 'Duelo' : 'Ver BF');
+      : (['gpu', 'laptop', 'cpu', 'smartphone', 'monitor', 'peripheral', 'air_fryer', 'diapers'].includes(d.matched_kind) ? 'Duelo' : 'Ver BF');
     const safeCardId = String(d.post_id || '').replace(/[^a-zA-Z0-9]/g, '_');
 
     return `
@@ -11806,6 +12119,7 @@ function getExportCategoryDefinitions() {
     { key: 'psu', label: 'Fontes de Alimentação (PSUs)', kind: 'psu', bfKind: null, getItems: () => Array.isArray(db.psus) ? db.psus : [] },
     { key: 'laptop', label: 'Notebooks', kind: 'laptop', bfKind: 'laptop', getItems: () => Array.isArray(db.laptops) ? db.laptops : [] },
     { key: 'smartphone', label: 'Celulares / Smartphones', kind: 'smartphone', bfKind: 'smartphone', getItems: () => Array.isArray(db.smartphones) ? db.smartphones : [] },
+    { key: 'monitor', label: 'Monitores (OLED / Mini-LED / LCD)', kind: 'monitor', bfKind: 'monitor', getItems: () => Array.isArray(db.monitors) ? db.monitors : [] },
     { key: 'peripheral', label: 'Periféricos (Mouse / Teclado / Headset)', kind: 'peripheral', bfKind: 'peripheral', getItems: () => Array.isArray(db.peripherals) ? db.peripherals : [] },
     { key: 'air_fryer', label: 'Air Fryers (Diversos)', kind: 'air_fryer', bfKind: 'air_fryer', miscCatId: 'air_fryer', getItems: () => Array.isArray(mc.air_fryer) ? mc.air_fryer : [] },
     { key: 'diapers', label: 'Fraldas Infantis (Diversos)', kind: 'diapers', bfKind: 'diapers', miscCatId: 'diapers', getItems: () => Array.isArray(mc.diapers) ? mc.diapers : [] }
@@ -11866,7 +12180,7 @@ function _exportDealMatchesCategory(deal, catKey) {
   if (ck === 'air_fryer' || ck === 'diapers') {
     return mc === ck || mk === ck;
   }
-  if (['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone'].includes(ck)) {
+  if (['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone', 'monitor'].includes(ck)) {
     return mk === ck;
   }
   // Custom misc category
@@ -11922,8 +12236,9 @@ function _collectCategoryPromosForExport(catKey, catalogSlugs = new Set()) {
   const candidateLists = [];
   if (Array.isArray(src.matched_deals)) candidateLists.push(src.matched_deals);
   if (ck === 'smartphone' && Array.isArray(src.smartphone_deals)) candidateLists.push(src.smartphone_deals);
+  if (ck === 'monitor' && Array.isArray(src.monitor_deals)) candidateLists.push(src.monitor_deals);
   if ((ck === 'peripheral' || ck === 'peripherals') && Array.isArray(src.peripheral_deals)) candidateLists.push(src.peripheral_deals);
-  if ((ck === 'air_fryer' || ck === 'diapers' || !['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone', 'peripheral'].includes(ck)) && Array.isArray(src.misc_deals)) {
+  if ((ck === 'air_fryer' || ck === 'diapers' || !['gpu', 'cpu', 'ram', 'mobo', 'psu', 'laptop', 'smartphone', 'monitor', 'peripheral'].includes(ck)) && Array.isArray(src.misc_deals)) {
     candidateLists.push(src.misc_deals);
   }
 
@@ -12314,6 +12629,109 @@ function _exportExtractCategorySpecs(item, catKey) {
         num_parcels: item.num_parcels ?? '',
         total_parceled_brl: item.total_parceled_brl ?? ''
       };
+    case 'monitor':
+      return {
+        model_code: item.model_code || '',
+        line: item.line || '',
+        category: item.category || '',
+        spec_confidence: item.spec_confidence || '',
+        panel_family: item.panel_family || '',
+        panel_subtype: item.panel_subtype || '',
+        panel_tech_label: item.panel_tech_label || '',
+        is_oled: item.is_oled ?? '',
+        is_lcd: item.is_lcd ?? '',
+        is_miniled: item.is_miniled ?? '',
+        is_tandem: item.is_tandem ?? '',
+        local_dimming_zones: item.local_dimming_zones ?? '',
+        coating: item.coating || '',
+        panel_quality_score: item.panel_quality_score ?? '',
+        build_quality_score: item.build_quality_score ?? '',
+        cooling_type: item.cooling_type || '',
+        qc_notes: item.qc_notes || '',
+        screen_inches: item.screen_inches ?? '',
+        aspect_ratio: item.aspect_ratio || '',
+        resolution_w: item.resolution_w ?? '',
+        resolution_h: item.resolution_h ?? '',
+        resolution_label: item.resolution_label || '',
+        ppi: item.ppi ?? '',
+        curvature: item.curvature || '',
+        refresh_hz: item.refresh_hz ?? '',
+        dual_mode: item.dual_mode || '',
+        dual_mode_hz: item.dual_mode_hz ?? '',
+        response_gtg_ms: item.response_gtg_ms ?? '',
+        motion_clarity_score: item.motion_clarity_score ?? '',
+        overshoot_level: item.overshoot_level || '',
+        input_lag_native_ms: item.input_lag_native_ms ?? '',
+        input_lag_60hz_ms: item.input_lag_60hz_ms ?? '',
+        vrr_support: item.vrr_support ?? '',
+        vrr_formats: item.vrr_formats || '',
+        vrr_min_hz: item.vrr_min_hz ?? '',
+        vrr_max_hz: item.vrr_max_hz ?? '',
+        lfc_support: item.lfc_support ?? '',
+        vrr_flicker: item.vrr_flicker || '',
+        bfi_strobing: item.bfi_strobing || '',
+        dsc_required: item.dsc_required || '',
+        contrast_native: item.contrast_native || '',
+        contrast_ratio_num: item.contrast_ratio_num ?? '',
+        sdr_peak_nits: item.sdr_peak_nits ?? '',
+        sdr_min_nits: item.sdr_min_nits ?? '',
+        hdr_peak_nits: item.hdr_peak_nits ?? '',
+        hdr_10_nits: item.hdr_10_nits ?? '',
+        hdr_100_nits: item.hdr_100_nits ?? '',
+        hdr_cert: item.hdr_cert || '',
+        abl_aggressiveness: item.abl_aggressiveness || '',
+        gamut_srgb_pct: item.gamut_srgb_pct ?? '',
+        gamut_dci_p3_pct: item.gamut_dci_p3_pct ?? '',
+        gamut_adobe_rgb_pct: item.gamut_adobe_rgb_pct ?? '',
+        gamut_rec2020_pct: item.gamut_rec2020_pct ?? '',
+        color_depth_bits: item.color_depth_bits || '',
+        factory_calibrated: item.factory_calibrated ?? '',
+        delta_e_srgb_avg: item.delta_e_srgb_avg ?? '',
+        delta_e_max: item.delta_e_max ?? '',
+        srgb_clamp_mode: item.srgb_clamp_mode ?? '',
+        calibration_notes: item.calibration_notes || '',
+        text_clarity_score: item.text_clarity_score ?? '',
+        subpixel_layout: item.subpixel_layout || '',
+        text_fringing: item.text_fringing || '',
+        flicker_free: item.flicker_free ?? '',
+        low_blue_light: item.low_blue_light ?? '',
+        reflection_handling: item.reflection_handling || '',
+        viewing_angle_h: item.viewing_angle_h ?? '',
+        viewing_angle_v: item.viewing_angle_v ?? '',
+        viewing_angle_score: item.viewing_angle_score ?? '',
+        viewing_angle_notes: item.viewing_angle_notes || '',
+        burn_in_risk: item.burn_in_risk || '',
+        burn_in_risk_score: item.burn_in_risk_score ?? '',
+        burn_in_history: item.burn_in_history || '',
+        warranty_years: item.warranty_years ?? '',
+        burn_in_warranty_years: item.burn_in_warranty_years ?? '',
+        burn_in_protections: Array.isArray(item.burn_in_protections) ? item.burn_in_protections.join(' | ') : '',
+        power_sdr_w: item.power_sdr_w ?? '',
+        power_hdr_max_w: item.power_hdr_max_w ?? '',
+        power_standby_w: item.power_standby_w ?? '',
+        has_speakers: item.has_speakers ?? '',
+        speaker_watts: item.speaker_watts || '',
+        speaker_quality_score: item.speaker_quality_score ?? '',
+        audio_notes: item.audio_notes || '',
+        hdmi_ports: item.hdmi_ports || '',
+        dp_ports: item.dp_ports || '',
+        usbc_pd_w: item.usbc_pd_w ?? '',
+        usb_hub_ports: item.usb_hub_ports ?? '',
+        has_kvm: item.has_kvm ?? '',
+        has_pip_pbp: item.has_pip_pbp ?? '',
+        has_height_adjust: item.has_height_adjust ?? '',
+        has_pivot: item.has_pivot ?? '',
+        has_swivel: item.has_swivel ?? '',
+        vesa_mount: item.vesa_mount || '',
+        weight_kg: item.weight_kg ?? '',
+        smart_os: item.smart_os || '',
+        extra_features: Array.isArray(item.extra_features) ? item.extra_features.join(' | ') : '',
+        reviews_summary: Array.isArray(item.reviews)
+          ? item.reviews.map(r => `${r.source || 'Fonte'} (${r.rating_tier || r.status || ''}): ${r.summary || ''}`).join(' | ')
+          : '',
+        num_parcels: item.num_parcels ?? '',
+        total_parceled_brl: item.total_parceled_brl ?? ''
+      };
     case 'peripheral':
       return {
         kind: item.kind || '',
@@ -12398,6 +12816,7 @@ function buildCategoryExportDataset(catKey, opts = {}) {
     else if (resolvedKey === 'cpu' && typeof enrichCPUsWithContextualMetrics === 'function') enrichCPUsWithContextualMetrics();
     else if (resolvedKey === 'laptop' && typeof enrichLaptopsWithContextualMetrics === 'function') enrichLaptopsWithContextualMetrics();
     else if (resolvedKey === 'smartphone' && typeof enrichSmartphonesWithContextualMetrics === 'function') enrichSmartphonesWithContextualMetrics();
+    else if (resolvedKey === 'monitor' && typeof enrichMonitorsWithContextualMetrics === 'function') enrichMonitorsWithContextualMetrics();
   } catch (_) {}
 
   const db = (typeof DB !== 'undefined' && DB) ? DB : {};

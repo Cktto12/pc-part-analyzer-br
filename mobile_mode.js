@@ -49,6 +49,17 @@
       ]
     },
     {
+      tbodyId: 'monitor-cb-table-body',
+      sortFnName: 'setMonitorCBSort',
+      sortOptions: [
+        { key: 'my_cb', label: 'Melhor C/B' },
+        { key: 'price', label: 'Menor Preço' },
+        { key: 'hz', label: 'Maior Hz' },
+        { key: 'hdr', label: 'Maior HDR' },
+        { key: 'score', label: 'Índice Técnico' }
+      ]
+    },
+    {
       tbodyId: 'peripherals-table-body',
       sortFnName: null,
       sortOptions: []
@@ -125,7 +136,7 @@
     if (low === '#' || (colIdx === 0 && low === '')) return 'rank';
     if (
       colIdx <= 1 &&
-      (low.includes('placa') || low.includes('processador') || low.includes('notebook') || low.includes('smartphone') || low.includes('celular') || low.includes('periférico') || low.includes('produto') || low.includes('item') || low.includes('modelo'))
+      (low.includes('placa') || low.includes('processador') || low.includes('notebook') || low.includes('smartphone') || low.includes('celular') || low.includes('monitor') || low.includes('periférico') || low.includes('produto') || low.includes('item') || low.includes('modelo'))
     ) {
       return 'name';
     }

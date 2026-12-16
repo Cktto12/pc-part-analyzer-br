@@ -402,6 +402,7 @@ def build_database(output_path):
             prev_db = {}
     prev_laptops = prev_db.get('laptops') or []
     prev_smartphones = prev_db.get('smartphones') or []
+    prev_monitors = prev_db.get('monitors') or []
     prev_peripherals = prev_db.get('peripherals') or []
     prev_misc_catalog = prev_db.get('misc_catalog') or {}
 
@@ -732,6 +733,28 @@ def build_database(output_path):
     except Exception as e:
         print(f"Warning building peripherals catalog: {e}")
 
+    monitors = list(prev_monitors or [])
+    try:
+        import monitor_scraper
+        scraped_monitors = monitor_scraper.build_monitors_catalog(existing_monitors=prev_monitors)
+        if scraped_monitors:
+            min_full_mon = max(10, int(len(monitors) * 0.6))
+            if not monitors or len(scraped_monitors) >= min_full_mon:
+                by_slug = {item.get("slug"): item for item in scraped_monitors if item.get("slug")}
+                merged_mon = list(scraped_monitors)
+                for prev in monitors:
+                    if prev.get("slug") and prev["slug"] not in by_slug and len(prev.get("history") or []) >= 5:
+                        merged_mon.append(prev)
+                monitors = merged_mon
+            else:
+                by_slug = {item.get("slug"): item for item in monitors if item.get("slug")}
+                for item in scraped_monitors:
+                    if item.get("slug"):
+                        by_slug[item["slug"]] = item
+                monitors = list(by_slug.values())
+    except Exception as e:
+        print(f"Warning building monitors catalog: {e}")
+
     misc_catalog = dict(prev_misc_catalog or {})
     misc_cfg = {}
     try:
@@ -753,6 +776,7 @@ def build_database(output_path):
         "psus": psus,
         "laptops": laptops,
         "smartphones": smartphones,
+        "monitors": monitors,
         "peripherals": peripherals,
         "misc_catalog": misc_catalog,
         "misc_config": misc_cfg
@@ -761,7 +785,7 @@ def build_database(output_path):
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     with open(output_path, 'w', encoding='utf-8') as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
-    print(f"Database saved to {output_path} ({len(enriched_gpus)} GPUs, {len(cpus)} CPUs, {len(rams)} RAMs, {len(mobos)} Mobos, {len(psus)} PSUs, {len(laptops)} Laptops, {len(smartphones)} Smartphones, {len(peripherals)} Peripherals)")
+    print(f"Database saved to {output_path} ({len(enriched_gpus)} GPUs, {len(cpus)} CPUs, {len(rams)} RAMs, {len(mobos)} Mobos, {len(psus)} PSUs, {len(laptops)} Laptops, {len(smartphones)} Smartphones, {len(monitors)} Monitores, {len(peripherals)} Peripherals)")
     return db
 
 
@@ -861,6 +885,14 @@ def refresh_live_catalog_prices(db_path):
         dropped += pr_drop
     except Exception as e:
         print(f"[Live Catalog Refresh] Peripherals refresh skipped: {e}")
+
+    try:
+        import monitor_scraper
+        mon_upd, mon_drop = monitor_scraper.refresh_live_monitor_prices(db)
+        updated += mon_upd
+        dropped += mon_drop
+    except Exception as e:
+        print(f"[Live Catalog Refresh] Monitor refresh skipped: {e}")
 
     try:
         import misc_scraper

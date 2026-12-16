@@ -1135,7 +1135,7 @@ def _infer_slug_from_cache(post_id=None, buy_url=None, reg_id="br"):
         if os.path.exists(cache_path):
             with open(cache_path, "r", encoding="utf-8") as f:
                 c_data = json.load(f)
-            for grp in ("matched_deals", "smartphone_deals", "peripheral_deals", "misc_deals"):
+            for grp in ("matched_deals", "smartphone_deals", "monitor_deals", "peripheral_deals", "misc_deals"):
                 for d in c_data.get(grp, []):
                     if (post_id and d.get("post_id") == post_id) or (buy_url and d.get("buy_url") == buy_url):
                         return (

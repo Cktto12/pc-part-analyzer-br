@@ -1600,6 +1600,197 @@ def classify_smartphone_deal(title_and_text, price_brl, db, region_id="br"):
     }
 
 
+_MONITOR_KNOWN_RE = re.compile(
+    r"\b("
+    r"monitor(?:es)?(?:\s+gamer|\s+curvo|\s+ultrawide|\s+oled|\s+qd-oled|\s+woled|\s+4k|\s+qhd|\s+fhd|\s+profissional|\s+port[aá]til)?"
+    r"|ultragear|odyssey\s*(?:oled\s*)?g[3456789]\d*"
+    r"|aw2725df|aw2725q|aw3225qf|aw3425dw|aw2523hf|aw2525hm"
+    r"|mo27q28g|mo27q2a?|mo32u|m27q\s*x?"
+    r"|xg27acdms|xg27acdng|xg27aqwmg|xg27aqdmg|xg27acs|pg27aqwp|pg32ucdm|pa329cdv|pa279crv|vg34wqml5a"
+    r"|32gx850a|45gx950a|39gx950b|27gx700a|27gx704a|27gx790a|45gs95qe|34g600a|32gn600|27gs60f|24gs60f|24ms500|32ur500"
+    r"|ls27fg500|g60sf|lc34g55t|ls32cg552|ls27d300"
+    r"|mpg\s*321u?r?x|mpg\s*271qrx|mpg\s*272urx|mag\s*272qpw"
+    r"|34r83q|25g64|u2725qe|u3225qe|xl2546x|xl2566x|cq32g4e|q27g4zdr|ag276qzd2|42m2n8900"
+    r")\b",
+    re.I,
+)
+_MONITOR_NON_MONITOR_RE = re.compile(
+    r"\b("
+    r"smart\s*tv|tv\s*4k|tv\s*oled|tv\s*qled|tv\s*led|televisor|roku\s*tv|google\s*tv|android\s*tv|webos\s*tv|tizen\s*tv"
+    r"|suporte\s*(?:articulado|de\s*mesa|parede|para\s*monitor|p/\s*monitor)|bra[cç]o\s*articulado|f80n|elg\s*f\d+|nb\s*f\d+"
+    r"|elevador\s*(?:de\s*)?monitor|base\s*elevat[oó]ria"
+    r"|monitor\s*de\s*(?:[aá]udio|refer[eê]ncia|est[uú]dio|palco)|caixa\s*monitora|studio\s*monitor|edifier\s*r\d+|krk\s*rokit|yamaha\s*hs\d+"
+    r"|bab[aá]\s*eletr[oô]nica|monitor\s*(?:de\s*)?(?:press[aã]o|glicemia|card[ií]aco|fet[ao]l|beb[eê])"
+    r"|cabo\s*(?:hdmi|displayport|dp\b|vga|dvi)|adaptador\s*(?:hdmi|displayport|vga)|splitter\s*hdmi|switch\s*hdmi"
+    r"|placa\s*de\s*v[ií]deo|geforce\s*rtx|radeon\s*rx|processador\s*(?:ryzen|intel|core)"
+    r"|notebook|laptop|pc\s*completo|computador\s*completo|kit\s*pc\s*com\s*monitor"
+    r")\b",
+    re.I,
+)
+_MONITOR_BRANDS = [
+    ("Alienware", re.compile(r"\b(alienware|aw\d{4}[a-z]{1,2})\b", re.I)),
+    ("Samsung", re.compile(r"\b(samsung|odyssey|l[sc]\d{2}[a-z]{1,2}\d+|g60sf)\b", re.I)),
+    ("LG", re.compile(r"\b(lg|ultragear|\d{2}(?:g[xsrn]|ms|ur)\d{3}[a-z]?)\b", re.I)),
+    ("ASUS", re.compile(r"\b(asus|rog\s*strix|rog\s*swift|tuf\s*gaming|proart|[px]g\d{2}[a-z]{2,4}|vg\d{2}[a-z]{2,6}|pa\d{3}[a-z]{2,4})\b", re.I)),
+    ("Gigabyte", re.compile(r"\b(gigabyte|aorus|m\d{2}q|mo\d{2}[a-z]\d*[a-z]?|gs\d{2}[a-z]\d*)\b", re.I)),
+    ("MSI", re.compile(r"\b(msi|mpg\s*\d{3}|mag\s*\d{3})\b", re.I)),
+    ("Dell", re.compile(r"\b(dell|ultrasharp|u\d{4}[a-z]{2}|s\d{4}[a-z]{2}|p\d{4}[a-z]?)\b", re.I)),
+    ("AOC", re.compile(r"\b(aoc|agon|24g\d|27g\d|cq\d{2}g|q27g\d|ag\d{3})\b", re.I)),
+    ("TCL", re.compile(r"\b(tcl|34r83q|25g64)\b", re.I)),
+    ("BenQ", re.compile(r"\b(benq|zowie|mobiuz|xl25\d{2}[a-z]*)\b", re.I)),
+    ("Philips", re.compile(r"\b(philips|evnia|42m2n8900)\b", re.I)),
+    ("Acer", re.compile(r"\b(acer|nitro|predator|xv\d{3}|kg\d{3})\b", re.I)),
+    ("Pichau", re.compile(r"\b(pichau|centauri|perseus|athen)\b", re.I)),
+    ("SuperFrame", re.compile(r"\b(superframe|precision|vision|epic)\b", re.I)),
+    ("KBM!", re.compile(r"\b(kbm!?\s*gaming|mg\d{3})\b", re.I)),
+    ("Husky", re.compile(r"\b(husky|boreal|hailstorm|tempest)\b", re.I)),
+    ("Concórdia", re.compile(r"\b(conc[oó]rdia)\b", re.I)),
+    ("Duex", re.compile(r"\b(duex)\b", re.I)),
+    ("Mancer", re.compile(r"\b(mancer|horizon|valak)\b", re.I)),
+]
+
+
+def classify_monitor_deal(title_and_text, price_brl, db, region_id="br"):
+    min_p, max_p = (50, 5000) if region_id == "eu" else (220, 28000)
+    if price_brl < min_p or price_brl > max_p:
+        return None
+    raw = title_and_text or ""
+    low = raw.lower()
+    if _MONITOR_NON_MONITOR_RE.search(low) and not re.search(r"\bmonitor\s+smart\b", low):
+        return None
+    if not _MONITOR_KNOWN_RE.search(low):
+        return None
+
+    def _norm(s):
+        return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+
+    norm_txt = _norm(low)
+    monitors = (db or {}).get("monitors") or []
+    best_item = None
+    best_score = 0
+    for mon in monitors:
+        code = (mon.get("model_code") or "").strip()
+        score = 0
+        if code and len(code) >= 4:
+            nc = _norm(code)
+            if nc and len(nc) >= 4 and nc in norm_txt:
+                score = 100 + len(nc)
+        if score == 0:
+            brand_tok = (mon.get("brand") or "").lower()
+            name_toks = [
+                t for t in re.split(r"[^a-z0-9]+", (mon.get("name") or "").lower())
+                if len(t) >= 3 and t not in ("monitor", "gamer", "tela", "led", "lcd", "oled", "com", "para", "preto", "hdmi", "fhd", "qhd", "uhd")
+            ]
+            hits = sum(1 for t in name_toks if re.search(r"\b" + re.escape(t) + r"\b", low))
+            if hits >= 2 and (not brand_tok or brand_tok in low):
+                score = hits * 14 + (10 if str(mon.get("refresh_hz") or "") in low else 0)
+                if mon.get("screen_inches"):
+                    sz_str = str(int(round(float(mon["screen_inches"]))))
+                    if re.search(r"\b" + sz_str + r'(?:\s*["\u2033]|\s*pol)', low):
+                        score += 18
+                if bool(mon.get("is_oled")) == bool(re.search(r"\b(oled|qd-oled|woled)\b", low)):
+                    score += 12
+        if score > best_score:
+            best_score = score
+            best_item = mon
+
+    matched = best_item is not None and best_score >= 28
+
+    inferred_brand = best_item.get("brand") if matched else None
+    if not inferred_brand:
+        for bname, bre in _MONITOR_BRANDS:
+            if bre.search(low):
+                inferred_brand = bname
+                break
+
+    # Infer subtype/resolution/Hz either from matched item or post text
+    subtype = (best_item.get("panel_subtype") if matched else None) or ""
+    family = (best_item.get("panel_family") if matched else None) or ""
+    is_tandem = bool(best_item.get("is_tandem")) if matched else bool(re.search(r"\b(tandem|primary\s*rgb|mo27q28g|xg27aqwmg|pg27aqwp|27gx700a|39gx950b)\b", low))
+    is_miniled = bool(best_item.get("is_miniled")) if matched else bool(re.search(r"\b(mini[\s-]?led|miniled|34r83q|25g64|mg900)\b", low))
+    if not subtype:
+        if is_tandem:
+            subtype = "tandem_woled"
+            family = "OLED"
+        elif re.search(r"\b(qd[\s-]?oled)\b", low):
+            subtype = "qd_oled"
+            family = "OLED"
+        elif re.search(r"\b(mla\+?\s*woled|32gx850a|45gx950a|27gx790a)\b", low):
+            subtype = "mla_woled"
+            family = "OLED"
+        elif re.search(r"\bwoled\b", low):
+            subtype = "woled"
+            family = "OLED"
+        elif re.search(r"\boled\b", low):
+            subtype = "oled"
+            family = "OLED"
+        elif is_miniled and re.search(r"\bips\b", low):
+            subtype = "ips_miniled"
+            family = "LCD"
+        elif is_miniled:
+            subtype = "va_miniled"
+            family = "LCD"
+        elif re.search(r"\bips[\s-]*black\b", low):
+            subtype = "ips_black"
+            family = "LCD"
+        elif re.search(r"\b(?:fast|rapid|nano|ss)[\s-]*ips\b", low):
+            subtype = "fast_ips"
+            family = "LCD"
+        elif re.search(r"\bips\b", low):
+            subtype = "ips"
+            family = "LCD"
+        elif re.search(r"\bfast[\s-]*va\b", low):
+            subtype = "fast_va"
+            family = "LCD"
+        elif re.search(r"\b(?:va|curvo)\b", low):
+            subtype = "va"
+            family = "LCD"
+        elif re.search(r"\btn\b", low):
+            subtype = "tn"
+            family = "LCD"
+    if not family:
+        family = "OLED" if "oled" in subtype else ("LCD" if subtype else "")
+
+    res_label = (best_item.get("resolution_label") if matched else None) or ""
+    if not res_label:
+        if re.search(r"\b(5k2k|5120\s*x\s*2160|5120\s*x\s*1440|dqhd|5k)\b", low):
+            res_label = "5K2K+"
+        elif re.search(r"\b(3440\s*x\s*1440|uwqhd|21\s*:\s*9.*(?:qhd|1440p))\b", low):
+            res_label = "UW 1440p"
+        elif re.search(r"\b(4k|uhd|3840\s*x\s*2160)\b", low):
+            res_label = "4K"
+        elif re.search(r"\b(qhd|wqhd|2560\s*x\s*1440|1440p)\b", low):
+            res_label = "1440p"
+        elif re.search(r"\b(fhd|full\s*hd|1920\s*x\s*1080|1080p)\b", low):
+            res_label = "1080p"
+
+    hz_val = int(best_item.get("refresh_hz") or 0) if matched else 0
+    if not hz_val:
+        m_hz = re.search(r"\b(60|75|100|120|144|160|165|170|180|200|240|260|280|300|320|360|480|500|540|720)\s*hz\b", low)
+        if m_hz:
+            hz_val = int(m_hz.group(1))
+
+    hb_price = float(best_item.get("price_brl") or 0) if matched else 0.0
+    return {
+        "matched_kind": "monitor",
+        "matched_slug": best_item["slug"] if matched else None,
+        "matched_name": best_item["name"] if matched else None,
+        "brand": inferred_brand,
+        "hb_price_brl": hb_price,
+        "savings_vs_hb_brl": round(hb_price - price_brl, 2) if hb_price > 0 else 0.0,
+        "item_specs": {
+            "brand": inferred_brand,
+            "panel_family": family,
+            "panel_subtype": subtype,
+            "is_miniled": is_miniled,
+            "is_tandem": is_tandem,
+            "resolution_label": res_label,
+            "refresh_hz": hz_val,
+            "screen_inches": float(best_item.get("screen_inches") or 0) if matched else 0,
+        },
+    }
+
+
 def classify_peripheral_deal(title_and_text, price_brl, region_id="br"):
     min_p, max_p = (8, 1000) if region_id == "eu" else (25, 4500)
     if price_brl < min_p or price_brl > max_p:
@@ -1820,6 +2011,7 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
     all_promos = []
     signal_posts = []
     smartphone_deals = []
+    monitor_deals = []
     peripheral_deals = []
     misc_deals = []
     best_by_slug = {}
@@ -1897,17 +2089,24 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
                     s_copy.update(ph_match)
                     smartphone_deals.append(s_copy)
                 else:
-                    per_kind = classify_peripheral_deal(txt_probe, float(item.get("price_brl") or 0), region_id=reg)
-                    if per_kind:
-                        p_copy = dict(item)
-                        p_copy.update(_enrich_peripheral_deal_metadata(txt_probe, float(item.get("price_brl") or 0), per_kind, db))
-                        peripheral_deals.append(p_copy)
+                    mon_match = classify_monitor_deal(txt_probe, float(item.get("price_brl") or 0), db, region_id=reg)
+                    if mon_match:
+                        mon_copy = dict(item)
+                        mon_copy.update(mon_match)
+                        monitor_deals.append(mon_copy)
+                    else:
+                        per_kind = classify_peripheral_deal(txt_probe, float(item.get("price_brl") or 0), region_id=reg)
+                        if per_kind:
+                            p_copy = dict(item)
+                            p_copy.update(_enrich_peripheral_deal_metadata(txt_probe, float(item.get("price_brl") or 0), per_kind, db))
+                            peripheral_deals.append(p_copy)
 
         all_promos.append(item)
 
     matched_deals.sort(key=lambda d: (-d.get("savings_vs_hb_brl", 0), d.get("price_brl", 999999)))
     all_promos.sort(key=lambda d: d.get("age_hours", 999))
     smartphone_deals.sort(key=lambda d: d.get("age_hours", 999))
+    monitor_deals.sort(key=lambda d: d.get("age_hours", 999))
     peripheral_deals.sort(key=lambda d: d.get("age_hours", 999))
     misc_deals.sort(key=lambda d: d.get("age_hours", 999))
 
@@ -1931,7 +2130,7 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
                 if pid and pid not in seen_feed_ids and float(prev_f.get("age_hours") or 0) <= max_age_hours:
                     all_promos.append(prev_f)
                     seen_feed_ids.add(pid)
-            for key_list, dest_list in (("smartphone_deals", smartphone_deals), ("peripheral_deals", peripheral_deals), ("misc_deals", misc_deals)):
+            for key_list, dest_list in (("smartphone_deals", smartphone_deals), ("monitor_deals", monitor_deals), ("peripheral_deals", peripheral_deals), ("misc_deals", misc_deals)):
                 seen_k = {x.get("post_id") for x in dest_list if x.get("post_id")}
                 for prev_x in existing_cache.get(key_list, []):
                     pid = prev_x.get("post_id")
@@ -1948,7 +2147,7 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
         coupon_tracker.scan_texts_for_expiries(all_signal_inputs, reg_id=reg)
         coupon_tracker.record_group_coupon_announcements(all_signal_inputs, reg_id=reg)
         if reg != "eu":
-            all_pools = matched_deals[:40] + smartphone_deals[:15] + peripheral_deals[:15] + misc_deals[:15]
+            all_pools = matched_deals[:40] + smartphone_deals[:15] + monitor_deals[:20] + peripheral_deals[:15] + misc_deals[:15]
             seen_batch_pids = set()
             batch_candidates = []
             for d in all_pools:
@@ -1978,7 +2177,7 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
             matched_deals,
             all_promos,
             reg_id=reg,
-            extra_deal_lists=(smartphone_deals, peripheral_deals, misc_deals),
+            extra_deal_lists=(smartphone_deals, monitor_deals, peripheral_deals, misc_deals),
         )
         coupon_status_obj = coupon_tracker.load_coupon_status(reg)
     except Exception as e:
@@ -2001,6 +2200,7 @@ def scan_live_promotions(db, extra_queries=None, extra_channels=None, max_age_ho
         "matched_deals": matched_deals[:80],
         "best_by_slug": best_by_slug,
         "smartphone_deals": smartphone_deals[:40],
+        "monitor_deals": monitor_deals[:40],
         "peripheral_deals": peripheral_deals[:45],
         "misc_deals": misc_deals[:60],
         "misc_channels": misc_channels_meta,

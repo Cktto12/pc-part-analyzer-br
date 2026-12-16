@@ -874,7 +874,14 @@ html[data-theme="light"] .cb-hard-midline {
 .ui-topbar-context .ui-segmented {
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 767px) {
+  .ui-topbar-context .ui-segmented-btn {
+    padding: 0.36rem 0.28rem;
+    font-size: 0.72rem;
+  }
 }
 
 @media (min-width: 768px) {
@@ -891,8 +898,8 @@ html[data-theme="light"] .cb-hard-midline {
   }
 
   .ui-topbar-context .ui-segmented-btn {
-    padding: 0.34rem 0.62rem;
-    font-size: 0.78rem;
+    padding: 0.32rem 0.54rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -2256,21 +2263,25 @@ select.gca-combo-native {
 
 @media (max-width: 768px) {
   #smartphone-duel-spec-sheet table,
+  #monitor-duel-spec-sheet table,
   #periph-duel-specs table {
     display: block;
     width: 100%;
   }
   #smartphone-duel-spec-sheet thead,
+  #monitor-duel-spec-sheet thead,
   #periph-duel-specs thead {
     display: none;
   }
   #smartphone-duel-spec-sheet tbody,
+  #monitor-duel-spec-sheet tbody,
   #periph-duel-specs tbody {
     display: grid;
     gap: 0.45rem;
     padding: 0.45rem;
   }
   #smartphone-duel-spec-sheet tr,
+  #monitor-duel-spec-sheet tr,
   #periph-duel-specs tr {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -2281,12 +2292,14 @@ select.gca-combo-native {
     background: var(--ui-bg-elevated);
   }
   #smartphone-duel-spec-sheet td,
+  #monitor-duel-spec-sheet td,
   #periph-duel-specs td {
     display: block;
     padding: 0 !important;
     border: 0 !important;
   }
   #smartphone-duel-spec-sheet td:first-child,
+  #monitor-duel-spec-sheet td:first-child,
   #periph-duel-specs td:first-child {
     grid-column: 1 / -1;
     color: var(--ui-text-muted);

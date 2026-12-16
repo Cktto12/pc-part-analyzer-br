@@ -257,6 +257,7 @@ DEFAULT_NOTIFY_CATEGORIES = {
     "psu": True,
     "laptop": False,
     "smartphone": False,
+    "monitor": False,
     "peripheral": False,
     "air_fryer": False,
     "diapers": False,
@@ -271,6 +272,7 @@ DEFAULT_SPEC_FILTERS = {
     "psu": {},
     "laptop": {},
     "smartphone": {},
+    "monitor": {},
     "peripheral": {},
     "air_fryer": {},
     "diapers": {},
@@ -700,10 +702,10 @@ def _deal_matches_alert_prefs(deal, cfg, catalog_by_slug=None):
     deal["unverified_memory_type"] = False
     cfg = _with_alert_pref_defaults(cfg)
     kind = (deal.get("matched_kind") or "gpu").lower().strip()
-    if kind not in ("gpu", "cpu", "ram", "mobo", "psu", "laptop", "smartphone", "peripheral", "air_fryer", "diapers"):
+    if kind not in ("gpu", "cpu", "ram", "mobo", "psu", "laptop", "smartphone", "monitor", "peripheral", "air_fryer", "diapers"):
         kind = "misc_custom"
     cats = cfg.get("notifyCategories") or DEFAULT_NOTIFY_CATEGORIES
-    if not cats.get(kind, kind not in ("laptop", "smartphone", "peripheral", "air_fryer", "diapers", "misc_custom")):
+    if not cats.get(kind, kind not in ("laptop", "smartphone", "monitor", "peripheral", "air_fryer", "diapers", "misc_custom")):
         return False
 
     sf = (cfg.get("specFilters") or {}).get(kind) or {}
@@ -909,6 +911,87 @@ def _deal_matches_alert_prefs(deal, cfg, catalog_by_slug=None):
             if not deal_brand or deal_brand not in req_brands:
                 return False
 
+    elif kind == "monitor":
+        mon_specs = deal.get("item_specs") or {}
+        mon_txt = _strip_accents_lower(
+            f"{deal.get('title') or ''} {deal.get('text') or ''} {deal.get('matched_name') or ''} {cat_item.get('name') or ''} {cat_item.get('model_code') or ''}"
+        )
+        req_panels = [str(p).strip().upper() for p in (sf.get("panel_types") or []) if str(p).strip()]
+        if req_panels:
+            subtype = str(mon_specs.get("panel_subtype") or cat_item.get("panel_subtype") or "").strip().lower()
+            family = str(mon_specs.get("panel_family") or cat_item.get("panel_family") or "").strip().upper()
+            is_miniled = bool(mon_specs.get("is_miniled") or cat_item.get("is_miniled") or ("miniled" in subtype))
+            is_tandem = bool(mon_specs.get("is_tandem") or cat_item.get("is_tandem") or ("tandem" in subtype))
+            panel_ok = False
+            for rp in req_panels:
+                if rp == "ALL":
+                    panel_ok = True
+                elif rp == "OLED" and (family == "OLED" or "oled" in subtype):
+                    panel_ok = True
+                elif rp == "LCD" and (family == "LCD" or subtype in ("ips", "fast_ips", "ips_black", "ips_miniled", "va", "fast_va", "va_miniled", "tn")):
+                    panel_ok = True
+                elif rp == "MINI_LED" and (is_miniled or "miniled" in subtype):
+                    panel_ok = True
+                elif rp == "TANDEM" and (is_tandem or "tandem" in subtype):
+                    panel_ok = True
+                elif rp == "TANDEM_OLED" and ("tandem" in subtype):
+                    panel_ok = True
+                elif subtype == rp.lower():
+                    panel_ok = True
+            if not panel_ok:
+                return False
+
+        req_res = [str(r).strip().lower() for r in (sf.get("resolutions") or []) if str(r).strip()]
+        if req_res:
+            deal_res = str(mon_specs.get("resolution_label") or cat_item.get("resolution_label") or "").strip().lower()
+            if not deal_res:
+                if "3440x1440" in mon_txt or "uwqhd" in mon_txt:
+                    deal_res = "uw 1440p"
+                elif "5120x" in mon_txt or "5k2k" in mon_txt:
+                    deal_res = "5k2k+"
+                elif "3840x2160" in mon_txt or "4k" in mon_txt or "uhd" in mon_txt:
+                    deal_res = "4k"
+                elif "2560x1440" in mon_txt or "qhd" in mon_txt or "1440p" in mon_txt:
+                    deal_res = "1440p"
+                elif "1920x1080" in mon_txt or "fhd" in mon_txt or "full hd" in mon_txt or "1080p" in mon_txt:
+                    deal_res = "1080p"
+            if deal_res not in req_res:
+                return False
+
+        min_hz = float(sf.get("min_hz") or 0)
+        if min_hz > 0:
+            deal_hz = float(mon_specs.get("refresh_hz") or cat_item.get("refresh_hz") or 0)
+            if deal_hz <= 0:
+                m_hz = re.search(r"\b(\d{2,3})\s*hz\b", mon_txt)
+                if m_hz:
+                    deal_hz = float(m_hz.group(1))
+            if deal_hz > 0 and deal_hz < min_hz:
+                return False
+
+        mon_brand = _strip_accents_lower(mon_specs.get("brand") or deal.get("brand") or cat_item.get("brand") or "")
+        mon_brands = {_strip_accents_lower(b) for b in (sf.get("brands") or []) if str(b).strip()}
+        mon_models = [str(m).strip() for m in (sf.get("models") or []) if str(m).strip()]
+        if mon_models:
+            norm_mon = re.sub(r"[^a-z0-9]", "", mon_txt)
+            model_hit = False
+            for mq in mon_models:
+                nq = re.sub(r"[^a-z0-9]", "", _strip_accents_lower(mq))
+                if nq and nq in norm_mon:
+                    model_hit = True
+                    break
+                toks = [t for t in _strip_accents_lower(mq).split() if len(t) >= 2]
+                if toks and all(t in mon_txt for t in toks):
+                    model_hit = True
+                    break
+            brand_open_hit = bool(mon_brand and mon_brand in mon_brands and not any(
+                (_strip_accents_lower(m).startswith(mon_brand + " ") or mon_brand in _strip_accents_lower(m)) for m in mon_models
+            ))
+            if not (model_hit or brand_open_hit):
+                return False
+        elif mon_brands:
+            if not mon_brand or mon_brand not in mon_brands:
+                return False
+
     elif kind == "peripheral":
         req_sub = [str(s).strip().lower() for s in (sf.get("sub_kinds") or []) if str(s).strip()]
         sub_k = str(specs.get("sub_kind") or deal.get("peripheral_kind") or cat_item.get("kind") or "").strip().lower()
@@ -1042,7 +1125,7 @@ def check_and_notify_deals(cfg=None, db=None, force_notify=False, region_id=None
                     pass
 
     catalog_by_slug = {}
-    for grp, kind_name in (("gpus", "gpu"), ("cpus", "cpu"), ("rams", "ram"), ("motherboards", "mobo"), ("psus", "psu"), ("laptops", "laptop"), ("smartphones", "smartphone"), ("peripherals", "peripheral")):
+    for grp, kind_name in (("gpus", "gpu"), ("cpus", "cpu"), ("rams", "ram"), ("motherboards", "mobo"), ("psus", "psu"), ("laptops", "laptop"), ("smartphones", "smartphone"), ("monitors", "monitor"), ("peripherals", "peripheral")):
         for it in db.get(grp, []):
             if it.get("slug"):
                 catalog_by_slug[it["slug"]] = (kind_name, it)
@@ -1066,6 +1149,14 @@ def check_and_notify_deals(cfg=None, db=None, force_notify=False, region_id=None
                 matched.append(sd_copy)
                 if sd_copy.get("post_id"):
                     seen_pids.add(sd_copy.get("post_id"))
+    if notify_cats.get("monitor"):
+        for md_mon in (res.get("monitor_deals") or []):
+            mon_copy = dict(md_mon)
+            mon_copy.setdefault("matched_kind", "monitor")
+            if mon_copy.get("post_id") not in seen_pids:
+                matched.append(mon_copy)
+                if mon_copy.get("post_id"):
+                    seen_pids.add(mon_copy.get("post_id"))
     if notify_cats.get("peripheral"):
         for pd in (res.get("peripheral_deals") or []):
             pd_copy = dict(pd)
@@ -1208,6 +1299,11 @@ def check_and_notify_deals(cfg=None, db=None, force_notify=False, region_id=None
             if sp_sf.get("models") or float(sp_sf.get("max_price") or 0) > 0:
                 qualifies = True
                 reasons.append("📱 Smartphone monitorado")
+        elif d_kind == "monitor":
+            mon_sf = (cfg.get("specFilters") or {}).get("monitor") or {}
+            if mon_sf.get("models") or mon_sf.get("brands") or mon_sf.get("panel_types") or mon_sf.get("resolutions") or float(mon_sf.get("min_hz") or 0) > 0 or float(mon_sf.get("max_price") or 0) > 0:
+                qualifies = True
+                reasons.append("🖥️ Monitor monitorado")
         elif d_kind == "peripheral":
             per_sf = (cfg.get("specFilters") or {}).get("peripheral") or {}
             if per_sf.get("models") or per_sf.get("brands") or per_sf.get("sub_kinds") or float(per_sf.get("max_price") or 0) > 0:
@@ -1269,7 +1365,7 @@ def check_and_notify_deals(cfg=None, db=None, force_notify=False, region_id=None
         target_map = {t.get("slug"): float(t.get("max_price") or 0) for t in targets if t.get("slug")}
         cat_candidates = []
         cat_iter = []
-        for grp, kind_name in (("gpus", "gpu"), ("cpus", "cpu"), ("rams", "ram"), ("motherboards", "mobo"), ("psus", "psu"), ("smartphones", "smartphone"), ("peripherals", "peripheral")):
+        for grp, kind_name in (("gpus", "gpu"), ("cpus", "cpu"), ("rams", "ram"), ("motherboards", "mobo"), ("psus", "psu"), ("smartphones", "smartphone"), ("monitors", "monitor"), ("peripherals", "peripheral")):
             cat_iter.append((kind_name, db.get(grp, [])))
         for mcid, mitems in (db.get("misc_catalog") or {}).items():
             cat_iter.append((mcid if mcid in ("air_fryer", "diapers") else "misc_custom", mitems or []))
@@ -1414,6 +1510,7 @@ def run_sitewise_coupon_validator(reg_id=None, max_items=80, target_deals=None):
                 data = json.load(f)
         deals = _refresh_deals_age_and_prune(data.get("matched_deals", []), max_age_hours=48.0)
         s_deals = _refresh_deals_age_and_prune(data.get("smartphone_deals", []), max_age_hours=48.0)
+        mon_deals = _refresh_deals_age_and_prune(data.get("monitor_deals", []), max_age_hours=48.0)
         p_deals = _refresh_deals_age_and_prune(data.get("peripheral_deals", []), max_age_hours=48.0)
         m_deals = _refresh_deals_age_and_prune(data.get("misc_deals", []), max_age_hours=48.0)
         recent_feed = _refresh_deals_age_and_prune(data.get("recent_feed", []), max_age_hours=48.0)
@@ -1421,7 +1518,7 @@ def run_sitewise_coupon_validator(reg_id=None, max_items=80, target_deals=None):
         if isinstance(target_deals, list) and target_deals:
             to_validate = _refresh_deals_age_and_prune(target_deals, max_age_hours=48.0)
         else:
-            combined = deals[:40] + s_deals[:15] + p_deals[:15] + m_deals[:15]
+            combined = deals[:40] + s_deals[:15] + mon_deals[:15] + p_deals[:15] + m_deals[:15]
             seen_ids = set()
             to_validate = []
             for x in combined:
@@ -1441,10 +1538,11 @@ def run_sitewise_coupon_validator(reg_id=None, max_items=80, target_deals=None):
             base_deals,
             recent_feed,
             reg_id=reg,
-            extra_deal_lists=(s_deals, p_deals, m_deals),
+            extra_deal_lists=(s_deals, mon_deals, p_deals, m_deals),
         )
         data["matched_deals"] = rewired
         data["smartphone_deals"] = s_deals
+        data["monitor_deals"] = mon_deals
         data["peripheral_deals"] = p_deals
         data["misc_deals"] = m_deals
         data["recent_feed"] = recent_feed
@@ -1791,6 +1889,7 @@ class AppRequestHandler(SimpleHTTPRequestHandler):
                             data = json.load(f)
                         fresh_deals = _refresh_deals_age_and_prune(data.get("matched_deals", []), max_age_hours=max_age)
                         s_deals = _refresh_deals_age_and_prune(data.get("smartphone_deals", []), max_age_hours=max_age)
+                        mon_deals = _refresh_deals_age_and_prune(data.get("monitor_deals", []), max_age_hours=max_age)
                         p_deals = _refresh_deals_age_and_prune(data.get("peripheral_deals", []), max_age_hours=max_age)
                         m_deals = _refresh_deals_age_and_prune(data.get("misc_deals", []), max_age_hours=max_age)
                         recent_feed = _refresh_deals_age_and_prune(data.get("recent_feed", []), max_age_hours=max_age)
@@ -1799,10 +1898,11 @@ class AppRequestHandler(SimpleHTTPRequestHandler):
                             fresh_deals,
                             recent_feed,
                             reg_id=reg_id,
-                            extra_deal_lists=(s_deals, p_deals, m_deals),
+                            extra_deal_lists=(s_deals, mon_deals, p_deals, m_deals),
                         )
                         data["matched_deals"] = rewired
                         data["smartphone_deals"] = s_deals
+                        data["monitor_deals"] = mon_deals
                         data["peripheral_deals"] = p_deals
                         data["misc_deals"] = m_deals
                         data["recent_feed"] = recent_feed
