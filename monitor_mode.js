@@ -91,6 +91,7 @@ function _monThemeColors() {
   const val = (k, fb) => (cs.getPropertyValue(k) || '').trim() || fb;
   const isLight = document.documentElement.getAttribute('data-theme') === 'light';
   return {
+    isLight,
     cmpA: val('--ui-compare-a', '#38bdf8'),
     cmpAText: val('--ui-compare-a-text', '#7dd3fc'),
     cmpAFill: isLight ? 'rgba(2, 132, 199, 0.22)' : 'rgba(56, 189, 248, 0.22)',
