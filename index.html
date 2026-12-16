@@ -27,7 +27,7 @@
   </script>
   <title>GCA · Preços de Hardware & Black Friday</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-  <link rel="stylesheet" href="styles/ui.css?v=20261216-1" />
+  <link rel="stylesheet" href="styles/ui.css?v=20261216-3" />
   <link rel="stylesheet" href="styles/themes.css?v=20261216-1" />
   <script src="styles/chart-theme.js?v=20261216-1"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1248,15 +1248,15 @@
             </div>
             <div class="grid grid-cols-3 gap-2 mt-2 text-center">
               <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
-                <label class="text-[11px] text-slate-400 block">Preço A (<span class="currency-sym">R$</span>)</label>
+                <label class="text-xs text-slate-400 block">Preço A (<span class="currency-sym">R$</span>)</label>
                 <input type="number" id="monitor-duel-price-base" oninput="renderMonitorDuelAnalysis()" class="w-full bg-transparent text-center font-mono font-bold text-white text-sm focus:outline-none mt-0.5" />
               </div>
               <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
-                <span class="text-[11px] text-slate-400 block">Alvo 90d</span>
+                <span class="text-xs text-slate-400 block">Alvo 90d</span>
                 <span id="monitor-duel-target-base" class="font-mono font-bold text-slate-100 text-sm mt-1 block">--</span>
               </div>
               <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
-                <span class="text-[11px] text-slate-400 block">Mín. Hist.</span>
+                <span class="text-xs text-slate-400 block">Mín. Hist.</span>
                 <span id="monitor-duel-hist-base" class="font-mono font-semibold text-slate-300 text-xs mt-1 block">--</span>
               </div>
             </div>
@@ -1264,8 +1264,8 @@
           </div>
 
           <div class="lg:col-span-1 flex flex-col items-center justify-center py-2">
-            <button type="button" onclick="swapMonitorDuelPair()" title="Inverter Monitor A e B" class="w-11 h-11 rounded-full bg-slate-800 border border-slate-700 hover:border-sky-400 text-slate-200 hover:text-white flex items-center justify-center text-lg shadow-lg transition hover:scale-105 cursor-pointer">⇄</button>
-            <button type="button" onclick="resetMonitorDuelPricesToLive()" class="mt-2 text-xs text-slate-400 hover:text-sky-400 underline cursor-pointer">Preços ao vivo</button>
+            <button type="button" onclick="swapMonitorDuelPair()" title="Inverter Monitor A e B" class="w-11 h-11 rounded-full bg-slate-800 border border-slate-700 hover:border-sky-400 text-slate-200 hover:text-white flex items-center justify-center text-lg shadow-lg transition cursor-pointer">⇄</button>
+            <button type="button" onclick="resetMonitorDuelPricesToLive()" class="mt-2 text-xs text-slate-400 mon-link-hover underline cursor-pointer">Preços ao vivo</button>
           </div>
 
           <!-- MONITOR B (CANDIDATO) -->
@@ -1280,15 +1280,15 @@
             </div>
             <div class="grid grid-cols-3 gap-2 mt-2 text-center">
               <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
-                <label class="text-[11px] text-slate-400 block">Preço B (<span class="currency-sym">R$</span>)</label>
+                <label class="text-xs text-slate-400 block">Preço B (<span class="currency-sym">R$</span>)</label>
                 <input type="number" id="monitor-duel-price-cand" oninput="renderMonitorDuelAnalysis()" class="w-full bg-transparent text-center font-mono font-bold text-white text-sm focus:outline-none mt-0.5" />
               </div>
               <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
-                <span class="text-[11px] text-slate-400 block">Alvo 90d</span>
+                <span class="text-xs text-slate-400 block">Alvo 90d</span>
                 <span id="monitor-duel-target-cand" class="font-mono font-bold text-slate-100 text-sm mt-1 block">--</span>
               </div>
               <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
-                <span class="text-[11px] text-slate-400 block">Mín. Hist.</span>
+                <span class="text-xs text-slate-400 block">Mín. Hist.</span>
                 <span id="monitor-duel-hist-cand" class="font-mono font-semibold text-slate-300 text-xs mt-1 block">--</span>
               </div>
             </div>
@@ -1364,21 +1364,21 @@
           </div>
           <span class="text-xs font-mono text-slate-400" id="monitor-duel-thermometer-subtitle"></span>
         </div>
-        <div class="relative pt-6 pb-2">
-          <div class="h-3 rounded-full overflow-hidden flex bg-slate-800 border border-slate-700">
-            <div class="w-1/4 bg-emerald-500/80"></div>
-            <div class="w-1/4 bg-sky-500/75"></div>
-            <div class="w-1/4 bg-amber-500/75"></div>
-            <div class="w-1/4 bg-rose-500/75"></div>
+        <div class="relative pt-7 pb-6">
+          <div class="h-5 w-full rounded-full overflow-hidden grid grid-cols-4 border border-slate-700/80 shadow-inner">
+            <div class="bg-emerald-500 flex items-center justify-center text-xs font-bold text-slate-950">EXCELENTE</div>
+            <div class="bg-sky-400 flex items-center justify-center text-xs font-bold text-slate-950">JUSTO</div>
+            <div class="bg-amber-400 flex items-center justify-center text-xs font-bold text-slate-950">AGUARDE</div>
+            <div class="bg-rose-500 flex items-center justify-center text-xs font-bold text-white">CARO</div>
           </div>
-          <div class="grid grid-cols-4 text-[11px] font-bold text-slate-400 text-center mt-1.5">
-            <div>Excelente</div><div>Teto Justo</div><div>Aguarde</div><div>Não compensa</div>
+          <div class="grid grid-cols-4 text-xs font-mono text-slate-400 mt-2 gap-2 text-center">
+            <div>Zona Excelente</div><div>Teto Justo</div><div>Aguarde</div><div>Não compensa</div>
           </div>
-          <div id="monitor-thermometer-marker" class="absolute top-0 transition-all duration-300 transform -translate-x-1/2 flex flex-col items-center pointer-events-none" style="left:50%">
-            <span class="px-2 py-0.5 rounded bg-white text-slate-950 font-black text-xs shadow-lg whitespace-nowrap">
+          <div id="monitor-thermometer-marker" class="absolute top-0 transition-all duration-300 transform -translate-x-1/2 mon-pointer-none" style="left:50%">
+            <div class="mon-thermo-pill px-2 py-0.5 rounded bg-white text-slate-950 font-mono font-extrabold text-xs shadow-lg whitespace-nowrap">
               Hoje: <span id="monitor-marker-delta-val">--</span>
-            </span>
-            <span class="w-0.5 h-5 bg-white shadow"></span>
+            </div>
+            <div class="mon-thermo-stem w-0.5 h-6 bg-white mx-auto"></div>
           </div>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-3 border-t border-slate-800/80" id="monitor-duel-scenarios-grid"></div>
@@ -1403,7 +1403,7 @@
               <span class="ui-label">Curva Temporal BR</span>
               <h3 class="ui-card-title mt-0.5">Histórico Diário de Preços (Zoom BR)</h3>
             </div>
-            <span id="monitor-duel-history-note" class="text-[11px] text-slate-400 font-mono hidden"></span>
+            <span id="monitor-duel-history-note" class="text-xs text-slate-400 font-mono hidden"></span>
           </div>
           <div class="h-64">
             <canvas id="chart-monitor-duel-history"></canvas>
@@ -2006,11 +2006,11 @@
                 <button type="button" class="ui-info-trigger" aria-label="Sobre o ranking de monitores">i</button>
                 <span class="ui-info-popover" role="tooltip">Avalia Hz/Movimento, HDR/Contraste, DCI-P3/ΔE, Nitidez/Text Fringing, Ângulos, Garantia Burn-In e USB-C/KVM por perfil de uso.</span>
               </span>
-              <span id="monitor-cb-intensity-pill" class="ui-chip text-xs whitespace-normal text-left"></span>
+              <span id="monitor-cb-intensity-pill" class="ui-chip text-xs text-left"></span>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-              <input type="text" id="monitor-cb-search" oninput="renderMonitorCBTable()" placeholder="Buscar modelo, QD-OLED, Tandem, Mini-LED..." class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-sm text-white focus:outline-none focus:border-sky-400 w-60" />
-              <select id="monitor-cb-filter-base-rel" onchange="renderMonitorCBTable()" class="bg-slate-900 border border-sky-500/40 rounded-lg px-2.5 py-1.5 text-xs text-sky-300 font-semibold max-w-[230px]" title="Monitor base para comparação %"></select>
+              <input type="text" id="monitor-cb-search" oninput="renderMonitorCBTable()" placeholder="Buscar modelo, QD-OLED, Tandem, Mini-LED..." class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-sm text-white focus:outline-none focus:border-sky-400" />
+              <select id="monitor-cb-filter-base-rel" onchange="renderMonitorCBTable()" class="bg-slate-900 border border-sky-500/40 rounded-lg px-2.5 py-1.5 text-xs text-sky-300 font-semibold" title="Monitor base para comparação %"></select>
             </div>
           </div>
 
@@ -3095,10 +3095,10 @@
             <div id="spec-card-monitor" class="ui-spec-card is-disabled space-y-2.5">
               <div class="flex items-center justify-between gap-2">
                 <span class="font-bold text-slate-100">Monitores (OLED / Mini-LED / LCD)</span>
-                <span id="spec-monitor-status-tag" class="ui-mono text-[11px] text-slate-500">Desativado</span>
+                <span id="spec-monitor-status-tag" class="ui-mono text-xs text-slate-500">Desativado</span>
               </div>
               <div class="space-y-1.5">
-                <span class="text-[11px] text-slate-400 block">Painel / Tecnologia</span>
+                <span class="text-xs text-slate-400 block">Painel / Tecnologia</span>
                 <div class="flex flex-wrap gap-1.5">
                   <button type="button" class="ui-chip" data-spec-cat="monitor" data-spec-key="panel_types" data-spec-val="OLED" aria-pressed="false" onclick="onTogglePromoSpecChip('monitor','panel_types','OLED')">OLED (Todos)</button>
                   <button type="button" class="ui-chip" data-spec-cat="monitor" data-spec-key="panel_types" data-spec-val="TANDEM" aria-pressed="false" onclick="onTogglePromoSpecChip('monitor','panel_types','TANDEM')">Tandem</button>
@@ -3110,7 +3110,7 @@
                 </div>
               </div>
               <div class="space-y-1.5">
-                <span class="text-[11px] text-slate-400 block">Resolução &amp; Marca</span>
+                <span class="text-xs text-slate-400 block">Resolução &amp; Marca</span>
                 <div class="flex flex-wrap gap-1.5">
                   <button type="button" class="ui-chip" data-spec-cat="monitor" data-spec-key="resolutions" data-spec-val="1080p" aria-pressed="false" onclick="onTogglePromoSpecChip('monitor','resolutions','1080p')">1080p</button>
                   <button type="button" class="ui-chip" data-spec-cat="monitor" data-spec-key="resolutions" data-spec-val="1440p" aria-pressed="false" onclick="onTogglePromoSpecChip('monitor','resolutions','1440p')">1440p</button>
@@ -3130,7 +3130,7 @@
                 </div>
               </div>
               <div class="space-y-1.5">
-                <label for="spec-monitor-model-input" class="text-[11px] text-slate-400 block">Modelo específico (sugestão inteligente)</label>
+                <label for="spec-monitor-model-input" class="text-xs text-slate-400 block">Modelo específico (sugestão inteligente)</label>
                 <div class="ui-autocomplete-wrap">
                   <input type="text" id="spec-monitor-model-input" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="spec-monitor-suggestions" placeholder="Ex: MO27Q28G, AW2725DF, 32GX850A, 34R83Q..." oninput="onMonitorNotifyInput(this.value)" onfocus="onMonitorNotifyInput(this.value)" onkeydown="onMonitorNotifyKeydown(event)" class="w-full bg-slate-900 border border-slate-700 rounded px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-sky-400" />
                   <div id="spec-monitor-suggestions" role="listbox" class="ui-autocomplete-menu hidden"></div>
@@ -3139,15 +3139,15 @@
               </div>
               <div class="grid grid-cols-2 gap-2">
                 <label class="space-y-1 block">
-                  <span class="text-[11px] text-slate-400 block">Hz mínimo</span>
+                  <span class="text-xs text-slate-400 block">Hz mínimo</span>
                   <input type="number" id="spec-monitor-min-hz" min="0" step="20" oninput="onPromoSpecInputChange()" placeholder="Qualquer" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-xs ui-mono text-white" />
                 </label>
                 <label class="space-y-1 block">
-                  <span class="text-[11px] text-slate-400 block">Preço máx (<span class="currency-sym">R$</span>)</span>
+                  <span class="text-xs text-slate-400 block">Preço máx (<span class="currency-sym">R$</span>)</span>
                   <input type="number" id="spec-monitor-max-price" min="0" step="100" oninput="onPromoSpecInputChange()" placeholder="Sem limite" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-xs ui-mono text-white" />
                 </label>
               </div>
-              <p id="spec-monitor-off-note" class="text-[11px] text-slate-400">
+              <p id="spec-monitor-off-note" class="text-xs text-slate-400">
                 Selecione tecnologia, resolução, marca ou modelo acima para ativar alertas de Monitores.
               </p>
             </div>
@@ -5152,11 +5152,11 @@
   <!-- Floating Deal Notification Toast Container (max 1 compact toast at a time) -->
   <div id="promo-toast-container" class="ui-toast-host" aria-live="polite"></div>
 
-  <script src="app.js?v=20261216-1"></script>
-  <script src="app_features.js?v=20261216-1"></script>
+  <script src="app.js?v=20261216-3"></script>
+  <script src="app_features.js?v=20261216-3"></script>
   <script src="laptop_mode.js?v=20261216-1"></script>
   <script src="smartphone_mode.js?v=20261216-1"></script>
-  <script src="monitor_mode.js?v=20261216-2"></script>
+  <script src="monitor_mode.js?v=20261216-3"></script>
   <script src="peripherals_mode.js?v=20261216-1"></script>
   <script src="misc_mode.js?v=20261216-1"></script>
   <script src="styles/combo.js?v=20261216-1"></script>

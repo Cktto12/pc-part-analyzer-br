@@ -2377,3 +2377,43 @@ select.gca-combo-native {
 .ui-model-pill button:hover {
   color: var(--ui-bad-text);
 }
+
+/* Monitor tab helpers (styles/tailwind.css is static pre-compiled) */
+#monitor-cb-intensity-pill {
+  white-space: normal;
+  text-align: left;
+  max-width: 100%;
+  border-radius: 0.75rem;
+  line-height: 1.3;
+}
+.ui-chip--empty {
+  opacity: 0.48;
+}
+.mon-chip-count {
+  opacity: 0.8;
+}
+.mon-name-trunc {
+  max-width: 210px;
+}
+.mon-pointer-none {
+  pointer-events: none;
+}
+.mon-link-hover:hover {
+  color: #38bdf8;
+}
+#monitor-cb-search {
+  width: min(100%, 18rem);
+}
+#monitor-cb-filter-base-rel {
+  max-width: min(100%, 240px);
+}
+#monitor-duel-spec-sheet tbody tr + tr td,
+#upgrades-monitor-view tbody tr + tr td {
+  border-top: 1px solid var(--ui-border);
+}
+#monitor-thermometer-marker .mon-thermo-pill {
+  border: 1px solid rgba(15, 23, 42, 0.28);
+}
+:root[data-theme="light"] #monitor-thermometer-marker .mon-thermo-stem {
+  background-color: #0f172a;
+}

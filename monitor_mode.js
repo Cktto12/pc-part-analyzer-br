@@ -107,11 +107,21 @@ function _monThemeColors() {
   };
 }
 
-function _fmtMonMoney(v) {
+function _fmtMonMoney(v, allowZero = false) {
   const n = Number(v);
-  if (!Number.isFinite(n) || n <= 0) return '--';
+  if (!Number.isFinite(n) || (allowZero ? n < 0 : n <= 0)) return '--';
+  if (Math.abs(n) < 0.5 && allowZero) {
+    return typeof fmtBRLShort === 'function' ? fmtBRLShort(0) : 'R$ 0';
+  }
   if (typeof fmtBRLShort === 'function') return fmtBRLShort(n);
   return 'R$ ' + Math.round(n).toLocaleString('pt-BR');
+}
+
+function _fmtMonDelta(v) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return '--';
+  if (Math.abs(n) < 0.5) return _fmtMonMoney(0, true);
+  return `${n > 0 ? '+' : '-'}${_fmtMonMoney(Math.abs(n), true)}`;
 }
 
 function _fmtMonNum(v, suffix = '', decimals = null) {
@@ -419,19 +429,30 @@ function evaluateMonitorRelationalUpgrade(baseM, candM, basePriceArg = null, can
   if (actualDelta <= 0 && perfGainPct >= -3) {
     tier = 'Vitória Clara em Valor';
     color = 'emerald';
-    summary = `${cShort} custa menos (${_fmtMonMoney(cPrice)} vs ${_fmtMonMoney(bPrice)}) entregando ${perfGainPct >= 0 ? '+' : ''}${perfGainPct.toFixed(0)}% no conjunto técnico, com destaque em ${hdrGainPct > motionGainPct ? 'HDR & Contraste' : 'Movimento & Fluidez'}.`;
+    const saveTxt = Math.abs(actualDelta) < 0.5 ? 'custa o mesmo' : `custa ${_fmtMonMoney(Math.abs(actualDelta))} a menos`;
+    summary = `${cShort} ${saveTxt} (${_fmtMonMoney(cPrice)} vs ${_fmtMonMoney(bPrice)}) entregando ${perfGainPct >= 0 ? '+' : ''}${perfGainPct.toFixed(0)}% no conjunto técnico, com destaque em ${hdrGainPct > motionGainPct ? 'HDR & Contraste' : 'Movimento & Fluidez'}.`;
   } else if (perfGainPct >= 14 && actualDelta <= fairMaxDelta * 1.12) {
     tier = 'Salto de Painel Recomendado';
     color = 'emerald';
-    summary = `Pagar +${_fmtMonMoney(actualDelta)} traz +${perfGainPct.toFixed(0)}% no índice contextual (${candM.panel_tech_label || candM.panel_family} vs ${baseM.panel_tech_label || baseM.panel_family}). Dentro do teto justo.`;
+    summary = `Pagar ${_fmtMonDelta(actualDelta)} traz +${perfGainPct.toFixed(0)}% no índice contextual (${candM.panel_tech_label || candM.panel_family} vs ${baseM.panel_tech_label || baseM.panel_family}). Dentro do teto justo.`;
   } else if (perfGainPct > 4 && actualDelta <= fairMaxDelta * 1.4) {
     tier = 'Margem Estreita';
     color = 'amber';
-    summary = `${cShort} é superior em ${perfGainPct.toFixed(0)}%, mas cobra ${_fmtMonMoney(Math.max(0, actualDelta - fairMaxDelta))} acima do salto proporcional. Fique de olho em promoções e cupons.`;
+    summary = `${cShort} é superior em ${perfGainPct.toFixed(0)}%, mas cobra ${_fmtMonMoney(Math.max(0, actualDelta - fairMaxDelta), true)} acima do salto proporcional. Fique de olho em promoções e cupons.`;
   } else if (perfGainPct < -5 && actualDelta > 0) {
     tier = 'Custo Alto por Conjunto Menor';
     color = 'rose';
     summary = `${bShort} já entrega pontuação superior nos seus critérios custando ${_fmtMonMoney(Math.abs(actualDelta))} a menos.`;
+  } else if (perfGainPct < -5 && actualDelta <= 0) {
+    if (actualDelta <= fairMaxDelta) {
+      tier = 'Economia Justificada';
+      color = 'sky';
+      summary = `${cShort} custa ${_fmtMonMoney(Math.abs(actualDelta), true)} a menos (${perfGainPct.toFixed(0)}% no índice), economia proporcional à diferença técnica.`;
+    } else {
+      tier = 'Economia Pequena p/ Perda';
+      color = 'amber';
+      summary = `Apesar de custar ${_fmtMonMoney(Math.abs(actualDelta), true)} a menos, ${cShort} perde ${Math.abs(perfGainPct).toFixed(0)}% no índice técnico.`;
+    }
   } else if (Math.abs(perfGainPct) <= 6) {
     tier = 'Empate Técnico';
     color = actualDelta <= 250 ? 'sky' : 'amber';
@@ -439,7 +460,7 @@ function evaluateMonitorRelationalUpgrade(baseM, candM, basePriceArg = null, can
   } else {
     tier = 'Ágio de Categoria';
     color = 'rose';
-    summary = `A diferença (+${_fmtMonMoney(actualDelta)}) supera o ganho técnico proporcional (+${perfGainPct.toFixed(0)}%). Só compensa se você exigir a arquitetura específica (${candM.panel_tech_label}) ou o formato (${candM.aspect_ratio}).`;
+    summary = `A diferença (${_fmtMonDelta(actualDelta)}) supera o ganho técnico proporcional (${perfGainPct >= 0 ? '+' : ''}${perfGainPct.toFixed(0)}%). Só compensa se você exigir a arquitetura específica (${candM.panel_tech_label}) ou o formato (${candM.aspect_ratio}).`;
   }
 
   return {
@@ -542,7 +563,7 @@ function populateMonitorSelectors() {
   // Resolution options dynamically sorted
   const resSel = document.getElementById('monitor-cb-filter-resolution');
   if (resSel && resSel.options.length <= 1) {
-    const resOrder = ['1080p', 'UW 1080p', '1440p', 'UW 1440p', '4K', '5K2K+'];
+    const resOrder = ['1080p', 'UW 1080p', '1440p', 'UW 1440p', 'SDQHD', '4K', '5K2K+'];
     const present = new Set(pool.map(m => m.resolution_label).filter(Boolean));
     const ordered = [...resOrder.filter(r => present.has(r)), ...Array.from(present).filter(r => !resOrder.includes(r))];
     resSel.innerHTML = '<option value="ALL">Todas Resoluções</option>' + ordered.map(r => `<option value="${_escMonHtml(r)}">${_escMonHtml(r)}</option>`).join('');
@@ -648,7 +669,13 @@ function _renderMonitorPickerMeta(m, role) {
     const conf = m.spec_confidence === 'verified_curated'
       ? '<span class="text-emerald-400">✓ Specs Curadas</span>'
       : '<span class="text-amber-300">📋 Estimado Oficial</span>';
-    const stTxt = ps.status === 'great' ? ' • 🔥 Abaixo da Média' : (ps.status === 'good' ? ' • ✓ Bom Preço' : '');
+    const statusMap = {
+      great: ' • 🔥 Abaixo da Média',
+      normal: ' • ✓ Na Média',
+      rising: ' • ↗ Acima da Média',
+      inflated: ' • ⚠ Preço Alto'
+    };
+    const stTxt = statusMap[ps.status] || '';
     badgeEl.innerHTML = `${conf}<span class="text-slate-400">${_escMonHtml(stTxt)}</span>`;
   }
   const thumb = document.getElementById(`monitor-${role}-thumb`);
@@ -728,16 +755,25 @@ function renderMonitorDuelAnalysis() {
     const isWarn = rel.color === 'amber';
     const tone = isGood ? 'good' : (isWarn ? 'warn' : 'bad');
     const badgeLabel = rel.color === 'emerald' ? 'Recomendado' : (isGood ? 'Vale a pena' : (isWarn ? 'Aguarde' : 'Ágio alto'));
-    const dSign = rel.actualDelta >= 0 ? '+' : '';
-    const pSign = rel.perfGainPct >= 0 ? '+' : '';
+    const dSign = rel.actualDelta >= 0.5 ? '+' : '';
+    const pSign = rel.perfGainPct >= 0.5 ? '+' : '';
     const dPct = Math.round((rel.actualDelta / Math.max(1, basePrice)) * 100);
+    const dPctStr = dPct === 0 ? '0%' : `${dPct > 0 ? '+' : ''}${dPct}%`;
+    const deltaFmt = _fmtMonDelta(rel.actualDelta);
+    const overCost = Math.round(rel.actualDelta - rel.fairMaxDelta);
     const headline = isGood
       ? (rel.actualDelta <= 0 && rel.perfGainPct >= 0
-          ? `Vitória clara: ${_escMonHtml(cShort)} entrega ${pSign}${rel.perfGainPct.toFixed(0)}% de conjunto custando menos.`
-          : `Vale pagar ${dSign}${_fmtMonMoney(rel.actualDelta)} pelo ${_escMonHtml(cShort)} (${pSign}${rel.perfGainPct.toFixed(0)}% no perfil ${_escMonHtml(profObj.label)}).`)
+          ? `Vitória clara: ${_escMonHtml(cShort)} entrega ${pSign}${rel.perfGainPct.toFixed(0)}% de conjunto ${Math.abs(rel.actualDelta) < 0.5 ? 'pelo mesmo preço' : 'custando ' + _fmtMonMoney(Math.abs(rel.actualDelta)) + ' a menos'}.`
+          : (rel.actualDelta <= 0
+              ? `Economia proporcional: ${_escMonHtml(cShort)} custa ${_fmtMonMoney(Math.abs(rel.actualDelta), true)} a menos (${rel.perfGainPct.toFixed(0)}% no perfil ${_escMonHtml(profObj.label)}).`
+              : `Vale pagar ${deltaFmt} pelo ${_escMonHtml(cShort)} (${pSign}${rel.perfGainPct.toFixed(0)}% no perfil ${_escMonHtml(profObj.label)}).`))
       : (isWarn
-          ? `Aguarde queda: ${_escMonHtml(cShort)} está ${_fmtMonMoney(Math.max(0, rel.actualDelta - rel.fairMaxDelta))} acima do teto proporcional.`
-          : `Custo elevado: +${_fmtMonMoney(rel.actualDelta)} para ${pSign}${rel.perfGainPct.toFixed(0)}% no índice ${_escMonHtml(profObj.label)}.`);
+          ? (rel.actualDelta <= 0
+              ? `${_escMonHtml(cShort)} custa ${_fmtMonMoney(Math.abs(rel.actualDelta), true)} a menos, mas perde ${Math.abs(rel.perfGainPct).toFixed(0)}% no perfil ${_escMonHtml(profObj.label)}.`
+              : (overCost >= 1
+                  ? `Aguarde queda: ${_escMonHtml(cShort)} está ${_fmtMonMoney(overCost)} acima do teto proporcional.`
+                  : `Margem estreita: pagar ${deltaFmt} traz ${pSign}${rel.perfGainPct.toFixed(0)}% no perfil ${_escMonHtml(profObj.label)}.`))
+          : `Custo elevado: ${deltaFmt} para ${pSign}${rel.perfGainPct.toFixed(0)}% no índice ${_escMonHtml(profObj.label)}.`);
 
     verdictEl.className = `ui-verdict ui-verdict--${tone} space-y-4`;
     verdictEl.innerHTML = `
@@ -753,13 +789,13 @@ function renderMonitorDuelAnalysis() {
         <div class="ui-verdict-numbers">
           <div class="ui-verdict-stat">
             <span class="ui-verdict-stat-label">Diferença de preço</span>
-            <span class="ui-verdict-stat-value">${dSign}${_fmtMonMoney(rel.actualDelta)}</span>
-            <span class="ui-verdict-stat-sub">${dSign}${dPct}% vs ${_escMonHtml(bShort)}</span>
+            <span class="ui-verdict-stat-value">${deltaFmt}</span>
+            <span class="ui-verdict-stat-sub">${dPctStr} vs ${_escMonHtml(bShort)}</span>
           </div>
           <div class="ui-verdict-stat">
             <span class="ui-verdict-stat-label">Teto justo (B)</span>
             <span class="ui-verdict-stat-value" style="color:${colors.good};">${_fmtMonMoney(rel.fairMaxCandPrice)}</span>
-            <span class="ui-verdict-stat-sub">Delta máx ${rel.fairMaxDelta >= 0 ? '+' : ''}${_fmtMonMoney(rel.fairMaxDelta)}</span>
+            <span class="ui-verdict-stat-sub">Delta máx ${_fmtMonDelta(rel.fairMaxDelta)}</span>
           </div>
         </div>
       </div>
@@ -970,17 +1006,14 @@ function renderMonitorDuelAnalysis() {
 
   // 5. Thermometer & Scenarios
   const mSub = document.getElementById('monitor-duel-thermometer-subtitle');
-  if (mSub) mSub.textContent = `Teto Justo p/ B: ${_fmtMonMoney(rel.fairMaxCandPrice)} (Delta máx ${rel.fairMaxDelta >= 0 ? '+' : ''}${_fmtMonMoney(rel.fairMaxDelta)})`;
+  if (mSub) mSub.textContent = `Teto Justo p/ B: ${_fmtMonMoney(rel.fairMaxCandPrice)} (Delta máx ${_fmtMonDelta(rel.fairMaxDelta)})`;
   const mVal = document.getElementById('monitor-marker-delta-val');
-  if (mVal) mVal.textContent = `${rel.actualDelta >= 0 ? '+' : ''}${_fmtMonMoney(rel.actualDelta)}`;
+  if (mVal) mVal.textContent = _fmtMonDelta(rel.actualDelta);
   const marker = document.getElementById('monitor-thermometer-marker');
   if (marker) {
-    let pct = 50;
-    const fMax = Math.max(300, rel.fairMaxDelta);
-    if (rel.actualDelta <= fMax * 0.5) pct = 12;
-    else if (rel.actualDelta <= fMax * 1.08) pct = 37;
-    else if (rel.actualDelta <= fMax * 1.45) pct = 63;
-    else pct = 88;
+    const baseZone = rel.color === 'emerald' ? 12.5 : (rel.color === 'sky' ? 37.5 : (rel.color === 'amber' ? 62.5 : 87.5));
+    const nudge = Math.max(-6, Math.min(6, ((rel.actualDelta - rel.fairMaxDelta) / Math.max(300, basePrice * 0.12)) * 6));
+    const pct = Math.max(6, Math.min(94, Math.round((baseZone + nudge) * 10) / 10));
     marker.style.left = `${pct}%`;
   }
   const scenEl = document.getElementById('monitor-duel-scenarios-grid');
@@ -989,9 +1022,12 @@ function renderMonitorDuelAnalysis() {
     const dPromo = promoB - basePrice;
     const kwhRate = 0.85;
     const calcYearEnergy = m => (((Number(m.power_sdr_w || 32) * 6 + Number(m.power_hdr_max_w || 55) * 2) / 1000) * 365 * kwhRate);
+    const promoTxt = Math.abs(dPromo) < 0.5
+      ? 'Empata com A!'
+      : (dPromo < 0 ? `B fica ${_fmtMonMoney(Math.abs(dPromo))} mais barato!` : `Delta ${_fmtMonDelta(dPromo)}`);
     scenEl.innerHTML = `
-      <div class="p-3 rounded-lg bg-slate-900 border border-slate-800"><span class="text-xs text-slate-400 block">Cenário Hoje (À Vista)</span><span class="text-sm font-bold text-white block mt-0.5">${_fmtMonMoney(candPrice)}</span><span class="text-xs ui-mono text-slate-300">Diferença: ${rel.actualDelta >= 0 ? '+' : ''}${_fmtMonMoney(rel.actualDelta)}</span></div>
-      <div class="p-3 rounded-lg bg-slate-900 border border-slate-800"><span class="text-xs text-slate-400 block">Se B atingir Preço Alvo (${_fmtMonMoney(promoB)})</span><span class="text-sm font-bold text-emerald-400 block mt-0.5">${dPromo <= 0 ? 'B fica mais barato!' : 'Delta +' + _fmtMonMoney(dPromo)}</span><span class="text-xs ui-mono text-slate-400">Economia vs hoje: ${_fmtMonMoney(Math.max(0, candPrice - promoB))}</span></div>
+      <div class="p-3 rounded-lg bg-slate-900 border border-slate-800"><span class="text-xs text-slate-400 block">Cenário Hoje (À Vista)</span><span class="text-sm font-bold text-white block mt-0.5">${_fmtMonMoney(candPrice)}</span><span class="text-xs ui-mono text-slate-300">Diferença: ${_fmtMonDelta(rel.actualDelta)}</span></div>
+      <div class="p-3 rounded-lg bg-slate-900 border border-slate-800"><span class="text-xs text-slate-400 block">Se B atingir Preço Alvo (${_fmtMonMoney(promoB)})</span><span class="text-sm font-bold text-emerald-400 block mt-0.5">${promoTxt}</span><span class="text-xs ui-mono text-slate-400">Economia vs hoje: ${_fmtMonMoney(Math.max(0, candPrice - promoB), true)}</span></div>
       <div class="p-3 rounded-lg bg-slate-900 border border-slate-800"><span class="text-xs text-slate-400 block">Energia Estimada em 3 Anos (8h/dia)</span><span class="text-sm font-bold text-sky-300 block mt-0.5">B: ${_fmtMonMoney(calcYearEnergy(candM) * 3)}</span><span class="text-xs ui-mono text-slate-400">Base A: ${_fmtMonMoney(calcYearEnergy(baseM) * 3)} (R$ 0,85/kWh)</span></div>
     `;
   }
@@ -1132,7 +1168,7 @@ function renderMonitorDuelAnalysis() {
                 <th class="text-left py-2 px-3 w-1/3" style="color:${colors.cmpBText};">B · ${cNameS}</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-slate-800/60">
+            <tbody>
               ${sec.rows.map(r => {
                 const win = r[3] || '';
                 const clsA = win === 'a' ? 'text-emerald-300 font-bold' : 'text-slate-100';
@@ -1193,7 +1229,7 @@ function renderMonitorDuelAnalysis() {
         plugins: { legend: { labels: { color: colors.text, boxWidth: 10, font: { size: 11 } } } },
         scales: {
           x: { ticks: { color: colors.muted, maxTicksLimit: 9 }, grid: { color: colors.grid } },
-          y: { ticks: { color: colors.muted, callback: v => _fmtMonMoney(v) }, grid: { color: colors.grid } }
+          y: { ticks: { color: colors.muted, callback: v => _fmtMonMoney(v, true) }, grid: { color: colors.grid } }
         }
       }
     });
@@ -1272,8 +1308,8 @@ function _renderMonitorCBPanelChipsAndControls(pool) {
     chipsHost.innerHTML = MON_PANEL_CHIPS.map(ch => {
       const cnt = pool.filter(m => monitorMatchesPanelFilter(m, ch.key)).length;
       const isAct = _monPanelFilter === ch.key;
-      const zeroCls = cnt === 0 ? 'opacity-50' : '';
-      return `<button type="button" onclick="setMonitorPanelFilter('${_escMonHtml(ch.key)}')" data-mon-panel-chip="${_escMonHtml(ch.key)}" class="ui-chip ${isAct ? 'is-active' : ''} ${zeroCls}">${_escMonHtml(ch.label)} <span class="ui-mono opacity-80">(${cnt})</span></button>`;
+      const zeroCls = cnt === 0 ? 'ui-chip--empty' : '';
+      return `<button type="button" onclick="setMonitorPanelFilter('${_escMonHtml(ch.key)}')" data-mon-panel-chip="${_escMonHtml(ch.key)}" class="ui-chip ${isAct ? 'is-active' : ''} ${zeroCls}">${_escMonHtml(ch.label)} <span class="ui-mono mon-chip-count">(${cnt})</span></button>`;
     }).join('');
   }
 
@@ -1304,7 +1340,7 @@ function renderMonitorCBTable() {
   const tbody = document.getElementById('monitor-cb-table-body');
   if (!tbody) return;
   if (!pool.length) {
-    tbody.innerHTML = '<tr><td colspan="10" class="text-center py-6 text-slate-400">Nenhum monitor carregado na base.</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="10" class="text-center py-4 text-slate-400">Nenhum monitor carregado na base.</td></tr>';
     return;
   }
   const st = _ensureMonState();
@@ -1361,7 +1397,7 @@ function renderMonitorCBTable() {
   });
 
   if (!rows.length) {
-    tbody.innerHTML = '<tr><td colspan="10" class="text-center py-6 text-slate-400">Nenhum monitor corresponde aos filtros selecionados. Experimente limpar algum filtro ou alternar o subtipo de painel.</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="10" class="text-center py-4 text-slate-400">Nenhum monitor corresponde aos filtros selecionados. Experimente limpar algum filtro ou alternar o subtipo de painel.</td></tr>';
   } else {
     tbody.innerHTML = rows.map((m, idx) => {
       const ps = m.price_stats || {};
@@ -1381,9 +1417,9 @@ function renderMonitorCBTable() {
             <div class="flex items-center gap-2.5">
               ${safeImg ? `<img src="${_escMonHtml(safeImg)}" alt="" class="w-9 h-9 rounded-lg object-contain bg-slate-950 border border-slate-800 p-0.5 shrink-0" loading="lazy" onerror="this.classList.add('hidden')">` : ''}
               <div class="min-w-0">
-                <div class="font-bold text-slate-100 text-xs sm:text-sm truncate max-w-[195px]" title="${_escMonHtml(m.name)}">${_escMonHtml(shortMonitorName(m))}</div>
+                <div class="font-bold text-slate-100 text-sm truncate mon-name-trunc" title="${_escMonHtml(m.name)}">${_escMonHtml(shortMonitorName(m))}</div>
                 <div class="text-xs ui-mono ${panelTag}">${_escMonHtml(m.panel_tech_label || m.panel_family)}</div>
-                ${m._activePromo ? `<span class="ui-badge ui-badge--good text-[10px] mt-0.5">Promo ${_fmtMonMoney(m._activePromo.price_brl)}</span>` : ''}
+                ${m._activePromo ? `<span class="ui-badge ui-badge--good mt-0.5">Promo ${_fmtMonMoney(m._activePromo.price_brl)}</span>` : ''}
               </div>
             </div>
           </td>
@@ -1396,7 +1432,7 @@ function renderMonitorCBTable() {
             <span class="block text-slate-400">P3 ${_fmtMonPct(m.gamut_dci_p3_pct)} • ΔE ${m.delta_e_srgb_avg}</span>
           </td>
           <td data-label="Preço Hoje" class="text-right ui-mono">
-            <span class="font-bold text-white text-xs sm:text-sm">${_fmtMonMoney(m._effectivePrice)}</span>
+            <span class="font-bold text-white text-sm">${_fmtMonMoney(m._effectivePrice)}</span>
             <span class="block text-xs text-slate-400">${_escMonHtml(m.store_name || 'Zoom BR')}</span>
           </td>
           <td data-label="Alvo 90d" class="text-right ui-mono text-xs text-emerald-300">${_fmtMonMoney(tgt)}</td>
@@ -1459,7 +1495,7 @@ function renderMonitorCBTable() {
           }
         },
         scales: {
-          x: { ticks: { color: colors.muted, callback: v => _fmtMonMoney(v) }, grid: { color: colors.grid } },
+          x: { ticks: { color: colors.muted, callback: v => _fmtMonMoney(v, true) }, grid: { color: colors.grid } },
           y: { min: 0, max: 105, ticks: { color: colors.muted }, grid: { color: colors.grid } }
         }
       }
@@ -1575,7 +1611,7 @@ function renderMonitorBuilder() {
                 <div class="text-xs text-slate-300 space-y-1">
                   <div>✓ Subpixel: <span class="text-white">${_escMonHtml(m.subpixel_layout)}</span> (${_escMonHtml(m.text_fringing)})</div>
                   <div>✓ Cores: P3 ${_fmtMonPct(m.gamut_dci_p3_pct)} • ΔE ${m.delta_e_srgb_avg}</div>
-                  ${notes.length ? `<div class="text-amber-200/90">• ${_escMonHtml(notes[0])}</div>` : ''}
+                  ${notes.length ? `<div class="text-amber-300">• ${_escMonHtml(notes[0])}</div>` : ''}
                 </div>
               </div>
               <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-800">
@@ -1601,18 +1637,21 @@ function renderMonitorUpgrades() {
   enrichMonitorsWithContextualMetrics();
 
   const matrix = [
-    { tech: 'Tandem WOLED (4ª Ger.)', contrast: 'Infinito (Pixel)', hdr: 'Muito Alto (~1500 nits / TB500)', text: 'Bom (RGWB Linear)', burnin: 'Baixo-Moderado (~60% mais vida útil vs WOLED clássico)', brightRoom: 'Excelente (sem tom roxo no preto)', priceNote: 'A partir de ~R$ 4.600', filterKey: 'tandem_woled' },
-    { tech: 'QD-OLED (3ª/4ª Ger.)', contrast: 'Infinito (Pixel)', hdr: 'Alto (~1000 nits pico)', text: 'Moderado em 1440p / Bom em 4K 27"', burnin: 'Moderado (cuidar barras estáticas)', brightRoom: 'Preto ganha reflexo levemente roxo sob luz direta', priceNote: 'A partir de ~R$ 3.068', filterKey: 'qd_oled' },
-    { tech: 'MLA+ WOLED', contrast: 'Infinito (Pixel)', hdr: 'Alto (~1300 nits pico)', text: 'Moderado (RWBG)', burnin: 'Moderado (requer Pixel Clean)', brightRoom: 'Ótimo (preto neutro)', priceNote: 'A partir de ~R$ 5.740', filterKey: 'mla_woled' },
-    { tech: 'Mini-LED (Fast VA / IPS)', contrast: 'Alto com Local Dimming', hdr: 'Extremo (~1000–1600 nits contínuo)', text: 'Excelente (RGB Stripe)', burnin: 'Zero (Inorgânico)', brightRoom: 'Campeão absoluto em sala iluminada', priceNote: '180 a 1152 zonas', filterKey: 'MINI_LED' },
-    { tech: 'IPS Black', contrast: '~2000–3000:1', hdr: 'Básico (~400 nits)', text: 'Referência (RGB + anti-reflexo)', burnin: 'Zero (Inorgânico)', brightRoom: 'Excelente p/ código e planilhas 8h+/dia', priceNote: 'Com TB4/PD até 140W', filterKey: 'ips_black' },
-    { tech: 'Fast IPS / IPS', contrast: '~950–1200:1', hdr: 'Limitado (sem zones)', text: 'Excelente (RGB Stripe)', burnin: 'Zero (Inorgânico)', brightRoom: 'Bom custo-benefício', priceNote: 'Entrada e 144–280Hz', filterKey: 'fast_ips' },
-    { tech: 'Fast VA / VA', contrast: '~2800–4500:1', hdr: 'Básico', text: 'Bom (RGB Stripe)', burnin: 'Zero (Inorgânico)', brightRoom: 'Ótimo contraste sem custo OLED', priceNote: 'Atenção a black smearing', filterKey: 'va' },
-    { tech: 'Fast TN (E-Sports)', contrast: '~800–1000:1', hdr: 'Fraco', text: 'Razoável / Ângulos ruins', burnin: 'Zero (Inorgânico)', brightRoom: 'Foco total em DyAc / BFI 360–540Hz', priceNote: 'Nicho competitivo FPS', filterKey: 'tn' }
+    { tech: 'Tandem WOLED (4ª Ger.)', contrast: 'Infinito (Pixel)', hdr: 'Muito Alto (~1500 nits / TB500)', text: 'Bom (RGWB Linear)', burnin: 'Baixo-Moderado (~60% mais vida útil vs WOLED clássico)', brightRoom: 'Excelente (sem tom roxo no preto)', extraNote: '', filterKey: 'tandem_woled' },
+    { tech: 'QD-OLED (3ª/4ª Ger.)', contrast: 'Infinito (Pixel)', hdr: 'Alto (~1000 nits pico)', text: 'Moderado em 1440p / Bom em 4K 27"', burnin: 'Moderado (cuidar barras estáticas)', brightRoom: 'Preto ganha reflexo levemente roxo sob luz direta', extraNote: '', filterKey: 'qd_oled' },
+    { tech: 'MLA+ WOLED', contrast: 'Infinito (Pixel)', hdr: 'Alto (~1300 nits pico)', text: 'Moderado (RWBG)', burnin: 'Moderado (requer Pixel Clean)', brightRoom: 'Ótimo (preto neutro)', extraNote: '', filterKey: 'mla_woled' },
+    { tech: 'Mini-LED (Fast VA / IPS)', contrast: 'Alto com Local Dimming', hdr: 'Extremo (~1000–1600 nits contínuo)', text: 'Excelente (RGB Stripe)', burnin: 'Zero (Inorgânico)', brightRoom: 'Campeão absoluto em sala iluminada', extraNote: 'zonas dimming', filterKey: 'MINI_LED' },
+    { tech: 'IPS Black', contrast: '~2000–3000:1', hdr: 'Básico (~400 nits)', text: 'Referência (RGB + anti-reflexo)', burnin: 'Zero (Inorgânico)', brightRoom: 'Excelente p/ código e planilhas 8h+/dia', extraNote: 'TB4 / PD', filterKey: 'ips_black' },
+    { tech: 'Fast IPS / IPS', contrast: '~950–1200:1', hdr: 'Limitado (sem zones)', text: 'Excelente (RGB Stripe)', burnin: 'Zero (Inorgânico)', brightRoom: 'Bom custo-benefício', extraNote: '100–320Hz', filterKey: 'fast_ips' },
+    { tech: 'Fast VA / VA', contrast: '~2800–4500:1', hdr: 'Básico', text: 'Bom (RGB Stripe)', burnin: 'Zero (Inorgânico)', brightRoom: 'Ótimo contraste sem custo OLED', extraNote: '', filterKey: 'va' },
+    { tech: 'Fast TN (E-Sports)', contrast: '~800–1000:1', hdr: 'Fraco', text: 'Razoável / Ângulos ruins', burnin: 'Zero (Inorgânico)', brightRoom: 'Foco total em DyAc / BFI 280–600Hz', extraNote: 'Competitivo FPS', filterKey: 'tn' }
   ];
 
   const liveDeals = (typeof PROMO_STATE !== 'undefined' && PROMO_STATE.lastData && Array.isArray(PROMO_STATE.lastData.monitor_deals))
-    ? PROMO_STATE.lastData.monitor_deals.filter(d => d && !d.is_expired && Number(d.price_brl || 0) > 0).slice(0, 6)
+    ? PROMO_STATE.lastData.monitor_deals
+        .map(d => (typeof _applyCouponAndExpiryOverlay === 'function' ? _applyCouponAndExpiryOverlay({ ...d }) : d))
+        .filter(d => d && !d.is_expired && !d.is_coupon_expired && d.deal_status !== 'out_of_stock' && d.deal_status !== 'expired' && Number(d.price_brl || 0) > 0)
+        .slice(0, 6)
     : [];
 
   host.innerHTML = `
@@ -1629,23 +1668,31 @@ function renderMonitorUpgrades() {
         <table class="w-full text-xs">
           <thead>
             <tr class="border-b border-slate-800 text-slate-400 uppercase">
-              <th class="text-left py-2.5 px-3">Arquitetura</th>
-              <th class="text-left py-2.5 px-3">Contraste & HDR</th>
-              <th class="text-left py-2.5 px-3">Texto / Subpixel</th>
-              <th class="text-left py-2.5 px-3">Burn-In & Sala Clara</th>
-              <th class="text-right py-2.5 px-3">Filtrar</th>
+              <th class="text-left py-2 px-3">Arquitetura</th>
+              <th class="text-left py-2 px-3">Contraste & HDR</th>
+              <th class="text-left py-2 px-3">Texto / Subpixel</th>
+              <th class="text-left py-2 px-3">Burn-In & Sala Clara</th>
+              <th class="text-right py-2 px-3">Filtrar</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-slate-800/70">
+          <tbody>
             ${matrix.map(r => {
-              const cnt = pool.filter(m => monitorMatchesPanelFilter(m, r.filterKey)).length;
+              const matched = pool.filter(m => monitorMatchesPanelFilter(m, r.filterKey));
+              const cnt = matched.length;
+              const minP = matched.reduce((acc, m) => {
+                const p = Number(m._effectivePrice || m.price_brl || 0);
+                return p > 0 ? Math.min(acc, p) : acc;
+              }, Infinity);
+              const priceNote = Number.isFinite(minP)
+                ? `A partir de ${_fmtMonMoney(minP)}${r.extraNote ? ' • ' + r.extraNote : ''}`
+                : 'Sem estoque BR no momento';
               return `
                 <tr>
-                  <td data-label="Arquitetura" class="py-2.5 px-3 font-bold text-white">${_escMonHtml(r.tech)}<span class="block text-[11px] font-normal text-slate-400 ui-mono">${_escMonHtml(r.priceNote)}</span></td>
-                  <td data-label="Contraste & HDR" class="py-2.5 px-3 text-slate-200"><span class="block font-semibold">${_escMonHtml(r.contrast)}</span><span class="text-amber-300">${_escMonHtml(r.hdr)}</span></td>
-                  <td data-label="Texto / Subpixel" class="py-2.5 px-3 text-slate-300">${_escMonHtml(r.text)}</td>
-                  <td data-label="Burn-In & Sala" class="py-2.5 px-3 text-slate-300"><span class="block">${_escMonHtml(r.burnin)}</span><span class="text-slate-400">${_escMonHtml(r.brightRoom)}</span></td>
-                  <td data-label="Catálogo" class="py-2.5 px-3 text-right">
+                  <td data-label="Arquitetura" class="py-2 px-3 font-bold text-white">${_escMonHtml(r.tech)}<span class="block text-xs font-normal text-slate-400 ui-mono">${_escMonHtml(priceNote)}</span></td>
+                  <td data-label="Contraste & HDR" class="py-2 px-3 text-slate-200"><span class="block font-semibold">${_escMonHtml(r.contrast)}</span><span class="text-amber-300">${_escMonHtml(r.hdr)}</span></td>
+                  <td data-label="Texto / Subpixel" class="py-2 px-3 text-slate-300">${_escMonHtml(r.text)}</td>
+                  <td data-label="Burn-In & Sala" class="py-2 px-3 text-slate-300"><span class="block">${_escMonHtml(r.burnin)}</span><span class="text-slate-400">${_escMonHtml(r.brightRoom)}</span></td>
+                  <td data-label="Catálogo" class="py-2 px-3 text-right">
                     <button type="button" onclick="setMonitorPanelFilter('${_escMonHtml(r.filterKey)}'); switchTab('cb');" class="ui-btn ui-btn--sm">Ver (${cnt})</button>
                   </td>
                 </tr>
@@ -1673,7 +1720,7 @@ function renderMonitorUpgrades() {
               <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800">
                 <div class="min-w-0">
                   <div class="font-bold text-white truncate">${_escMonHtml(d.title || d.matched_name || 'Monitor')}</div>
-                  <div class="text-[11px] text-slate-400 ui-mono">${_escMonHtml(d.channel || 'Telegram')} ${d.coupon_code ? '• Cupom ' + _escMonHtml(d.coupon_code) : ''}</div>
+                  <div class="text-xs text-slate-400 ui-mono">${_escMonHtml(d.channel || 'Telegram')} ${d.coupon_code ? '• Cupom ' + _escMonHtml(d.coupon_code) : ''}</div>
                 </div>
                 <div class="flex items-center gap-2 shrink-0">
                   <span class="font-black text-emerald-400 ui-mono">${_fmtMonMoney(d.price_brl)}</span>
@@ -1695,7 +1742,8 @@ function renderMonitorUpgrades() {
 function updateMonitorSimField(field, val) {
   const st = _ensureMonState();
   if (['distanceCm', 'sdrHoursDay', 'hdrHoursDay', 'kwhPrice'].includes(field)) {
-    st.monitorSim[field] = parseFloat(val) || 0;
+    const parsed = parseFloat(val);
+    st.monitorSim[field] = Number.isFinite(parsed) ? parsed : 0;
   } else {
     st.monitorSim[field] = val;
   }
@@ -1716,7 +1764,7 @@ function _calcMonitorSimTelemetry(m, simCfg) {
   const diagIn = Number(m.screen_inches || 27);
   const diagPx = Math.hypot(w, h);
   const widthCm = (w / diagPx) * diagIn * 2.54;
-  const distCm = Math.max(30, Number(simCfg.distanceCm || 65));
+  const distCm = Math.max(30, Number(simCfg.distanceCm ?? 65));
   const fovH = 2 * Math.atan(widthCm / (2 * distCm)) * (180 / Math.PI);
   const ppd = Math.round((w / Math.max(1, fovH)) * 10) / 10;
   const retinaCm = Math.round((diagIn * 2.54 / Math.max(1, diagPx)) * 3438);
@@ -1738,9 +1786,50 @@ function _calcMonitorSimTelemetry(m, simCfg) {
     return { name: c.name, state: okRaw ? 'Nativo (Sem DSC)' : (okDsc ? 'Suportado c/ DSC' : 'Capado (Reduz Hz/Chroma)'), ok: okRaw || okDsc, native: okRaw };
   });
 
-  const kwhMonth = ((Number(m.power_sdr_w || 32) * Number(simCfg.sdrHoursDay || 6) + Number(m.power_hdr_max_w || 55) * Number(simCfg.hdrHoursDay || 2)) * 30) / 1000;
-  const monthlyBrl = kwhMonth * Number(simCfg.kwhPrice || 0.85);
+  const sdrH = Math.max(0, Number(simCfg.sdrHoursDay ?? 6));
+  const hdrH = Math.max(0, Number(simCfg.hdrHoursDay ?? 2));
+  const kwhP = Math.max(0, Number(simCfg.kwhPrice ?? 0.85));
+  const kwhMonth = ((Number(m.power_sdr_w || 32) * sdrH + Number(m.power_hdr_max_w || 55) * hdrH) * 30) / 1000;
+  const monthlyBrl = kwhMonth * kwhP;
   return { fovH: Math.round(fovH * 10) / 10, ppd, retinaCm, gbps8: gbps8.toFixed(1), gbps10: gbps10.toFixed(1), cableStatus, kwhMonth: kwhMonth.toFixed(1), monthlyBrl };
+}
+
+function _renderMonitorSimCardHtml(m, tel, label, accentClass, distanceCm) {
+  return `
+    <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
+      <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
+        <span class="ui-badge ${accentClass}">${label}</span>
+        <span class="text-xs ui-mono text-slate-400">${_escMonHtml(m.panel_tech_label)}</span>
+      </div>
+      <div class="text-sm font-bold text-white">${_escMonHtml(shortMonitorName(m))}</div>
+      <div class="grid grid-cols-2 gap-2 text-xs">
+        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="text-slate-400 block">Nitidez Angular (PPD)</span>
+          <span class="text-base font-black ui-mono ${tel.ppd >= 60 ? 'text-emerald-400' : (tel.ppd >= 48 ? 'text-sky-300' : 'text-amber-300')}">${tel.ppd} PPD</span>
+          <span class="block text-xs text-slate-400">FOV ${tel.fovH}° • Retina ~${tel.retinaCm}cm</span>
+        </div>
+        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="text-slate-400 block">Consumo Mensal</span>
+          <span class="text-base font-black ui-mono text-emerald-400">${_fmtMonMoney(tel.monthlyBrl, true)}/mês</span>
+          <span class="block text-xs text-slate-400">${tel.kwhMonth} kWh/mês</span>
+        </div>
+      </div>
+      <div class="text-xs space-y-1">
+        <div class="text-slate-400">Banda exigida @ ${m.refresh_hz}Hz (10-bit RGB): <strong class="text-white ui-mono">${tel.gbps10} Gbps</strong> <span class="text-slate-500">(8-bit: ${tel.gbps8} Gbps)</span></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 pt-1">
+          ${tel.cableStatus.map(c => `
+            <div class="px-2 py-1.5 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-1 text-xs">
+              <span class="text-slate-300 truncate">${_escMonHtml(c.name.split(' (')[0])}</span>
+              <span class="ui-mono font-semibold ${c.native ? 'text-emerald-400' : (c.ok ? 'text-amber-300' : 'text-rose-400')}">${c.native ? 'Nativo' : (c.ok ? 'DSC' : 'Limita')}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+      <div class="text-xs text-slate-300 pt-1 border-t border-slate-800/80">
+        <strong>Subpixel & Texto (${distanceCm}cm):</strong> ${_escMonHtml(m.subpixel_layout)} — ${_escMonHtml(m.text_fringing)}
+      </div>
+    </div>
+  `;
 }
 
 function renderMonitorSimulator() {
@@ -1761,108 +1850,90 @@ function renderMonitorSimulator() {
   const tA = _calcMonitorSimTelemetry(mA, sim);
   const tB = _calcMonitorSimTelemetry(mB, sim);
   const colors = _monThemeColors();
+  const root = document.getElementById('sim-monitor-root');
+  const cmpFlag = compareOn ? '1' : '0';
 
-  const renderSimCard = (m, tel, label, accentClass) => `
-    <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
-      <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
-        <span class="ui-badge ${accentClass}">${label}</span>
-        <span class="text-xs ui-mono text-slate-400">${_escMonHtml(m.panel_tech_label)}</span>
-      </div>
-      <div class="text-sm font-bold text-white">${_escMonHtml(shortMonitorName(m))}</div>
-      <div class="grid grid-cols-2 gap-2 text-xs">
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
-          <span class="text-slate-400 block">Nitidez Angular (PPD)</span>
-          <span class="text-base font-black ui-mono ${tel.ppd >= 60 ? 'text-emerald-400' : (tel.ppd >= 48 ? 'text-sky-300' : 'text-amber-300')}">${tel.ppd} PPD</span>
-          <span class="block text-[11px] text-slate-400">FOV ${tel.fovH}° • Retina ~${tel.retinaCm}cm</span>
-        </div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
-          <span class="text-slate-400 block">Consumo Mensal</span>
-          <span class="text-base font-black ui-mono text-emerald-400">${_fmtMonMoney(tel.monthlyBrl)}/mês</span>
-          <span class="block text-[11px] text-slate-400">${tel.kwhMonth} kWh/mês</span>
-        </div>
-      </div>
-      <div class="text-xs space-y-1">
-        <div class="text-slate-400">Banda exigida @ ${m.refresh_hz}Hz (10-bit RGB): <strong class="text-white ui-mono">${tel.gbps10} Gbps</strong> <span class="text-slate-500">(8-bit: ${tel.gbps8} Gbps)</span></div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 pt-1">
-          ${tel.cableStatus.map(c => `
-            <div class="px-2 py-1.5 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-1 text-[11px]">
-              <span class="text-slate-300 truncate">${_escMonHtml(c.name.split(' (')[0])}</span>
-              <span class="ui-mono font-semibold ${c.native ? 'text-emerald-400' : (c.ok ? 'text-amber-300' : 'text-rose-400')}">${c.native ? 'Nativo' : (c.ok ? 'DSC' : 'Limita')}</span>
-            </div>
-          `).join('')}
-        </div>
-      </div>
-      <div class="text-xs text-slate-300 pt-1 border-t border-slate-800/80">
-        <strong>Subpixel & Texto (${sim.distanceCm}cm):</strong> ${_escMonHtml(m.subpixel_layout)} — ${_escMonHtml(m.text_fringing)}
-      </div>
-    </div>
-  `;
-
-  host.innerHTML = `
-    <div class="ui-card space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
-        <div>
-          <span class="ui-label">Simulador Visual, Banda & Energia</span>
-          <h2 id="sim-monitor-radar-title" class="ui-title-lg">${compareOn ? 'Monitor A vs Monitor B — Mesa Real, Cabos & Luz' : 'Simulação Completa na Sua Mesa'}</h2>
-        </div>
-        <div class="flex items-center gap-2">
-          <div class="ui-segmented">
-            <button type="button" id="btn-sim-monitor-mode-single" onclick="setSimCompareEnabled(false)" class="ui-segmented-btn ${!compareOn ? 'is-active' : ''}">1 Monitor</button>
-            <button type="button" id="btn-sim-monitor-mode-compare" onclick="setSimCompareEnabled(true)" class="ui-segmented-btn ${compareOn ? 'is-active' : ''}">A vs B</button>
+  // Mount skeleton once (preserves range sliders and active drag focus across oninput ticks)
+  if (!root || root.dataset.compare !== cmpFlag || Number(root.dataset.poolLen) !== pool.length) {
+    host.innerHTML = `
+      <div id="sim-monitor-root" data-compare="${cmpFlag}" data-pool-len="${pool.length}" class="ui-card space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
+          <div>
+            <span class="ui-label">Simulador Visual, Banda & Energia</span>
+            <h2 id="sim-monitor-radar-title" class="ui-title-lg">${compareOn ? 'Monitor A vs Monitor B — Mesa Real, Cabos & Luz' : 'Simulação Completa na Sua Mesa'}</h2>
           </div>
-          ${compareOn ? '<button type="button" id="btn-sim-monitor-swap" onclick="swapSimulatorMonitors()" class="ui-btn ui-btn--sm">⇄ Inverter</button>' : ''}
+          <div class="flex items-center gap-2">
+            <div class="ui-segmented">
+              <button type="button" id="btn-sim-monitor-mode-single" onclick="setSimCompareEnabled(false)" class="ui-segmented-btn ${!compareOn ? 'is-active' : ''}">1 Monitor</button>
+              <button type="button" id="btn-sim-monitor-mode-compare" onclick="setSimCompareEnabled(true)" class="ui-segmented-btn ${compareOn ? 'is-active' : ''}">A vs B</button>
+            </div>
+            ${compareOn ? '<button type="button" id="btn-sim-monitor-swap" onclick="swapSimulatorMonitors()" class="ui-btn ui-btn--sm">⇄ Inverter</button>' : ''}
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <label class="space-y-1 text-xs">
+            <span id="sim-monitor-a-badge" class="ui-badge ui-badge--a">${compareOn ? 'Monitor A' : 'Monitor'}</span>
+            <select id="sim-monitor-select-a" onchange="updateMonitorSimField('aSlug', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+              ${_buildGroupedMonitorOptionsHTML(pool, mA.slug)}
+            </select>
+          </label>
+          <label id="sim-monitor-b-group" class="space-y-1 text-xs ${compareOn ? '' : 'hidden'}">
+            <span class="ui-badge ui-badge--b">Monitor B</span>
+            <select id="sim-monitor-select-b" onchange="updateMonitorSimField('bSlug', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+              ${_buildGroupedMonitorOptionsHTML(pool, mB.slug)}
+            </select>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 p-3.5 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+          <label class="space-y-1">
+            <span class="text-slate-400 flex justify-between"><span>Distância dos Olhos</span><strong id="sim-mon-val-dist" class="text-white ui-mono">${sim.distanceCm} cm</strong></span>
+            <input id="sim-mon-rng-dist" type="range" min="40" max="125" step="5" value="${sim.distanceCm}" oninput="updateMonitorSimField('distanceCm', this.value)" class="w-full accent-sky-400" />
+          </label>
+          <label class="space-y-1">
+            <span class="text-slate-400 flex justify-between"><span>Uso SDR / dia</span><strong id="sim-mon-val-sdr" class="text-white ui-mono">${sim.sdrHoursDay}h</strong></span>
+            <input id="sim-mon-rng-sdr" type="range" min="0" max="16" step="1" value="${sim.sdrHoursDay}" oninput="updateMonitorSimField('sdrHoursDay', this.value)" class="w-full accent-sky-400" />
+          </label>
+          <label class="space-y-1">
+            <span class="text-slate-400 flex justify-between"><span>Uso HDR/Jogos / dia</span><strong id="sim-mon-val-hdr" class="text-white ui-mono">${sim.hdrHoursDay}h</strong></span>
+            <input id="sim-mon-rng-hdr" type="range" min="0" max="12" step="1" value="${sim.hdrHoursDay}" oninput="updateMonitorSimField('hdrHoursDay', this.value)" class="w-full accent-sky-400" />
+          </label>
+          <label class="space-y-1">
+            <span class="text-slate-400 flex justify-between"><span>Tarifa Energia</span><strong id="sim-mon-val-kwh" class="text-white ui-mono">R$ ${Number(sim.kwhPrice).toFixed(2)}/kWh</strong></span>
+            <input id="sim-mon-rng-kwh" type="range" min="0.50" max="1.50" step="0.05" value="${sim.kwhPrice}" oninput="updateMonitorSimField('kwhPrice', this.value)" class="w-full accent-emerald-400" />
+          </label>
+        </div>
+
+        <div id="sim-monitor-cards" class="grid grid-cols-1 ${compareOn ? 'lg:grid-cols-2' : ''} gap-4"></div>
+
+        <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+          <h3 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Radar Simulador — Equilíbrio de Tela & Ergonomia</h3>
+          <div class="h-64"><canvas id="chart-sim-monitor-radar"></canvas></div>
         </div>
       </div>
+    `;
+  } else {
+    const selA = document.getElementById('sim-monitor-select-a');
+    if (selA && selA.value !== mA.slug) selA.value = mA.slug;
+    const selB = document.getElementById('sim-monitor-select-b');
+    if (selB && selB.value !== mB.slug) selB.value = mB.slug;
+    const setLbl = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+    setLbl('sim-mon-val-dist', `${sim.distanceCm} cm`);
+    setLbl('sim-mon-val-sdr', `${sim.sdrHoursDay}h`);
+    setLbl('sim-mon-val-hdr', `${sim.hdrHoursDay}h`);
+    setLbl('sim-mon-val-kwh', `R$ ${Number(sim.kwhPrice).toFixed(2)}/kWh`);
+  }
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-        <label class="space-y-1 text-xs">
-          <span id="sim-monitor-a-badge" class="ui-badge ui-badge--a">${compareOn ? 'Monitor A' : 'Monitor'}</span>
-          <select onchange="updateMonitorSimField('aSlug', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
-            ${_buildGroupedMonitorOptionsHTML(pool, mA.slug)}
-          </select>
-        </label>
-        <label id="sim-monitor-b-group" class="space-y-1 text-xs ${compareOn ? '' : 'hidden'}">
-          <span class="ui-badge ui-badge--b">Monitor B</span>
-          <select onchange="updateMonitorSimField('bSlug', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
-            ${_buildGroupedMonitorOptionsHTML(pool, mB.slug)}
-          </select>
-        </label>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 p-3.5 rounded-xl bg-slate-950 border border-slate-800 text-xs">
-        <label class="space-y-1">
-          <span class="text-slate-400 flex justify-between"><span>Distância dos Olhos</span><strong class="text-white ui-mono">${sim.distanceCm} cm</strong></span>
-          <input type="range" min="40" max="125" step="5" value="${sim.distanceCm}" oninput="updateMonitorSimField('distanceCm', this.value)" class="w-full accent-sky-400" />
-        </label>
-        <label class="space-y-1">
-          <span class="text-slate-400 flex justify-between"><span>Uso SDR / dia</span><strong class="text-white ui-mono">${sim.sdrHoursDay}h</strong></span>
-          <input type="range" min="0" max="16" step="1" value="${sim.sdrHoursDay}" oninput="updateMonitorSimField('sdrHoursDay', this.value)" class="w-full accent-sky-400" />
-        </label>
-        <label class="space-y-1">
-          <span class="text-slate-400 flex justify-between"><span>Uso HDR/Jogos / dia</span><strong class="text-white ui-mono">${sim.hdrHoursDay}h</strong></span>
-          <input type="range" min="0" max="12" step="1" value="${sim.hdrHoursDay}" oninput="updateMonitorSimField('hdrHoursDay', this.value)" class="w-full accent-sky-400" />
-        </label>
-        <label class="space-y-1">
-          <span class="text-slate-400 flex justify-between"><span>Tarifa Energia</span><strong class="text-white ui-mono">R$ ${Number(sim.kwhPrice).toFixed(2)}/kWh</strong></span>
-          <input type="range" min="0.50" max="1.50" step="0.05" value="${sim.kwhPrice}" oninput="updateMonitorSimField('kwhPrice', this.value)" class="w-full accent-emerald-400" />
-        </label>
-      </div>
-
-      <div class="grid grid-cols-1 ${compareOn ? 'lg:grid-cols-2' : ''} gap-4">
-        ${renderSimCard(mA, tA, compareOn ? 'Monitor A' : 'Monitor Selecionado', 'ui-badge--a')}
-        ${compareOn ? renderSimCard(mB, tB, 'Monitor B', 'ui-badge--b') : ''}
-      </div>
-
-      <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
-        <h3 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Radar Simulador — Equilíbrio de Tela & Ergonomia</h3>
-        <div class="h-64"><canvas id="chart-sim-monitor-radar"></canvas></div>
-      </div>
-    </div>
-  `;
+  const cardsEl = document.getElementById('sim-monitor-cards');
+  if (cardsEl) {
+    cardsEl.innerHTML =
+      _renderMonitorSimCardHtml(mA, tA, compareOn ? 'Monitor A' : 'Monitor Selecionado', 'ui-badge--a', sim.distanceCm) +
+      (compareOn ? _renderMonitorSimCardHtml(mB, tB, 'Monitor B', 'ui-badge--b', sim.distanceCm) : '');
+  }
 
   const rCanvas = document.getElementById('chart-sim-monitor-radar');
   if (rCanvas && typeof Chart !== 'undefined') {
-    _destroyMonChartSafe('simRadar');
     const datasets = [{
       label: shortMonitorName(mA),
       data: [mA._subscores.motion, mA._subscores.hdr, mA._subscores.color, mA._subscores.text, mA._subscores.longevity, mA._subscores.features],
@@ -1879,27 +1950,41 @@ function renderMonitorSimulator() {
         borderWidth: 2
       });
     }
-    _monCharts.simRadar = new Chart(rCanvas, {
-      type: 'radar',
-      data: {
-        labels: ['Movimento', 'Brilho HDR', 'Cores', 'Texto', 'Longevidade', 'Portas/Extras'],
-        datasets
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        scales: {
-          r: {
-            min: 0, max: 100,
-            ticks: { stepSize: 25, backdropColor: 'transparent', color: colors.muted, font: { size: 9 } },
-            pointLabels: { color: colors.text, font: { size: 10, weight: 'bold' } },
-            grid: { color: colors.grid },
-            angleLines: { color: colors.grid }
-          }
+    const sig = `${mA.slug}|${mB.slug}|${cmpFlag}|${colors.isLight ? 'L' : 'D'}`;
+    if (_monCharts.simRadar && _monCharts.simRadar.canvas === rCanvas && rCanvas.dataset.monSig === sig) {
+      return;
+    }
+    if (_monCharts.simRadar && _monCharts.simRadar.canvas === rCanvas && !rCanvas.dataset.monSig?.endsWith(colors.isLight ? 'L' : 'D')) {
+      _destroyMonChartSafe('simRadar');
+    }
+    rCanvas.dataset.monSig = sig;
+    if (_monCharts.simRadar && _monCharts.simRadar.canvas === rCanvas) {
+      _monCharts.simRadar.data.datasets = datasets;
+      _monCharts.simRadar.update('none');
+    } else {
+      _destroyMonChartSafe('simRadar');
+      _monCharts.simRadar = new Chart(rCanvas, {
+        type: 'radar',
+        data: {
+          labels: ['Movimento', 'Brilho HDR', 'Cores', 'Texto', 'Longevidade', 'Portas/Extras'],
+          datasets
         },
-        plugins: { legend: { labels: { color: colors.text, font: { size: 11 } } } }
-      }
-    });
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            r: {
+              min: 0, max: 100,
+              ticks: { stepSize: 25, backdropColor: 'transparent', color: colors.muted, font: { size: 9 } },
+              pointLabels: { color: colors.text, font: { size: 10, weight: 'bold' } },
+              grid: { color: colors.grid },
+              angleLines: { color: colors.grid }
+            }
+          },
+          plugins: { legend: { labels: { color: colors.text, font: { size: 11 } } } }
+        }
+      });
+    }
   }
 }
 

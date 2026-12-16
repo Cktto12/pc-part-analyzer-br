@@ -3371,9 +3371,9 @@ const BF_FAMILIES = {
   },
   mon_1440p_4k: {
     kind: 'monitor',
-    label: '🖥️ Monitores QHD 1440p, Ultrawide & 4K (144Hz+)',
+    label: '🖥️ Monitores QHD 1440p, Ultrawide, SDQHD & 4K',
     maxItems: 12,
-    filterFn: m => !m.is_oled && ['1440p', 'UW 1440p', '4K', '5K2K+'].includes(m.resolution_label)
+    filterFn: m => !m.is_oled && ['1440p', 'UW 1440p', 'SDQHD', '4K', '5K2K+'].includes(m.resolution_label)
   },
   mon_1080p_budget: {
     kind: 'monitor',
@@ -7399,6 +7399,9 @@ function renderPromoActivePrefsBar() {
         : sf.memory_types.join('/'));
     }
     if (Array.isArray(sf.brands) && sf.brands.length) desc.push(sf.brands.join('/'));
+    if (Array.isArray(sf.panel_types) && sf.panel_types.length) desc.push(sf.panel_types.map(p => String(p).replace(/_/g, ' ').toUpperCase()).join('/'));
+    if (Array.isArray(sf.resolutions) && sf.resolutions.length) desc.push(sf.resolutions.join('/'));
+    if (sf.min_hz > 0) desc.push(`${sf.min_hz}Hz+`);
     if (Array.isArray(sf.sizes) && sf.sizes.length) desc.push(`Tam. ${sf.sizes.join('/')}`);
     if (Array.isArray(sf.models) && sf.models.length) desc.push(sf.models.map(m => (typeof m === 'object' ? m.name : m)).join(', '));
     if (Array.isArray(sf.modularity) && sf.modularity.length) desc.push(sf.modularity.join('/'));
@@ -8189,7 +8192,7 @@ function onTogglePromoSpecChip(cat, key, val) {
   if (idx >= 0) cur.splice(idx, 1);
   else cur.push(val);
   PROMO_STATE.specFilters[cat][key] = cur;
-  if (PROMO_STATE.notifyCategories && PROMO_STATE.notifyCategories[cat] === false) {
+  if (PROMO_STATE.notifyCategories && PROMO_STATE.notifyCategories[cat] !== true && cur.length > 0) {
     PROMO_STATE.notifyCategories[cat] = true;
     syncPromoCategoryCheckboxesFromState();
   }

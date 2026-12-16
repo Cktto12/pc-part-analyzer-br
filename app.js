@@ -1880,7 +1880,9 @@ function renderHomeTab() {
         : [])
     : ctx === 'monitor'
       ? ((promoData && Array.isArray(promoData.monitor_deals))
-          ? promoData.monitor_deals.filter(d => d && d.price_brl > 0 && !d.is_expired && (d.age_hours || 0) <= 48)
+          ? promoData.monitor_deals
+              .map(d => (typeof _applyCouponAndExpiryOverlay === 'function' ? _applyCouponAndExpiryOverlay({ ...d }) : d))
+              .filter(d => d && d.price_brl > 0 && !d.is_expired && !d.is_coupon_expired && d.deal_status !== 'out_of_stock' && d.deal_status !== 'expired' && (d.age_hours || 0) <= 48)
               .map(d => ({ ...d, matched_kind: 'monitor', matched_name: d.matched_name || d.title }))
           : [])
       : ctx === 'peripherals'
@@ -2018,7 +2020,7 @@ function renderHomeTab() {
               <span class="w-7 h-7 rounded-lg bg-slate-800 text-sky-300 ui-mono font-bold text-xs flex items-center justify-center shrink-0">#${idx + 1}</span>
               <div class="min-w-0">
                 <div class="flex flex-wrap items-center gap-1.5">
-                  <span class="text-sm font-bold text-slate-100 truncate">${it.name}</span>
+                  <span class="text-sm font-bold text-slate-100 truncate">${String((ctx === 'monitor' && typeof shortMonitorName === 'function') ? shortMonitorName(it) : it.name).replace(/[<>&"]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[c]))}</span>
                   ${priceBadge}
                 </div>
                 <div class="text-xs text-slate-400 truncate mt-0.5">${specShort}</div>
@@ -2060,7 +2062,7 @@ function setMainContext(ctx, shouldRender = true) {
     cpu: 'Processadores & Plataforma',
     laptop: 'Notebooks Completos',
     smartphone: 'Smartphones & Celulares',
-    monitor: 'Monitores & Telas (OLED / Mini-LED / LCD)',
+    monitor: 'Monitores & Telas',
     peripherals: 'Periféricos Gamer & Office',
     misc: 'Casa, Air Fryer, Fraldas & Livre'
   };
@@ -2122,6 +2124,9 @@ function setMainContext(ctx, shouldRender = true) {
 
   if (typeof updateBFFamilySelectorOptions === 'function') {
     updateBFFamilySelectorOptions();
+  }
+  if (typeof syncPromoCategoryCheckboxesFromState === 'function') {
+    syncPromoCategoryCheckboxesFromState();
   }
 
   if (shouldRender !== false) renderActiveTab();

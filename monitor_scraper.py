@@ -107,6 +107,9 @@ EXCLUDE_NON_MONITOR_RE = re.compile(
     r"\b(suporte|bra[cç]o\s*articulad|pel[ií]cula|cabo\s*(?:hdmi|display|dp|usb|vga)|"
     r"adaptador|conversor|limpa\s*tela|light\s*bar|barra\s*de\s*luz|base\s*girat|"
     r"capa\s*(?:protetora|para)|filtro\s*de\s*privacidade|smart\s*tv\b|televisor|"
+    r"hotel\s*tv|pro\s*centric|v[ií]deo\s*wall|sinaliza[çc][ãa]o|signage|\blfd\b|standalone|"
+    r"monitor\s*profissional[^\n]{0,40}\b(?:outdoor|v[ií]deo\s*wall|standalone|qb\d{2}|qm\d{2}|lh\d{2}|ul5q)|"
+    r"lh\d{2}[a-z]{2}|q[mb]\d{2}[a-z]|\d{2}ul[35][jq]|\d{2}um7\d{2}h|ls32betbl|e1920h|e2020h|m19xw|"
     r"monitor\s*card[ií]ac|monitor\s*fetal|bab[aá]\s*eletr[ôo]nic|monitor\s*de\s*[áa]udio|"
     r"monitor\s*de\s*refer[êe]ncia|caixa\s*de\s*som|notebook|laptop|pc\s*gamer\s*complet|"
     r"computador\s*complet|recondicionado|reembalado|seminovo|usado\b|vitrine|open\s*box|"
@@ -115,7 +118,9 @@ EXCLUDE_NON_MONITOR_RE = re.compile(
 )
 
 TINY_MONITOR_RE = re.compile(
-    r"\b(1366\s*x\s*768|15[.,]6\s*(?:\"|pol)|17[.,]1\s*(?:\"|pol)|18[.,]5\s*(?:\"|pol)|14\s*(?:\"|pol)|16\s*(?:\"|pol))\b",
+    r"\b(?:1366\s*x\s*768|1440\s*x\s*900|1600\s*x\s*900|"
+    r"1[3-9](?:[.,]\d)?\s*(?:\"|''|&quot;|quot\b|pol(?:egada[s]?)?\b)|"
+    r"monitor\s+(?:led|port[aá]til)[^\n]{0,25}\b1[3-9](?:[.,]\d)?\b)",
     re.IGNORECASE,
 )
 
@@ -1957,14 +1962,14 @@ CANONICAL_CODE_RULES = [
     ("MAG271QPX", r"\bmag\s*271qpx\b"),
     ("MO27Q2A", r"\bmo27q2a\b"),
     ("MO27Q2", r"\bmo27q2\b(?![a8])"),
-    ("GO27Q24", r"\bgo?27q24\b"),
+    ("GO27Q24", r"\bgo?27q24\b|gigabyte[^\n]{0,20}qd-?oled[^\n]{0,20}27[^\n]{0,35}240\s*hz[^\n]{0,20}0[.,]03\s*ms[^\n]{0,15}\bia\b"),
     ("27GX704A", r"\b27gx704[a-z0-9\-]*\b"),
     ("GZ2711", r"\bgz2711\b"),
     ("X49", r"\bpredator\s*x49\b"),
     ("Q27G4ZDR", r"\bq27g4zdr\b"),
     ("42M2N8900", r"\b42m2n8900\b|philips\s*evnia\s*oled\s*42"),
-    ("45GS95QE", r"\b45gs95qe(?:-?b)?\b|ultragear\s*oled[^\n]{0,20}45[^\n]{0,25}(?:wqhd|hdr400)"),
     ("45GR95QE", r"\b45gr95qe(?:-?b)?\b"),
+    ("45GS95QE", r"\b45gs95qe(?:-?b)?\b|(?!.*\b45gr95)ultragear\s*oled[^\n]{0,20}45[^\n]{0,25}(?:wqhd|hdr400)"),
     ("XG27ACDMS", r"\bxg27acdms\b|rog\s*strix\s*oled\s*27[^\n]{0,30}280\s*hz"),
     ("G93SD", r"\b(?:g93sd|ls49dg9[0-9]{2}[a-z0-9]*|odyssey\s*oled\s*g9)\b"),
     ("AG276QZD2", r"\bag276qzd2\b"),
@@ -1978,8 +1983,8 @@ CANONICAL_CODE_RULES = [
     ("XL2566X", r"\bxl2566[xk]\+?|\bxl2566\b"),
     ("CQ32G4E", r"\bcq32g4e\b"),
     ("27GS60F", r"\b27gs60f(?:-?b)?\b"),
-    ("24G4P", r"\b24g4/?p\b"),
-    ("27G4P", r"\b(?:27g4/?p|aoc[^\n]{0,25}\bg4/p\b)"),
+    ("24G4P", r"\b24g4/?p\b|aoc[^\n]{0,25}\b24[^\n]{0,15}\bg4/p\b"),
+    ("27G4P", r"\b27g4/?p\b|(?!.*\b24\s*(?:\"|pol))aoc[^\n]{0,25}\bg4/p\b"),
     ("M27QX", r"\bm27q\s*x\b|\bm27qx\b"),
     ("LG34G600A", r"\b34g600a(?:-?b)?\b"),
     ("LS32CG552", r"\bls32cg552[a-z0-9]*\b"),
@@ -1989,17 +1994,139 @@ CANONICAL_CODE_RULES = [
     ("24G54", r"\b24g54\b"),
     ("57R94", r"\b57r94\b"),
     ("HUSKY_OLED", r"\bhusky\s*boreal\s*oled\b"),
+    ("LU32J590", r"\b(?:lu32j590[a-z0-9]*|uj590)\b"),
+    ("LS34C500", r"\bls34c500[a-z0-9]*\b|viewfinity\s*s5[^\n]{0,20}34\b"),
+    ("G32QCA", r"\bg32qc(?:\s*-?\s*a)?\b"),
+    ("XV270F5B", r"\bxv270\s*f5[a-z0-9]*\b"),
+    ("24G42HE", r"\b24g42he\b"),
+    ("25G4S", r"\b25g4s\b"),
+    ("27M2N3200FQ", r"\b27m2n3200fq\b"),
+    ("28MQ780", r"\b28mq780(?:-?[a-z])?\b"),
+    ("34WP550", r"\b34wp550(?:-?[a-z])?\b"),
+    ("29WQ500B", r"\b29wq500b(?:-?[a-z])?\b"),
+    ("29WQ600B", r"\b29wq600b(?:-?[a-z])?\b"),
+    ("P2725QE", r"\bp2725qe\b"),
+    ("P2425DE", r"\bp2425de\b"),
+    ("27US500", r"\b27us500(?:-?[a-z])?\b"),
+    ("34SR60QC", r"\b34sr60qc(?:-?[a-z])?\b"),
+    ("MAG274QP", r"\bmag\s*274qp\b"),
+    ("G34WQC2", r"\bg34wqc2\b"),
+    ("S2725QS", r"\bs2725qs\b"),
+    ("U2724DE", r"\bu2724de\b"),
+    ("U3824DW", r"\bu3824dw\b"),
+    ("U4025QW", r"\bu4025qw\b"),
+    ("PA249CGV", r"\bpa249cgv\b"),
+    ("PA329CRV", r"\bpa329crv\b"),
+    ("27U731SB", r"\b27u731sb\b"),
+    ("GMX32C165Q", r"\bgmx32c165q\b"),
+    ("S22E18", r"\bs22e-?18\b"),
 ]
 
 # Aliases mapping near-identical sub-models to curated baselines when not separately listed
 CURATED_FALLBACK_ALIAS = {
     "MAG271QPX": "MPG271QRX",
-    "MAG272QP": "MPG271QRX",
+    "MAG272QP": "MO27Q2",
+    "MAG274QP": "MO27Q2",
     "MPG321CURX": "MPG321URX",
     "GO27Q24": "MO27Q2",
     "GZ2711": "HUSKY_OLED",
     "27GX704A": "XG27AQDMG",
     "X49": "G93SD",
+}
+
+CURATED_ALIAS_OVERRIDES = {
+    "MAG272QP": {
+        "brand": "MSI",
+        "line": "MAG",
+        "refresh_hz": 240,
+        "vrr_max_hz": 240,
+        "vrr_formats": "Adaptive-Sync / FreeSync / G-Sync Compatible (48–240Hz)",
+        "panel_tech_label": "QD-OLED 240Hz",
+        "hdr_cert": "VESA DisplayHDR True Black 400",
+        "has_speakers": False,
+        "speaker_watts": "Não possui",
+        "speaker_quality_score": 0.0,
+        "reviews": [],
+    },
+    "MAG274QP": {
+        "brand": "MSI",
+        "line": "MAG",
+        "refresh_hz": 240,
+        "vrr_max_hz": 240,
+        "vrr_formats": "Adaptive-Sync / FreeSync / G-Sync Compatible (48–240Hz)",
+        "panel_tech_label": "QD-OLED 240Hz",
+        "hdr_cert": "VESA DisplayHDR True Black 400",
+        "has_speakers": False,
+        "speaker_watts": "Não possui",
+        "speaker_quality_score": 0.0,
+        "reviews": [],
+    },
+    "27GX704A": {
+        "brand": "LG",
+        "line": "UltraGear OLED",
+        "panel_subtype": "mla_woled",
+        "panel_tech_label": "MLA+ WOLED (3ª Ger. Glossy)",
+        "coating": "Glossy",
+        "sdr_peak_nits": 275,
+        "hdr_peak_nits": 1300,
+        "gamut_dci_p3_pct": 98.5,
+        "hdr_cert": "VESA DisplayHDR True Black 400",
+        "hdmi_ports": "2x HDMI 2.1",
+        "dp_ports": "1x DisplayPort 1.4",
+        "has_speakers": False,
+        "speaker_watts": "Não possui",
+        "speaker_quality_score": 0.0,
+        "reviews": [],
+    },
+    "GZ2711": {
+        "brand": "Cooler Master",
+        "line": "Tempest OLED",
+        "has_speakers": True,
+        "speaker_watts": "2x 3W (6W)",
+        "speaker_quality_score": 4.5,
+        "audio_notes": "Alto-falantes estéreo 2x 3W integrados + saída P2.",
+        "reviews": [],
+    },
+    "GO27Q24": {
+        "brand": "Gigabyte",
+        "line": "Gaming OLED",
+        "has_speakers": False,
+        "speaker_watts": "Não possui",
+        "speaker_quality_score": 0.0,
+        "audio_notes": "Sem alto-falantes integrados (saída P2 3.5mm).",
+        "reviews": [],
+    },
+    "MAG271QPX": {"brand": "MSI", "line": "MAG", "reviews": []},
+    "MPG321CURX": {"brand": "MSI", "line": "MPG", "curvature": "1700R", "reviews": []},
+    "X49": {"brand": "Acer", "line": "Predator", "reviews": []},
+}
+
+VERIFIED_BASIC_SPECS = {
+    "28MQ780": {"screen_inches": 27.6, "resolution_w": 2560, "resolution_h": 2880, "resolution_label": "SDQHD", "aspect_ratio": "16:18", "refresh_hz": 60, "panel_subtype": "fast_ips", "panel_tech_label": "Nano IPS (DualUp)", "usbc_pd_w": 90},
+    "57R94": {"screen_inches": 57.0, "resolution_w": 7680, "resolution_h": 2160, "resolution_label": "5K2K+", "aspect_ratio": "32:9", "curvature": "1000R", "refresh_hz": 120, "panel_subtype": "va_miniled", "is_miniled": True, "local_dimming_zones": 2304, "hdr_peak_nits": 1000, "hdr_cert": "VESA DisplayHDR 1000"},
+    "G32QCA": {"screen_inches": 31.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "aspect_ratio": "16:9", "curvature": "1500R", "refresh_hz": 165, "panel_subtype": "va"},
+    "34WP550": {"screen_inches": 34.0, "resolution_w": 2560, "resolution_h": 1080, "resolution_label": "UW 1080p", "aspect_ratio": "21:9", "refresh_hz": 75, "panel_subtype": "ips"},
+    "29WQ500B": {"resolution_w": 2560, "resolution_h": 1080, "resolution_label": "UW 1080p", "aspect_ratio": "21:9", "refresh_hz": 100, "panel_subtype": "ips"},
+    "29WQ600B": {"resolution_w": 2560, "resolution_h": 1080, "resolution_label": "UW 1080p", "aspect_ratio": "21:9", "refresh_hz": 100, "panel_subtype": "ips"},
+    "XV270F5B": {"screen_inches": 27.0, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 500, "panel_subtype": "fast_ips"},
+    "24G42HE": {"screen_inches": 23.8, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 200, "panel_subtype": "fast_ips"},
+    "25G4S": {"screen_inches": 24.5, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 310, "panel_subtype": "fast_ips"},
+    "27M2N3200FQ": {"screen_inches": 27.0, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 200, "panel_subtype": "fast_ips"},
+    "P2725QE": {"screen_inches": 27.0, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 100, "panel_subtype": "ips"},
+    "P2425DE": {"screen_inches": 23.8, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "refresh_hz": 100, "panel_subtype": "ips"},
+    "27US500": {"screen_inches": 27.0, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 60, "panel_subtype": "ips"},
+    "34SR60QC": {"screen_inches": 34.0, "resolution_w": 3440, "resolution_h": 1440, "resolution_label": "UW 1440p", "aspect_ratio": "21:9", "refresh_hz": 100, "panel_subtype": "va"},
+    "LU32J590": {"screen_inches": 31.5, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 60, "panel_subtype": "va"},
+    "LS34C500": {"screen_inches": 34.0, "resolution_w": 3440, "resolution_h": 1440, "resolution_label": "UW 1440p", "aspect_ratio": "21:9", "refresh_hz": 100, "panel_subtype": "va"},
+    "G34WQC2": {"screen_inches": 34.0, "resolution_w": 3440, "resolution_h": 1440, "resolution_label": "UW 1440p", "aspect_ratio": "21:9", "curvature": "1500R", "refresh_hz": 200, "panel_subtype": "va"},
+    "S2725QS": {"screen_inches": 27.0, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 120, "panel_subtype": "ips"},
+    "U2724DE": {"screen_inches": 27.0, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "refresh_hz": 120, "panel_subtype": "ips_black", "panel_tech_label": "IPS Black (120Hz)", "usbc_pd_w": 90},
+    "U3824DW": {"screen_inches": 37.5, "resolution_w": 3840, "resolution_h": 1600, "resolution_label": "UW 1440p", "aspect_ratio": "21:9", "curvature": "2300R", "refresh_hz": 60, "panel_subtype": "ips_black", "panel_tech_label": "IPS Black (WQHD+)", "usbc_pd_w": 90},
+    "U4025QW": {"screen_inches": 39.7, "resolution_w": 5120, "resolution_h": 2160, "resolution_label": "5K2K+", "aspect_ratio": "21:9", "curvature": "2500R", "refresh_hz": 120, "panel_subtype": "ips_black", "panel_tech_label": "IPS Black (5K2K 120Hz)", "usbc_pd_w": 140},
+    "PA249CGV": {"screen_inches": 23.8, "resolution_w": 1920, "resolution_h": 1080, "resolution_label": "1080p", "refresh_hz": 144, "panel_subtype": "ips", "usbc_pd_w": 96},
+    "PA329CRV": {"screen_inches": 31.5, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 60, "panel_subtype": "ips", "usbc_pd_w": 96},
+    "27U731SB": {"screen_inches": 27.0, "resolution_w": 3840, "resolution_h": 2160, "resolution_label": "4K", "refresh_hz": 60, "panel_subtype": "ips", "usbc_pd_w": 65},
+    "GMX32C165Q": {"screen_inches": 31.5, "resolution_w": 2560, "resolution_h": 1440, "resolution_label": "1440p", "aspect_ratio": "16:9", "curvature": "1500R", "refresh_hz": 165, "panel_subtype": "va"},
 }
 
 
@@ -2055,15 +2182,18 @@ def _extract_canonical_code(name, url=""):
     for code, pat in CANONICAL_CODE_RULES:
         if re.search(pat, txt, re.I):
             return code
-    # Generic SKU fallback (e.g. P2725QE, S2725QS, VG27AQ, 27G50F, G27Q24, PA32UC, etc.)
-    m = re.search(
-        r"\b((?:aw|pg|xg|pa|vg|mpg|mag|meg|fo|mo|ag|cq|xl|s|u|p|m)\d{2,4}[a-z0-9]{0,5}|\d{2}[a-z]{1,3}\d{2,4}[a-z0-9]{0,3})\b",
+    # Generic SKU fallback (e.g. P2725QE, 25G3ZM, QG240Y, M27F, 221V8, LS24D300, etc.)
+    for m in re.finditer(
+        r"\b((?:aw|pg|xg|pa|vg|mpg|mag|meg|fo|mo|ag|cq|xl|qg|kg|ek|ka|cb|rl|sa|ls|se|pd|cz|go|xv|hq|gmx|gs|ed|hgmt|hmg|[supmgbvc])\d{2,4}[a-z0-9]{0,12}|"
+        r"\d{2,3}[a-z]{1,3}\d{1,4}[a-z0-9]{0,8})\b",
         txt,
         re.I,
-    )
-    if m:
+    ):
         cand = re.sub(r"[^A-Z0-9]", "", m.group(1).upper())
-        if len(cand) >= 5 and not re.match(r"^(1080P|1440P|2160P|100HZ|120HZ|144HZ|165HZ|180HZ|240HZ|280HZ|300HZ|360HZ|480HZ|500HZ|1500R|1800R|1700R|1000R)$", cand):
+        if len(cand) >= 4 and not re.match(
+            r"^(?:1080P|1440P|2160P|4320P|\d+HZ|\d+MS|\d+R|HDMI\d*|USB\d*|HDR\d*|SRGB\d*|VESA\d*|DP\d*|MP\d*|C24[A-Z]|100W|127V|220V)$",
+            cand,
+        ):
             return cand
     return ""
 
@@ -2071,10 +2201,18 @@ def _extract_canonical_code(name, url=""):
 def _clean_monitor_title(raw_name):
     txt = html.unescape(str(raw_name or "")).strip()
     txt = re.sub(r"\s+", " ", txt)
-    # Fix duplicated Alienware/Lenovo strings from Zoom catalog
+    # Fix duplicated Alienware/Lenovo strings from Zoom catalog (even with slight punctuation diffs)
     half = len(txt) // 2
     if len(txt) > 36 and txt[:half].strip().lower() == txt[half:].strip().lower():
         txt = txt[:half].strip()
+    else:
+        words = txt.split()
+        if len(words) >= 6 and len(words) % 2 == 0:
+            w_half = len(words) // 2
+            n1 = re.sub(r"[^a-z0-9]+", "", " ".join(words[:w_half]).lower())
+            n2 = re.sub(r"[^a-z0-9]+", "", " ".join(words[w_half:]).lower())
+            if len(n1) >= 16 and n1 == n2:
+                txt = " ".join(words[w_half:]).strip()
     # Fix known Zoom typo on AW2725DF ("60Hz" when it is 360Hz)
     if re.search(r"\baw2725df\b", txt, re.I) and re.search(r"\b60\s*hz\b", txt, re.I):
         txt = re.sub(r"\b60\s*hz\b", "360Hz", txt, flags=re.I)
@@ -2167,18 +2305,24 @@ def _parse_resolution_and_size(text, attrs=None):
     rw, rh, r_label, aspect = 1920, 1080, "1080p", "16:9"
     if re.search(r"\b5k2k\b|5120\s*x\s*2160|wu2k|5120x2160", combo):
         rw, rh, r_label, aspect = 5120, 2160, "5K2K+", "21:9"
-    elif re.search(r"\bdual\s*4k\b|7680\s*x\s*2160", combo):
+    elif re.search(r"\bdual\s*4k\b|\bduhd\b|7680\s*x\s*2160", combo):
         rw, rh, r_label, aspect = 7680, 2160, "5K2K+", "32:9"
+    elif re.search(r"\bsdqhd\b|2560\s*x\s*2880", combo):
+        rw, rh, r_label, aspect = 2560, 2880, "SDQHD", "16:18"
     elif re.search(r"\bdqhd\b|5120\s*x\s*1440", combo):
         rw, rh, r_label, aspect = 5120, 1440, "UW 1440p", "32:9"
-    elif re.search(r"\bwqhd\b|3440\s*x\s*1440|uwqhd", combo) or (inches >= 33.5 and "ultrawide" in combo and "1080" not in combo):
+    elif re.search(r"3440\s*x\s*1440|\buwqhd\b", combo) or (
+        re.search(r"\bwqhd\b", combo) and ("3440" in combo or "21:9" in combo or "ultrawide" in combo or inches >= 33.5)
+    ) or (
+        inches >= 33.5 and "ultrawide" in combo and "1080" not in combo and "full hd" not in combo and not re.search(r"\bfhd\b", combo)
+    ):
         rw, rh, r_label, aspect = 3440, 1440, "UW 1440p", "21:9"
     elif re.search(r"\b4k\b|\buhd\b|3840\s*x\s*2160", combo):
         rw, rh, r_label, aspect = 3840, 2160, "4K", "16:9"
-    elif re.search(r"\bqhd\b|quad\s*hd|\b2k\b|2560\s*x\s*1440", combo):
+    elif re.search(r"\bqhd\b|\bwqhd\b|quad\s*hd|\b2k\b|2560\s*x\s*1440", combo):
         rw, rh, r_label, aspect = 2560, 1440, "1440p", "16:9"
-    elif re.search(r"2560\s*x\s*1080", combo):
-        rw, rh, r_label, aspect = 2560, 1080, "1080p", "21:9"
+    elif re.search(r"2560\s*x\s*1080", combo) or (inches >= 28.0 and "ultrawide" in combo):
+        rw, rh, r_label, aspect = 2560, 1080, "UW 1080p", "21:9"
     elif re.search(r"1920\s*x\s*1080|\bfhd\b|full\s*hd", combo):
         rw, rh, r_label, aspect = 1920, 1080, "1080p", "16:9"
 
@@ -2543,6 +2687,8 @@ def enrich_monitor(raw):
     if cur:
         spec_conf = "verified_curated"
         prof = dict(cur)
+        if c_code in CURATED_ALIAS_OVERRIDES:
+            prof.update(CURATED_ALIAS_OVERRIDES[c_code])
         inches = prof.get("screen_inches", inches)
         rw = prof.get("resolution_w", rw)
         rh = prof.get("resolution_h", rh)
@@ -2559,7 +2705,27 @@ def enrich_monitor(raw):
         is_miniled = bool(prof.get("is_miniled", p_sub in ("ips_miniled", "va_miniled")))
     else:
         spec_conf = "official_estimated"
+        v_ov = dict(VERIFIED_BASIC_SPECS.get(c_code) or {})
+        if v_ov:
+            inches = v_ov.get("screen_inches", inches)
+            rw = v_ov.get("resolution_w", rw)
+            rh = v_ov.get("resolution_h", rh)
+            res_lbl = v_ov.get("resolution_label", res_lbl)
+            aspect = v_ov.get("aspect_ratio", aspect)
+            ppi = int(round(math.sqrt(rw * rw + rh * rh) / max(10.0, inches)))
+            hz = v_ov.get("refresh_hz", hz)
+            curve = v_ov.get("curvature", curve)
+            p_sub = v_ov.get("panel_subtype", p_sub)
+            is_miniled = bool(v_ov.get("is_miniled", p_sub in ("ips_miniled", "va_miniled")))
+            if p_sub in ("tandem_woled", "tandem_oled", "tandem_qd_oled", "qd_oled", "mla_woled", "woled", "oled"):
+                p_fam = "OLED"
+            else:
+                p_fam = "LCD"
         prof = _baseline_profile_for_panel(p_fam, p_sub, hz, inches, rw, rh, ppi, is_miniled, is_tandem, low, attrs)
+        if v_ov:
+            prof.update(v_ov)
+            prof["vrr_max_hz"] = hz
+            prof["lfc_support"] = hz >= 120
 
     _, default_tech_lbl = PANEL_TECH_META.get(p_sub, (p_fam, p_sub.upper()))
     panel_tech_label = prof.get("panel_tech_label") or default_tech_lbl
@@ -2601,7 +2767,8 @@ def enrich_monitor(raw):
     slug = raw.get("slug") or ""
     if not slug:
         slug_base = f"monitor-{brand}-{c_code or name[:48]}".lower()
-        slug = re.sub(r"[^a-z0-9]+", "-", slug_base).strip("-")[:72]
+        slug = re.sub(r"[^a-z0-9]+", "-", slug_base).strip("-")
+    slug = re.sub(r"^(?:monitor-)+", "monitor-", slug.lower()).strip("-")[:72].rstrip("-")
 
     return {
         "slug": slug,
@@ -2620,7 +2787,7 @@ def enrich_monitor(raw):
         "offer_url": raw.get("offer_url") or "",
         "image_url": raw.get("image_url") or "",
         "num_parcels": int(raw.get("num_parcels") or 10),
-        "total_parceled_brl": round(float(raw.get("total_parceled_brl") or price_brl), 2),
+        "total_parceled_brl": round(max(price_brl, float(raw.get("total_parceled_brl") or price_brl)), 2),
         # Panel & Quality
         "panel_family": p_fam,
         "panel_subtype": p_sub,
@@ -2733,12 +2900,19 @@ def enrich_monitor(raw):
 def _is_valid_monitor_listing(name, price_f, url=""):
     if not name or price_f < 380 or price_f > 35000:
         return False
-    low = html.unescape(name).lower()
+    low = html.unescape(name).lower().strip()
     if EXCLUDE_NON_MONITOR_RE.search(low):
         return False
     if TINY_MONITOR_RE.search(low):
         return False
+    if re.match(r"^monitor\s+[a-z0-9!\s]+,\s*led,\s*\d{2}\s*polegadas$", low):
+        return False
     url_low = (url or "").lower()
+    if re.search(r"hotel-tv|videowall|smart-monitor-tv[^\n]*-hd-", url_low):
+        return False
+    # Reject 720p HD-only monitors/TVs (while keeping HDR and Full HD / QHD / UHD / 4K / SDQHD)
+    if re.search(r"\bhd\b", low) and not re.search(r"full\s*hd|quad\s*hd|ultra\s*hd|sdqhd|\bfhd\b|\bqhd\b|\buhd\b|\bwqhd\b|\b4k\b|\b2k\b|1080|1440|2160", low):
+        return False
     if "monitor" not in low and not url_low.startswith("/monitor"):
         # Allow well-known series even if title starts with ASUS/AOC/LG/BenQ
         if not re.search(r"\b(?:aw\d{4}|u\d{4}qe|p\d{4}[qh]e|xl\d{4}|pg\d{2}|xg\d{2}|mpg\s*\d{3}|mag\s*\d{3}|mo\d{2}q|fo\d{2}u|pa\d{3}|27g[xs]|32g[xs]|39g[xs]|45g[xs])\b", low):
@@ -2910,7 +3084,7 @@ def _fetch_zoom_detail_and_history(cand):
     cand["image_url"] = img_url or cand.get("image_url") or ""
     cand["store_name"] = store_name
     cand["num_parcels"] = num_parcels
-    cand["total_parceled_brl"] = total_parc
+    cand["total_parceled_brl"] = round(max(float(cand.get("price_brl") or 0), total_parc), 2)
     cand["_raw_hist_rows"] = (ph_12m or []) + (ph_days or [])
     return cand
 
@@ -2961,14 +3135,18 @@ def _merge_monitor_candidates(zoom_hits, kabum_hits, existing_monitors=None):
         if kb_match and not cand.get("kabum_code"):
             cand["kabum_code"] = kb_match["kabum_code"]
 
-        # Clean slug
+        # Clean slug (prevent double monitor-monitor- prefix & guarantee uniqueness)
         code = cand.get("model_code") or ""
         brand_probe = _detect_brand(cand["name"], manufacturer_name=cand.get("manufacturer") or "")
         if code:
             slug_raw = f"monitor-{brand_probe}-{code}"
         else:
             slug_raw = cand.get("zoom_slug") or f"monitor-{cand['name'][:52]}"
-        cand["slug"] = re.sub(r"[^a-z0-9]+", "-", slug_raw.lower()).strip("-")[:72]
+        clean_slug = re.sub(r"[^a-z0-9]+", "-", slug_raw.lower()).strip("-")
+        clean_slug = re.sub(r"^(?:monitor-)+", "monitor-", clean_slug)
+        if not clean_slug.startswith("monitor-"):
+            clean_slug = f"monitor-{clean_slug}"
+        cand["slug"] = clean_slug[:72].rstrip("-")
         cand["_prev_history"] = prev_hist_map.get(cand["slug"]) or (prev_code_hist.get(code) if code else None) or []
         merged.append(cand)
 
@@ -3056,12 +3234,21 @@ def build_monitors_catalog(existing_monitors=None):
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         monitors = [m for m in ex.map(_worker, candidates) if m and m.get("price_brl", 0) >= 380]
 
-    # Ensure unique slugs across final output
+    # Ensure unique slugs across final output (disambiguate distinct models if truncated slug collides)
     by_slug = {}
     for m in monitors:
         sl = m["slug"]
-        if sl not in by_slug or m["price_brl"] < by_slug[sl]["price_brl"]:
+        if sl not in by_slug:
             by_slug[sl] = m
+        elif (by_slug[sl].get("model_code") or "") == (m.get("model_code") or ""):
+            if m["price_brl"] < by_slug[sl]["price_brl"]:
+                by_slug[sl] = m
+        else:
+            idx_s = 2
+            while f"{sl[:69]}-{idx_s}" in by_slug:
+                idx_s += 1
+            m["slug"] = f"{sl[:69]}-{idx_s}"
+            by_slug[m["slug"]] = m
     final_list = sorted(by_slug.values(), key=lambda x: (0 if x["is_oled"] else (1 if x["is_miniled"] else 2), -x["refresh_hz"], x["price_brl"]))
     print(f"Built {len(final_list)} monitors successfully.")
     return final_list
@@ -3107,6 +3294,7 @@ def refresh_live_monitor_prices(db):
         if old_p > 0 and new_p < old_p * 0.99:
             dropped += 1
         mon["price_brl"] = round(new_p, 2)
+        mon["total_parceled_brl"] = round(max(new_p, float(hit.get("total_parceled_brl") or mon.get("total_parceled_brl") or new_p)), 2)
         if hit.get("regular_price_brl"):
             mon["regular_price_brl"] = round(float(hit["regular_price_brl"]), 2)
         if hit.get("offer_url"):

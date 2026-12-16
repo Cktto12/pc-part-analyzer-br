@@ -1607,16 +1607,17 @@ _MONITOR_KNOWN_RE = re.compile(
     r"|aw2725df|aw2725q|aw3225qf|aw3425dw|aw2523hf|aw2525hm"
     r"|mo27q28g|mo27q2a?|mo32u|m27q\s*x?"
     r"|xg27acdms|xg27acdng|xg27aqwmg|xg27aqdmg|xg27acs|pg27aqwp|pg32ucdm|pa329cdv|pa279crv|vg34wqml5a"
-    r"|32gx850a|45gx950a|39gx950b|27gx700a|27gx704a|27gx790a|45gs95qe|34g600a|32gn600|27gs60f|24gs60f|24ms500|32ur500"
-    r"|ls27fg500|g60sf|lc34g55t|ls32cg552|ls27d300"
-    r"|mpg\s*321u?r?x|mpg\s*271qrx|mpg\s*272urx|mag\s*272qpw"
-    r"|34r83q|25g64|u2725qe|u3225qe|xl2546x|xl2566x|cq32g4e|q27g4zdr|ag276qzd2|42m2n8900"
+    r"|32gx850a|45gx950a|39gx950b|27gx700a|27gx704a|27gx790a|45gs95qe|45gr95qe|34g600a|32gn600|27gs60f|24gs60f|24ms500|32ur500|28mq780|34wp550|29wq500b|29wq600b"
+    r"|ls27fg500|g60sf|lc34g55t|ls32cg552|ls27d300|ls34c500|lu32j590|uj590|g32qc(?:\s*a)?|xv270"
+    r"|mpg\s*321u?r?x|mpg\s*271qrx|mpg\s*272urx|mag\s*272qp|mag\s*272qpw|go27q24|gz2711"
+    r"|34r83q|57r94|25g64|u2725qe|u3225qe|xl2546x|xl2566x|cq32g4e|q27g4zdr|ag276qzd2|42m2n8900|24g42he|25g4s|27m2n3200fq"
     r")\b",
     re.I,
 )
 _MONITOR_NON_MONITOR_RE = re.compile(
     r"\b("
     r"smart\s*tv|tv\s*4k|tv\s*oled|tv\s*qled|tv\s*led|televisor|roku\s*tv|google\s*tv|android\s*tv|webos\s*tv|tizen\s*tv"
+    r"|hotel\s*tv|pro\s*centric|v[ií]deo\s*wall|sinaliza[çc][ãa]o|signage|\blfd\b|standalone|lh\d{2}[a-z]{2}|q[mb]\d{2}[a-z]|\d{2}ul[35][jq]|\d{2}um7\d{2}h|ls32betbl"
     r"|suporte\s*(?:articulado|de\s*mesa|parede|para\s*monitor|p/\s*monitor)|bra[cç]o\s*articulado|f80n|elg\s*f\d+|nb\s*f\d+"
     r"|elevador\s*(?:de\s*)?monitor|base\s*elevat[oó]ria"
     r"|monitor\s*de\s*(?:[aá]udio|refer[eê]ncia|est[uú]dio|palco)|caixa\s*monitora|studio\s*monitor|edifier\s*r\d+|krk\s*rokit|yamaha\s*hs\d+"
@@ -1671,7 +1672,7 @@ def classify_monitor_deal(title_and_text, price_brl, db, region_id="br"):
             r"\b([a-z]{1,4}[-]?\d{2,4}[a-z]{0,5}\d?|\d{2}[a-z]{1,4}\d{2,4}[a-z]{0,4})\b",
             low,
         )
-        if not re.fullmatch(r"(?:\d{2,4}(?:hz|ms|w|gb|tb|mm|cm|fps|nits|bits|p)|[x]\d+|hdr\d*|usb\d*|hdmi\d*|dp\d*|1080p|1440p|2160p|360hz|240hz|180hz|165hz|144hz)", tok)
+        if not re.fullmatch(r"(?:\d{2,4}(?:hz|ms|w|gb|tb|mm|cm|fps|nits|bits|p|r|v)|[x]\d+|hdr\d*|usb\d*|hdmi\d*|dp\d*|vesa\d*|mprt|gtg|srgb|bivolt|1080p|1440p|2160p|360hz|240hz|180hz|165hz|144hz)", tok)
         and len(_norm(tok)) >= 4
     }
     monitors = (db or {}).get("monitors") or []
@@ -1700,7 +1701,7 @@ def classify_monitor_deal(title_and_text, price_brl, db, region_id="br"):
                 if mon.get("screen_inches"):
                     sz_str = str(int(round(float(mon["screen_inches"]))))
                     sz_match = bool(re.search(r"\b" + sz_str + r'(?:\s*["\u2033]|\s*pol)', low))
-                    m_post_sz = re.search(r'\b(2[1-9]|3[0-9]|4[0-9])(?:\.\d)?(?:\s*["\u2033]|\s*pol)\b', low)
+                    m_post_sz = re.search(r'\b(2[1-9]|3[0-9]|4[0-9])(?:\.\d)?(?:\s*["\u2033]|\s*pol\b)', low)
                     if m_post_sz and abs(float(m_post_sz.group(1)) - float(mon["screen_inches"])) > 2.0:
                         continue
                 if sz_match:
@@ -1730,7 +1731,7 @@ def classify_monitor_deal(title_and_text, price_brl, db, region_id="br"):
         elif re.search(r"\b(qd[\s-]?oled)\b", low):
             subtype = "qd_oled"
             family = "OLED"
-        elif re.search(r"\b(mla\+?\s*woled|32gx850a|45gx950a|27gx790a)\b", low):
+        elif re.search(r"\b(mla\+?\s*woled|32gx850a|45gx950a|27gx790a|27gx704a)\b", low):
             subtype = "mla_woled"
             family = "OLED"
         elif re.search(r"\bwoled\b", low):
