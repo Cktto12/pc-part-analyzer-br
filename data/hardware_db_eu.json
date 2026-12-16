@@ -7,7 +7,7 @@
   "source_id": "eu_live_retailers",
   "source_name": "Caseking DE, Alternate DE & dm.de (Live EUR)",
   "source": "https://www.caseking.de/en",
-  "updated_at": "2026-12-16 06:17:47",
+  "updated_at": "2026-12-16 06:27:35",
   "gpus": [
     {
       "slug": "arc-a380",
@@ -11215,15 +11215,15 @@
       "name": "Core i9 14900KF",
       "tdp_w": 125,
       "benchmark": 16088,
-      "price_brl": 442.0,
-      "regular_price_brl": 442.0,
+      "price_brl": 446.04,
+      "regular_price_brl": 446.04,
       "coupon_price_brl": null,
       "coupon": null,
       "coupon_label": null,
       "socket": "LGA1700",
       "ddr": "DDR4/DDR5",
-      "store_name": "Alternate DE",
-      "offer_url": "https://www.alternate.de/Intel/Core-i9-14900KF-Prozessor/html/product/100009800",
+      "store_name": "Caseking DE",
+      "offer_url": "https://www.caseking.de/en/intel-core-i9-14900kf-3.2-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-809.html",
       "history": [
         {
           "date": "2026-11-25",
@@ -11358,19 +11358,19 @@
           "eu_live": true
         }
       ],
-      "href": "https://www.alternate.de/Intel/Core-i9-14900KF-Prozessor/html/product/100009800",
-      "offer_title": "Intel® Core™ i9-14900KF, Prozessor",
-      "image": "https://www.alternate.de/p/200x200/0/0/Intel__Core__i9_14900KF__Prozessor@@100009800.jpg",
+      "href": "https://www.caseking.de/en/intel-core-i9-14900kf-3.2-ghz-raptor-lake-refresh-socket-1700-boxed/HPIT-809.html",
+      "offer_title": "Intel Core i9-14900KF 3.2 GHz (Raptor Lake Refresh) Socket 1700 - boxed",
+      "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwbf372e42/images/data/product/HPIT/HPIT-809/HPIT-809_04f784ab20560d66c64685ff2d123dc24237d7bf.jpg?sw=500",
       "price_stats": {
-        "target_price": 406.33,
+        "target_price": 406.48,
         "min_all_time": 440.0,
         "min_90d": 440.0,
-        "avg_30d": 441.66,
-        "avg_90d": 441.66,
+        "avg_30d": 441.83,
+        "avg_90d": 441.83,
         "median_180d": 440.0,
-        "vs_avg_90d_pct": 0.1,
-        "vs_min_90d_pct": 0.5,
-        "vs_target_brl": 35.67,
+        "vs_avg_90d_pct": 1.0,
+        "vs_min_90d_pct": 1.4,
+        "vs_target_brl": 39.56,
         "status": "normal"
       }
     },
@@ -75363,15 +75363,53 @@
   "live_promos": {
     "ok": true,
     "region_id": "eu",
-    "scanned_at": "06:17:49",
-    "last_sitewise_test_at": "2026-12-16 06:17:50",
+    "scanned_at": "06:27:38",
+    "last_sitewise_test_at": "2026-12-16 06:27:39",
     "channels_scanned": [
       "mydealz_de",
       "dealabs_fr",
       "chollometro_es"
     ],
-    "matched_count": 6,
+    "matched_count": 7,
     "matched_deals": [
+      {
+        "post_id": "dealabs_fr/3486980",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.dealabs.com/share-deal/3486980",
+        "timestamp": "2026-12-16T06:21:15+00:00",
+        "title": "Alienware Aurora R12 i7-11700F, GeForce RTX 3060 12 Go, 32 Go de RAM DDR (vendeur tiers)",
+        "head_text": "Alienware Aurora R12 i7-11700F, GeForce RTX 3060 12 Go, 32 Go de RAM DDR (vendeur tiers) 550.88 €",
+        "raw_text": "Alienware Aurora R12 i7-11700F, GeForce RTX 3060 12 Go, 32 Go de RAM DDR (vendeur tiers) - Amazon - 550.88 €",
+        "price_brl": 550.88,
+        "raw_price_brl": 550.88,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3486980",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "gpu",
+        "matched_slug": "rtx-3060-12gb",
+        "matched_name": "RTX 3060 12GB",
+        "hb_price_brl": 491.0,
+        "savings_vs_hb_brl": -59.88,
+        "item_specs": {
+          "brand": "NVIDIA",
+          "vram_gb": 12
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": false,
+        "promo_price_brl": 550.88,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "none",
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      },
       {
         "post_id": "dealabs_fr/3486624",
         "channel_id": "dealabs_fr",
@@ -75392,7 +75430,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.0,
+        "age_hours": 15.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -75431,7 +75469,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.4,
+        "age_hours": 45.6,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p",
         "matched_name": "ASUS PRIME X870-P",
@@ -75474,7 +75512,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.5,
+        "age_hours": 28.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -75513,7 +75551,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.6,
+        "age_hours": 44.8,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -75551,7 +75589,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.3,
+        "age_hours": 24.5,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -75590,7 +75628,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 16.8,
+        "age_hours": 16.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -75631,7 +75669,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.7,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -75669,7 +75707,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.5,
+        "age_hours": 47.6,
         "matched_kind": "smartphone",
         "matched_slug": null,
         "matched_name": null,
@@ -75710,7 +75748,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -75738,8 +75776,8 @@
         "savings_vs_hb_brl": 0.0,
         "requires_coupon": false,
         "promo_price_brl": 59.99,
-        "is_expired": false,
         "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+        "is_expired": false,
         "coupon_status": "none"
       },
       {
@@ -75762,7 +75800,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.3,
+        "age_hours": 0.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -75814,7 +75852,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.9,
+        "age_hours": 6.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -75842,8 +75880,8 @@
         "savings_vs_hb_brl": 0.0,
         "requires_coupon": true,
         "promo_price_brl": 74.25,
-        "is_expired": true,
         "deal_status_reason": "Oferta antiga (5.9h) sem confirmação de estoque ativo na Lidl",
+        "is_expired": true,
         "coupon_status": "unverified"
       },
       {
@@ -75866,7 +75904,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 16.3,
+        "age_hours": 16.5,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Ninja",
@@ -75918,7 +75956,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.3,
+        "age_hours": 23.4,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -75970,7 +76008,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.9,
+        "age_hours": 32.1,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -76022,7 +76060,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.9,
+        "age_hours": 38.0,
         "misc_category": "air_fryer",
         "misc_specs": {
           "brand": "Air Fryer",
@@ -76108,6 +76146,44 @@
     ],
     "recent_feed": [
       {
+        "post_id": "dealabs_fr/3486980",
+        "channel_id": "dealabs_fr",
+        "channel_name": "Dealabs FR",
+        "store_name": "Amazon BR",
+        "post_url": "https://www.dealabs.com/share-deal/3486980",
+        "timestamp": "2026-12-16T06:21:15+00:00",
+        "title": "Alienware Aurora R12 i7-11700F, GeForce RTX 3060 12 Go, 32 Go de RAM DDR (vendeur tiers)",
+        "head_text": "Alienware Aurora R12 i7-11700F, GeForce RTX 3060 12 Go, 32 Go de RAM DDR (vendeur tiers) 550.88 €",
+        "raw_text": "Alienware Aurora R12 i7-11700F, GeForce RTX 3060 12 Go, 32 Go de RAM DDR (vendeur tiers) - Amazon - 550.88 €",
+        "price_brl": 550.88,
+        "raw_price_brl": 550.88,
+        "discount_applied": 0.0,
+        "coupon_code": null,
+        "coupon_info": null,
+        "buy_url": "https://www.dealabs.com/share-deal/3486980",
+        "coupon_url": null,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "region_id": "eu",
+        "age_hours": 0.1,
+        "matched_kind": "gpu",
+        "matched_slug": "rtx-3060-12gb",
+        "matched_name": "RTX 3060 12GB",
+        "hb_price_brl": 491.0,
+        "savings_vs_hb_brl": -59.88,
+        "item_specs": {
+          "brand": "NVIDIA",
+          "vram_gb": 12
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": false,
+        "promo_price_brl": 550.88,
+        "is_expired": false,
+        "is_coupon_expired": false,
+        "coupon_status": "none",
+        "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+      },
+      {
         "post_id": "dealabs_fr/3486977",
         "channel_id": "dealabs_fr",
         "channel_name": "Dealabs FR",
@@ -76127,11 +76203,11 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.1,
+        "age_hours": 0.2,
         "requires_coupon": false,
         "promo_price_brl": 59.99,
-        "is_expired": false,
         "deal_status_reason": "Estoque/preço na Carrefour não pôde ser confirmado automaticamente",
+        "is_expired": false,
         "coupon_status": "none"
       },
       {
@@ -76154,7 +76230,7 @@
         "deal_status": "untested",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 0.3,
+        "age_hours": 0.5,
         "requires_coupon": true,
         "promo_price_brl": 141.09,
         "deal_status_reason": "Estoque/preço na SharkNinja não pôde ser confirmado automaticamente",
@@ -76181,11 +76257,11 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 5.9,
+        "age_hours": 6.0,
         "requires_coupon": true,
         "promo_price_brl": 74.25,
-        "is_expired": true,
         "deal_status_reason": "Oferta antiga (5.9h) sem confirmação de estoque ativo na Lidl",
+        "is_expired": true,
         "coupon_status": "unverified"
       },
       {
@@ -76208,7 +76284,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 15.0,
+        "age_hours": 15.2,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-9800x3d",
         "matched_name": "Ryzen 7 9800X3D",
@@ -76247,7 +76323,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 16.3,
+        "age_hours": 16.5,
         "requires_coupon": false,
         "promo_price_brl": 19.99,
         "is_expired": false
@@ -76272,7 +76348,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 16.3,
+        "age_hours": 16.5,
         "requires_coupon": true,
         "promo_price_brl": 140.79,
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na SharkNinja",
@@ -76299,7 +76375,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 16.8,
+        "age_hours": 16.9,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3050-6gb",
         "matched_name": "RTX 3050 6GB",
@@ -76337,7 +76413,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.0,
+        "age_hours": 17.1,
         "requires_coupon": false,
         "promo_price_brl": 2506.65,
         "is_expired": false
@@ -76362,7 +76438,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.1,
+        "age_hours": 17.3,
         "requires_coupon": false,
         "promo_price_brl": 778.91,
         "is_expired": false
@@ -76387,7 +76463,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 17.6,
+        "age_hours": 17.8,
         "requires_coupon": false,
         "promo_price_brl": 238.89,
         "is_expired": false
@@ -76412,7 +76488,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 19.2,
+        "age_hours": 19.4,
         "requires_coupon": true,
         "promo_price_brl": 84.84,
         "is_expired": false
@@ -76437,7 +76513,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.0,
+        "age_hours": 20.1,
         "requires_coupon": false,
         "promo_price_brl": 28.99,
         "is_expired": false
@@ -76462,7 +76538,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 20.4,
+        "age_hours": 20.6,
         "requires_coupon": true,
         "promo_price_brl": 297.71,
         "is_expired": false
@@ -76487,7 +76563,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 23.3,
+        "age_hours": 23.4,
         "requires_coupon": false,
         "promo_price_brl": 94.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR",
@@ -76514,7 +76590,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 24.3,
+        "age_hours": 24.5,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-5600",
         "matched_name": "Ryzen 5 5600",
@@ -76553,7 +76629,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 28.5,
+        "age_hours": 28.6,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-5-9600x",
         "matched_name": "Ryzen 5 9600X",
@@ -76592,7 +76668,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 31.9,
+        "age_hours": 32.1,
         "requires_coupon": true,
         "promo_price_brl": 169.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Boulanger",
@@ -76619,7 +76695,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.5,
+        "age_hours": 37.7,
         "requires_coupon": false,
         "promo_price_brl": 799.0,
         "deal_status_reason": "Oferta antiga (4.1h) sem confirmação de estoque ativo na Boulanger",
@@ -76646,7 +76722,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 37.9,
+        "age_hours": 38.0,
         "requires_coupon": false,
         "promo_price_brl": 39.99,
         "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -76673,7 +76749,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 39.7,
+        "age_hours": 39.9,
         "requires_coupon": true,
         "promo_price_brl": 12.8,
         "is_expired": false
@@ -76698,7 +76774,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 41.2,
+        "age_hours": 41.3,
         "requires_coupon": false,
         "promo_price_brl": 696.0,
         "is_expired": false
@@ -76723,7 +76799,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 44.6,
+        "age_hours": 44.8,
         "matched_kind": "gpu",
         "matched_slug": "rtx-3060-12gb",
         "matched_name": "RTX 3060 12GB",
@@ -76761,7 +76837,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 45.4,
+        "age_hours": 45.6,
         "matched_kind": "mobo",
         "matched_slug": "asus-prime-x870-p",
         "matched_name": "ASUS PRIME X870-P",
@@ -76804,7 +76880,7 @@
         "deal_status": "active",
         "stock_verified": true,
         "region_id": "eu",
-        "age_hours": 47.1,
+        "age_hours": 47.3,
         "requires_coupon": false,
         "promo_price_brl": 785.99,
         "is_expired": false
@@ -76829,7 +76905,7 @@
         "deal_status": "expired",
         "stock_verified": false,
         "region_id": "eu",
-        "age_hours": 47.5,
+        "age_hours": 47.6,
         "requires_coupon": true,
         "promo_price_brl": 266.0,
         "deal_status_reason": "Oferta antiga (10.4h) sem confirmação de estoque ativo na Lenovo",
@@ -83840,9 +83916,33 @@
           "final_url": "https://www.dealabs.com/bons-plans/friteuse-a-air-chaud-airfryer-nutribullet-8-l-double-bac-nba081b-3486977",
           "tested_ts": 1797401870.6255424,
           "updated_at": "2026-12-16 06:17:50"
+        },
+        "dealabs_fr/3486980": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.dealabs.com/bons-plans/alienware-aurora-r12-i7-11700f-geforce-rtx-3060-12-go-32-go-de-ram-ddr-vendeur-tiers-3486980",
+          "tested_ts": 1797402459.3729935,
+          "updated_at": "2026-12-16 06:27:39"
+        },
+        "https://www.dealabs.com/share-deal/3486980": {
+          "status": "untested",
+          "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "none",
+          "store_name": "Amazon BR",
+          "final_url": "https://www.dealabs.com/bons-plans/alienware-aurora-r12-i7-11700f-geforce-rtx-3060-12-go-32-go-de-ram-ddr-vendeur-tiers-3486980",
+          "tested_ts": 1797402459.3729935,
+          "updated_at": "2026-12-16 06:27:39"
         }
       },
-      "updated_at": "2026-12-16 06:17:50",
+      "updated_at": "2026-12-16 06:27:39",
       "group_coupons": {
         "5AM3AD": {
           "store_key": null,
@@ -84078,11 +84178,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 248,
+          "seen_count": 249,
           "first_seen_ts": 1797258989.0,
           "last_seen_ts": 1797258989.0,
           "sample_info": "Code: FIDUTRUST56",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "CB-CODE VERWENDEN": {
           "store_key": null,
@@ -84090,11 +84190,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 233,
+          "seen_count": 234,
           "first_seen_ts": 1797230944.0,
           "last_seen_ts": 1797230944.0,
           "sample_info": "Code: CB-Code verwenden",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "FLASH20": {
           "store_key": null,
@@ -84102,11 +84202,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 201,
+          "seen_count": 202,
           "first_seen_ts": 1797286899.0,
           "last_seen_ts": 1797286899.0,
           "sample_info": "Code: FLASH20",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "IFPOMHIX": {
           "store_key": null,
@@ -84114,11 +84214,11 @@
           "channels": [
             "mydealz_de"
           ],
-          "seen_count": 178,
+          "seen_count": 179,
           "first_seen_ts": 1797299337.0,
           "last_seen_ts": 1797299337.0,
           "sample_info": "Code: IFPOMHIX",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "SNFR13": {
           "store_key": null,
@@ -84126,11 +84226,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 149,
+          "seen_count": 150,
           "first_seen_ts": 1797314312.0,
           "last_seen_ts": 1797314312.0,
           "sample_info": "Code: SNFR13",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "SNFR29": {
           "store_key": null,
@@ -84138,11 +84238,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 125,
+          "seen_count": 126,
           "first_seen_ts": 1797328475.0,
           "last_seen_ts": 1797328475.0,
           "sample_info": "Code: SNFR29",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "SNFR07": {
           "store_key": null,
@@ -84150,11 +84250,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 118,
+          "seen_count": 119,
           "first_seen_ts": 1797332671.0,
           "last_seen_ts": 1797332671.0,
           "sample_info": "Code: SNFR07",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "DSSN8": {
           "store_key": null,
@@ -84162,11 +84262,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 102,
+          "seen_count": 104,
           "first_seen_ts": 1797343037.0,
           "last_seen_ts": 1797400830.0,
           "sample_info": "Code: DSSN8",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "SNFR39": {
           "store_key": null,
@@ -84174,11 +84274,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 92,
+          "seen_count": 93,
           "first_seen_ts": 1797347784.0,
           "last_seen_ts": 1797347784.0,
           "sample_info": "Code: SNFR39",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         },
         "FINAL26": {
           "store_key": null,
@@ -84198,11 +84298,11 @@
           "channels": [
             "dealabs_fr"
           ],
-          "seen_count": 1,
+          "seen_count": 2,
           "first_seen_ts": 1797380782.0,
           "last_seen_ts": 1797380782.0,
           "sample_info": "Code: IDEESCADEAUX",
-          "updated_at": "2026-12-16 06:17:49"
+          "updated_at": "2026-12-16 06:27:38"
         }
       }
     }
