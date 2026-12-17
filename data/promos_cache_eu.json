@@ -1,15 +1,53 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "14:43:21",
-  "last_sitewise_test_at": "2026-12-17 14:43:21",
+  "scanned_at": "14:53:52",
+  "last_sitewise_test_at": "2026-12-17 14:53:53",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 2,
+  "matched_count": 3,
   "matched_deals": [
+    {
+      "post_id": "dealabs_fr/3488104",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3488104",
+      "timestamp": "2026-12-17T14:50:26+00:00",
+      "title": "Ordinateur portable Alienware 18 Area-51 - Intel Ultra 9 275HX, RTX 5080 GDDR7, 18\" 2,5K QHD+ 300Hz (vendeur Tiers)",
+      "head_text": "Ordinateur portable Alienware 18 Area-51 - Intel Ultra 9 275HX, RTX 5080 GDDR7, 18\" 2,5K QHD+ 300Hz (vendeur Tiers) 1,735.14 €",
+      "raw_text": "Ordinateur portable Alienware 18 Area-51 - Intel Ultra 9 275HX, RTX 5080 GDDR7, 18\" 2,5K QHD+ 300Hz (vendeur Tiers) - Amazon - 1,735.14 €",
+      "price_brl": 1735.14,
+      "raw_price_brl": 1735.14,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3488104",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-5080",
+      "matched_name": "RTX 5080",
+      "hb_price_brl": 1990.0,
+      "savings_vs_hb_brl": 254.86,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 1735.14,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "dealabs_fr/3486624",
       "channel_id": "dealabs_fr",
@@ -30,7 +68,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.4,
+      "age_hours": 47.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -69,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.0,
+      "age_hours": 22.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
@@ -111,7 +149,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.6,
+      "age_hours": 9.8,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -149,7 +187,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.2,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -191,7 +229,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.1,
+      "age_hours": 24.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -243,7 +281,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.7,
+      "age_hours": 32.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -295,7 +333,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.3,
+      "age_hours": 38.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -381,6 +419,44 @@
   ],
   "recent_feed": [
     {
+      "post_id": "dealabs_fr/3488104",
+      "channel_id": "dealabs_fr",
+      "channel_name": "Dealabs FR",
+      "store_name": "Amazon BR",
+      "post_url": "https://www.dealabs.com/share-deal/3488104",
+      "timestamp": "2026-12-17T14:50:26+00:00",
+      "title": "Ordinateur portable Alienware 18 Area-51 - Intel Ultra 9 275HX, RTX 5080 GDDR7, 18\" 2,5K QHD+ 300Hz (vendeur Tiers)",
+      "head_text": "Ordinateur portable Alienware 18 Area-51 - Intel Ultra 9 275HX, RTX 5080 GDDR7, 18\" 2,5K QHD+ 300Hz (vendeur Tiers) 1,735.14 €",
+      "raw_text": "Ordinateur portable Alienware 18 Area-51 - Intel Ultra 9 275HX, RTX 5080 GDDR7, 18\" 2,5K QHD+ 300Hz (vendeur Tiers) - Amazon - 1,735.14 €",
+      "price_brl": 1735.14,
+      "raw_price_brl": 1735.14,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.dealabs.com/share-deal/3488104",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "matched_kind": "gpu",
+      "matched_slug": "rtx-5080",
+      "matched_name": "RTX 5080",
+      "hb_price_brl": 1990.0,
+      "savings_vs_hb_brl": 254.86,
+      "item_specs": {
+        "brand": "NVIDIA",
+        "vram_gb": 16
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 1735.14,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "dealabs_fr/3487994",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -400,7 +476,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 3.0,
+      "age_hours": 3.2,
       "requires_coupon": true,
       "promo_price_brl": 107.85,
       "is_expired": false
@@ -425,7 +501,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.2,
+      "age_hours": 7.4,
       "requires_coupon": true,
       "promo_price_brl": 279.0,
       "is_expired": false
@@ -450,7 +526,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.2,
+      "age_hours": 7.4,
       "requires_coupon": false,
       "promo_price_brl": 228.0,
       "is_expired": false
@@ -475,7 +551,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.8,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "is_expired": false
@@ -500,7 +576,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 8.6,
+      "age_hours": 8.8,
       "requires_coupon": true,
       "promo_price_brl": 249.0,
       "is_expired": false
@@ -525,7 +601,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 9.6,
+      "age_hours": 9.8,
       "requires_coupon": false,
       "promo_price_brl": 1199.15,
       "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo na Samsung",
@@ -552,7 +628,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.0,
+      "age_hours": 22.2,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
@@ -591,7 +667,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 24.1,
+      "age_hours": 24.3,
       "requires_coupon": false,
       "promo_price_brl": 89.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -618,7 +694,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 29.7,
+      "age_hours": 29.9,
       "requires_coupon": false,
       "promo_price_brl": 59.9,
       "is_expired": false
@@ -643,7 +719,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.2,
       "requires_coupon": false,
       "promo_price_brl": 708.75,
       "deal_status_reason": "Oferta antiga (13.4h) sem confirmação de estoque ativo na Berlet",
@@ -670,7 +746,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 31.2,
+      "age_hours": 31.4,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "is_expired": false
@@ -695,7 +771,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 32.7,
+      "age_hours": 32.9,
       "requires_coupon": true,
       "promo_price_brl": 141.09,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na SharkNinja",
@@ -722,7 +798,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 38.3,
+      "age_hours": 38.5,
       "requires_coupon": true,
       "promo_price_brl": 74.25,
       "deal_status_reason": "Oferta antiga (5.9h) sem confirmação de estoque ativo na Lidl",
@@ -749,7 +825,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.4,
+      "age_hours": 47.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
@@ -7928,9 +8004,33 @@
         "final_url": "https://www.dealabs.com/bons-plans/corner-boursorama-paypal-odr-samsung-galaxy-z-fold8-3487743",
         "tested_ts": 1797503051.0369582,
         "updated_at": "2026-12-17 10:24:11"
+      },
+      "dealabs_fr/3488104": {
+        "status": "untested",
+        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104",
+        "tested_ts": 1797519233.4206426,
+        "updated_at": "2026-12-17 14:53:53"
+      },
+      "https://www.dealabs.com/share-deal/3488104": {
+        "status": "untested",
+        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Amazon BR",
+        "final_url": "https://www.dealabs.com/bons-plans/ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104",
+        "tested_ts": 1797519233.4206426,
+        "updated_at": "2026-12-17 14:53:53"
       }
     },
-    "updated_at": "2026-12-17 14:43:21",
+    "updated_at": "2026-12-17 14:53:53",
     "group_coupons": {
       "5AM3AD": {
         "store_key": null,
@@ -8154,11 +8254,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 302,
+        "seen_count": 303,
         "first_seen_ts": 1797314312.0,
         "last_seen_ts": 1797507719.0,
         "sample_info": "Code: SNFR13",
-        "updated_at": "2026-12-17 14:43:21"
+        "updated_at": "2026-12-17 14:53:52"
       },
       "SNFR29": {
         "store_key": null,
@@ -8190,11 +8290,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 481,
+        "seen_count": 482,
         "first_seen_ts": 1797343037.0,
         "last_seen_ts": 1797400830.0,
         "sample_info": "Code: DSSN8",
-        "updated_at": "2026-12-17 14:43:21"
+        "updated_at": "2026-12-17 14:53:52"
       },
       "SNFR39": {
         "store_key": null,
@@ -8202,11 +8302,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 284,
+        "seen_count": 285,
         "first_seen_ts": 1797347784.0,
         "last_seen_ts": 1797347784.0,
         "sample_info": "Code: SNFR39",
-        "updated_at": "2026-12-17 14:43:21"
+        "updated_at": "2026-12-17 14:53:52"
       },
       "FINAL26": {
         "store_key": null,
@@ -8226,11 +8326,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 193,
+        "seen_count": 194,
         "first_seen_ts": 1797380782.0,
         "last_seen_ts": 1797380782.0,
         "sample_info": "Code: IDEESCADEAUX",
-        "updated_at": "2026-12-17 14:43:21"
+        "updated_at": "2026-12-17 14:53:52"
       },
       "NOEL100": {
         "store_key": null,
@@ -8250,11 +8350,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 50,
+        "seen_count": 51,
         "first_seen_ts": 1797487675.0,
         "last_seen_ts": 1797487675.0,
         "sample_info": "Code: BPKW48HP830G7",
-        "updated_at": "2026-12-17 14:43:21"
+        "updated_at": "2026-12-17 14:53:52"
       },
       "BPKW51DL5520": {
         "store_key": null,
@@ -8262,11 +8362,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 43,
+        "seen_count": 44,
         "first_seen_ts": 1797492542.0,
         "last_seen_ts": 1797492542.0,
         "sample_info": "Code: BPKW51DL5520",
-        "updated_at": "2026-12-17 14:43:21"
+        "updated_at": "2026-12-17 14:53:52"
       },
       "SNDR13": {
         "store_key": null,
