@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "18:12:35",
-  "last_sitewise_test_at": "2026-12-17 18:12:37",
+  "scanned_at": "18:22:01",
+  "last_sitewise_test_at": "2026-12-17 18:22:01",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
@@ -30,7 +30,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.9,
+      "age_hours": 1.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -68,12 +68,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.5,
+      "age_hours": 25.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 169.9,
-      "savings_vs_hb_brl": 20.9,
+      "hb_price_brl": 264.0,
+      "savings_vs_hb_brl": 115.0,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -110,7 +110,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.0,
+      "age_hours": 6.2,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s25-128gb",
       "matched_name": "Samsung Galaxy S25 128GB",
@@ -148,7 +148,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.1,
+      "age_hours": 13.2,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -186,7 +186,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 33.5,
+      "age_hours": 33.6,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -224,7 +224,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 33.5,
+      "age_hours": 33.7,
       "matched_kind": "smartphone",
       "matched_slug": "apple-iphone-18-pro-512gb",
       "matched_name": "Apple iPhone 18 Pro 512GB",
@@ -266,7 +266,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 27.6,
+      "age_hours": 27.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -318,7 +318,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.2,
+      "age_hours": 36.4,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -370,7 +370,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.8,
+      "age_hours": 41.9,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -456,6 +456,31 @@
   ],
   "recent_feed": [
     {
+      "post_id": "chollometro_es/2121136",
+      "channel_id": "chollometro_es",
+      "channel_name": "Chollometro ES",
+      "store_name": "Leroy Merlin",
+      "post_url": "https://www.chollometro.com/share-deal/2121136",
+      "timestamp": "2026-12-17T18:17:09+00:00",
+      "title": "Espejo de baño rectangular con luz LED Quadro 100x80 cm con antivaho, táctil, sensor color cromo. Dos medidas más",
+      "head_text": "Espejo de baño rectangular con luz LED Quadro 100x80 cm con antivaho, táctil, sensor color cromo. Dos medidas más 141.37 €",
+      "raw_text": "Espejo de baño rectangular con luz LED Quadro 100x80 cm con antivaho, táctil, sensor color cromo. Dos medidas más - Leroy Merlin - 141.37 €",
+      "price_brl": 141.37,
+      "raw_price_brl": 141.37,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.chollometro.com/share-deal/2121136",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 0.1,
+      "requires_coupon": false,
+      "promo_price_brl": 141.37,
+      "is_expired": false
+    },
+    {
       "post_id": "dealabs_fr/3488187",
       "channel_id": "dealabs_fr",
       "channel_name": "Dealabs FR",
@@ -475,7 +500,7 @@
       "deal_status": "untested",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 0.9,
+      "age_hours": 1.1,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -513,34 +538,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.5,
+      "age_hours": 2.7,
       "requires_coupon": false,
       "promo_price_brl": 1559.97,
-      "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2897224",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Minisforum EU",
-      "post_url": "https://www.mydealz.de/share-deal/2897224",
-      "timestamp": "2026-12-17T15:35:20+00:00",
-      "title": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€",
-      "head_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ 639.00 €",
-      "raw_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ - Minisforum EU - 639.00 €",
-      "price_brl": 639.0,
-      "raw_price_brl": 709.0,
-      "discount_applied": 70.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2897224",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 2.6,
-      "requires_coupon": false,
-      "promo_price_brl": 639.0,
       "is_expired": false
     },
     {
@@ -563,9 +563,34 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 2.6,
+      "age_hours": 2.7,
       "requires_coupon": true,
       "promo_price_brl": 413.99,
+      "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2897224",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Minisforum EU",
+      "post_url": "https://www.mydealz.de/share-deal/2897224",
+      "timestamp": "2026-12-17T15:35:20+00:00",
+      "title": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€",
+      "head_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ 639.00 €",
+      "raw_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ - Minisforum EU - 639.00 €",
+      "price_brl": 639.0,
+      "raw_price_brl": 709.0,
+      "discount_applied": 70.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2897224",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 2.8,
+      "requires_coupon": false,
+      "promo_price_brl": 639.0,
       "is_expired": false
     },
     {
@@ -588,7 +613,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 6.0,
+      "age_hours": 6.2,
       "requires_coupon": false,
       "promo_price_brl": 399.0,
       "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -615,7 +640,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.5,
+      "age_hours": 6.7,
       "requires_coupon": true,
       "promo_price_brl": 101.33,
       "is_expired": false
@@ -640,7 +665,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 10.7,
+      "age_hours": 10.9,
       "requires_coupon": true,
       "promo_price_brl": 279.0,
       "is_expired": false
@@ -665,7 +690,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 10.7,
+      "age_hours": 10.9,
       "requires_coupon": false,
       "promo_price_brl": 228.0,
       "is_expired": false
@@ -690,7 +715,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 12.1,
+      "age_hours": 12.2,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "is_expired": false
@@ -715,7 +740,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 12.1,
+      "age_hours": 12.2,
       "requires_coupon": true,
       "promo_price_brl": 249.0,
       "is_expired": false
@@ -740,7 +765,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 13.1,
+      "age_hours": 13.2,
       "requires_coupon": false,
       "promo_price_brl": 1199.15,
       "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo na Samsung",
@@ -767,12 +792,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 25.5,
+      "age_hours": 25.6,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 169.9,
-      "savings_vs_hb_brl": 20.9,
+      "hb_price_brl": 264.0,
+      "savings_vs_hb_brl": 115.0,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -806,7 +831,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 27.6,
+      "age_hours": 27.8,
       "requires_coupon": false,
       "promo_price_brl": 89.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -833,7 +858,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 33.2,
+      "age_hours": 33.4,
       "requires_coupon": false,
       "promo_price_brl": 59.9,
       "is_expired": false
@@ -858,7 +883,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 33.5,
+      "age_hours": 33.6,
       "requires_coupon": false,
       "promo_price_brl": 708.75,
       "deal_status_reason": "Oferta antiga (13.4h) sem confirmação de estoque ativo na Berlet",
@@ -885,7 +910,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 33.5,
+      "age_hours": 33.7,
       "requires_coupon": false,
       "promo_price_brl": 1168.76,
       "deal_status_reason": "Oferta antiga (30.9h) sem confirmação de estoque ativo na EURONICS",
@@ -912,7 +937,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.7,
+      "age_hours": 34.8,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "is_expired": false
@@ -937,7 +962,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 36.2,
+      "age_hours": 36.4,
       "requires_coupon": true,
       "promo_price_brl": 141.09,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na SharkNinja",
@@ -964,7 +989,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.8,
+      "age_hours": 41.9,
       "requires_coupon": true,
       "promo_price_brl": 74.25,
       "deal_status_reason": "Oferta antiga (5.9h) sem confirmação de estoque ativo na Lidl",
@@ -8229,7 +8254,7 @@
         "updated_at": "2026-12-17 17:41:38"
       }
     },
-    "updated_at": "2026-12-17 18:12:37",
+    "updated_at": "2026-12-17 18:22:01",
     "group_coupons": {
       "5AM3AD": {
         "store_key": null,
@@ -8273,11 +8298,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 321,
+        "seen_count": 322,
         "first_seen_ts": 1796978284.0,
         "last_seen_ts": 1797521958.0,
         "sample_info": "Code: PAYPAL150",
-        "updated_at": "2026-12-17 18:12:35"
+        "updated_at": "2026-12-17 18:22:01"
       },
       "NOELADH11": {
         "store_key": null,
@@ -8453,11 +8478,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 323,
+        "seen_count": 324,
         "first_seen_ts": 1797314312.0,
         "last_seen_ts": 1797507719.0,
         "sample_info": "Code: SNFR13",
-        "updated_at": "2026-12-17 18:12:35"
+        "updated_at": "2026-12-17 18:22:01"
       },
       "SNFR29": {
         "store_key": null,
@@ -8489,11 +8514,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 502,
+        "seen_count": 503,
         "first_seen_ts": 1797343037.0,
         "last_seen_ts": 1797400830.0,
         "sample_info": "Code: DSSN8",
-        "updated_at": "2026-12-17 18:12:35"
+        "updated_at": "2026-12-17 18:22:01"
       },
       "SNFR39": {
         "store_key": null,
@@ -8525,11 +8550,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 214,
+        "seen_count": 215,
         "first_seen_ts": 1797380782.0,
         "last_seen_ts": 1797380782.0,
         "sample_info": "Code: IDEESCADEAUX",
-        "updated_at": "2026-12-17 18:12:35"
+        "updated_at": "2026-12-17 18:22:01"
       },
       "NOEL100": {
         "store_key": null,
@@ -8549,11 +8574,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 71,
+        "seen_count": 72,
         "first_seen_ts": 1797487675.0,
         "last_seen_ts": 1797487675.0,
         "sample_info": "Code: BPKW48HP830G7",
-        "updated_at": "2026-12-17 18:12:35"
+        "updated_at": "2026-12-17 18:22:01"
       },
       "BPKW51DL5520": {
         "store_key": null,
@@ -8561,11 +8586,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 64,
+        "seen_count": 65,
         "first_seen_ts": 1797492542.0,
         "last_seen_ts": 1797492542.0,
         "sample_info": "Code: BPKW51DL5520",
-        "updated_at": "2026-12-17 18:12:35"
+        "updated_at": "2026-12-17 18:22:01"
       },
       "SNDR13": {
         "store_key": null,
@@ -8585,11 +8610,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 6,
+        "seen_count": 7,
         "first_seen_ts": 1797527773.0,
         "last_seen_ts": 1797527773.0,
         "sample_info": "Code: GINGERBREAD",
-        "updated_at": "2026-12-17 18:12:35"
+        "updated_at": "2026-12-17 18:22:01"
       }
     }
   }
