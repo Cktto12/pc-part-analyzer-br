@@ -1,14 +1,14 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "13:32:30",
-  "last_sitewise_test_at": "2026-12-17 13:32:30",
+  "scanned_at": "13:43:24",
+  "last_sitewise_test_at": "2026-12-17 13:43:24",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 3,
+  "matched_count": 2,
   "matched_deals": [
     {
       "post_id": "dealabs_fr/3486624",
@@ -30,12 +30,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.3,
+      "age_hours": 46.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 439.0,
-      "savings_vs_hb_brl": 115.02,
+      "hb_price_brl": 389.0,
+      "savings_vs_hb_brl": 65.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -69,12 +69,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.8,
+      "age_hours": 21.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 264.0,
-      "savings_vs_hb_brl": 115.0,
+      "hb_price_brl": 169.9,
+      "savings_vs_hb_brl": 20.9,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -87,44 +87,6 @@
       "is_coupon_expired": false,
       "coupon_status": "unverified",
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Amazon BR"
-    },
-    {
-      "post_id": "chollometro_es/2117932",
-      "channel_id": "chollometro_es",
-      "channel_name": "Chollometro ES",
-      "store_name": "PcComponentes",
-      "post_url": "https://www.chollometro.com/share-deal/2117932",
-      "timestamp": "2026-12-15T13:32:05+00:00",
-      "title": "Zotac Gaming GeForce RTX 3050 TWIN EDGE OC 6GB GDDR6",
-      "head_text": "Zotac Gaming GeForce RTX 3050 TWIN EDGE OC 6GB GDDR6 289.99 €",
-      "raw_text": "Zotac Gaming GeForce RTX 3050 TWIN EDGE OC 6GB GDDR6 - PcComponentes - 289.99 €",
-      "price_brl": 289.99,
-      "raw_price_brl": 339.0,
-      "discount_applied": 49.01,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.chollometro.com/share-deal/2117932",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "matched_kind": "gpu",
-      "matched_slug": "rtx-3050-6gb",
-      "matched_name": "RTX 3050 6GB",
-      "hb_price_brl": 308.0,
-      "savings_vs_hb_brl": 18.01,
-      "item_specs": {
-        "brand": "NVIDIA",
-        "vram_gb": 6
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 289.99,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes"
     }
   ],
   "best_by_slug": {},
@@ -149,7 +111,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.4,
+      "age_hours": 8.6,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -187,7 +149,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.8,
+      "age_hours": 29.0,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -229,7 +191,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.9,
+      "age_hours": 23.1,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -281,7 +243,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.5,
+      "age_hours": 31.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -333,7 +295,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.1,
+      "age_hours": 37.3,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -385,7 +347,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.6,
+      "age_hours": 47.8,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Ninja",
@@ -490,34 +452,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 1.8,
+      "age_hours": 2.0,
       "requires_coupon": true,
       "promo_price_brl": 107.85,
-      "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2896930",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "EU Shop",
-      "post_url": "https://www.mydealz.de/share-deal/2896930",
-      "timestamp": "2026-12-17T07:30:13+00:00",
-      "title": "Fujitsu Lifebook E5412 i5-1235U 16 GB RAM 256 GB SSD 14″ Full HD Windows 11 Pro (Refurbished)",
-      "head_text": "Fujitsu Lifebook E5412 i5-1235U 16 GB RAM 256 GB SSD 14″ Full HD Windows 11 Pro (Refurbished) 228.00 €",
-      "raw_text": "Fujitsu Lifebook E5412 i5-1235U 16 GB RAM 256 GB SSD 14″ Full HD Windows 11 Pro (Refurbished) - EU Shop - 228.00 €",
-      "price_brl": 228.0,
-      "raw_price_brl": 228.0,
-      "discount_applied": 0.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2896930",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 6.0,
-      "requires_coupon": false,
-      "promo_price_brl": 228.0,
       "is_expired": false
     },
     {
@@ -540,9 +477,34 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 6.1,
+      "age_hours": 6.2,
       "requires_coupon": true,
       "promo_price_brl": 279.0,
+      "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2896930",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "EU Shop",
+      "post_url": "https://www.mydealz.de/share-deal/2896930",
+      "timestamp": "2026-12-17T07:30:13+00:00",
+      "title": "Fujitsu Lifebook E5412 i5-1235U 16 GB RAM 256 GB SSD 14″ Full HD Windows 11 Pro (Refurbished)",
+      "head_text": "Fujitsu Lifebook E5412 i5-1235U 16 GB RAM 256 GB SSD 14″ Full HD Windows 11 Pro (Refurbished) 228.00 €",
+      "raw_text": "Fujitsu Lifebook E5412 i5-1235U 16 GB RAM 256 GB SSD 14″ Full HD Windows 11 Pro (Refurbished) - EU Shop - 228.00 €",
+      "price_brl": 228.0,
+      "raw_price_brl": 228.0,
+      "discount_applied": 0.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2896930",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 6.2,
+      "requires_coupon": false,
+      "promo_price_brl": 228.0,
       "is_expired": false
     },
     {
@@ -565,7 +527,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.4,
+      "age_hours": 7.6,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "is_expired": false
@@ -590,7 +552,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.4,
+      "age_hours": 7.6,
       "requires_coupon": true,
       "promo_price_brl": 249.0,
       "is_expired": false
@@ -615,7 +577,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 8.4,
+      "age_hours": 8.6,
       "requires_coupon": false,
       "promo_price_brl": 1199.15,
       "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo na Samsung",
@@ -642,12 +604,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 20.8,
+      "age_hours": 21.0,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-5-9600x",
       "matched_name": "Ryzen 5 9600X",
-      "hb_price_brl": 264.0,
-      "savings_vs_hb_brl": 115.0,
+      "hb_price_brl": 169.9,
+      "savings_vs_hb_brl": 20.9,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -681,7 +643,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 22.9,
+      "age_hours": 23.1,
       "requires_coupon": false,
       "promo_price_brl": 89.99,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na Conforama",
@@ -708,7 +670,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 28.5,
+      "age_hours": 28.7,
       "requires_coupon": false,
       "promo_price_brl": 59.9,
       "is_expired": false
@@ -733,7 +695,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 28.8,
+      "age_hours": 29.0,
       "requires_coupon": false,
       "promo_price_brl": 708.75,
       "deal_status_reason": "Oferta antiga (13.4h) sem confirmação de estoque ativo na Berlet",
@@ -760,7 +722,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.0,
+      "age_hours": 30.2,
       "requires_coupon": false,
       "promo_price_brl": 59.99,
       "is_expired": false
@@ -785,7 +747,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 31.5,
+      "age_hours": 31.7,
       "requires_coupon": true,
       "promo_price_brl": 141.09,
       "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na SharkNinja",
@@ -812,7 +774,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 37.1,
+      "age_hours": 37.3,
       "requires_coupon": true,
       "promo_price_brl": 74.25,
       "deal_status_reason": "Oferta antiga (5.9h) sem confirmação de estoque ativo na Lidl",
@@ -839,12 +801,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 46.3,
+      "age_hours": 46.5,
       "matched_kind": "cpu",
       "matched_slug": "ryzen-7-9800x3d",
       "matched_name": "Ryzen 7 9800X3D",
-      "hb_price_brl": 439.0,
-      "savings_vs_hb_brl": 115.02,
+      "hb_price_brl": 389.0,
+      "savings_vs_hb_brl": 65.02,
       "item_specs": {
         "brand": "AMD",
         "socket": "AM5",
@@ -878,7 +840,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 47.6,
+      "age_hours": 47.8,
       "requires_coupon": false,
       "promo_price_brl": 19.99,
       "is_expired": false
@@ -903,50 +865,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 47.6,
+      "age_hours": 47.8,
       "requires_coupon": true,
       "promo_price_brl": 140.79,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na SharkNinja",
       "is_expired": true,
       "coupon_status": "unverified"
-    },
-    {
-      "post_id": "chollometro_es/2117932",
-      "channel_id": "chollometro_es",
-      "channel_name": "Chollometro ES",
-      "store_name": "PcComponentes",
-      "post_url": "https://www.chollometro.com/share-deal/2117932",
-      "timestamp": "2026-12-15T13:32:05+00:00",
-      "title": "Zotac Gaming GeForce RTX 3050 TWIN EDGE OC 6GB GDDR6",
-      "head_text": "Zotac Gaming GeForce RTX 3050 TWIN EDGE OC 6GB GDDR6 289.99 €",
-      "raw_text": "Zotac Gaming GeForce RTX 3050 TWIN EDGE OC 6GB GDDR6 - PcComponentes - 289.99 €",
-      "price_brl": 289.99,
-      "raw_price_brl": 339.0,
-      "discount_applied": 49.01,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.chollometro.com/share-deal/2117932",
-      "coupon_url": null,
-      "deal_status": "expired",
-      "stock_verified": false,
-      "region_id": "eu",
-      "age_hours": 48.0,
-      "matched_kind": "gpu",
-      "matched_slug": "rtx-3050-6gb",
-      "matched_name": "RTX 3050 6GB",
-      "hb_price_brl": 308.0,
-      "savings_vs_hb_brl": 18.01,
-      "item_specs": {
-        "brand": "NVIDIA",
-        "vram_gb": 6
-      },
-      "is_conditional_voucher": false,
-      "requires_coupon": true,
-      "promo_price_brl": 289.99,
-      "is_expired": true,
-      "is_coupon_expired": false,
-      "coupon_status": "unverified",
-      "deal_status_reason": "Oferta antiga (3.1h) sem confirmação de estoque ativo na PcComponentes"
     }
   ],
   "coupon_status": {
@@ -8110,7 +8034,7 @@
         "updated_at": "2026-12-17 10:24:11"
       }
     },
-    "updated_at": "2026-12-17 13:32:30",
+    "updated_at": "2026-12-17 13:43:24",
     "group_coupons": {
       "5AM3AD": {
         "store_key": null,
@@ -8334,11 +8258,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 295,
+        "seen_count": 296,
         "first_seen_ts": 1797314312.0,
         "last_seen_ts": 1797507719.0,
         "sample_info": "Code: SNFR13",
-        "updated_at": "2026-12-17 13:32:30"
+        "updated_at": "2026-12-17 13:43:24"
       },
       "SNFR29": {
         "store_key": null,
@@ -8370,11 +8294,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 472,
+        "seen_count": 474,
         "first_seen_ts": 1797343037.0,
         "last_seen_ts": 1797400830.0,
         "sample_info": "Code: DSSN8",
-        "updated_at": "2026-12-17 13:32:30"
+        "updated_at": "2026-12-17 13:43:24"
       },
       "SNFR39": {
         "store_key": null,
@@ -8382,11 +8306,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 277,
+        "seen_count": 278,
         "first_seen_ts": 1797347784.0,
         "last_seen_ts": 1797347784.0,
         "sample_info": "Code: SNFR39",
-        "updated_at": "2026-12-17 13:32:30"
+        "updated_at": "2026-12-17 13:43:24"
       },
       "FINAL26": {
         "store_key": null,
@@ -8406,11 +8330,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 186,
+        "seen_count": 187,
         "first_seen_ts": 1797380782.0,
         "last_seen_ts": 1797380782.0,
         "sample_info": "Code: IDEESCADEAUX",
-        "updated_at": "2026-12-17 13:32:30"
+        "updated_at": "2026-12-17 13:43:24"
       },
       "NOEL100": {
         "store_key": null,
@@ -8430,11 +8354,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 43,
+        "seen_count": 44,
         "first_seen_ts": 1797487675.0,
         "last_seen_ts": 1797487675.0,
         "sample_info": "Code: BPKW48HP830G7",
-        "updated_at": "2026-12-17 13:32:30"
+        "updated_at": "2026-12-17 13:43:24"
       },
       "BPKW51DL5520": {
         "store_key": null,
@@ -8442,11 +8366,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 36,
+        "seen_count": 37,
         "first_seen_ts": 1797492542.0,
         "last_seen_ts": 1797492542.0,
         "sample_info": "Code: BPKW51DL5520",
-        "updated_at": "2026-12-17 13:32:30"
+        "updated_at": "2026-12-17 13:43:24"
       },
       "SNDR13": {
         "store_key": null,
