@@ -1,15 +1,54 @@
 {
   "ok": true,
   "region_id": "eu",
-  "scanned_at": "22:24:49",
-  "last_sitewise_test_at": "2026-12-18 22:24:50",
+  "scanned_at": "01:28:17",
+  "last_sitewise_test_at": "2026-12-19 01:28:18",
   "channels_scanned": [
     "mydealz_de",
     "dealabs_fr",
     "chollometro_es"
   ],
-  "matched_count": 3,
+  "matched_count": 4,
   "matched_deals": [
+    {
+      "post_id": "mydealz_de/2898091",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Tulpar Notebook",
+      "post_url": "https://www.mydealz.de/share-deal/2898091",
+      "timestamp": "2026-12-18T22:53:15+00:00",
+      "title": "Tulpar T6 V3.6 Gaming-Notebook | RTX 5070 (115 W) | i7-14700HX | 32 GB DDR5 | 1 TB SSD | 16″ 165 Hz | 290 € günstiger mit Windows 11 Pro",
+      "head_text": "Tulpar T6 V3.6 Gaming-Notebook | RTX 5070 (115 W) | i7-14700HX | 32 GB DDR5 | 1 TB SSD | 16″ 165 Hz | 290 € günstiger mit Windows 11 Pro 1,709.00 €",
+      "raw_text": "Tulpar T6 V3.6 Gaming-Notebook | RTX 5070 (115 W) | i7-14700HX | 32 GB DDR5 | 1 TB SSD | 16″ 165 Hz | 290 € günstiger mit Windows 11 Pro - Tulpar Notebook - 1,709.00 €",
+      "price_brl": 1709.0,
+      "raw_price_brl": 1999.0,
+      "discount_applied": 290.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2898091",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.6,
+      "matched_kind": "laptop",
+      "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
+      "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
+      "hb_price_brl": 1799.0,
+      "savings_vs_hb_brl": 90.0,
+      "item_specs": {
+        "brand": "Lenovo",
+        "ram_gb": 16,
+        "gpu_is_dedicated": true
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 1709.0,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na Tulpar Notebook não pôde ser confirmado automaticamente"
+    },
     {
       "post_id": "dealabs_fr/3488704",
       "channel_id": "dealabs_fr",
@@ -30,7 +69,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.3,
+      "age_hours": 14.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -68,7 +107,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.5,
+      "age_hours": 26.6,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -106,7 +145,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.1,
+      "age_hours": 32.2,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -147,7 +186,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.0,
+      "age_hours": 15.1,
       "matched_kind": "smartphone",
       "matched_slug": null,
       "matched_name": null,
@@ -185,7 +224,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 34.2,
+      "age_hours": 37.3,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-s25-128gb",
       "matched_name": "Samsung Galaxy S25 128GB",
@@ -223,7 +262,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.3,
+      "age_hours": 44.3,
       "matched_kind": "smartphone",
       "matched_slug": "samsung-galaxy-z-fold8-256gb",
       "matched_name": "Samsung Galaxy Z Fold8 256GB",
@@ -262,10 +301,10 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2898040",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.6,
+      "age_hours": 4.7,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -293,8 +332,8 @@
       "savings_vs_hb_brl": 14.91,
       "requires_coupon": false,
       "promo_price_brl": 79.99,
-      "is_expired": false,
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "deal_status_reason": "Oferta antiga (4.7h) sem confirmação de estoque ativo na Amazon BR",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -317,7 +356,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.4,
+      "age_hours": 8.5,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -369,7 +408,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 29.6,
       "misc_category": "air_fryer",
       "misc_specs": {
         "brand": "Air Fryer",
@@ -455,6 +494,45 @@
   ],
   "recent_feed": [
     {
+      "post_id": "mydealz_de/2898091",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Tulpar Notebook",
+      "post_url": "https://www.mydealz.de/share-deal/2898091",
+      "timestamp": "2026-12-18T22:53:15+00:00",
+      "title": "Tulpar T6 V3.6 Gaming-Notebook | RTX 5070 (115 W) | i7-14700HX | 32 GB DDR5 | 1 TB SSD | 16″ 165 Hz | 290 € günstiger mit Windows 11 Pro",
+      "head_text": "Tulpar T6 V3.6 Gaming-Notebook | RTX 5070 (115 W) | i7-14700HX | 32 GB DDR5 | 1 TB SSD | 16″ 165 Hz | 290 € günstiger mit Windows 11 Pro 1,709.00 €",
+      "raw_text": "Tulpar T6 V3.6 Gaming-Notebook | RTX 5070 (115 W) | i7-14700HX | 32 GB DDR5 | 1 TB SSD | 16″ 165 Hz | 290 € günstiger mit Windows 11 Pro - Tulpar Notebook - 1,709.00 €",
+      "price_brl": 1709.0,
+      "raw_price_brl": 1999.0,
+      "discount_applied": 290.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2898091",
+      "coupon_url": null,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "region_id": "eu",
+      "age_hours": 2.6,
+      "matched_kind": "laptop",
+      "matched_slug": "lenovo-loq-17irx10-83jh000xge-gaming-notebook",
+      "matched_name": "Lenovo LOQ 17IRX10 (83JH000XGE), Gaming-Notebook",
+      "hb_price_brl": 1799.0,
+      "savings_vs_hb_brl": 90.0,
+      "item_specs": {
+        "brand": "Lenovo",
+        "ram_gb": 16,
+        "gpu_is_dedicated": true
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": true,
+      "promo_price_brl": 1709.0,
+      "is_expired": false,
+      "is_coupon_expired": false,
+      "coupon_status": "unverified",
+      "deal_status_reason": "Estoque/preço na Tulpar Notebook não pôde ser confirmado automaticamente"
+    },
+    {
       "post_id": "mydealz_de/2898073",
       "channel_id": "mydealz_de",
       "channel_name": "MyDealz DE",
@@ -474,7 +552,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 0.2,
+      "age_hours": 3.3,
       "requires_coupon": false,
       "promo_price_brl": 44.9,
       "is_expired": false
@@ -496,14 +574,14 @@
       "coupon_info": null,
       "buy_url": "https://www.mydealz.de/share-deal/2898040",
       "coupon_url": null,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 1.6,
+      "age_hours": 4.7,
       "requires_coupon": false,
       "promo_price_brl": 79.99,
-      "is_expired": false,
-      "deal_status_reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "deal_status_reason": "Oferta antiga (4.7h) sem confirmação de estoque ativo na Amazon BR",
+      "is_expired": true,
       "coupon_status": "none"
     },
     {
@@ -526,7 +604,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 5.4,
+      "age_hours": 8.5,
       "requires_coupon": false,
       "promo_price_brl": 69.99,
       "deal_status_reason": "Oferta antiga (5.4h) sem confirmação de estoque ativo na Darty",
@@ -553,7 +631,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 5.7,
+      "age_hours": 8.8,
       "requires_coupon": false,
       "promo_price_brl": 97.89,
       "is_expired": false
@@ -578,7 +656,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 7.3,
+      "age_hours": 10.3,
       "requires_coupon": false,
       "promo_price_brl": 28.48,
       "is_expired": false
@@ -603,7 +681,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 11.3,
+      "age_hours": 14.4,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5060-ti-8gb",
       "matched_name": "RTX 5060 Ti 8GB",
@@ -641,7 +719,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 11.7,
+      "age_hours": 14.8,
       "requires_coupon": false,
       "promo_price_brl": 2822.36,
       "is_expired": false
@@ -666,37 +744,12 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 12.0,
+      "age_hours": 15.1,
       "requires_coupon": false,
       "promo_price_brl": 479.0,
       "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na Sosh",
       "is_expired": true,
       "coupon_status": "none"
-    },
-    {
-      "post_id": "mydealz_de/2897634",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Bike-Discount",
-      "post_url": "https://www.mydealz.de/share-deal/2897634",
-      "timestamp": "2026-12-18T08:35:32+00:00",
-      "title": "Gravel Bike Radon REGARD 9.0 (Carbon Rahmen+LRS+Cockpit+GRX Di2 RD-RX827-SGS 1x12/8.40Kg/SGW115Kg) - 2026 (XS bis XL)",
-      "head_text": "Gravel Bike Radon REGARD 9.0 (Carbon Rahmen+LRS+Cockpit+GRX Di2 RD-RX827-SGS 1x12/8.40Kg/SGW115Kg) - 2026 (XS bis XL) 2,848.99 €",
-      "raw_text": "Gravel Bike Radon REGARD 9.0 (Carbon Rahmen+LRS+Cockpit+GRX Di2 RD-RX827-SGS 1x12/8.40Kg/SGW115Kg) - 2026 (XS bis XL) - Bike-Discount - 2,848.99 €",
-      "price_brl": 2848.99,
-      "raw_price_brl": 3348.99,
-      "discount_applied": 500.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2897634",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 13.8,
-      "requires_coupon": false,
-      "promo_price_brl": 2848.99,
-      "is_expired": false
     },
     {
       "post_id": "dealabs_fr/3488403",
@@ -718,7 +771,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 23.5,
+      "age_hours": 26.6,
       "matched_kind": "gpu",
       "matched_slug": "rx-9070-xt",
       "matched_name": "RX 9070 XT",
@@ -756,7 +809,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 26.5,
+      "age_hours": 29.6,
       "requires_coupon": false,
       "promo_price_brl": 84.99,
       "deal_status_reason": "Oferta antiga (3.2h) sem confirmação de estoque ativo na Amazon BR",
@@ -783,7 +836,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 29.1,
+      "age_hours": 32.2,
       "matched_kind": "gpu",
       "matched_slug": "rtx-5080",
       "matched_name": "RTX 5080",
@@ -821,34 +874,9 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.7,
+      "age_hours": 33.8,
       "requires_coupon": false,
       "promo_price_brl": 1559.97,
-      "is_expired": false
-    },
-    {
-      "post_id": "mydealz_de/2897224",
-      "channel_id": "mydealz_de",
-      "channel_name": "MyDealz DE",
-      "store_name": "Minisforum EU",
-      "post_url": "https://www.mydealz.de/share-deal/2897224",
-      "timestamp": "2026-12-17T15:35:20+00:00",
-      "title": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€",
-      "head_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ 639.00 €",
-      "raw_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ - Minisforum EU - 639.00 €",
-      "price_brl": 639.0,
-      "raw_price_brl": 709.0,
-      "discount_applied": 70.0,
-      "coupon_code": null,
-      "coupon_info": null,
-      "buy_url": "https://www.mydealz.de/share-deal/2897224",
-      "coupon_url": null,
-      "deal_status": "active",
-      "stock_verified": true,
-      "region_id": "eu",
-      "age_hours": 30.8,
-      "requires_coupon": false,
-      "promo_price_brl": 639.0,
       "is_expired": false
     },
     {
@@ -871,9 +899,34 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 30.8,
+      "age_hours": 33.8,
       "requires_coupon": true,
       "promo_price_brl": 413.99,
+      "is_expired": false
+    },
+    {
+      "post_id": "mydealz_de/2897224",
+      "channel_id": "mydealz_de",
+      "channel_name": "MyDealz DE",
+      "store_name": "Minisforum EU",
+      "post_url": "https://www.mydealz.de/share-deal/2897224",
+      "timestamp": "2026-12-17T15:35:20+00:00",
+      "title": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€",
+      "head_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ 639.00 €",
+      "raw_text": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€ - Minisforum EU - 639.00 €",
+      "price_brl": 639.0,
+      "raw_price_brl": 709.0,
+      "discount_applied": 70.0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.mydealz.de/share-deal/2897224",
+      "coupon_url": null,
+      "deal_status": "active",
+      "stock_verified": true,
+      "region_id": "eu",
+      "age_hours": 33.9,
+      "requires_coupon": false,
+      "promo_price_brl": 639.0,
       "is_expired": false
     },
     {
@@ -896,7 +949,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 34.2,
+      "age_hours": 37.3,
       "requires_coupon": false,
       "promo_price_brl": 399.0,
       "deal_status_reason": "Oferta antiga (5.5h) sem confirmação de estoque ativo na RED by SFR",
@@ -923,7 +976,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 34.7,
+      "age_hours": 37.8,
       "requires_coupon": true,
       "promo_price_brl": 101.33,
       "is_expired": false
@@ -948,7 +1001,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 38.9,
+      "age_hours": 42.0,
       "requires_coupon": true,
       "promo_price_brl": 279.0,
       "is_expired": false
@@ -973,7 +1026,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.3,
+      "age_hours": 43.3,
       "requires_coupon": false,
       "promo_price_brl": 49.99,
       "is_expired": false
@@ -998,7 +1051,7 @@
       "deal_status": "active",
       "stock_verified": true,
       "region_id": "eu",
-      "age_hours": 40.3,
+      "age_hours": 43.3,
       "requires_coupon": true,
       "promo_price_brl": 249.0,
       "is_expired": false
@@ -1023,7 +1076,7 @@
       "deal_status": "expired",
       "stock_verified": false,
       "region_id": "eu",
-      "age_hours": 41.3,
+      "age_hours": 44.3,
       "requires_coupon": false,
       "promo_price_brl": 1199.15,
       "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo na Samsung",
@@ -8528,31 +8581,55 @@
         "updated_at": "2026-12-18 22:24:50"
       },
       "mydealz_de/2898040": {
-        "status": "untested",
-        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (4.7h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/philips-airfryer-2000-series-na23000-62-l-sichtfenster-1700-w-heissluftfritteuse-2898040",
-        "tested_ts": 1797632690.6096401,
-        "updated_at": "2026-12-18 22:24:50"
+        "tested_ts": 1797643698.3512342,
+        "updated_at": "2026-12-19 01:28:18"
       },
       "https://www.mydealz.de/share-deal/2898040": {
-        "status": "untested",
-        "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (4.7h) sem confirmação de estoque ativo na Amazon BR",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Amazon BR",
         "final_url": "https://www.mydealz.de/deals/philips-airfryer-2000-series-na23000-62-l-sichtfenster-1700-w-heissluftfritteuse-2898040",
-        "tested_ts": 1797632690.6096401,
-        "updated_at": "2026-12-18 22:24:50"
+        "tested_ts": 1797643698.3512342,
+        "updated_at": "2026-12-19 01:28:18"
+      },
+      "mydealz_de/2898091": {
+        "status": "untested",
+        "reason": "Estoque/preço na Tulpar Notebook não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Tulpar Notebook",
+        "final_url": "https://www.mydealz.de/deals/tulpar-t6-v36-gaming-notebook-rtx-5070-115-w-i7-14700hx-32-gb-ddr5-1-tb-ssd-16-165-hz-290-eur-gunstiger-mit-windows-11-pro-2898091",
+        "tested_ts": 1797643698.0446992,
+        "updated_at": "2026-12-19 01:28:18"
+      },
+      "https://www.mydealz.de/share-deal/2898091": {
+        "status": "untested",
+        "reason": "Estoque/preço na Tulpar Notebook não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "unverified",
+        "store_name": "Tulpar Notebook",
+        "final_url": "https://www.mydealz.de/deals/tulpar-t6-v36-gaming-notebook-rtx-5070-115-w-i7-14700hx-32-gb-ddr5-1-tb-ssd-16-165-hz-290-eur-gunstiger-mit-windows-11-pro-2898091",
+        "tested_ts": 1797643698.0446992,
+        "updated_at": "2026-12-19 01:28:18"
       }
     },
-    "updated_at": "2026-12-18 22:24:50",
+    "updated_at": "2026-12-19 01:28:18",
     "group_coupons": {
       "MTSPAR-75FZG": {
         "store_key": null,
@@ -8584,11 +8661,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 463,
+        "seen_count": 464,
         "first_seen_ts": 1796978284.0,
         "last_seen_ts": 1797521958.0,
         "sample_info": "Code: PAYPAL150",
-        "updated_at": "2026-12-18 22:24:49"
+        "updated_at": "2026-12-19 01:28:16"
       },
       "DECS25 & KLARNA": {
         "store_key": null,
@@ -8740,11 +8817,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 465,
+        "seen_count": 466,
         "first_seen_ts": 1797314312.0,
         "last_seen_ts": 1797507719.0,
         "sample_info": "Code: SNFR13",
-        "updated_at": "2026-12-18 22:24:49"
+        "updated_at": "2026-12-19 01:28:16"
       },
       "SNFR29": {
         "store_key": null,
@@ -8836,11 +8913,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 213,
+        "seen_count": 214,
         "first_seen_ts": 1797487675.0,
         "last_seen_ts": 1797487675.0,
         "sample_info": "Code: BPKW48HP830G7",
-        "updated_at": "2026-12-18 22:24:49"
+        "updated_at": "2026-12-19 01:28:16"
       },
       "BPKW51DL5520": {
         "store_key": null,
@@ -8848,11 +8925,11 @@
         "channels": [
           "mydealz_de"
         ],
-        "seen_count": 206,
+        "seen_count": 207,
         "first_seen_ts": 1797492542.0,
         "last_seen_ts": 1797492542.0,
         "sample_info": "Code: BPKW51DL5520",
-        "updated_at": "2026-12-18 22:24:49"
+        "updated_at": "2026-12-19 01:28:16"
       },
       "SNDR13": {
         "store_key": null,
@@ -8872,11 +8949,11 @@
         "channels": [
           "dealabs_fr"
         ],
-        "seen_count": 148,
+        "seen_count": 149,
         "first_seen_ts": 1797527773.0,
         "last_seen_ts": 1797527773.0,
         "sample_info": "Code: GINGERBREAD",
-        "updated_at": "2026-12-18 22:24:49"
+        "updated_at": "2026-12-19 01:28:16"
       }
     }
   }
