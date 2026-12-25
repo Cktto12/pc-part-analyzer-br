@@ -529115,8 +529115,8 @@
   "live_promos": {
     "ok": true,
     "region_id": "mx",
-    "scanned_at": "19:07:58",
-    "last_sitewise_test_at": "2026-12-25 19:07:58",
+    "scanned_at": "22:11:15",
+    "last_sitewise_test_at": "2026-12-25 22:11:15",
     "channels_scanned": [
       "promodescuentos_gpus",
       "promodescuentos_pc",
@@ -529199,12 +529199,13 @@
         "buy_url": "https://www.promodescuentos.com/share-deal/1221270",
         "coupon_url": null,
         "region_id": "mx",
-        "age_hours": 2.2,
+        "age_hours": 5.3,
         "requires_coupon": false,
         "promo_price_brl": 60499,
-        "deal_status": "untested",
+        "deal_status": "expired",
         "stock_verified": false,
-        "is_expired": false
+        "is_expired": true,
+        "deal_status_reason": "Oferta antiga (5.3h) sem confirmação de estoque ativo"
       }
     ],
     "coupon_status": {
@@ -529422,8 +529423,8 @@
           "coupon_status": "none",
           "store_name": "Loja",
           "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206600%20XT",
-          "tested_ts": 1798202822.295756,
-          "updated_at": "2026-12-25 12:47:02"
+          "tested_ts": 1798225680.9529395,
+          "updated_at": "2026-12-25 19:08:00"
         },
         "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT": {
           "status": "untested",
@@ -529434,8 +529435,8 @@
           "coupon_status": "none",
           "store_name": "Loja",
           "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT",
-          "tested_ts": 1798202822.8072016,
-          "updated_at": "2026-12-25 12:47:02"
+          "tested_ts": 1798225681.5337503,
+          "updated_at": "2026-12-25 19:08:01"
         },
         "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D": {
           "status": "untested",
@@ -529446,8 +529447,8 @@
           "coupon_status": "none",
           "store_name": "Loja",
           "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D",
-          "tested_ts": 1798202823.2611508,
-          "updated_at": "2026-12-25 12:47:03"
+          "tested_ts": 1798225682.2679331,
+          "updated_at": "2026-12-25 19:08:02"
         },
         "pdmx/1214501": {
           "status": "expired",
@@ -529738,7 +529739,7 @@
           "updated_at": "2026-12-23 11:24:44"
         }
       },
-      "updated_at": "2026-12-25 12:47:03",
+      "updated_at": "2026-12-25 19:08:02",
       "group_coupons": {}
     }
   },
