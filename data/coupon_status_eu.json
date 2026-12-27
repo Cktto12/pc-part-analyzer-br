@@ -8683,18 +8683,54 @@
       "updated_at": "2026-12-26 16:03:07"
     },
     "dealabs_fr/3493824": {
-      "status": "untested",
-      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "status": "expired",
+      "reason": "Oferta antiga (5.4h) sem confirmação de estoque ativo na Amazon BR",
       "source": "live_test",
       "live_price": null,
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
       "final_url": "https://www.dealabs.com/bons-plans/pny-epic-x-triple-geforce-rtx-5070-ti-oc-carte-graphique-16-go-gddr7-256-bits-hdmidp-3493824",
-      "tested_ts": 1798388598.2215595,
-      "updated_at": "2026-12-27 16:23:18"
+      "tested_ts": 1798404657.8984864,
+      "updated_at": "2026-12-27 20:50:57"
     },
     "https://www.dealabs.com/share-deal/3493824": {
+      "status": "expired",
+      "reason": "Oferta antiga (5.4h) sem confirmação de estoque ativo na Amazon BR",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "none",
+      "store_name": "Amazon BR",
+      "final_url": "https://www.dealabs.com/bons-plans/pny-epic-x-triple-geforce-rtx-5070-ti-oc-carte-graphique-16-go-gddr7-256-bits-hdmidp-3493824",
+      "tested_ts": 1798404657.8984864,
+      "updated_at": "2026-12-27 20:50:57"
+    },
+    "dealabs_fr/3493888": {
+      "status": "untested",
+      "reason": "Estoque/preço na Panasonic não pôde ser confirmado automaticamente",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "unverified",
+      "store_name": "Panasonic",
+      "final_url": "https://www.dealabs.com/bons-plans/panasonic-nf-bc1000kxe-friteuse-sans-huile-airfryer-flex-96l-3493888",
+      "tested_ts": 1798404657.661976,
+      "updated_at": "2026-12-27 20:50:57"
+    },
+    "https://www.dealabs.com/share-deal/3493888": {
+      "status": "untested",
+      "reason": "Estoque/preço na Panasonic não pôde ser confirmado automaticamente",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "unverified",
+      "store_name": "Panasonic",
+      "final_url": "https://www.dealabs.com/bons-plans/panasonic-nf-bc1000kxe-friteuse-sans-huile-airfryer-flex-96l-3493888",
+      "tested_ts": 1798404657.661976,
+      "updated_at": "2026-12-27 20:50:57"
+    },
+    "dealabs_fr/3493944": {
       "status": "untested",
       "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
       "source": "live_test",
@@ -8702,25 +8738,25 @@
       "stock_verified": false,
       "coupon_status": "none",
       "store_name": "Amazon BR",
-      "final_url": "https://www.dealabs.com/bons-plans/pny-epic-x-triple-geforce-rtx-5070-ti-oc-carte-graphique-16-go-gddr7-256-bits-hdmidp-3493824",
-      "tested_ts": 1798388598.2215595,
-      "updated_at": "2026-12-27 16:23:18"
+      "final_url": "https://www.dealabs.com/bons-plans/pampers-splashers-couches-culottes-bain-taille-5-6-x10-14kg-3493944",
+      "tested_ts": 1798404658.0238543,
+      "updated_at": "2026-12-27 20:50:58"
+    },
+    "https://www.dealabs.com/share-deal/3493944": {
+      "status": "untested",
+      "reason": "Estoque/preço na Amazon BR não pôde ser confirmado automaticamente",
+      "source": "live_test",
+      "live_price": null,
+      "stock_verified": false,
+      "coupon_status": "none",
+      "store_name": "Amazon BR",
+      "final_url": "https://www.dealabs.com/bons-plans/pampers-splashers-couches-culottes-bain-taille-5-6-x10-14kg-3493944",
+      "tested_ts": 1798404658.0238543,
+      "updated_at": "2026-12-27 20:50:58"
     }
   },
-  "updated_at": "2026-12-27 16:23:18",
+  "updated_at": "2026-12-27 20:50:58",
   "group_coupons": {
-    "GUTSCHEINHEFT „ADVENT“": {
-      "store_key": null,
-      "store_name": "Hagebau",
-      "channels": [
-        "mydealz_de"
-      ],
-      "seen_count": 9,
-      "first_seen_ts": 1797785321.0,
-      "last_seen_ts": 1797785321.0,
-      "sample_info": "Code: Gutscheinheft „Advent“",
-      "updated_at": "2026-12-22 16:14:41"
-    },
     "FRBBC06": {
       "store_key": null,
       "store_name": "AliExpress",
@@ -8795,15 +8831,16 @@
     },
     "XMAS26": {
       "store_key": null,
-      "store_name": "ESM-Computer",
+      "store_name": "Panasonic",
       "channels": [
-        "mydealz_de"
+        "mydealz_de",
+        "dealabs_fr"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "first_seen_ts": 1797947249.0,
-      "last_seen_ts": 1797947249.0,
+      "last_seen_ts": 1798394537.0,
       "sample_info": "Code: XMAS26",
-      "updated_at": "2026-12-24 06:54:17"
+      "updated_at": "2026-12-27 20:50:56"
     },
     "5€ MIT NEUKUNDEN RABATT": {
       "store_key": null,
@@ -8919,11 +8956,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 10,
+      "seen_count": 11,
       "first_seen_ts": 1798151377.0,
       "last_seen_ts": 1798365000.0,
       "sample_info": "Code: LIVE30 XMAS30 XMAS2026",
-      "updated_at": "2026-12-27 16:23:16"
+      "updated_at": "2026-12-27 20:50:56"
     },
     "XMASS30 + GSG27HP": {
       "store_key": null,
@@ -8967,11 +9004,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "first_seen_ts": 1798273885.0,
       "last_seen_ts": 1798273885.0,
       "sample_info": "Code: EBAYPLUS",
-      "updated_at": "2026-12-27 16:23:16"
+      "updated_at": "2026-12-27 20:50:56"
     },
     "MTSPAR-75FZG": {
       "store_key": null,
@@ -8979,11 +9016,11 @@
       "channels": [
         "mydealz_de"
       ],
-      "seen_count": 9,
+      "seen_count": 11,
       "first_seen_ts": 1798313315.0,
       "last_seen_ts": 1798318966.0,
       "sample_info": "Code: MTSPAR-75FZG",
-      "updated_at": "2026-12-27 16:23:16"
+      "updated_at": "2026-12-27 20:50:56"
     }
   }
 }
