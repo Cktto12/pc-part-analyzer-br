@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "mx",
-  "scanned_at": "06:56:16",
-  "last_sitewise_test_at": "2026-12-28 06:56:19",
+  "scanned_at": "10:17:13",
+  "last_sitewise_test_at": "2026-12-28 10:17:13",
   "channels_scanned": [
     "promodescuentos_gpus",
     "promodescuentos_pc",
@@ -28,7 +28,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1221706",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 1.5,
+      "age_hours": 4.8,
       "matched_kind": "laptop",
       "matched_slug": "notebook-acer-aspire-go-ag15-71p-747n-intel-core-i7-13620h-15-6-16gb-ssd-512-gb-linux",
       "matched_name": "Notebook Acer Aspire GO 15 Intel Core i7-13620H 15,6\" 16GB SSD 512GB Linux AG15-71P-747N",
@@ -42,12 +42,12 @@
       "is_conditional_voucher": false,
       "requires_coupon": false,
       "promo_price_brl": 14999,
-      "is_expired": false,
-      "deal_status": "untested",
+      "is_expired": true,
+      "deal_status": "expired",
       "stock_verified": false,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (4.8h) sem confirmação de estoque ativo na Office Depot"
     }
   ],
   "best_by_slug": {},
@@ -125,7 +125,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1221706",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 1.5,
+      "age_hours": 4.8,
       "matched_kind": "laptop",
       "matched_slug": "notebook-acer-aspire-go-ag15-71p-747n-intel-core-i7-13620h-15-6-16gb-ssd-512-gb-linux",
       "matched_name": "Notebook Acer Aspire GO 15 Intel Core i7-13620H 15,6\" 16GB SSD 512GB Linux AG15-71P-747N",
@@ -139,12 +139,12 @@
       "is_conditional_voucher": false,
       "requires_coupon": false,
       "promo_price_brl": 14999,
-      "is_expired": false,
-      "deal_status": "untested",
+      "is_expired": true,
+      "deal_status": "expired",
       "stock_verified": false,
       "is_coupon_expired": false,
       "coupon_status": "none",
-      "deal_status_reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente"
+      "deal_status_reason": "Oferta antiga (4.8h) sem confirmação de estoque ativo na Office Depot"
     }
   ],
   "coupon_status": {
@@ -678,31 +678,31 @@
         "updated_at": "2026-12-23 11:24:44"
       },
       "pdmx/1221706": {
-        "status": "untested",
-        "reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (4.8h) sem confirmação de estoque ativo na Office Depot",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Office Depot",
         "final_url": "https://www.promodescuentos.com/ofertas/laptop-acer-aspire-go-15-amd-ryzen-7-16gb-ram-1tb-ssd-156-pulgadas-fhd-1221706",
-        "tested_ts": 1798440976.9549768,
-        "updated_at": "2026-12-28 06:56:16"
+        "tested_ts": 1798453033.72967,
+        "updated_at": "2026-12-28 10:17:13"
       },
       "https://www.promodescuentos.com/share-deal/1221706": {
-        "status": "untested",
-        "reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente",
+        "status": "expired",
+        "reason": "Oferta antiga (4.8h) sem confirmação de estoque ativo na Office Depot",
         "source": "live_test",
         "live_price": null,
         "stock_verified": false,
         "coupon_status": "none",
         "store_name": "Office Depot",
         "final_url": "https://www.promodescuentos.com/ofertas/laptop-acer-aspire-go-15-amd-ryzen-7-16gb-ram-1tb-ssd-156-pulgadas-fhd-1221706",
-        "tested_ts": 1798440976.9549768,
-        "updated_at": "2026-12-28 06:56:16"
+        "tested_ts": 1798453033.72967,
+        "updated_at": "2026-12-28 10:17:13"
       }
     },
-    "updated_at": "2026-12-28 06:56:19",
+    "updated_at": "2026-12-28 10:17:13",
     "group_coupons": {}
   }
 }
