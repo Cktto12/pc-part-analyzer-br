@@ -1,15 +1,55 @@
 {
   "ok": true,
   "region_id": "mx",
-  "scanned_at": "02:23:57",
-  "last_sitewise_test_at": "2026-12-28 02:23:57",
+  "scanned_at": "06:56:16",
+  "last_sitewise_test_at": "2026-12-28 06:56:19",
   "channels_scanned": [
     "promodescuentos_gpus",
     "promodescuentos_pc",
     "cyberpuerta_ofertas"
   ],
-  "matched_count": 0,
-  "matched_deals": [],
+  "matched_count": 1,
+  "matched_deals": [
+    {
+      "post_id": "pdmx/1221706",
+      "channel_id": "promodescuentos_pc",
+      "channel_name": "Promodescuentos PC",
+      "store_name": "Office Depot",
+      "post_url": "https://www.promodescuentos.com/share-deal/1221706",
+      "timestamp": "2026-12-28T05:29:13+00:00",
+      "title": "Office Depot: Laptop Acer Aspire Go 15 AMD Ryzen 7 16GB RAM 1TB SSD 15.6 pulgadas FHD",
+      "head_text": "Office Depot: Laptop Acer Aspire Go 15 AMD Ryzen 7 16GB RAM 1TB SSD 15.6 pulgadas FHD $14,999 MXN",
+      "raw_text": "Office Depot: Laptop Acer Aspire Go 15 AMD Ryzen 7 16GB RAM 1TB SSD 15.6 pulgadas FHD - Office Depot - $14,999 MXN",
+      "price_brl": 14999,
+      "raw_price_brl": 14999,
+      "discount_applied": 0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.promodescuentos.com/share-deal/1221706",
+      "coupon_url": null,
+      "region_id": "mx",
+      "age_hours": 1.5,
+      "matched_kind": "laptop",
+      "matched_slug": "notebook-acer-aspire-go-ag15-71p-747n-intel-core-i7-13620h-15-6-16gb-ssd-512-gb-linux",
+      "matched_name": "Notebook Acer Aspire GO 15 Intel Core i7-13620H 15,6\" 16GB SSD 512GB Linux AG15-71P-747N",
+      "hb_price_brl": 14961.0,
+      "savings_vs_hb_brl": -38.0,
+      "item_specs": {
+        "brand": "Acer",
+        "ram_gb": 16,
+        "gpu_is_dedicated": false
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 14999,
+      "is_expired": false,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente"
+    }
+  ],
   "best_by_slug": {},
   "smartphone_deals": [],
   "monitor_deals": [],
@@ -66,7 +106,47 @@
       "enabled": true
     }
   ],
-  "recent_feed": [],
+  "recent_feed": [
+    {
+      "post_id": "pdmx/1221706",
+      "channel_id": "promodescuentos_pc",
+      "channel_name": "Promodescuentos PC",
+      "store_name": "Office Depot",
+      "post_url": "https://www.promodescuentos.com/share-deal/1221706",
+      "timestamp": "2026-12-28T05:29:13+00:00",
+      "title": "Office Depot: Laptop Acer Aspire Go 15 AMD Ryzen 7 16GB RAM 1TB SSD 15.6 pulgadas FHD",
+      "head_text": "Office Depot: Laptop Acer Aspire Go 15 AMD Ryzen 7 16GB RAM 1TB SSD 15.6 pulgadas FHD $14,999 MXN",
+      "raw_text": "Office Depot: Laptop Acer Aspire Go 15 AMD Ryzen 7 16GB RAM 1TB SSD 15.6 pulgadas FHD - Office Depot - $14,999 MXN",
+      "price_brl": 14999,
+      "raw_price_brl": 14999,
+      "discount_applied": 0,
+      "coupon_code": null,
+      "coupon_info": null,
+      "buy_url": "https://www.promodescuentos.com/share-deal/1221706",
+      "coupon_url": null,
+      "region_id": "mx",
+      "age_hours": 1.5,
+      "matched_kind": "laptop",
+      "matched_slug": "notebook-acer-aspire-go-ag15-71p-747n-intel-core-i7-13620h-15-6-16gb-ssd-512-gb-linux",
+      "matched_name": "Notebook Acer Aspire GO 15 Intel Core i7-13620H 15,6\" 16GB SSD 512GB Linux AG15-71P-747N",
+      "hb_price_brl": 14961.0,
+      "savings_vs_hb_brl": -38.0,
+      "item_specs": {
+        "brand": "Acer",
+        "ram_gb": 16,
+        "gpu_is_dedicated": false
+      },
+      "is_conditional_voucher": false,
+      "requires_coupon": false,
+      "promo_price_brl": 14999,
+      "is_expired": false,
+      "deal_status": "untested",
+      "stock_verified": false,
+      "is_coupon_expired": false,
+      "coupon_status": "none",
+      "deal_status_reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente"
+    }
+  ],
   "coupon_status": {
     "coupons": {
       "ALIMX5": {
@@ -282,8 +362,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206600%20XT",
-        "tested_ts": 1798417475.5874033,
-        "updated_at": "2026-12-28 00:24:35"
+        "tested_ts": 1798440978.708804,
+        "updated_at": "2026-12-28 06:56:18"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT": {
         "status": "untested",
@@ -294,8 +374,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT",
-        "tested_ts": 1798417476.1728482,
-        "updated_at": "2026-12-28 00:24:36"
+        "tested_ts": 1798440979.2772443,
+        "updated_at": "2026-12-28 06:56:19"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D": {
         "status": "untested",
@@ -306,8 +386,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D",
-        "tested_ts": 1798417476.638655,
-        "updated_at": "2026-12-28 00:24:36"
+        "tested_ts": 1798440979.9713018,
+        "updated_at": "2026-12-28 06:56:19"
       },
       "pdmx/1214501": {
         "status": "expired",
@@ -596,9 +676,33 @@
         "final_url": "https://www.promodescuentos.com/ofertas/xfx-swift-amd-radeon-rx-9070xt-leer-disponibilidad-1220890",
         "tested_ts": 1798025084.690043,
         "updated_at": "2026-12-23 11:24:44"
+      },
+      "pdmx/1221706": {
+        "status": "untested",
+        "reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Office Depot",
+        "final_url": "https://www.promodescuentos.com/ofertas/laptop-acer-aspire-go-15-amd-ryzen-7-16gb-ram-1tb-ssd-156-pulgadas-fhd-1221706",
+        "tested_ts": 1798440976.9549768,
+        "updated_at": "2026-12-28 06:56:16"
+      },
+      "https://www.promodescuentos.com/share-deal/1221706": {
+        "status": "untested",
+        "reason": "Estoque/preço na Office Depot não pôde ser confirmado automaticamente",
+        "source": "live_test",
+        "live_price": null,
+        "stock_verified": false,
+        "coupon_status": "none",
+        "store_name": "Office Depot",
+        "final_url": "https://www.promodescuentos.com/ofertas/laptop-acer-aspire-go-15-amd-ryzen-7-16gb-ram-1tb-ssd-156-pulgadas-fhd-1221706",
+        "tested_ts": 1798440976.9549768,
+        "updated_at": "2026-12-28 06:56:16"
       }
     },
-    "updated_at": "2026-12-28 00:24:36",
+    "updated_at": "2026-12-28 06:56:19",
     "group_coupons": {}
   }
 }
