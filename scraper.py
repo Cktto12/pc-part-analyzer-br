@@ -591,12 +591,12 @@ def build_database(output_path):
 
     _, ram_arrays = fetch_json_arrays('/produtos/memorias-ram')
     raw_rams = ram_arrays[0] if ram_arrays else []
-    rams = []
+    hb_rams = []
     for r in raw_rams:
         lp = r.get('lowestPrice') or {}
         p = safe_price(lp.get('price'), 0.0)
         if p > 0:
-            rams.append({
+            hb_rams.append({
                 "slug": r['slug'],
                 "name": r.get('name', ''),
                 "memory_type": (r.get('memoryType') or 'ddr4').upper(),
@@ -604,8 +604,24 @@ def build_database(output_path):
                 "speed_mtps": r.get('speedMtps') or 3200,
                 "tdp_w": 8 if (r.get('totalCapacityGb') or 16) <= 16 else 15,
                 "price_brl": round(p, 2),
-                "offer_url": f"https://www.hardwarebarato.com{r.get('href', '')}"
+                "store_name": lp.get('storeName') or 'HardwareBarato',
+                "offer_url": lp.get('url') or f"https://www.hardwarebarato.com{r.get('href', '')}",
             })
+    try:
+        from parts_origin_updater import build_rams_catalog, enrich_gpus_and_cpus_origin
+        enrich_gpus_and_cpus_origin({"gpus": enriched_gpus, "cpus": cpus})
+        rams = build_rams_catalog(existing_rams=hb_rams)
+    except Exception as e:
+        print(f"parts_origin_updater fallback triggered: {e}")
+        try:
+            from mobo_scraper import classify_part_origin
+            for arr in (enriched_gpus, cpus, hb_rams):
+                for it in arr:
+                    orig, lbl, note = classify_part_origin(it.get("offer_title") or it.get("name") or "", store_name=it.get("store_name") or "", offer_url=it.get("offer_url") or "")
+                    it["origin"], it["origin_label"], it["origin_note"] = orig, lbl, note
+        except Exception:
+            pass
+        rams = hb_rams
 
     try:
         from mobo_scraper import build_motherboards_catalog

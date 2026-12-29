@@ -13205,6 +13205,10 @@ function _exportExtractCategorySpecs(item, catKey) {
         llm_14b_tok_s: item.llm_14b_tok_s ?? '',
         llm_32b_tok_s: item.llm_32b_tok_s ?? '',
         psu_upgrade_cost_brl: item._psuUpgradeCost ?? 0,
+        store_name: item.store_name || '',
+        origin: item.origin || 'uncertain',
+        origin_label: item.origin_label || '',
+        origin_note: item.origin_note || '',
         offer_title: item.offer_title || ''
       };
     case 'cpu': {
@@ -13225,7 +13229,11 @@ function _exportExtractCategorySpecs(item, catKey) {
         node_nm: cs.nodeNm || '',
         gaming_score: item._gamingScore !== undefined ? _exportRound(item._gamingScore, 1) : '',
         workstation_score: item._workstationScore !== undefined ? _exportRound(item._workstationScore, 1) : '',
-        ai_score: item._aiScore !== undefined ? _exportRound(item._aiScore, 1) : ''
+        ai_score: item._aiScore !== undefined ? _exportRound(item._aiScore, 1) : '',
+        store_name: item.store_name || '',
+        origin: item.origin || 'uncertain',
+        origin_label: item.origin_label || '',
+        origin_note: item.origin_note || ''
       };
     }
     case 'ram': {
@@ -13236,7 +13244,11 @@ function _exportExtractCategorySpecs(item, catKey) {
         capacity_gb: item.capacity_gb ?? '',
         speed_mtps: item.speed_mtps ?? '',
         tdp_w: item.tdp_w ?? '',
-        price_per_gb: (cap > 0 && pr > 0) ? _exportRound(pr / cap, 2) : ''
+        price_per_gb: (cap > 0 && pr > 0) ? _exportRound(pr / cap, 2) : '',
+        store_name: item.store_name || '',
+        origin: item.origin || 'uncertain',
+        origin_label: item.origin_label || '',
+        origin_note: item.origin_note || ''
       };
     }
     case 'mobo':

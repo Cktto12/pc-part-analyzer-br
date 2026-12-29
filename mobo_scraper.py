@@ -58,15 +58,16 @@ ZOOM_MOBO_SHELVES = [
     "/search?q=placa+mae+h610+ddr4",
 ]
 
-# Confirmed Brazilian domestic retailers
+# Confirmed Brazilian domestic retailers (note: Amazon BR / Shopee / Mercado Livre omitted from
+# auto-local because they also host international/import sellers — marked uncertain unless confirmed)
 KNOWN_LOCAL_BR_STORES_RE = re.compile(
     r"\b(?:"
-    r"kabum!?|pichau|terabyte(?:shop)?|gk\s*info(?:store)?|patoloco|"
-    r"guerra\s*digital|waz|oficina\s*dos\s*bits|inpower|gigantec|"
-    r"venturi|magazine\s*luiza|magalu|casas\s*bahia|fast\s*shop|"
-    r"kalunga|carrefour|amazon(?:\s*br|\.com\.br)|alligator\s*shop|"
-    r"itx\s*gamer|shopinfo|miranda|fgtec|ciapc|lojadomercado|"
-    r"mercado\s*livre\s*full|shopee\s*brasil"
+    r"kabum!?|pichau|terabyte(?:shop)?|gk[- ]?info(?:store)?|pato[- ]?loco|"
+    r"guerra[- ]?digital|waz|oficina[- ]?dos[- ]?bits|inpower|gigantec|"
+    r"venturi|magazine[- ]?luiza|magalu|casas[- ]?bahia|fast[- ]?shop|"
+    r"kalunga|carrefour|alligator[- ]?shop|itx[- ]?gamer|shopinfo|miranda|"
+    r"fgtec|ciapc|lojadomercado|performance[- ]?solutions|microgem|"
+    r"atual|referencia|refer[êe]ncia"
     r")\b",
     re.IGNORECASE,
 )
@@ -174,6 +175,9 @@ def classify_mobo_origin(name, store_name="", offer_url="", is_international=Fal
         "Origem incerta (verificar ICMS)",
         "Loja/vendedor não confirmado no agregador; verifique na página da oferta se o envio é do Brasil ou internacional (ICMS/importação).",
     )
+
+
+classify_part_origin = classify_mobo_origin
 
 
 def _clean_mobo_title(raw_name):

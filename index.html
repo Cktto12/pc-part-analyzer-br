@@ -4475,11 +4475,29 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="cfg-ref-parts-container">
               <!-- CPU Box -->
               <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-2">
                   <label for="cfg-ref-cpu-select" class="text-xs font-bold text-slate-200">Processador (CPU)</label>
-                  <span class="text-xs ui-mono text-slate-400">Socket / TDP</span>
+                  <span id="cfg-cpu-count" class="text-[11px] ui-mono text-sky-400">Socket / Origem</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-1.5 text-[11px]">
+                  <input type="text" id="cfg-cpu-search" placeholder="Buscar (5600, 12400F, X3D...)" oninput="onPartFilterChange('cfg', 'cpu', 'query', this.value)" class="sm:col-span-4 bg-slate-900 border border-slate-700 rounded px-2 py-1 text-xs text-white focus:outline-none focus:border-sky-400" />
+                  <select id="cfg-cpu-socket-filter" onchange="onPartFilterChange('cfg', 'cpu', 'socket', this.value)" class="sm:col-span-2 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">Socket: Todos</option>
+                    <option value="LGA1700">LGA1700</option>
+                    <option value="AM4">AM4</option>
+                    <option value="AM5">AM5</option>
+                    <option value="LGA1851">LGA1851</option>
+                    <option value="LGA2011-3">LGA2011-3</option>
+                  </select>
+                  <select id="cfg-cpu-origin-filter" onchange="onPartFilterChange('cfg', 'cpu', 'origin', this.value)" class="sm:col-span-2 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">Origem: Todas</option>
+                    <option value="local">Local (BR)</option>
+                    <option value="uncertain">Origem incerta</option>
+                    <option value="international">Internacional (ICMS)</option>
+                  </select>
                 </div>
                 <select id="cfg-ref-cpu-select" onchange="onCfgPartSelect('cpu', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-sky-400"></select>
+                <div id="cfg-cpu-origin-box" class="text-[11px] leading-snug"></div>
                 <div class="grid grid-cols-2 gap-2 text-xs">
                   <input type="text" id="cfg-ref-cpu-name" placeholder="Nome customizado" oninput="onCfgCustomInput('cpu', 'name', this.value)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-slate-200 text-xs" />
                   <input type="number" id="cfg-ref-cpu-tdp" placeholder="TDP (W)" oninput="onCfgCustomInput('cpu', 'tdp', parseFloat(this.value)||0)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-amber-300 ui-mono text-xs text-right" />
@@ -4488,11 +4506,34 @@
 
               <!-- GPU Box -->
               <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-2">
                   <label for="cfg-ref-gpu-select" class="text-xs font-bold text-slate-200">Placa de Vídeo (GPU)</label>
-                  <span class="text-xs ui-mono text-slate-400">VRAM / TDP</span>
+                  <span id="cfg-gpu-count" class="text-[11px] ui-mono text-sky-400">VRAM / Origem</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-1.5 text-[11px]">
+                  <input type="text" id="cfg-gpu-search" placeholder="Buscar (5060, 4070, RX 9060...)" oninput="onPartFilterChange('cfg', 'gpu', 'query', this.value)" class="sm:col-span-4 bg-slate-900 border border-slate-700 rounded px-2 py-1 text-xs text-white focus:outline-none focus:border-sky-400" />
+                  <select id="cfg-gpu-brand-filter" onchange="onPartFilterChange('cfg', 'gpu', 'brand', this.value)" class="bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">Marca</option>
+                    <option value="NVIDIA">NVIDIA</option>
+                    <option value="AMD">AMD</option>
+                    <option value="Intel">Intel</option>
+                  </select>
+                  <select id="cfg-gpu-vram-filter" onchange="onPartFilterChange('cfg', 'gpu', 'minVram', this.value)" class="bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">VRAM</option>
+                    <option value="8">8GB+</option>
+                    <option value="12">12GB+</option>
+                    <option value="16">16GB+</option>
+                    <option value="24">24GB+</option>
+                  </select>
+                  <select id="cfg-gpu-origin-filter" onchange="onPartFilterChange('cfg', 'gpu', 'origin', this.value)" class="sm:col-span-2 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">Origem: Todas</option>
+                    <option value="local">Local (BR)</option>
+                    <option value="uncertain">Origem incerta</option>
+                    <option value="international">Internacional (ICMS)</option>
+                  </select>
                 </div>
                 <select id="cfg-ref-gpu-select" onchange="onCfgPartSelect('gpu', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-sky-400"></select>
+                <div id="cfg-gpu-origin-box" class="text-[11px] leading-snug"></div>
                 <div class="grid grid-cols-2 gap-2 text-xs">
                   <input type="text" id="cfg-ref-gpu-name" placeholder="Nome customizado" oninput="onCfgCustomInput('gpu', 'name', this.value)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-slate-200 text-xs" />
                   <input type="number" id="cfg-ref-gpu-tdp" placeholder="TDP (W)" oninput="onCfgCustomInput('gpu', 'tdp', parseFloat(this.value)||0)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-amber-300 ui-mono text-xs text-right" />
@@ -4537,11 +4578,33 @@
 
               <!-- RAM Box -->
               <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-2">
                   <label for="cfg-ref-ram-select" class="text-xs font-bold text-slate-200">Memória RAM</label>
-                  <span class="text-xs ui-mono text-slate-400">Capacidade / Padrão</span>
+                  <span id="cfg-ram-count" class="text-[11px] ui-mono text-sky-400">DDR / Origem</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-1.5 text-[11px]">
+                  <input type="text" id="cfg-ram-search" placeholder="Buscar (Kingston, 3200, 6000...)" oninput="onPartFilterChange('cfg', 'ram', 'query', this.value)" class="sm:col-span-4 bg-slate-900 border border-slate-700 rounded px-2 py-1 text-xs text-white focus:outline-none focus:border-sky-400" />
+                  <select id="cfg-ram-mem-filter" onchange="onPartFilterChange('cfg', 'ram', 'memory', this.value)" class="bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">DDR</option>
+                    <option value="DDR4">DDR4</option>
+                    <option value="DDR5">DDR5</option>
+                  </select>
+                  <select id="cfg-ram-cap-filter" onchange="onPartFilterChange('cfg', 'ram', 'cap', this.value)" class="bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">GB</option>
+                    <option value="8">8GB</option>
+                    <option value="16">16GB</option>
+                    <option value="32">32GB</option>
+                    <option value="64">64GB</option>
+                  </select>
+                  <select id="cfg-ram-origin-filter" onchange="onPartFilterChange('cfg', 'ram', 'origin', this.value)" class="sm:col-span-2 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">Origem: Todas</option>
+                    <option value="local">Local (BR)</option>
+                    <option value="uncertain">Origem incerta</option>
+                    <option value="international">Internacional (ICMS)</option>
+                  </select>
                 </div>
                 <select id="cfg-ref-ram-select" onchange="onCfgPartSelect('ram', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-sky-400"></select>
+                <div id="cfg-ram-origin-box" class="text-[11px] leading-snug"></div>
                 <div class="grid grid-cols-2 gap-2 text-xs">
                   <input type="number" id="cfg-ref-ram-cap" placeholder="GB (ex: 16, 32)" oninput="onCfgCustomInput('ram', 'capacity_gb', parseInt(this.value)||0)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-purple-300 ui-mono text-xs" />
                   <select id="cfg-ref-ram-type" onchange="onCfgCustomInput('ram', 'memory_type', this.value)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-slate-300 text-xs">

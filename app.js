@@ -301,6 +301,96 @@ function refreshMoboSelectDOM(scope) {
   }
 }
 
+window._partFilterState = window._partFilterState || {
+  cfg: {
+    gpu: { query: '', brand: '', minVram: '', origin: '' },
+    cpu: { query: '', socket: '', origin: '' },
+    ram: { query: '', memory: '', cap: '', origin: '' }
+  },
+  builder: {
+    gpu: { query: '', brand: '', minVram: '', origin: '' },
+    cpu: { query: '', socket: '', origin: '' },
+    ram: { query: '', memory: '', cap: '', origin: '' }
+  }
+};
+
+function filterPartList(part, items, filterState) {
+  const list = Array.isArray(items) ? items : [];
+  const f = filterState || {};
+  const q = String(f.query || '').trim().toLowerCase();
+  const orig = String(f.origin || '').trim().toLowerCase();
+  return list.filter(it => {
+    if (!it) return false;
+    if (orig && String(it.origin || 'uncertain').toLowerCase() !== orig) return false;
+    if (part === 'gpu') {
+      const br = String(f.brand || '').trim().toLowerCase();
+      const mv = parseInt(f.minVram || '0', 10) || 0;
+      if (br && !String(it.brand || it.name || '').toLowerCase().includes(br)) return false;
+      if (mv > 0 && Number(it.vram_gb || 0) < mv) return false;
+    } else if (part === 'cpu') {
+      const sock = String(f.socket || '').trim().toUpperCase();
+      if (sock && String(it.socket || '').toUpperCase() !== sock) return false;
+    } else if (part === 'ram') {
+      const mem = String(f.memory || '').trim().toUpperCase();
+      const cap = parseInt(f.cap || '0', 10) || 0;
+      if (mem && !String(it.memory_type || '').toUpperCase().includes(mem)) return false;
+      if (cap > 0 && Number(it.capacity_gb || 0) !== cap) return false;
+    }
+    if (q) {
+      const hay = `${it.name || ''} ${it.brand || ''} ${it.slug || ''} ${it.socket || ''} ${it.memory_type || ''} ${it.capacity_gb || ''}gb ${it.speed_mtps || ''} ${it.vram_gb || ''}gb ${it.store_name || ''}`.toLowerCase();
+      if (!q.split(/\s+/).every(tok => hay.includes(tok))) return false;
+    }
+    return true;
+  });
+}
+window.filterPartList = filterPartList;
+
+function renderPartOptionList(part, list, selectedSlug) {
+  const emptyLbl = part === 'gpu' ? '-- (Nenhum / Sem GPU Dedicada) --' : (part === 'cpu' ? '-- (Nenhum / Sem Processador) --' : '-- (Nenhum / Sem Memória RAM) --');
+  return `<option value="" ${!selectedSlug ? 'selected' : ''}>${emptyLbl}</option>` + (list || []).map(it => {
+    const tag = formatMoboOriginTag(it.origin || 'uncertain', it.store_name || '');
+    if (part === 'gpu') {
+      return `<option value="${it.slug}" ${selectedSlug === it.slug ? 'selected' : ''}>${it.name} (${it.vram_gb}GB) — ${fmtBRL(it.price_brl)} [${it.tdp_w}W] ${tag}</option>`;
+    }
+    if (part === 'cpu') {
+      return `<option value="${it.slug}" ${selectedSlug === it.slug ? 'selected' : ''}>${it.name} (${it.socket}) — ${fmtBRL(it.price_brl)} [${it.tdp_w}W] ${tag}</option>`;
+    }
+    return `<option value="${it.slug}" ${selectedSlug === it.slug ? 'selected' : ''}>${it.name} (${it.memory_type}/${it.capacity_gb}GB/${it.speed_mtps || '?'}MT/s) — ${fmtBRL(it.price_brl)} ${tag}</option>`;
+  }).join('');
+}
+
+function renderPartOriginInfoHtml(item) {
+  return renderMoboOriginInfoHtml(item);
+}
+
+function refreshPartSelectDOM(scope, part) {
+  const db = window.DB || DB;
+  const f = (window._partFilterState && window._partFilterState[scope] && window._partFilterState[scope][part]) || {};
+  const srcKey = part === 'gpu' ? 'gpus' : (part === 'cpu' ? 'cpus' : 'rams');
+  const list = filterPartList(part, db[srcKey] || [], f);
+  const curSlug = scope === 'cfg' ? (STATE.refPC?.[part]?.slug || '') : (STATE.build?.[part]?.slug || '');
+  const selId = scope === 'cfg' ? `cfg-ref-${part}-select` : `builder-${part}-select`;
+  const cntId = scope === 'cfg' ? `cfg-${part}-count` : `builder-${part}-count`;
+  const boxId = scope === 'cfg' ? `cfg-${part}-origin-box` : `builder-${part}-origin-box`;
+  const sel = document.getElementById(selId);
+  if (sel) sel.innerHTML = renderPartOptionList(part, list, curSlug);
+  const cnt = document.getElementById(cntId);
+  if (cnt) cnt.textContent = `${list.length} ${list.length === 1 ? 'item' : 'itens'}`;
+  const box = document.getElementById(boxId);
+  if (box) {
+    const active = (db[srcKey] || []).find(x => x.slug === curSlug) || null;
+    box.innerHTML = renderPartOriginInfoHtml(active);
+  }
+}
+
+function onPartFilterChange(scope, part, field, value) {
+  if (!window._partFilterState[scope]) window._partFilterState[scope] = {};
+  if (!window._partFilterState[scope][part]) window._partFilterState[scope][part] = {};
+  window._partFilterState[scope][part][field] = value;
+  refreshPartSelectDOM(scope, part);
+}
+window.onPartFilterChange = onPartFilterChange;
+
 function onMoboFilterChange(scope, field, value) {
   if (!window._moboFilterState[scope]) window._moboFilterState[scope] = { query: '', socket: '', memory: '', origin: '' };
   window._moboFilterState[scope][field] = value;
@@ -5071,13 +5161,16 @@ function renderPCBuilder() {
 
   const { filteredMobos, targetRamType, filteredRams } = getFilteredMoboAndRamOptions(curCpu.slug, curMobo.slug, curRam.slug);
 
-  const gpuOptions = `<option value="" ${!curGpu.slug ? 'selected' : ''}>-- (Nenhum / Sem GPU Dedicada) --</option>` + (db.gpus || []).map(g =>
-    `<option value="${g.slug}" ${curGpu.slug === g.slug ? 'selected' : ''}>${g.name} (${g.vram_gb}GB) — ${fmtBRL(g.price_brl)} [${g.tdp_w}W]</option>`
-  ).join('');
+  const bGpuF = window._partFilterState?.builder?.gpu || { query: '', brand: '', minVram: '', origin: '' };
+  const bCpuF = window._partFilterState?.builder?.cpu || { query: '', socket: '', origin: '' };
+  const bRamF = window._partFilterState?.builder?.ram || { query: '', memory: '', cap: '', origin: '' };
+  const hasBuilderRamF = !!(bRamF.query || bRamF.memory || bRamF.cap || bRamF.origin);
+  const gpuSourceForBuilder = filterPartList('gpu', db.gpus || [], bGpuF);
+  const cpuSourceForBuilder = filterPartList('cpu', db.cpus || [], bCpuF);
+  const ramSourceForBuilder = hasBuilderRamF ? filterPartList('ram', db.rams || [], bRamF) : filteredRams;
 
-  const cpuOptions = `<option value="" ${!curCpu.slug ? 'selected' : ''}>-- (Nenhum / Sem Processador) --</option>` + (db.cpus || []).map(c =>
-    `<option value="${c.slug}" ${curCpu.slug === c.slug ? 'selected' : ''}>${c.name} (${c.socket}) — ${fmtBRL(c.price_brl)} [${c.tdp_w}W]</option>`
-  ).join('');
+  const gpuOptions = renderPartOptionList('gpu', gpuSourceForBuilder, curGpu.slug);
+  const cpuOptions = renderPartOptionList('cpu', cpuSourceForBuilder, curCpu.slug);
 
   const bFilter = (window._moboFilterState && window._moboFilterState.builder) || { query: '', socket: '', memory: '', origin: '' };
   const hasBuilderMoboFilter = !!(bFilter.query || bFilter.socket || bFilter.memory || bFilter.origin);
@@ -5085,10 +5178,11 @@ function renderPCBuilder() {
   const moboOptions = renderMoboOptionList(moboSourceForBuilder, curMobo.slug);
   const activeBuilderMobo = (db.motherboards || []).find(m => m.slug === curMobo.slug) || null;
   const builderMoboOriginHtml = renderMoboOriginInfoHtml(activeBuilderMobo);
+  const builderGpuOriginHtml = renderPartOriginInfoHtml((db.gpus || []).find(g => g.slug === curGpu.slug) || null);
+  const builderCpuOriginHtml = renderPartOriginInfoHtml((db.cpus || []).find(c => c.slug === curCpu.slug) || null);
+  const builderRamOriginHtml = renderPartOriginInfoHtml((db.rams || []).find(r => r.slug === curRam.slug) || null);
 
-  const ramOptions = `<option value="" ${!curRam.slug ? 'selected' : ''}>-- (Nenhum / Sem Memória RAM) --</option>` + filteredRams.slice(0, 50).map(r =>
-    `<option value="${r.slug}" ${curRam.slug === r.slug ? 'selected' : ''}>${r.name} — ${fmtBRL(r.price_brl)}</option>`
-  ).join('');
+  const ramOptions = renderPartOptionList('ram', ramSourceForBuilder, curRam.slug);
 
   const psuOptions = `<option value="" ${!curPsu.slug ? 'selected' : ''}>-- (Nenhum / Sem Fonte) --</option>` + (db.psus || []).slice(0, 60).map(p =>
     `<option value="${p.slug}" ${curPsu.slug === p.slug ? 'selected' : ''}>${p.name} (${p.watts}W) — ${fmtBRL(p.price_brl)}</option>`
@@ -5099,10 +5193,33 @@ function renderPCBuilder() {
     <div class="p-3.5 rounded-xl bg-slate-900/80 border border-sky-500/40 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
       <div class="md:col-span-2">
         <span class="text-xs font-mono uppercase text-sky-400 font-bold block">Placa de Vídeo (GPU)</span>
-        <span class="text-xs text-slate-300 font-semibold">Peça Principal</span>
+        <span id="builder-gpu-count" class="text-[11px] font-mono text-sky-400 font-semibold">${gpuSourceForBuilder.length} itens</span>
       </div>
-      <div class="md:col-span-5">
-        <select onchange="onBuilderCatalogPick('gpu', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white mb-1">${gpuOptions}</select>
+      <div class="md:col-span-5 space-y-1">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-1 text-[11px]">
+          <input type="text" id="builder-gpu-search" value="${bGpuF.query || ''}" placeholder="Buscar GPU (5060, 4070...)" oninput="onPartFilterChange('builder', 'gpu', 'query', this.value)" class="col-span-2 sm:col-span-4 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs text-white" />
+          <select id="builder-gpu-brand-filter" onchange="onPartFilterChange('builder', 'gpu', 'brand', this.value)" class="bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bGpuF.brand ? 'selected' : ''}>Marca</option>
+            <option value="NVIDIA" ${bGpuF.brand === 'NVIDIA' ? 'selected' : ''}>NVIDIA</option>
+            <option value="AMD" ${bGpuF.brand === 'AMD' ? 'selected' : ''}>AMD</option>
+            <option value="Intel" ${bGpuF.brand === 'Intel' ? 'selected' : ''}>Intel</option>
+          </select>
+          <select id="builder-gpu-vram-filter" onchange="onPartFilterChange('builder', 'gpu', 'minVram', this.value)" class="bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bGpuF.minVram ? 'selected' : ''}>VRAM</option>
+            <option value="8" ${bGpuF.minVram === '8' ? 'selected' : ''}>8GB+</option>
+            <option value="12" ${bGpuF.minVram === '12' ? 'selected' : ''}>12GB+</option>
+            <option value="16" ${bGpuF.minVram === '16' ? 'selected' : ''}>16GB+</option>
+            <option value="24" ${bGpuF.minVram === '24' ? 'selected' : ''}>24GB+</option>
+          </select>
+          <select id="builder-gpu-origin-filter" onchange="onPartFilterChange('builder', 'gpu', 'origin', this.value)" class="col-span-2 bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bGpuF.origin ? 'selected' : ''}>Origem: Todas</option>
+            <option value="local" ${bGpuF.origin === 'local' ? 'selected' : ''}>Local (BR)</option>
+            <option value="uncertain" ${bGpuF.origin === 'uncertain' ? 'selected' : ''}>Origem incerta</option>
+            <option value="international" ${bGpuF.origin === 'international' ? 'selected' : ''}>Internacional (ICMS)</option>
+          </select>
+        </div>
+        <select id="builder-gpu-select" onchange="onBuilderCatalogPick('gpu', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white">${gpuOptions}</select>
+        <div id="builder-gpu-origin-box" class="text-[11px] leading-snug">${builderGpuOriginHtml}</div>
         <input type="text" value="${curGpu.name || ''}" oninput="updateBuildField('gpu', 'name', this.value)" class="w-full bg-slate-950/60 border border-slate-800 rounded px-2 py-1 text-xs text-slate-300" placeholder="Nome customizado da GPU" />
       </div>
       <div class="md:col-span-2">
@@ -5123,10 +5240,28 @@ function renderPCBuilder() {
     <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
       <div class="md:col-span-2">
         <span class="text-xs font-mono uppercase text-slate-400 font-bold block">Processador (CPU)</span>
-        <span class="text-xs text-slate-300 font-semibold">Cérebro / Socket</span>
+        <span id="builder-cpu-count" class="text-[11px] font-mono text-sky-400 font-semibold">${cpuSourceForBuilder.length} itens</span>
       </div>
-      <div class="md:col-span-5">
-        <select onchange="onBuilderCatalogPick('cpu', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white mb-1">${cpuOptions}</select>
+      <div class="md:col-span-5 space-y-1">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-1 text-[11px]">
+          <input type="text" id="builder-cpu-search" value="${bCpuF.query || ''}" placeholder="Buscar CPU (5600, 12400F...)" oninput="onPartFilterChange('builder', 'cpu', 'query', this.value)" class="col-span-2 sm:col-span-4 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs text-white" />
+          <select id="builder-cpu-socket-filter" onchange="onPartFilterChange('builder', 'cpu', 'socket', this.value)" class="col-span-2 bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bCpuF.socket ? 'selected' : ''}>Socket</option>
+            <option value="LGA1700" ${bCpuF.socket === 'LGA1700' ? 'selected' : ''}>LGA1700</option>
+            <option value="AM4" ${bCpuF.socket === 'AM4' ? 'selected' : ''}>AM4</option>
+            <option value="AM5" ${bCpuF.socket === 'AM5' ? 'selected' : ''}>AM5</option>
+            <option value="LGA1851" ${bCpuF.socket === 'LGA1851' ? 'selected' : ''}>LGA1851</option>
+            <option value="LGA2011-3" ${bCpuF.socket === 'LGA2011-3' ? 'selected' : ''}>LGA2011-3</option>
+          </select>
+          <select id="builder-cpu-origin-filter" onchange="onPartFilterChange('builder', 'cpu', 'origin', this.value)" class="col-span-2 bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bCpuF.origin ? 'selected' : ''}>Origem: Todas</option>
+            <option value="local" ${bCpuF.origin === 'local' ? 'selected' : ''}>Local (BR)</option>
+            <option value="uncertain" ${bCpuF.origin === 'uncertain' ? 'selected' : ''}>Origem incerta</option>
+            <option value="international" ${bCpuF.origin === 'international' ? 'selected' : ''}>Internacional (ICMS)</option>
+          </select>
+        </div>
+        <select id="builder-cpu-select" onchange="onBuilderCatalogPick('cpu', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white">${cpuOptions}</select>
+        <div id="builder-cpu-origin-box" class="text-[11px] leading-snug">${builderCpuOriginHtml}</div>
         <input type="text" value="${curCpu.name || ''}" oninput="updateBuildField('cpu', 'name', this.value)" class="w-full bg-slate-950/60 border border-slate-800 rounded px-2 py-1 text-xs text-slate-300" />
       </div>
       <div class="md:col-span-2">
@@ -5194,10 +5329,32 @@ function renderPCBuilder() {
     <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
       <div class="md:col-span-2">
         <span class="text-xs font-mono uppercase text-purple-400 font-bold block">Memória RAM</span>
-        <span class="text-xs text-slate-300 font-semibold">Crítico p/ IA & Multitarefa</span>
+        <span id="builder-ram-count" class="text-[11px] font-mono text-sky-400 font-semibold">${ramSourceForBuilder.length} itens</span>
       </div>
-      <div class="md:col-span-5">
-        <select onchange="onBuilderCatalogPick('ram', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white mb-1">${ramOptions}</select>
+      <div class="md:col-span-5 space-y-1">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-1 text-[11px]">
+          <input type="text" id="builder-ram-search" value="${bRamF.query || ''}" placeholder="Buscar RAM (Kingston, 3200...)" oninput="onPartFilterChange('builder', 'ram', 'query', this.value)" class="col-span-2 sm:col-span-4 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs text-white" />
+          <select id="builder-ram-mem-filter" onchange="onPartFilterChange('builder', 'ram', 'memory', this.value)" class="bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bRamF.memory ? 'selected' : ''}>DDR</option>
+            <option value="DDR4" ${bRamF.memory === 'DDR4' ? 'selected' : ''}>DDR4</option>
+            <option value="DDR5" ${bRamF.memory === 'DDR5' ? 'selected' : ''}>DDR5</option>
+          </select>
+          <select id="builder-ram-cap-filter" onchange="onPartFilterChange('builder', 'ram', 'cap', this.value)" class="bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bRamF.cap ? 'selected' : ''}>GB</option>
+            <option value="8" ${bRamF.cap === '8' ? 'selected' : ''}>8GB</option>
+            <option value="16" ${bRamF.cap === '16' ? 'selected' : ''}>16GB</option>
+            <option value="32" ${bRamF.cap === '32' ? 'selected' : ''}>32GB</option>
+            <option value="64" ${bRamF.cap === '64' ? 'selected' : ''}>64GB</option>
+          </select>
+          <select id="builder-ram-origin-filter" onchange="onPartFilterChange('builder', 'ram', 'origin', this.value)" class="col-span-2 bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bRamF.origin ? 'selected' : ''}>Origem: Todas</option>
+            <option value="local" ${bRamF.origin === 'local' ? 'selected' : ''}>Local (BR)</option>
+            <option value="uncertain" ${bRamF.origin === 'uncertain' ? 'selected' : ''}>Origem incerta</option>
+            <option value="international" ${bRamF.origin === 'international' ? 'selected' : ''}>Internacional (ICMS)</option>
+          </select>
+        </div>
+        <select id="builder-ram-select" onchange="onBuilderCatalogPick('ram', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white">${ramOptions}</select>
+        <div id="builder-ram-origin-box" class="text-[11px] leading-snug">${builderRamOriginHtml}</div>
         <input type="text" value="${curRam.name || ''}" oninput="updateBuildField('ram', 'name', this.value)" class="w-full bg-slate-950/60 border border-slate-800 rounded px-2 py-1 text-xs text-slate-300" />
       </div>
       <div class="md:col-span-2">
@@ -6335,26 +6492,46 @@ function renderConfigTab() {
 
   const { filteredMobos, targetRamType, filteredRams } = getFilteredMoboAndRamOptions(curCpu.slug, curMobo.slug, curRam.slug);
 
-  // 1. Populate CPU options
+  // 1. Populate CPU options (with search, socket & origin/ICMS filters!)
+  const cfgCpuF = window._partFilterState?.cfg?.cpu || { query: '', socket: '', origin: '' };
+  const cfgCpuList = filterPartList('cpu', db.cpus || [], cfgCpuF);
   const cpuSel = document.getElementById('cfg-ref-cpu-select');
   if (cpuSel && db.cpus) {
-    cpuSel.innerHTML = `
-      <option value="" ${!curCpu.slug ? 'selected' : ''}>-- (Nenhum / Sem Processador) --</option>
-      ${db.cpus.map(c => `<option value="${c.slug}" ${curCpu.slug === c.slug ? 'selected' : ''}>${c.name} (${c.socket}) — ${fmtBRL(c.price_brl)} [${c.tdp_w}W]</option>`).join('')}
-    `;
+    cpuSel.innerHTML = renderPartOptionList('cpu', cfgCpuList, curCpu.slug);
+    const cpuCnt = document.getElementById('cfg-cpu-count');
+    if (cpuCnt) cpuCnt.textContent = `${cfgCpuList.length} ${cfgCpuList.length === 1 ? 'item' : 'itens'}`;
+    const cpuBox = document.getElementById('cfg-cpu-origin-box');
+    if (cpuBox) cpuBox.innerHTML = renderPartOriginInfoHtml((db.cpus || []).find(c => c.slug === curCpu.slug) || null);
+    const cpuSearchEl = document.getElementById('cfg-cpu-search');
+    if (cpuSearchEl && document.activeElement !== cpuSearchEl) cpuSearchEl.value = cfgCpuF.query || '';
+    const cpuSockEl = document.getElementById('cfg-cpu-socket-filter');
+    if (cpuSockEl) cpuSockEl.value = cfgCpuF.socket || '';
+    const cpuOrigEl = document.getElementById('cfg-cpu-origin-filter');
+    if (cpuOrigEl) cpuOrigEl.value = cfgCpuF.origin || '';
     const cpuNameInput = document.getElementById('cfg-ref-cpu-name');
     const cpuTdpInput = document.getElementById('cfg-ref-cpu-tdp');
     if (cpuNameInput) cpuNameInput.value = curCpu.name || '';
     if (cpuTdpInput) cpuTdpInput.value = curCpu.tdp || '';
   }
 
-  // 2. Populate GPU options
+  // 2. Populate GPU options (with search, brand, VRAM & origin/ICMS filters!)
+  const cfgGpuF = window._partFilterState?.cfg?.gpu || { query: '', brand: '', minVram: '', origin: '' };
+  const cfgGpuList = filterPartList('gpu', db.gpus || [], cfgGpuF);
   const gpuSel = document.getElementById('cfg-ref-gpu-select');
   if (gpuSel && db.gpus) {
-    gpuSel.innerHTML = `
-      <option value="" ${!curGpu.slug ? 'selected' : ''}>-- (Nenhum / Sem GPU Dedicada) --</option>
-      ${db.gpus.map(g => `<option value="${g.slug}" ${curGpu.slug === g.slug ? 'selected' : ''}>${g.name} (${g.vram_gb}GB) — ${fmtBRL(g.price_brl)} [${g.tdp_w}W]</option>`).join('')}
-    `;
+    gpuSel.innerHTML = renderPartOptionList('gpu', cfgGpuList, curGpu.slug);
+    const gpuCnt = document.getElementById('cfg-gpu-count');
+    if (gpuCnt) gpuCnt.textContent = `${cfgGpuList.length} ${cfgGpuList.length === 1 ? 'item' : 'itens'}`;
+    const gpuBox = document.getElementById('cfg-gpu-origin-box');
+    if (gpuBox) gpuBox.innerHTML = renderPartOriginInfoHtml((db.gpus || []).find(g => g.slug === curGpu.slug) || null);
+    const gpuSearchEl = document.getElementById('cfg-gpu-search');
+    if (gpuSearchEl && document.activeElement !== gpuSearchEl) gpuSearchEl.value = cfgGpuF.query || '';
+    const gpuBrEl = document.getElementById('cfg-gpu-brand-filter');
+    if (gpuBrEl) gpuBrEl.value = cfgGpuF.brand || '';
+    const gpuVrEl = document.getElementById('cfg-gpu-vram-filter');
+    if (gpuVrEl) gpuVrEl.value = cfgGpuF.minVram || '';
+    const gpuOrigEl = document.getElementById('cfg-gpu-origin-filter');
+    if (gpuOrigEl) gpuOrigEl.value = cfgGpuF.origin || '';
     const gpuNameInput = document.getElementById('cfg-ref-gpu-name');
     const gpuTdpInput = document.getElementById('cfg-ref-gpu-tdp');
     if (gpuNameInput) gpuNameInput.value = curGpu.name || '';
@@ -6389,13 +6566,25 @@ function renderConfigTab() {
     if (moboSocketInput) moboSocketInput.value = curMobo.socket || '';
   }
 
-  // 4. Populate RAM options (filtered to standard!)
+  // 4. Populate RAM options (with search, DDR4/DDR5, capacity & origin/ICMS filters!)
+  const cfgRamF = window._partFilterState?.cfg?.ram || { query: '', memory: '', cap: '', origin: '' };
+  const hasCfgRamF = !!(cfgRamF.query || cfgRamF.memory || cfgRamF.cap || cfgRamF.origin);
+  const cfgRamList = hasCfgRamF ? filterPartList('ram', db.rams || [], cfgRamF) : filteredRams;
   const ramSel = document.getElementById('cfg-ref-ram-select');
   if (ramSel) {
-    ramSel.innerHTML = `
-      <option value="" ${!curRam.slug ? 'selected' : ''}>-- (Nenhum / Sem Memória RAM) --</option>
-      ${filteredRams.slice(0, 50).map(r => `<option value="${r.slug}" ${curRam.slug === r.slug ? 'selected' : ''}>${r.name} — ${fmtBRL(r.price_brl)}</option>`).join('')}
-    `;
+    ramSel.innerHTML = renderPartOptionList('ram', cfgRamList, curRam.slug);
+    const ramCnt = document.getElementById('cfg-ram-count');
+    if (ramCnt) ramCnt.textContent = `${cfgRamList.length} ${cfgRamList.length === 1 ? 'item' : 'itens'}`;
+    const ramBox = document.getElementById('cfg-ram-origin-box');
+    if (ramBox) ramBox.innerHTML = renderPartOriginInfoHtml((db.rams || []).find(r => r.slug === curRam.slug) || null);
+    const ramSearchEl = document.getElementById('cfg-ram-search');
+    if (ramSearchEl && document.activeElement !== ramSearchEl) ramSearchEl.value = cfgRamF.query || '';
+    const ramMemEl = document.getElementById('cfg-ram-mem-filter');
+    if (ramMemEl) ramMemEl.value = cfgRamF.memory || '';
+    const ramCapEl = document.getElementById('cfg-ram-cap-filter');
+    if (ramCapEl) ramCapEl.value = cfgRamF.cap || '';
+    const ramOrigEl = document.getElementById('cfg-ram-origin-filter');
+    if (ramOrigEl) ramOrigEl.value = cfgRamF.origin || '';
     const ramCapInput = document.getElementById('cfg-ref-ram-cap');
     const ramTypeSel = document.getElementById('cfg-ref-ram-type');
     if (ramCapInput) ramCapInput.value = curRam.capacity_gb || '';
