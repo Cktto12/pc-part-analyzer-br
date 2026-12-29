@@ -43,14 +43,15 @@ This document tracks what is **already implemented without API keys** on this br
 > **Never commit API keys or secrets to git.** Store them in GitHub Actions Secrets and local environment variables only.
 
 ### 1. AliExpress Open Platform + Portals (Highest Priority — Free)
+- **Status:** ✅ Connector implemented (`sources/aliexpress_api.py`) and wired into `parts_origin_updater.py` (with automatic SSR scraper fallback when keys are unset) and `.github/workflows/update_data.yml`. Just add the 3 credentials below to your local `.env` (see `.env.example`) and GitHub Actions Secrets.
 - **Why:** Plain HTTP scraping of `pt.aliexpress.com/w/wholesale-*.html` triggers an anti-bot challenge (`_____tmd_____/punish?x5secdata=...`) after ~12–18 requests, blocking full direct GPU and RAM catalog pulls.
 - **Signup:** `portals.aliexpress.com` (Affiliate) + `openservice.aliexpress.com` (Developer App).
 - **Env vars / GitHub Secrets to add:**
   - `ALIEXPRESS_APP_KEY`
   - `ALIEXPRESS_APP_SECRET`
   - `ALIEXPRESS_TRACKING_ID`
-- **Where to integrate:** `parts_origin_updater.py` (replace/augment `fetch_aliexpress_direct_parts()`).
-- **Seller-trust fields to pass into `classify_marketplace_seller_trust(..., api_metrics=...)`:**
+- **Where integrated:** `sources/aliexpress_api.py` → `parts_origin_updater.py:fetch_aliexpress_direct_parts()` + `_direct_ali_origin_and_trust()`.
+- **Seller-trust fields passed into `classify_marketplace_seller_trust(..., api_metrics=...)`:**
   - `positive_pct` ← seller positive feedback % (`evaluate_rate`)
   - `orders` ← `lastest_volume` / completed order count
   - `is_official` ← Official Store / Choice flag
