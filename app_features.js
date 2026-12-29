@@ -12865,6 +12865,9 @@ function getExportCategoryDefinitions() {
     { key: 'ram', label: 'Memórias RAM', kind: 'ram', bfKind: null, getItems: () => Array.isArray(db.rams) ? db.rams : [] },
     { key: 'mobo', label: 'Placas-Mãe (Motherboards)', kind: 'mobo', bfKind: null, getItems: () => Array.isArray(db.motherboards) ? db.motherboards : [] },
     { key: 'psu', label: 'Fontes de Alimentação (PSUs)', kind: 'psu', bfKind: null, getItems: () => Array.isArray(db.psus) ? db.psus : [] },
+    { key: 'storage', label: 'Armazenamento (SSD / NVMe / HDD)', kind: 'storage', bfKind: null, getItems: () => Array.isArray(db.storages) ? db.storages : [] },
+    { key: 'cooler', label: 'Coolers (Air / Water Cooler)', kind: 'cooler', bfKind: null, getItems: () => Array.isArray(db.coolers) ? db.coolers : [] },
+    { key: 'case', label: 'Gabinetes (PC Cases)', kind: 'case', bfKind: null, getItems: () => Array.isArray(db.cases) ? db.cases : [] },
     { key: 'laptop', label: 'Notebooks', kind: 'laptop', bfKind: 'laptop', getItems: () => Array.isArray(db.laptops) ? db.laptops : [] },
     { key: 'smartphone', label: 'Celulares / Smartphones', kind: 'smartphone', bfKind: 'smartphone', getItems: () => Array.isArray(db.smartphones) ? db.smartphones : [] },
     { key: 'monitor', label: 'Monitores (OLED / Mini-LED / LCD)', kind: 'monitor', bfKind: 'monitor', getItems: () => Array.isArray(db.monitors) ? db.monitors : [] },
@@ -13212,6 +13215,8 @@ function _exportExtractCategorySpecs(item, catKey) {
         store_trust_score: item.store_trust_score ?? '',
         store_trust_tier: item.store_trust_tier || '',
         store_trust_label: item.store_trust_label || '',
+        estimated_landed_brl: item.estimated_landed_brl ?? '',
+        estimated_tax_brl: item.estimated_tax_brl ?? '',
         offer_title: item.offer_title || ''
       };
     case 'cpu': {
@@ -13272,7 +13277,48 @@ function _exportExtractCategorySpecs(item, catKey) {
         store_trust_score: item.store_trust_score ?? '',
         store_trust_tier: item.store_trust_tier || '',
         store_trust_label: item.store_trust_label || '',
+        estimated_landed_brl: item.estimated_landed_brl ?? '',
+        estimated_tax_brl: item.estimated_tax_brl ?? '',
         tdp_w: item.tdp_w ?? ''
+      };
+    case 'storage':
+      return {
+        interface: item.interface || '',
+        pcie_gen: item.pcie_gen ?? '',
+        form_factor: item.form_factor || '',
+        capacity_gb: item.capacity_gb ?? '',
+        read_mbs: item.read_mbs ?? '',
+        nand_type: item.nand_type || '',
+        dram_cache: item.dram_cache || '',
+        tbw_est: item.tbw_est ?? '',
+        controller_swap_warning: item.controller_swap_warning || '',
+        store_name: item.store_name || '',
+        origin: item.origin || 'uncertain',
+        store_trust_score: item.store_trust_score ?? '',
+        estimated_landed_brl: item.estimated_landed_brl ?? ''
+      };
+    case 'cooler':
+      return {
+        cooler_type: item.cooler_type || '',
+        radiator_mm: item.radiator_mm ?? '',
+        tdp_rating_w: item.tdp_rating_w ?? '',
+        sockets: Array.isArray(item.sockets) ? item.sockets.join(' | ') : '',
+        store_name: item.store_name || '',
+        origin: item.origin || 'uncertain',
+        store_trust_score: item.store_trust_score ?? '',
+        estimated_landed_brl: item.estimated_landed_brl ?? ''
+      };
+    case 'case':
+      return {
+        form_factor: item.form_factor || '',
+        mobo_support: Array.isArray(item.mobo_support) ? item.mobo_support.join(' | ') : '',
+        max_gpu_mm: item.max_gpu_mm ?? '',
+        max_radiator_mm: item.max_radiator_mm ?? '',
+        airflow_type: item.airflow_type || '',
+        store_name: item.store_name || '',
+        origin: item.origin || 'uncertain',
+        store_trust_score: item.store_trust_score ?? '',
+        estimated_landed_brl: item.estimated_landed_brl ?? ''
       };
     case 'psu': {
       const w = Number(item.watts || 0);
@@ -13663,6 +13709,8 @@ function buildCategoryExportDataset(catKey, opts = {}) {
       current_price_brl: currentEffectivePrice || '',
       catalog_base_price_brl: catalogBasePrice || '',
       regular_price_brl: item.regular_price_brl || '',
+      estimated_landed_brl: item.estimated_landed_brl || '',
+      estimated_tax_brl: item.estimated_tax_brl || '',
       installment_price_brl: item.installment_price_brl || item.total_parceled_brl || '',
       store_name: item.store_name || item._hbStore || '',
       catalog_coupon: item.coupon || item._hbCoupon || '',
@@ -13786,6 +13834,8 @@ function generateCategoryExportCSV(catKey, opts = {}) {
     'current_price_brl',
     'catalog_base_price_brl',
     'regular_price_brl',
+    'estimated_landed_brl',
+    'estimated_tax_brl',
     'installment_price_brl',
     'store_name',
     'catalog_coupon',

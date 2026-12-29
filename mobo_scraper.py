@@ -195,7 +195,7 @@ INTL_MARKER_RE = re.compile(
 LOCAL_OVERRIDE_RE = re.compile(
     r"\b(?:"
     r"envio\s+(?:gr[aá]tis\s+)?do\s+brasil|enviado\s+do\s+brasil|"
-    r"estoque\s+(?:no\s+)?brasil|armaz[ée]m\s+(?:no\s+)?brasil|"
+    r"estoque\s+(?:no\s+)?brasil|estoque\s+br\b|armaz[ée]m\s+(?:no\s+)?brasil|"
     r"j[aá]\s+no\s+brasil|envio\s+imediato\s+br(?:asil)?|"
     r"pronta\s+entrega\s+no\s+brasil|br\s+stock|nota\s+fiscal|"
     r"sem\s+taxas?(?:\s+de\s+importa[çc][ãa]o)?|sem\s+impostos?|sem\s+icms"
@@ -391,6 +391,98 @@ def classify_store_trust(store_name="", offer_url="", origin="uncertain"):
         "Incerto 2/5 (Marketplace/Agregador)",
         "Vendedor ou agregador sem confirmação de reputação/envio nacional — conferir antes de comprar.",
     )
+
+
+def estimate_remessa_conforme_brl(price_brl, origin="", origin_label="", origin_note="", usd_brl=5.80):
+    """Estimate checkout landed price in BRL under Brazil's Remessa Conforme rules (II + 17% ICMS por dentro).
+
+    Returns: (landed_brl, tax_brl, tax_note)
+    """
+    try:
+        pr = round(float(price_brl or 0), 2)
+    except (TypeError, ValueError):
+        return 0.0, 0.0, ""
+    if pr <= 0:
+        return 0.0, 0.0, ""
+    orig = str(origin or "").lower().strip()
+    tags_low = f"{origin_label or ''} {origin_note or ''}".lower()
+    if orig != "international" or "inclusos" in tags_low or "incluso" in tags_low:
+        return pr, 0.0, ""
+    try:
+        fx = max(1.0, float(usd_brl or 5.80))
+    except (TypeError, ValueError):
+        fx = 5.80
+    threshold = 50.0 * fx
+    if pr <= threshold:
+        landed = round(pr * 1.20 / 0.83, 2)
+    else:
+        landed = round(max(pr * 1.20 / 0.83, ((pr * 1.60) - (20.0 * fx)) / 0.83), 2)
+    tax = round(max(0.0, landed - pr), 2)
+    note = f"Estimativa Remessa Conforme (II+ICMS): ~R$ {landed:.2f}".replace(".", ",")
+    return landed, tax, note
+
+
+def classify_marketplace_seller_trust(store_name="", seller_name="", offer_url="", origin="uncertain", api_metrics=None):
+    """Compute per-seller trust inside marketplaces (3P sellers on KaBuM!/Amazon/ML/AliExpress).
+
+    Supports optional `api_metrics` for future API integrations:
+      - positive_pct (float, 0-100): AliExpress / eBay positive feedback %
+      - orders (int): completed order count
+      - is_official (bool): Official Store / Loja Oficial badge
+      - ml_level (str): Mercado Livre `seller_reputation.level_id` (e.g. '5_green', '4_light_green')
+      - power_seller_status (str): Mercado Livre 'platinum' / 'gold' / 'silver'
+      - ship_from_br (bool): confirmed domestic BR dispatch
+
+    Returns: (tier, score_1_to_5, label, note)
+    """
+    raw_store = str(store_name or "").strip()
+    inner_seller = str(seller_name or "").strip()
+    if not inner_seller:
+        m_inner = re.match(r"^(.*?)\s*\((?:kabum!?|amazon|mercado\s*livre|shopee|magalu)\)\s*$", raw_store, re.I)
+        if m_inner:
+            inner_seller = m_inner.group(1).strip()
+
+    eff_origin = "local" if (api_metrics and api_metrics.get("ship_from_br")) else origin
+
+    # 1. If the inner 3P seller matches a vetted BR store in STORE_TRUST_DIRECTORY, promote it directly
+    if inner_seller:
+        for sid, pat in _STORE_TRUST_MATCHERS:
+            if sid == "kabum":
+                continue
+            if re.search(pat, inner_seller, re.I):
+                entry = _STORE_TRUST_BY_ID[sid]
+                return (
+                    entry["tier"],
+                    entry["trust_score"],
+                    f"{_TIER_LABELS[entry['tier']]} · {entry['name']}",
+                    f"Vendedor 3P identificado como loja BR verificada ({entry['name']} via {raw_store or 'marketplace'}). {entry['note']}",
+                )
+
+    # 2. If structured API metrics are provided (future AliExpress / Mercado Livre / Shopee API hook)
+    if isinstance(api_metrics, dict) and api_metrics:
+        is_official = bool(api_metrics.get("is_official"))
+        ship_br = bool(api_metrics.get("ship_from_br"))
+        pos_pct = api_metrics.get("positive_pct")
+        orders = int(api_metrics.get("orders") or 0)
+        ml_level = str(api_metrics.get("ml_level") or "").lower()
+        power_status = str(api_metrics.get("power_seller_status") or "").lower()
+
+        if is_official and (ship_br or ml_level.startswith("5_")):
+            return ("tier1_trusted", 5, "Confiável 5/5 (Loja Oficial)", f"Loja oficial verificada via API{' (envio BR)' if ship_br else ''}.")
+        if ml_level.startswith("5_") or power_status in ("platinum", "gold"):
+            badge = f"MercadoLíder {power_status.title()}" if power_status else "Reputação Verde"
+            return ("tier2_br", 4, f"Confiável 4/5 ({badge})", f"Vendedor com reputação alta confirmada via API ({badge}, {orders} vendas).")
+        if isinstance(pos_pct, (int, float)):
+            if pos_pct >= 97.0 and orders >= 500:
+                sc = 4 if ship_br else 3
+                lbl = f"{'Confiável 4/5' if ship_br else 'Cautela 3/5'} ({pos_pct:.1f}% pos · {orders} vendas)"
+                return ("tier2_br" if ship_br else "caution", sc, lbl, f"Vendedor bem avaliado via API ({pos_pct:.1f}% positivo em {orders} pedidos).")
+            if pos_pct < 93.0:
+                return ("caution", 1, f"Risco 1/5 ({pos_pct:.1f}% pos)", f"Avaliação baixa via API ({pos_pct:.1f}% positivo) — evite ou confira reclamações.")
+            return ("caution", 2, f"Cautela 2/5 ({pos_pct:.1f}% pos)", f"Avaliação intermediária via API ({pos_pct:.1f}% positivo, {orders} pedidos).")
+
+    # 3. Fallback to store-level trust directory
+    return classify_store_trust(store_name=raw_store or inner_seller, offer_url=offer_url, origin=eff_origin)
 
 
 def _clean_mobo_title(raw_name):

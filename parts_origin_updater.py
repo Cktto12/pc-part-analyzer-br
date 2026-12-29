@@ -23,8 +23,10 @@ from mobo_scraper import (
     SCRAPER_HEADERS,
     STORE_TRUST_DIRECTORY,
     _extract_mobo_record,
+    classify_marketplace_seller_trust,
     classify_part_origin,
     classify_store_trust,
+    estimate_remessa_conforme_brl,
 )
 from promo_radar import _NON_MOBO_TITLE_RE
 
@@ -268,8 +270,8 @@ def enrich_gpus_and_cpus_origin(db):
 
 
 def enrich_parts_origin_and_trust(db):
-    """Attach origin and vetted store trust fields to GPUs, CPUs, RAMs, and Motherboards, and save directory."""
-    for key in ("gpus", "cpus", "rams", "motherboards"):
+    """Attach origin, vetted store trust, and Remessa Conforme landed-price fields across PC parts, and save directory."""
+    for key in ("gpus", "cpus", "rams", "motherboards", "storages", "coolers", "cases"):
         for item in (db.get(key) or []):
             if not isinstance(item, dict):
                 continue
@@ -282,8 +284,12 @@ def enrich_parts_origin_and_trust(db):
                 store_name=store,
                 offer_url=item.get("offer_url") or "",
             )
-            t_tier, t_score, t_label, t_note = classify_store_trust(
-                store_name=store, offer_url=item.get("offer_url") or "", origin=orig
+            t_tier, t_score, t_label, t_note = classify_marketplace_seller_trust(
+                store_name=store,
+                seller_name=item.get("seller_name") or "",
+                offer_url=item.get("offer_url") or "",
+                origin=orig,
+                api_metrics=item.get("seller_api_metrics"),
             )
             item["origin"] = orig
             item["origin_label"] = label
@@ -292,6 +298,18 @@ def enrich_parts_origin_and_trust(db):
             item["store_trust_score"] = t_score
             item["store_trust_label"] = t_label
             item["store_trust_note"] = t_note
+            landed, tax, tax_note = estimate_remessa_conforme_brl(
+                item.get("price_brl") or 0,
+                origin=orig,
+                origin_label=label,
+                origin_note=note,
+            )
+            item["estimated_landed_brl"] = landed
+            item["estimated_tax_brl"] = tax
+            if tax_note:
+                item["estimated_tax_note"] = tax_note
+            elif "estimated_tax_note" in item:
+                item.pop("estimated_tax_note", None)
     db["store_trust_directory"] = STORE_TRUST_DIRECTORY
 
 

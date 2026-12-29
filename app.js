@@ -295,7 +295,13 @@ function renderMoboOriginInfoHtml(mobo) {
     : '';
   const storeTxt = mobo.store_name ? `<span class="text-slate-300 font-semibold">${mobo.store_name}</span>` : '';
   const linkHtml = mobo.offer_url ? `<a href="${mobo.offer_url}" target="_blank" rel="noopener" class="underline text-sky-400 hover:text-sky-300 ml-1">Abrir oferta ↗</a>` : '';
-  return `<div class="rounded-lg border px-2 py-1.5 ${cls}"><span class="font-bold">${pill}</span>${trustPillHtml}${storeTxt ? ` · ${storeTxt}` : ''}${linkHtml}<div class="text-[10px] text-slate-300 mt-0.5">${note}</div>${extraTrustNote}</div>`;
+  const landed = Number(mobo.estimated_landed_brl || 0);
+  const tax = Number(mobo.estimated_tax_brl || 0);
+  const basePr = Number(mobo.price_brl || 0);
+  const landedHtml = (origin === 'international' && landed > basePr && tax > 0)
+    ? `<div class="text-[10px] font-mono font-bold text-rose-200 mt-0.5">Estimativa c/ Remessa Conforme (II+ICMS): ~${fmtBRL(landed)} (+${fmtBRL(tax)})</div>`
+    : '';
+  return `<div class="rounded-lg border px-2 py-1.5 ${cls}"><span class="font-bold">${pill}</span>${trustPillHtml}${storeTxt ? ` · ${storeTxt}` : ''}${linkHtml}${landedHtml}<div class="text-[10px] text-slate-300 mt-0.5">${note}</div>${extraTrustNote}</div>`;
 }
 
 function refreshMoboSelectDOM(scope) {
@@ -5174,6 +5180,7 @@ function renderPCBuilder() {
   const curPsu = STATE.build.psu || {};
   const curStorage = STATE.build.storage || {};
   const curCooling = STATE.build.cooling || {};
+  const curCase = STATE.build.case || {};
 
   const { filteredMobos, targetRamType, filteredRams } = getFilteredMoboAndRamOptions(curCpu.slug, curMobo.slug, curRam.slug);
 
@@ -5203,6 +5210,35 @@ function renderPCBuilder() {
   const psuOptions = `<option value="" ${!curPsu.slug ? 'selected' : ''}>-- (Nenhum / Sem Fonte) --</option>` + (db.psus || []).slice(0, 60).map(p =>
     `<option value="${p.slug}" ${curPsu.slug === p.slug ? 'selected' : ''}>${p.name} (${p.watts}W) — ${fmtBRL(p.price_brl)}</option>`
   ).join('');
+
+  const exF = window._builderExtrasFilter || { storage: '', cooler: '', case: '' };
+  const filterExtra = (arr, q) => {
+    const qq = String(q || '').trim().toLowerCase();
+    return (arr || []).filter(it => {
+      if (!qq) return true;
+      const hay = `${it.name || ''} ${it.brand || ''} ${it.interface || ''} ${it.cooler_type || ''} ${it.form_factor || ''} ${it.airflow_type || ''} ${it.capacity_gb || ''}gb`.toLowerCase();
+      return qq.split(/\s+/).every(tok => hay.includes(tok));
+    });
+  };
+  const storageList = filterExtra(db.storages || [], exF.storage);
+  const coolerList = filterExtra(db.coolers || [], exF.cooler);
+  const caseList = filterExtra(db.cases || [], exF.case);
+  const storageOptions = `<option value="" ${!curStorage.slug ? 'selected' : ''}>-- (Manual / Sem SSD do catálogo) --</option>` + storageList.map(s => {
+    const warn = s.controller_swap_warning ? ' ⚠QLC' : '';
+    return `<option value="${s.slug}" ${curStorage.slug === s.slug ? 'selected' : ''}>${s.name} (${s.capacity_gb}GB · ${s.interface}${warn}) — ${fmtBRL(s.price_brl)}</option>`;
+  }).join('');
+  const coolerOptions = `<option value="" ${!curCooling.slug ? 'selected' : ''}>-- (Cooler Box / Manual) --</option>` + coolerList.map(c => {
+    const rad = c.radiator_mm ? ` ${c.radiator_mm}mm` : '';
+    return `<option value="${c.slug}" ${curCooling.slug === c.slug ? 'selected' : ''}>${c.name} (${c.cooler_type}${rad} · ~${c.tdp_rating_w}W) — ${fmtBRL(c.price_brl)}</option>`;
+  }).join('');
+  const caseOptions = `<option value="" ${!curCase.slug ? 'selected' : ''}>-- (Sem Gabinete) --</option>` + caseList.map(ca =>
+    `<option value="${ca.slug}" ${curCase.slug === ca.slug ? 'selected' : ''}>${ca.name} (${ca.form_factor} · ${ca.airflow_type}) — ${fmtBRL(ca.price_brl)}</option>`
+  ).join('');
+  const activeStorageObj = (db.storages || []).find(x => x.slug === curStorage.slug) || null;
+  const activeCoolerObj = (db.coolers || []).find(x => x.slug === curCooling.slug) || null;
+  const activeCaseObj = (db.cases || []).find(x => x.slug === curCase.slug) || null;
+  const storageSwapHtml = (activeStorageObj && activeStorageObj.controller_swap_warning)
+    ? `<div class="rounded border border-amber-500/40 bg-amber-500/10 text-amber-200 text-[10px] px-2 py-1 mt-1">⚠ ${activeStorageObj.controller_swap_warning}</div>` : '';
 
   container.innerHTML = `
     <!-- GPU ROW -->
@@ -5411,18 +5447,21 @@ function renderPCBuilder() {
       </div>
     </div>
 
-    <!-- STORAGE & COOLING ROW -->
+    <!-- STORAGE ROW -->
     <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
       <div class="md:col-span-2">
-        <span class="text-xs font-mono uppercase text-slate-400 font-bold block">SSD, Cooler & Fans</span>
-        <span class="text-xs text-slate-300 font-semibold">Restante do Setup</span>
+        <span class="text-xs font-mono uppercase text-cyan-400 font-bold block">SSD / Armazenamento</span>
+        <span id="builder-storage-count" class="text-[11px] font-mono text-sky-400 font-semibold">${storageList.length} itens</span>
       </div>
-      <div class="md:col-span-5">
-        <input type="text" value="${curStorage.name || ''}" oninput="updateBuildField('storage', 'name', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+      <div class="md:col-span-5 space-y-1">
+        <input type="text" id="builder-storage-search" value="${exF.storage || ''}" placeholder="Buscar SSD (NVMe, 1TB, KC3000...)" oninput="onBuilderExtraFilterChange('storage', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs text-white" />
+        <select id="builder-storage-select" onchange="onBuilderCatalogPick('storage', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white">${storageOptions}</select>
+        <div id="builder-storage-origin-box" class="text-[11px] leading-snug">${renderPartOriginInfoHtml(activeStorageObj)}${storageSwapHtml}</div>
+        <input type="text" value="${curStorage.name || ''}" oninput="updateBuildField('storage', 'name', this.value)" class="w-full bg-slate-950/60 border border-slate-800 rounded px-2 py-1 text-xs text-slate-300" placeholder="Nome customizado do SSD/HD" />
       </div>
       <div class="md:col-span-2">
         <label class="text-xs font-mono text-slate-400 block">Consumo (W)</label>
-        <input type="number" value="${(curStorage.tdp || 0) + (curCooling.tdp || 0)}" oninput="updateBuildField('storage', 'tdp', parseFloat(this.value)||0); if (STATE.build.cooling) STATE.build.cooling.tdp=0;" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono font-bold text-amber-400" />
+        <input type="number" value="${curStorage.tdp || 0}" oninput="updateBuildField('storage', 'tdp', parseFloat(this.value)||0)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono font-bold text-amber-400" />
       </div>
       <div class="md:col-span-2">
         <label class="text-xs font-mono text-slate-400 block">Preço (<span class="currency-sym">${STATE.market?.monetary?.currency_symbol || 'R$'}</span>)</label>
@@ -5433,10 +5472,67 @@ function renderPCBuilder() {
         <input type="checkbox" ${curStorage.owned ? 'checked' : ''} onchange="updateBuildField('storage', 'owned', this.checked)" class="w-4 h-4 accent-emerald-500 cursor-pointer" />
       </div>
     </div>
+
+    <!-- COOLER ROW -->
+    <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+      <div class="md:col-span-2">
+        <span class="text-xs font-mono uppercase text-teal-400 font-bold block">Cooler (CPU)</span>
+        <span id="builder-cooler-count" class="text-[11px] font-mono text-sky-400 font-semibold">${coolerList.length} itens</span>
+      </div>
+      <div class="md:col-span-5 space-y-1">
+        <input type="text" id="builder-cooler-search" value="${exF.cooler || ''}" placeholder="Buscar cooler (240mm, 360mm, AK400...)" oninput="onBuilderExtraFilterChange('cooler', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs text-white" />
+        <select id="builder-cooler-select" onchange="onBuilderCatalogPick('cooling', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white">${coolerOptions}</select>
+        <div id="builder-cooler-origin-box" class="text-[11px] leading-snug">${renderPartOriginInfoHtml(activeCoolerObj)}</div>
+      </div>
+      <div class="md:col-span-2">
+        <label class="text-xs font-mono text-slate-400 block">Consumo (W)</label>
+        <input type="number" value="${curCooling.tdp || 0}" oninput="updateBuildField('cooling', 'tdp', parseFloat(this.value)||0)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono font-bold text-amber-400" />
+      </div>
+      <div class="md:col-span-2">
+        <label class="text-xs font-mono text-slate-400 block">Preço (<span class="currency-sym">${STATE.market?.monetary?.currency_symbol || 'R$'}</span>)</label>
+        <input type="number" value="${curCooling.price || 0}" oninput="updateBuildField('cooling', 'price', parseFloat(this.value)||0)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono font-bold text-emerald-400" step="50" />
+      </div>
+      <div class="md:col-span-1 flex flex-col items-center">
+        <label class="text-xs font-mono text-slate-400 mb-1">Já Tenho?</label>
+        <input type="checkbox" ${curCooling.owned ? 'checked' : ''} onchange="updateBuildField('cooling', 'owned', this.checked)" class="w-4 h-4 accent-emerald-500 cursor-pointer" />
+      </div>
+    </div>
+
+    <!-- CASE ROW -->
+    <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+      <div class="md:col-span-2">
+        <span class="text-xs font-mono uppercase text-indigo-400 font-bold block">Gabinete</span>
+        <span id="builder-case-count" class="text-[11px] font-mono text-sky-400 font-semibold">${caseList.length} itens</span>
+      </div>
+      <div class="md:col-span-5 space-y-1">
+        <input type="text" id="builder-case-search" value="${exF.case || ''}" placeholder="Buscar gabinete (Mesh, ATX, Aquário...)" oninput="onBuilderExtraFilterChange('case', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs text-white" />
+        <select id="builder-case-select" onchange="onBuilderCatalogPick('case', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white">${caseOptions}</select>
+        <div id="builder-case-origin-box" class="text-[11px] leading-snug">${renderPartOriginInfoHtml(activeCaseObj)}</div>
+      </div>
+      <div class="md:col-span-2">
+        <label class="text-xs font-mono text-slate-400 block">Fluxo de Ar</label>
+        <span class="text-[11px] font-mono text-slate-200 font-semibold block py-1">${activeCaseObj ? activeCaseObj.airflow_type : '—'}</span>
+      </div>
+      <div class="md:col-span-2">
+        <label class="text-xs font-mono text-slate-400 block">Preço (<span class="currency-sym">${STATE.market?.monetary?.currency_symbol || 'R$'}</span>)</label>
+        <input type="number" value="${curCase.price || 0}" oninput="updateBuildField('case', 'price', parseFloat(this.value)||0)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono font-bold text-emerald-400" step="50" />
+      </div>
+      <div class="md:col-span-1 flex flex-col items-center">
+        <label class="text-xs font-mono text-slate-400 mb-1">Já Tenho?</label>
+        <input type="checkbox" ${curCase.owned ? 'checked' : ''} onchange="updateBuildField('case', 'owned', this.checked)" class="w-4 h-4 accent-emerald-500 cursor-pointer" />
+      </div>
+    </div>
   `;
 
   updateBuilderPowerAndDiagnostics();
 }
+
+window._builderExtrasFilter = window._builderExtrasFilter || { storage: '', cooler: '', case: '' };
+function onBuilderExtraFilterChange(kind, val) {
+  window._builderExtrasFilter[kind] = val || '';
+  renderPCBuilder();
+}
+window.onBuilderExtraFilterChange = onBuilderExtraFilterChange;
 
 function onBuilderCatalogPick(partKey, slug) {
   if (!STATE.build) STATE.build = {};
@@ -5448,6 +5544,9 @@ function onBuilderCatalogPick(partKey, slug) {
     else if (partKey === 'mobo') STATE.build.mobo = { slug: '', name: '', tdp: 0, price: 0, owned: false, socket: '', memory_type: '' };
     else if (partKey === 'ram') STATE.build.ram = { slug: '', name: '', tdp: 0, price: 0, owned: false, capacity_gb: 0, memory_type: 'DDR4' };
     else if (partKey === 'psu') STATE.build.psu = { slug: '', name: '', watts: 0, price: 0, owned: false };
+    else if (partKey === 'storage') STATE.build.storage = { slug: '', name: '', tdp: 0, price: 0, owned: false };
+    else if (partKey === 'cooling') STATE.build.cooling = { slug: '', name: '', tdp: 0, price: 0, owned: false };
+    else if (partKey === 'case') STATE.build.case = { slug: '', name: '', price: 0, owned: false };
     saveUserBuildPrefs();
     renderPCBuilder();
     return;
@@ -5505,6 +5604,15 @@ function onBuilderCatalogPick(partKey, slug) {
   } else if (partKey === 'psu') {
     const p = DB.psus.find(x => x.slug === slug);
     if (p) STATE.build.psu = { slug: p.slug, name: p.name, watts: p.watts, price: p.price_brl, owned: STATE.build.psu ? STATE.build.psu.owned : true };
+  } else if (partKey === 'storage') {
+    const s = (DB.storages || []).find(x => x.slug === slug);
+    if (s) STATE.build.storage = { slug: s.slug, name: s.name, tdp: s.tdp_w || 4, price: s.price_brl, owned: STATE.build.storage ? STATE.build.storage.owned : false, interface: s.interface, pcie_gen: s.pcie_gen, capacity_gb: s.capacity_gb, controller_swap_warning: s.controller_swap_warning || '' };
+  } else if (partKey === 'cooling') {
+    const cl = (DB.coolers || []).find(x => x.slug === slug);
+    if (cl) STATE.build.cooling = { slug: cl.slug, name: cl.name, tdp: cl.tdp_w || 8, price: cl.price_brl, owned: STATE.build.cooling ? STATE.build.cooling.owned : false, cooler_type: cl.cooler_type, radiator_mm: cl.radiator_mm || 0, tdp_rating_w: cl.tdp_rating_w || 150 };
+  } else if (partKey === 'case') {
+    const ca = (DB.cases || []).find(x => x.slug === slug);
+    if (ca) STATE.build.case = { slug: ca.slug, name: ca.name, price: ca.price_brl, owned: STATE.build.case ? STATE.build.case.owned : false, form_factor: ca.form_factor, mobo_support: ca.mobo_support || [], max_radiator_mm: ca.max_radiator_mm || 280, airflow_type: ca.airflow_type || '' };
   }
   saveUserBuildPrefs();
   renderPCBuilder();
@@ -5571,18 +5679,64 @@ function updateBuilderPowerAndDiagnostics() {
     }
   }
 
-  // Builder Socket & VRM Compatibility Banner (+ Monitor target fit)
+  // Builder Socket & VRM Compatibility Banner (+ Monitor target fit + Storage/Cooler/Case/BIOS/PSU checks)
   const compatEl = document.getElementById('builder-compat-banner');
   if (compatEl) {
     const comp = checkCpuMoboCompatibility(cpu, mobo);
     const monCompatRow = typeof renderPcMonitorBannerRowHtml === 'function'
       ? renderPcMonitorBannerRowHtml(gpu, cpu, mobo)
       : '';
+    const extraWarns = [];
+    const cpuNameLow = String(cpu.name || '').toLowerCase();
+    const moboNameLow = String(mobo.name || '').toLowerCase();
+    const stObj = (DB.storages || []).find(x => x.slug === storage.slug) || null;
+    const clObj = (DB.coolers || []).find(x => x.slug === cooling.slug) || null;
+    const caObj = (DB.cases || []).find(x => x.slug === (b.case && b.case.slug)) || null;
+
+    // 1. Intel 14th-gen BIOS warning on older LGA1700 chipsets
+    if (/\b14\d{3}[a-z]{0,2}\b/.test(cpuNameLow) && /\b(?:z690|b660|h610)/.test(moboNameLow)) {
+      extraWarns.push(`<div class="text-[11px] text-amber-300 mt-1">⚠ <strong>BIOS:</strong> CPU Intel 14ª geração em placa 600-series (${mobo.name}) pode exigir atualização de BIOS — confirme se a loja atualiza ou se a placa possui BIOS Flashback.</div>`);
+    }
+    // 2. Storage PCIe / QLC swap warning
+    if (stObj) {
+      if (Number(stObj.pcie_gen || 0) >= 5 && !/\b(?:z890|b860|x870|b850|x670e|b650e)/.test(moboNameLow)) {
+        extraWarns.push(`<div class="text-[11px] text-amber-300 mt-1">⚠ <strong>SSD PCIe 5.0:</strong> Pode operar limitado à velocidade Gen 4/Gen 3 dependendo do slot M.2 da placa-mãe selecionada.</div>`);
+      } else if (Number(stObj.pcie_gen || 0) === 4 && /\b(?:b450|a320|a520|h410|b460|h510|x99|x79)/.test(moboNameLow)) {
+        extraWarns.push(`<div class="text-[11px] text-sky-300 mt-1">ℹ <strong>SSD PCIe 4.0 em slot Gen 3:</strong> Funciona normalmente, mas com leitura limitada a ~3.500 MB/s.</div>`);
+      }
+      if (stObj.controller_swap_warning) {
+        extraWarns.push(`<div class="text-[11px] text-amber-300 mt-1">⚠ <strong>SSD (${stObj.brand || 'Aviso'}):</strong> ${stObj.controller_swap_warning}</div>`);
+      }
+    }
+    // 3. CPU <-> Cooler TDP headroom warning
+    if (clObj && Number(cpu.tdp || 0) > 0) {
+      const needTdp = Math.round(Number(cpu.tdp) * 1.35);
+      if (Number(clObj.tdp_rating_w || 0) < needTdp) {
+        extraWarns.push(`<div class="text-[11px] text-rose-300 mt-1">🚨 <strong>Cooler subdimensionado:</strong> ${clObj.name} (~${clObj.tdp_rating_w}W) fica justo para ${cpu.name} (${cpu.tdp}W TDP; ideal ≥ ${needTdp}W).</div>`);
+      }
+    }
+    // 4. Case <-> Mobo form factor & Radiator fit
+    if (caObj) {
+      const sup = (caObj.mobo_support || []).map(x => String(x).toUpperCase());
+      const isAtxMobo = !/\b(?:m-?atx|micro[\s-]*atx|itx|m-?itx)\b/.test(moboNameLow) && /\batx\b/.test(moboNameLow);
+      if (isAtxMobo && sup.length > 0 && !sup.includes('ATX') && !sup.includes('E-ATX')) {
+        extraWarns.push(`<div class="text-[11px] text-rose-300 mt-1">🚨 <strong>Gabinete incompatível:</strong> ${caObj.name} (${caObj.form_factor}) suporta apenas ${sup.join('/')} e pode não caber uma placa ATX.</div>`);
+      }
+      if (clObj && Number(clObj.radiator_mm || 0) > Number(caObj.max_radiator_mm || 360)) {
+        extraWarns.push(`<div class="text-[11px] text-rose-300 mt-1">🚨 <strong>Radiador não cabe:</strong> ${clObj.name} (${clObj.radiator_mm}mm) excede o suporte estimado de ${caObj.max_radiator_mm}mm de ${caObj.name}.</div>`);
+      }
+    }
+    // 5. PSU <-> GPU/CPU wattage headroom advisory
+    if (psuWatts < peakTransient) {
+      extraWarns.push(`<div class="text-[11px] text-rose-300 mt-1">🚨 <strong>Fonte insuficiente:</strong> ${psuWatts}W abaixo do pico estimado (${peakTransient}W). Recomendado ≥ ${recommendedPSU}W.</div>`);
+    }
+
     compatEl.innerHTML = `
       <div class="flex items-center gap-3">
         <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg ${comp.badgeClass}">[${comp.flag}] ${comp.label}</span>
         <span class="text-xs text-slate-300 leading-snug">${comp.message}</span>
       </div>
+      ${extraWarns.join('')}
       ${monCompatRow}
     `;
   }
@@ -5613,12 +5767,14 @@ function updateBuilderPowerAndDiagnostics() {
 
   // Calculate Missing Parts & Budget
   const partsList = [
-    { key: 'gpu', label: 'Placa de Vídeo', item: b.gpu },
-    { key: 'cpu', label: 'Processador', item: b.cpu },
-    { key: 'mobo', label: 'Placa-Mãe', item: b.mobo },
-    { key: 'ram', label: 'Memória RAM', item: b.ram },
-    { key: 'psu', label: 'Fonte (PSU)', item: b.psu },
-    { key: 'storage', label: 'SSD & Refrigeração', item: b.storage }
+    { key: 'gpu', label: 'Placa de Vídeo', item: b.gpu || {} },
+    { key: 'cpu', label: 'Processador', item: b.cpu || {} },
+    { key: 'mobo', label: 'Placa-Mãe', item: b.mobo || {} },
+    { key: 'ram', label: 'Memória RAM', item: b.ram || {} },
+    { key: 'psu', label: 'Fonte (PSU)', item: b.psu || {} },
+    { key: 'storage', label: 'SSD / Armazenamento', item: b.storage || {} },
+    { key: 'cooling', label: 'Cooler (CPU)', item: b.cooling || {} },
+    { key: 'case', label: 'Gabinete', item: b.case || {} }
   ];
 
   let toBuyTotal = 0;

@@ -404,6 +404,9 @@ def build_database(output_path):
     prev_smartphones = prev_db.get('smartphones') or []
     prev_monitors = prev_db.get('monitors') or []
     prev_peripherals = prev_db.get('peripherals') or []
+    prev_storages = prev_db.get('storages') or []
+    prev_coolers = prev_db.get('coolers') or []
+    prev_cases = prev_db.get('cases') or []
     prev_misc_catalog = prev_db.get('misc_catalog') or {}
 
     print("Fetching live catalog from Hardware Barato...")
@@ -798,6 +801,21 @@ def build_database(output_path):
     except Exception as e:
         print(f"Warning building misc catalog: {e}")
 
+    storages = list(prev_storages or [])
+    coolers = list(prev_coolers or [])
+    cases = list(prev_cases or [])
+    try:
+        import build_extras_scraper
+        extras = build_extras_scraper.build_build_extras_catalog()
+        if extras.get("storages"):
+            storages = extras["storages"]
+        if extras.get("coolers"):
+            coolers = extras["coolers"]
+        if extras.get("cases"):
+            cases = extras["cases"]
+    except Exception as e:
+        print(f"Warning building storages/coolers/cases catalog: {e}")
+
     db = {
         "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "source": "https://www.hardwarebarato.com/",
@@ -806,6 +824,9 @@ def build_database(output_path):
         "rams": rams,
         "motherboards": mobos,
         "psus": psus,
+        "storages": storages,
+        "coolers": coolers,
+        "cases": cases,
         "laptops": laptops,
         "smartphones": smartphones,
         "monitors": monitors,
