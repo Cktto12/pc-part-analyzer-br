@@ -145,6 +145,16 @@ STORE_TRUST_DIRECTORY = [
         "tier": "caution", "trust_score": 3, "region": "BR", "origin": "local",
         "note": "Loja real com preços agressivos no Pix, mas equipe pequena com relatos de atraso no envio (4–11 dias) e RMA/suporte lento em 2025–2026. Use apenas se o desconto for muito alto e não tiver pressa.",
     },
+    {
+        "id": "aliexpress-br", "name": "AliExpress (Estoque BR)", "domain": "aliexpress.com",
+        "tier": "caution", "trust_score": 3, "region": "BR (Armazém Local)", "origin": "local",
+        "note": "Envio do Brasil (sem ICMS/imposto de importação extra), porém garantia/RMA depende do vendedor dentro do AliExpress.",
+    },
+    {
+        "id": "aliexpress-intl", "name": "AliExpress (Internacional)", "domain": "aliexpress.com",
+        "tier": "international", "trust_score": 1, "region": "Internacional (China/Global)", "origin": "international",
+        "note": "Compra internacional no AliExpress — verifique ICMS/Imposto de Importação (Remessa Conforme) e garantia.",
+    },
 ]
 
 _STORE_TRUST_MATCHERS = [
@@ -183,8 +193,27 @@ INTL_MARKER_RE = re.compile(
 )
 
 LOCAL_OVERRIDE_RE = re.compile(
-    r"\b(?:envio\s+do\s+brasil|estoque\s+no\s+brasil|envio\s+imediato\s+br(?:asil)?|"
-    r"armaz[ée]m\s+(?:no\s+)?brasil|pronta\s+entrega\s+no\s+brasil|nota\s+fiscal)\b",
+    r"\b(?:"
+    r"envio\s+(?:gr[aá]tis\s+)?do\s+brasil|enviado\s+do\s+brasil|"
+    r"estoque\s+(?:no\s+)?brasil|armaz[ée]m\s+(?:no\s+)?brasil|"
+    r"j[aá]\s+no\s+brasil|envio\s+imediato\s+br(?:asil)?|"
+    r"pronta\s+entrega\s+no\s+brasil|br\s+stock|nota\s+fiscal|"
+    r"sem\s+taxas?(?:\s+de\s+importa[çc][ãa]o)?|sem\s+impostos?|sem\s+icms"
+    r")\b",
+    re.IGNORECASE,
+)
+
+REMESSA_INCLUSO_RE = re.compile(
+    r"\b(?:"
+    r"impostos?\s+inclus[oa]s?|taxas?\s+inclus[oa]s?|"
+    r"com\s+impostos?|j[aá]\s+com\s+imposto|com\s+taxas?|"
+    r"remessa\s+conforme|icms\s+incluso"
+    r")\b",
+    re.IGNORECASE,
+)
+
+ALIEXPRESS_MARKER_RE = re.compile(
+    r"aliexpress|a\.aliexpress\.com|s\.click\.ali",
     re.IGNORECASE,
 )
 
@@ -234,9 +263,37 @@ def classify_mobo_origin(name, store_name="", offer_url="", is_international=Fal
     url_low = url.lower()
 
     has_local_override = bool(LOCAL_OVERRIDE_RE.search(f"{nm} {st}"))
+    has_remessa_incluso = bool(REMESSA_INCLUSO_RE.search(f"{nm} {st}"))
+    is_aliexpress = bool(ALIEXPRESS_MARKER_RE.search(combo))
     is_non_br_amazon = bool(re.search(r"https?://(?:www\.)?amazon\.com(?!/|$|\?)", url_low)) and "amazon.com.br" not in url_low
 
+    # AliExpress tag-aware classification (BR warehouse vs Remessa Conforme w/ taxes included vs standard international)
+    if is_aliexpress:
+        if has_local_override:
+            return (
+                "local",
+                "Local (BR · AliExpress Estoque BR)",
+                "Anúncio indica estoque/envio do Brasil (AliExpress BR) — sem imposto de importação / ICMS extra.",
+            )
+        if has_remessa_incluso:
+            return (
+                "international",
+                "Internacional (Remessa Conforme · Impostos inclusos)",
+                "Compra internacional (AliExpress) com tag de impostos/ICMS inclusos (Remessa Conforme) — confira o total no checkout.",
+            )
+        return (
+            "international",
+            "Internacional (ICMS/Importação)",
+            "Compra internacional (AliExpress): sujeito a ICMS + Imposto de Importação (Remessa Conforme) no checkout.",
+        )
+
     if is_international or is_non_br_amazon or (INTL_MARKER_RE.search(combo) and not has_local_override):
+        if has_remessa_incluso:
+            return (
+                "international",
+                "Internacional (Remessa Conforme · Impostos inclusos)",
+                "Compra internacional com tag de impostos/ICMS inclusos (Remessa Conforme) — confira o total no checkout.",
+            )
         return (
             "international",
             "Internacional (ICMS/Importação)",
@@ -286,6 +343,20 @@ def classify_store_trust(store_name="", offer_url="", origin="uncertain"):
     # For KaBuM! marketplace like "GIGANTEC (KaBuM!)", prefer matching the actual seller name first
     seller_part = re.sub(r"\s*\(kabum!?\)\s*$", "", st_low, flags=re.I).strip()
     is_kb_marketplace = bool(re.search(r"\(kabum!?\)\s*$", st_low)) and seller_part not in ("kabum", "kabum!", "")
+
+    # 0. AliExpress special handling (local BR warehouse vs international)
+    if ALIEXPRESS_MARKER_RE.search(f"{st_low} {url_low}"):
+        if origin == "local":
+            return (
+                "caution", 3,
+                "Cautela 3/5 (AliExpress Estoque BR)",
+                "Envio do Brasil (sem ICMS extra), porém garantia/RMA depende do vendedor no AliExpress.",
+            )
+        return (
+            "international", 1,
+            "Internacional 1/5 (Remessa Conforme)",
+            "Compra internacional no AliExpress — verifique ICMS/Imposto de Importação e garantia.",
+        )
 
     # 1. Check seller name against vetted directory
     for sid, pat in _STORE_TRUST_MATCHERS:

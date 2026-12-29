@@ -14,15 +14,54 @@ import re
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime
 
-from mobo_scraper import SCRAPER_HEADERS, STORE_TRUST_DIRECTORY, classify_part_origin, classify_store_trust
+from mobo_scraper import (
+    ALIEXPRESS_MARKER_RE,
+    SCRAPER_HEADERS,
+    STORE_TRUST_DIRECTORY,
+    _extract_mobo_record,
+    classify_part_origin,
+    classify_store_trust,
+)
+from promo_radar import _NON_MOBO_TITLE_RE
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(BASE_DIR, "data", "hardware_db.json")
+PROMOS_PATH = os.path.join(BASE_DIR, "data", "promos_cache.json")
 KABUM_BASE_URL = "https://www.kabum.com.br"
 ZOOM_BASE_URL = "https://www.zoom.com.br"
+
+ALI_TG_CHANNELS = [
+    "benchpromos",
+    "ofertasadrenaline",
+    "peperaiohardware",
+    "iskandarsouza",
+    "nerdofertas",
+]
+ALI_TG_QUERIES = [
+    "aliexpress ryzen",
+    "aliexpress placa mae",
+    "aliexpress memoria ram",
+    "aliexpress rtx",
+    "aliexpress rx",
+    "aliexpress xeon",
+    "aliexpress i5",
+]
+ALI_EXCLUDE_RE = re.compile(
+    r"\b(?:multiprocessador|liquidificador|air\s*fryer|fritadeira|panela|batedeira|"
+    r"water\s*cooler|air\s*cooler|cooler\b|ventoinha|fan\b|pasta\s*t[ée]rmica|"
+    r"ssd\b|nvme\s+\d+(?:gb|tb)|cart[ãa]o\s*(?:sd|micro)|pen\s*drive|hd\s+externo|"
+    r"gabinete|fonte\s+(?:atx|\d{3}w)|monitor\b|teclado|mouse\b|headset|fone\b|"
+    r"cadeira|controle\b|cabo\b|suporte\b|adaptador|notebook|laptop|celular|smartphone|"
+    r"kit\s*upgrade|kit\s*x(?:79|99)|kit\s*xeon|kit\s*(?:com\s+)?placa|\+\s*(?:xeon|ram|mem[óo]ria|ryzen|core\s*i)|"
+    r"conjunto\s+(?:de\s+)?placa[\s\S]{0,60}(?:xeon|ryzen|ram|mem[óo]ria)|"
+    r"placa[\s-]*m[ãa]e[\s\S]{0,50}\bcom\s+(?:cpu|xeon|ryzen|core\s*i|ram|mem[óo]ria)\b|"
+    r"so-?dimm|para\s+notebook|ecc\s+\d{4}|registrad[oa]\s*ecc)\b",
+    re.IGNORECASE,
+)
 
 KABUM_RAM_SHELVES = [
     "/hardware/memoria-ram?page_number=1&page_size=60",
@@ -143,10 +182,10 @@ def _parse_ram_specs(title):
         return None
 
     # Speed (MT/s or MHz)
-    m_spd = re.search(r"\b([2-9]\d{3})\s*(?:mhz|mt/s)\b", low)
+    m_spd = re.search(r"\b(1[368]\d{2}|[2-9]\d{3})\s*(?:mhz|mt/s)\b", low)
     if not m_spd:
-        m_spd = re.search(r"\b(2400|2666|3000|3200|3600|4000|4800|5200|5600|6000|6200|6400|6800|7200|7600|8000)\b", low)
-    speed = int(m_spd.group(1)) if m_spd else (3200 if mem_type == "DDR4" else 5600)
+        m_spd = re.search(r"\b(1333|1600|1866|2133|2400|2666|3000|3200|3600|4000|4800|5200|5600|6000|6200|6400|6800|7200|7600|8000)\b", low)
+    speed = int(m_spd.group(1)) if m_spd else (1600 if mem_type == "DDR3" else (3200 if mem_type == "DDR4" else 5600))
     return mem_type, cap, speed
 
 
@@ -438,15 +477,305 @@ def build_rams_catalog(existing_rams=None):
     return final_list
 
 
+def _parse_brl_price(text):
+    for m in re.finditer(r"r\$\s*([\d.]{2,7}(?:,\d{1,2})?)", text or "", re.I):
+        prefix = (text or "")[max(0, m.start() - 24):m.start()].lower()
+        if re.search(r"(?:\d{1,2}\s*x\s*(?:de\s*)?|cupom\s*(?:de\s*)?|desconto\s*(?:de\s*)?|off\s*|moedas?\s*)$", prefix):
+            continue
+        raw = m.group(1).strip(".")
+        if "," in raw:
+            val_str = raw.replace(".", "").replace(",", ".")
+        elif raw.count(".") == 1 and len(raw.split(".")[1]) == 3:
+            val_str = raw.replace(".", "")
+        elif raw.count(".") >= 2:
+            val_str = raw.replace(".", "")
+        else:
+            val_str = raw
+        try:
+            pr = float(val_str)
+            if 70.0 <= pr <= 25000.0:
+                return round(pr, 2)
+        except ValueError:
+            continue
+    return 0.0
+
+
+def _clean_tg_title(raw_head):
+    txt = html.unescape(str(raw_head or "")).strip()
+    txt = re.sub(r"^(?:\s*(?:[➡➡️🆘⭐⭐️🔥📣🇧🇷📍✅⚠️🚨💎🟣🎮📺🔴🟢⚡🎁✨🪙🛒]+|#\w+\s*[-–—:]\s*))+\s*", "", txt)
+    txt = re.sub(r"\s+(?:por|a\s+partir\s+de|em|na|no)\s*[-–—:]?\s*$", "", txt, flags=re.I)
+    txt = re.sub(r"\s*[-–—:]\s*$", "", txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt[:160]
+
+
+def _match_existing_cpu(title, cpus):
+    low = title.lower()
+    if not re.search(r"\b(?:ryzen|intel\s*core|core\s*i[3579]|core\s*ultra|xeon|processador|cpu)\b", low):
+        return None
+    best, best_len = None, 0
+    for c in cpus:
+        if str(c.get("slug", "")).startswith("ali-"):
+            continue
+        cname = str(c.get("name") or "").lower()
+        # Extract key CPU model token (e.g. 5600, 5700x, 5700x3d, 7500f, 12400f, 14600kf, e5-2680)
+        m = re.search(r"\b((?:e5[- ]?\d{4}(?:\s*v\d)?)|(?:[1-9]\d{3}[a-z0-9]{0,3})|(?:2\d{2}[a-z]{0,2}))\b", cname)
+        if not m:
+            continue
+        tok = m.group(1).strip()
+        pat = re.escape(tok).replace(r"\ ", r"\s*").replace(r"\-", r"[- ]?")
+        if re.search(rf"\b{pat}\b", low) and len(tok) > best_len:
+            best, best_len = c, len(tok)
+    return best
+
+
+def _match_existing_gpu(title, gpus):
+    low = title.lower()
+    if not re.search(r"\b(?:rtx|gtx|rx|arc|placa\s+de\s+v[íi]deo|geforce|radeon)\b", low):
+        return None
+    best, best_len = None, 0
+    for g in gpus:
+        if str(g.get("slug", "")).startswith("ali-"):
+            continue
+        gname = str(g.get("name") or "").lower()
+        m = re.search(r"\b((?:rtx|gtx|rx|arc)\s*[a-z]?\d{3,4}(?:\s*(?:ti|super|xt|xtx|gre|m))?)\b", gname)
+        if not m:
+            continue
+        tok = re.sub(r"\s+", " ", m.group(1).strip())
+        pat = re.escape(tok).replace(r"\ ", r"\s*")
+        if re.search(rf"\b{pat}(?!\s*(?:ti|super|xt|xtx|gre))\b", low) and len(tok) > best_len:
+            best, best_len = g, len(tok)
+    return best
+
+
+def _collect_ali_posts():
+    posts = []
+    # 1. From local data/promos_cache.json
+    if os.path.exists(PROMOS_PATH):
+        try:
+            pc = json.load(open(PROMOS_PATH, "r", encoding="utf-8"))
+            for key in ("matched_deals", "recent_feed"):
+                for d in (pc.get(key) or []):
+                    if not isinstance(d, dict):
+                        continue
+                    title = d.get("title") or ""
+                    raw = d.get("raw_text") or ""
+                    url = d.get("buy_url") or d.get("post_url") or d.get("url") or ""
+                    if not ALIEXPRESS_MARKER_RE.search(f"{title} {raw} {url} {d.get('store_name','')}"):
+                        continue
+                    pr = _safe_price(d.get("price_brl") or d.get("price")) or _parse_brl_price(raw)
+                    posts.append({
+                        "title": title,
+                        "raw": raw,
+                        "price": pr,
+                        "url": url,
+                        "date": str(d.get("timestamp") or d.get("date") or "")[:10],
+                        "src": "promos_cache",
+                    })
+        except Exception:
+            pass
+
+    # 2. From public BR Telegram promo channels (no anti-bot bypass)
+    today_dt = datetime.now()
+    tasks = [(ch, q) for ch in ALI_TG_CHANNELS for q in ALI_TG_QUERIES]
+
+    def _fetch_one(arg):
+        ch, q = arg
+        url = f"https://t.me/s/{ch}?q={urllib.parse.quote_plus(q)}"
+        try:
+            html_str = urllib.request.urlopen(
+                urllib.request.Request(url, headers=SCRAPER_HEADERS), timeout=8
+            ).read().decode("utf-8", errors="ignore")
+        except Exception:
+            return []
+        found = []
+        for blk in re.split(r'data-post="', html_str)[1:]:
+            m_dt = re.search(r'datetime="(\d{4}-\d{2}-\d{2})', blk)
+            if not m_dt:
+                continue
+            dt_str = m_dt.group(1)
+            try:
+                age = (today_dt - datetime.strptime(dt_str, "%Y-%m-%d")).days
+            except ValueError:
+                continue
+            if age < -1 or age > 180:
+                continue
+            m_msg = re.search(r'class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', blk, re.S)
+            if not m_msg:
+                continue
+            raw_html = re.sub(r"<br\s*/?>", "\n", m_msg.group(1), flags=re.I)
+            links = [
+                html.unescape(u) for u in re.findall(r'href="(https?://[^"]+)"', raw_html)
+                if not re.search(r"t\.me/|whatsapp\.com|instagram\.com|youtube\.com", u, re.I)
+            ]
+            body = html.unescape(re.sub(r"<[^>]+>", " ", raw_html))
+            body = re.sub(r"[ \t]+", " ", body).strip()
+            ali_link = next((u for u in links if ALIEXPRESS_MARKER_RE.search(u)), "")
+            if not ali_link and not ALIEXPRESS_MARKER_RE.search(body):
+                continue
+            head = re.split(r"(?:\br\$\s*\d|💰|💵|💸|\bcompre\s+aqui\b|\blink\b|#an[úu]ncio|\n)", body, maxsplit=1, flags=re.I)[0]
+            pr = _parse_brl_price(body[:500])
+            if pr <= 0:
+                continue
+            found.append({
+                "title": head,
+                "raw": body[:600],
+                "price": pr,
+                "url": ali_link or (links[0] if links else ""),
+                "date": dt_str,
+                "src": f"tg:{ch}",
+            })
+        return found
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        for batch in ex.map(_fetch_one, tasks):
+            posts.extend(batch)
+    return posts
+
+
+def fetch_aliexpress_parts_from_promos_and_tg(db):
+    """Ingest standalone AliExpress CPU/GPU/RAM/Mobo deals from promos_cache + public BR Telegram channels."""
+    posts = _collect_ali_posts()
+    print(f"Collected {len(posts)} raw AliExpress promo/Telegram posts (<=180d).")
+
+    # Remove previous ali-* entries before refreshing so stale promos don't accumulate
+    for key in ("gpus", "cpus", "rams", "motherboards"):
+        db[key] = [x for x in (db.get(key) or []) if not str(x.get("slug", "")).startswith("ali-")]
+
+    added_by_key = {"gpus": {}, "cpus": {}, "rams": {}, "motherboards": {}}
+    base_cpus = list(db.get("cpus") or [])
+    base_gpus = list(db.get("gpus") or [])
+
+    for p in sorted(posts, key=lambda x: x.get("date") or "", reverse=True):
+        title = _clean_tg_title(p["title"])
+        raw = p["raw"] or ""
+        pr = round(float(p["price"] or 0), 2)
+        url = p["url"] or ""
+        if not title or pr < 70 or len(title) < 10:
+            continue
+        if ALI_EXCLUDE_RE.search(title):
+            continue
+        if re.search(r"agora\s+tem\s+\d+\s+cupo|cupom\s+para\s+toda", title.lower()):
+            continue
+
+        # Read full post text so body tags (Estoque no Brasil, Remessa Conforme, Impostos inclusos) are detected!
+        tag_probe = f"{title} {raw}"
+        orig, o_lbl, o_note = classify_part_origin(tag_probe, store_name="AliExpress", offer_url=url or "https://aliexpress.com")
+        st_name = "AliExpress (Estoque BR)" if orig == "local" else "AliExpress"
+        t_tier, t_score, t_label, t_note = classify_store_trust(store_name=st_name, offer_url=url or "https://aliexpress.com", origin=orig)
+        date_tag = f" (ref. {p['date'][5:7]}/{p['date'][:4]})" if len(p.get("date") or "") >= 7 else ""
+        o_note_full = f"{o_note}{date_tag}"
+
+        # 1. Motherboard
+        if re.search(r"placa[\s-]*m[ãa]e|motherboard", title.lower()) and not _NON_MOBO_TITLE_RE.search(title.lower()):
+            rec = _extract_mobo_record(title, pr, st_name, url, "aliexpress_tg")
+            if rec:
+                if "jginyue" in title.lower():
+                    rec["brand"] = "Jginyue"
+                    rec["slug"] = "jginyue-" + re.sub(r"^msi-", "", rec["slug"])
+                rec["slug"] = f"ali-{rec['slug'][:64]}"
+                rec["origin"] = orig
+                rec["origin_label"] = o_lbl
+                rec["origin_note"] = o_note_full
+                rec["store_trust_tier"] = t_tier
+                rec["store_trust_score"] = t_score
+                rec["store_trust_label"] = t_label
+                rec["store_trust_note"] = t_note
+                prev = added_by_key["motherboards"].get(rec["slug"])
+                if not prev or pr < prev["price_brl"]:
+                    added_by_key["motherboards"][rec["slug"]] = rec
+            continue
+
+        # 2. RAM
+        if re.search(r"\bmem[óo]ria\b|\bram\b", title.lower()) and re.search(r"\bddr[345]\b", title.lower()):
+            rec = _extract_ram_record(title, pr, st_name, url, "aliexpress_tg")
+            if rec:
+                rec["slug"] = f"ali-{rec['slug'][:64]}"
+                rec["origin"] = orig
+                rec["origin_label"] = o_lbl
+                rec["origin_note"] = o_note_full
+                rec["store_trust_tier"] = t_tier
+                rec["store_trust_score"] = t_score
+                rec["store_trust_label"] = t_label
+                rec["store_trust_note"] = t_note
+                prev = added_by_key["rams"].get(rec["slug"])
+                if not prev or pr < prev["price_brl"]:
+                    added_by_key["rams"][rec["slug"]] = rec
+            continue
+
+        # 3. CPU
+        cpu_m = _match_existing_cpu(title, base_cpus)
+        if cpu_m and 120 <= pr <= 6000 and pr >= float(cpu_m.get("price_brl") or 0) * 0.28:
+            sl = f"ali-{cpu_m['slug'][:64]}"
+            rec = dict(cpu_m)
+            rec["slug"] = sl
+            rec["name"] = f"{cpu_m['name']} [AliExpress]"
+            rec["price_brl"] = pr
+            rec["regular_price_brl"] = pr
+            rec["coupon_price_brl"] = None
+            rec["coupon"] = None
+            rec["coupon_label"] = None
+            rec["store_name"] = st_name
+            rec["offer_url"] = url
+            rec["source"] = "aliexpress_tg"
+            rec["history"] = []
+            rec["origin"] = orig
+            rec["origin_label"] = o_lbl
+            rec["origin_note"] = o_note_full
+            rec["store_trust_tier"] = t_tier
+            rec["store_trust_score"] = t_score
+            rec["store_trust_label"] = t_label
+            rec["store_trust_note"] = t_note
+            prev = added_by_key["cpus"].get(sl)
+            if not prev or pr < prev["price_brl"]:
+                added_by_key["cpus"][sl] = rec
+            continue
+
+        # 4. GPU
+        gpu_m = _match_existing_gpu(title, base_gpus)
+        if gpu_m and 350 <= pr <= 18000 and pr >= float(gpu_m.get("price_brl") or 0) * 0.35:
+            sl = f"ali-{gpu_m['slug'][:64]}"
+            rec = dict(gpu_m)
+            rec["slug"] = sl
+            rec["name"] = f"{gpu_m['name']} [AliExpress]"
+            rec["price_brl"] = pr
+            rec["regular_price_brl"] = pr
+            rec["coupon_price_brl"] = None
+            rec["coupon"] = None
+            rec["coupon_label"] = None
+            rec["store_name"] = st_name
+            rec["offer_url"] = url
+            rec["offer_title"] = title
+            rec["source"] = "aliexpress_tg"
+            rec["history"] = []
+            rec["origin"] = orig
+            rec["origin_label"] = o_lbl
+            rec["origin_note"] = o_note_full
+            rec["store_trust_tier"] = t_tier
+            rec["store_trust_score"] = t_score
+            rec["store_trust_label"] = t_label
+            rec["store_trust_note"] = t_note
+            prev = added_by_key["gpus"].get(sl)
+            if not prev or pr < prev["price_brl"]:
+                added_by_key["gpus"][sl] = rec
+
+    for key in ("gpus", "cpus", "rams", "motherboards"):
+        items = sorted(added_by_key[key].values(), key=lambda x: x["price_brl"])
+        db[key] = list(db.get(key) or []) + items
+        print(f"  Added {len(items)} AliExpress {key}")
+
+
 if __name__ == "__main__":
     db = {}
     if os.path.exists(DB_PATH):
         with open(DB_PATH, "r", encoding="utf-8") as f:
             db = json.load(f) or {}
     enrich_parts_origin_and_trust(db)
+    fetch_aliexpress_parts_from_promos_and_tg(db)
+    db["store_trust_directory"] = STORE_TRUST_DIRECTORY
     db["updated_at"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     tmp_path = f"{DB_PATH}.tmp"
     with open(tmp_path, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
     os.replace(tmp_path, DB_PATH)
-    print(f"Updated trust ratings on GPUs ({len(db.get('gpus', []))}), CPUs ({len(db.get('cpus', []))}), RAMs ({len(db.get('rams', []))}), Mobos ({len(db.get('motherboards', []))}) + {len(db.get('store_trust_directory', []))} stores in {DB_PATH}")
+    print(f"Saved GPUs ({len(db.get('gpus', []))}), CPUs ({len(db.get('cpus', []))}), RAMs ({len(db.get('rams', []))}), Mobos ({len(db.get('motherboards', []))}) + {len(db.get('store_trust_directory', []))} stores in {DB_PATH}")

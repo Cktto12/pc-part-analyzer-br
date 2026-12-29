@@ -1035,6 +1035,7 @@ def infer_br_store_name(url_str, title_str=""):
     if "amazon.com.br" in u or "amzn.to" in u or "link.amazon" in u or "a.co/" in u or "amazon" in t: return "Amazon BR"
     if "mercadolivre" in u or "meli.la" in u or "mercado livre" in t: return "Mercado Livre"
     if "shopee" in u or "shopee" in t: return "Shopee"
+    if "aliexpress" in u or "s.click.ali" in u or "aliexpress" in t: return "AliExpress"
     if "magalu" in u or "magazine" in u: return "Magalu"
     return "E-commerce BR"
 
