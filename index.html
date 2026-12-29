@@ -4501,11 +4501,34 @@
 
               <!-- Motherboard Box -->
               <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-2">
                   <label for="cfg-ref-mobo-select" class="text-xs font-bold text-slate-200">Placa-Mãe</label>
-                  <span class="text-xs ui-mono text-slate-400">Chipset / VRM</span>
+                  <span id="cfg-mobo-count" class="text-[11px] ui-mono text-sky-400">Chipset / Origem</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-1.5 text-[11px]">
+                  <input type="text" id="cfg-mobo-search" placeholder="Buscar (B760, H610, ASUS...)" oninput="onMoboFilterChange('cfg', 'query', this.value)" class="sm:col-span-4 bg-slate-900 border border-slate-700 rounded px-2 py-1 text-xs text-white focus:outline-none focus:border-sky-400" />
+                  <select id="cfg-mobo-socket-filter" onchange="onMoboFilterChange('cfg', 'socket', this.value)" class="bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">Socket: Todos</option>
+                    <option value="LGA1700">LGA1700</option>
+                    <option value="AM4">AM4</option>
+                    <option value="AM5">AM5</option>
+                    <option value="LGA1851">LGA1851</option>
+                    <option value="LGA2011-3">LGA2011-3</option>
+                  </select>
+                  <select id="cfg-mobo-mem-filter" onchange="onMoboFilterChange('cfg', 'memory', this.value)" class="bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">RAM: Todas</option>
+                    <option value="DDR4">DDR4</option>
+                    <option value="DDR5">DDR5</option>
+                  </select>
+                  <select id="cfg-mobo-origin-filter" onchange="onMoboFilterChange('cfg', 'origin', this.value)" class="sm:col-span-2 bg-slate-900 border border-slate-700 rounded px-1.5 py-1 text-slate-200">
+                    <option value="">Origem: Todas</option>
+                    <option value="local">Local (BR)</option>
+                    <option value="uncertain">Origem incerta</option>
+                    <option value="international">Internacional (ICMS)</option>
+                  </select>
                 </div>
                 <select id="cfg-ref-mobo-select" onchange="onCfgPartSelect('mobo', this.value)" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-sky-400"></select>
+                <div id="cfg-mobo-origin-box" class="text-[11px] leading-snug"></div>
                 <div class="grid grid-cols-2 gap-2 text-xs">
                   <input type="text" id="cfg-ref-mobo-name" placeholder="Nome customizado" oninput="onCfgCustomInput('mobo', 'name', this.value)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-slate-200 text-xs" />
                   <input type="text" id="cfg-ref-mobo-socket" placeholder="Socket (AM4, LGA1700)" oninput="onCfgCustomInput('mobo', 'socket', this.value)" class="bg-slate-900/60 border border-slate-800 rounded px-2 py-1 text-sky-300 ui-mono text-xs" />

@@ -607,53 +607,69 @@ def build_database(output_path):
                 "offer_url": f"https://www.hardwarebarato.com{r.get('href', '')}"
             })
 
-    _, mobo_arrays = fetch_json_arrays('/produtos/placas-mae')
-    mobos = [{
-        "slug": "x99-p4-lga2011",
-        "name": "Placa-Mãe X99-P4 (LGA2011-3 - Sua Placa Atual)",
-        "brand": "X99",
-        "socket": "LGA2011-3",
-        "memory_type": "DDR4",
-        "tdp_w": 40,
-        "price_brl": 280.0,
-        "offer_url": "https://www.hardwarebarato.com/produtos/placas-mae"
-    }]
-    seen_mobo = set()
-    for arr in mobo_arrays:
-        for m in arr:
-            if m['slug'] in seen_mobo:
-                continue
-            seen_mobo.add(m['slug'])
-            lp = m.get('lowestPrice') or {}
-            p = safe_price(lp.get('price'), 0.0)
-            if p <= 0:
-                continue
-            href = m.get('href', '')
-            try:
-                from promo_radar import extract_mobo_specs_from_text
-                m_specs = extract_mobo_specs_from_text(f"{m.get('name', '')} {m.get('slug', '')} {href}")
-                socket = m_specs.get("socket") or ""
-            except Exception:
-                socket = ""
-            if not socket:
-                if "am5" in href:
-                    socket = "AM5"
-                elif "am4" in href:
-                    socket = "AM4"
-                elif any(k in href for k in ["h810", "b860", "z890", "lga1851"]):
-                    socket = "LGA1851"
-                elif any(k in href for k in ["h610", "b660", "b760", "z690", "z790", "lga1700"]):
-                    socket = "LGA1700"
-            mobos.append({
-                "slug": m['slug'],
-                "name": m.get('name', ''),
-                "brand": m.get('brandName', ''),
-                "socket": socket,
-                "memory_type": (m.get('memoryType') or 'ddr4').upper(),
-                "tdp_w": 35,
-                "price_brl": round(p, 2),
-                "offer_url": f"https://www.hardwarebarato.com{href}"
-            })
+    try:
+        from mobo_scraper import build_motherboards_catalog
+        mobos = build_motherboards_catalog()
+    except Exception as e:
+        print(f"mobo_scraper fallback triggered: {e}")
+        _, mobo_arrays = fetch_json_arrays('/produtos/placas-mae')
+        mobos = [{
+            "slug": "x99-p4-lga2011",
+            "name": "Placa-Mãe X99-P4 (LGA2011-3 - Sua Placa Atual)",
+            "brand": "X99",
+            "socket": "LGA2011-3",
+            "chipset": "X99",
+            "memory_type": "DDR4",
+            "tdp_w": 40,
+            "price_brl": 280.0,
+            "store_name": "Referência Local",
+            "origin": "local",
+            "origin_label": "Local (BR)",
+            "origin_note": "Placa de referência local já possuída.",
+            "offer_url": "https://www.hardwarebarato.com/produtos/placas-mae",
+            "source": "reference",
+        }]
+        seen_mobo = set()
+        for arr in mobo_arrays:
+            for m in arr:
+                if m['slug'] in seen_mobo:
+                    continue
+                seen_mobo.add(m['slug'])
+                lp = m.get('lowestPrice') or {}
+                p = safe_price(lp.get('price'), 0.0)
+                if p <= 0:
+                    continue
+                href = m.get('href', '')
+                try:
+                    from promo_radar import extract_mobo_specs_from_text
+                    m_specs = extract_mobo_specs_from_text(f"{m.get('name', '')} {m.get('slug', '')} {href}")
+                    socket = m_specs.get("socket") or ""
+                except Exception:
+                    socket = ""
+                if not socket:
+                    if "am5" in href:
+                        socket = "AM5"
+                    elif "am4" in href:
+                        socket = "AM4"
+                    elif any(k in href for k in ["h810", "b860", "z890", "lga1851"]):
+                        socket = "LGA1851"
+                    elif any(k in href for k in ["h610", "b660", "b760", "z690", "z790", "lga1700"]):
+                        socket = "LGA1700"
+                mobos.append({
+                    "slug": m['slug'],
+                    "name": m.get('name', ''),
+                    "brand": m.get('brandName', ''),
+                    "socket": socket,
+                    "memory_type": (m.get('memoryType') or 'ddr4').upper(),
+                    "tdp_w": 35,
+                    "price_brl": round(p, 2),
+                    "store_name": lp.get('storeName') or 'HardwareBarato',
+                    "origin": "uncertain",
+                    "origin_label": "Origem incerta (verificar ICMS)",
+                    "origin_note": "Origem não confirmada no fallback; verifique se o envio é nacional.",
+                    "offer_url": lp.get('url') or f"https://www.hardwarebarato.com{href}",
+                    "source": "hardwarebarato",
+                })
 
     _, psu_arrays = fetch_json_arrays('/produtos/fontes')
     raw_psus = psu_arrays[0] if psu_arrays else []

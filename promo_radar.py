@@ -657,14 +657,29 @@ def _platform_from_socket(sock):
     return ""
 
 
+_NON_MOBO_TITLE_RE = re.compile(
+    r"(?:^\s*[^a-z0-9]*(?:water\s*cooler|air\s*cooler|cooler\b|aio\b|ventoinha|fan\b|fans\b|"
+    r"dissipador|pasta\s*t[ée]rmica|processador|cpu\b|placa\s*de\s*v[íi]deo|gpu\b|mem[óo]ria\s*ram|"
+    r"mem[óo]ria\b|ssd\b|hd\b|nvme\b|fonte\b|gabinete|monitor\b|teclado|mouse|headset|cabo\b|"
+    r"adaptador|suporte\b|controladora?|hub\b|notebook|laptop|kit\b|combo\b|conjunto\b))|"
+    r"\b(?:water\s*cooler|air\s*cooler|cooler\s*(?:para|cpu|universal|360|240|120)|"
+    r"mem[óo]ria\s*ram(?:\s*de\s*servidor)?|registrad[oa]\s*ecc|\becc\s+\d{4}\s*mhz\b|"
+    r"kit\s*upgrade|kit\s*x(?:79|99)|kit\s*(?:com\s+)?placa[\s-]*m[ãa]e|"
+    r"conjunto\s+(?:de\s+)?placa[\s-]*m[ãa]e[\s\S]{0,80}(?:xeon|ryzen|core\s*i[3579]|ram|mem[óo]ria)|"
+    r"placa[\s-]*m[ãa]e[\s\S]{0,80}?\+\s*(?:processador|xeon|ryzen|core\s*i[3579]|mem[óo]ria|ram)|"
+    r"x(?:79|99)[\s\S]{0,40}?\+\s*(?:xeon|ryzen|core\s*i[3579]|mem[óo]ria|ram))\b",
+    re.IGNORECASE,
+)
+
+
 def match_mobo_catalog_item(text, db):
     t = text or ""
     low = t.lower()
-    if re.search(r"\bkit\s*upgrade\b|placa[\s-]*m[ãa]e[\s\S]{0,80}?\+\s*(?:processador|ryzen|core\s*i[3579]|mem[óo]ria)|\bkit\s*(?:com\s+)?placa[\s-]*m[ãa]e\b", low):
+    if _NON_MOBO_TITLE_RE.search(low):
         return None, None
     has_mobo_word = bool(re.search(r"placa[\s-]*m[ãa]e|motherboard|\bmobo\b", low))
     specs = extract_mobo_specs_from_text(t)
-    has_non_mobo_primary = bool(re.search(r"^\s*[^a-z0-9]*(?:processador|cpu|placa\s*de\s*v[íi]deo|mem[óo]ria)\b|\b(?:rtx|rx\s*\d|radeon|geforce|ryzen|core\s*i[3579])\b", low))
+    has_non_mobo_primary = bool(re.search(r"^\s*[^a-z0-9]*(?:processador|cpu|placa\s*de\s*v[íi]deo|mem[óo]ria)\b|\b(?:rtx|rx\s*\d|radeon|geforce|ryzen|core\s*i[3579]|xeon)\b", low))
     if not has_mobo_word and (not specs["chipset"] or has_non_mobo_primary):
         return None, None
 

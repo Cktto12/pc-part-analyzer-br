@@ -13242,7 +13242,12 @@ function _exportExtractCategorySpecs(item, catKey) {
     case 'mobo':
       return {
         socket: item.socket || '',
+        chipset: item.chipset || '',
         memory_type: item.memory_type || '',
+        store_name: item.store_name || '',
+        origin: item.origin || 'uncertain',
+        origin_label: item.origin_label || '',
+        origin_note: item.origin_note || '',
         tdp_w: item.tdp_w ?? ''
       };
     case 'psu': {

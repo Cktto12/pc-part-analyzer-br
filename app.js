@@ -222,6 +222,92 @@ function clearTargetBuild() {
 }
 window.clearTargetBuild = clearTargetBuild;
 
+window._moboFilterState = window._moboFilterState || {
+  cfg: { query: '', socket: '', memory: '', origin: '' },
+  builder: { query: '', socket: '', memory: '', origin: '' }
+};
+
+function formatMoboOriginTag(origin, storeName) {
+  const st = storeName ? ` · ${storeName}` : '';
+  if (origin === 'local') return `[Local${st}]`;
+  if (origin === 'international') return `[INTERNACIONAL/ICMS${st}]`;
+  return `[Incerto${st}]`;
+}
+window.formatMoboOriginTag = formatMoboOriginTag;
+
+function filterMotherboardsList(mobos, filterState) {
+  const list = Array.isArray(mobos) ? mobos : [];
+  const f = filterState || {};
+  const q = String(f.query || '').trim().toLowerCase();
+  const sock = String(f.socket || '').trim().toUpperCase();
+  const mem = String(f.memory || '').trim().toUpperCase();
+  const orig = String(f.origin || '').trim().toLowerCase();
+  return list.filter(m => {
+    if (!m) return false;
+    if (sock && String(m.socket || '').toUpperCase() !== sock) return false;
+    if (mem && !String(m.memory_type || '').toUpperCase().includes(mem)) return false;
+    if (orig && String(m.origin || 'uncertain').toLowerCase() !== orig) return false;
+    if (q) {
+      const hay = `${m.name || ''} ${m.brand || ''} ${m.chipset || ''} ${m.socket || ''} ${m.memory_type || ''} ${m.store_name || ''}`.toLowerCase();
+      if (!q.split(/\s+/).every(tok => hay.includes(tok))) return false;
+    }
+    return true;
+  });
+}
+window.filterMotherboardsList = filterMotherboardsList;
+
+function renderMoboOptionList(list, selectedSlug) {
+  return `<option value="" ${!selectedSlug ? 'selected' : ''}>-- (Nenhum / Sem Placa-Mãe) --</option>` + (list || []).map(m => {
+    const tag = formatMoboOriginTag(m.origin || 'uncertain', m.store_name || '');
+    const sockMem = [m.socket || '?', m.memory_type || '?'].join('/');
+    return `<option value="${m.slug}" ${selectedSlug === m.slug ? 'selected' : ''}>${m.name} (${sockMem}) — ${fmtBRL(m.price_brl)} ${tag}</option>`;
+  }).join('');
+}
+
+function renderMoboOriginInfoHtml(mobo) {
+  if (!mobo || !mobo.slug) return '';
+  const origin = String(mobo.origin || 'uncertain').toLowerCase();
+  let cls = 'bg-amber-500/15 border-amber-500/40 text-amber-300';
+  let pill = mobo.origin_label || 'Origem incerta (verificar ICMS)';
+  if (origin === 'local') {
+    cls = 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300';
+    pill = mobo.origin_label || 'Local (BR)';
+  } else if (origin === 'international') {
+    cls = 'bg-rose-500/15 border-rose-500/40 text-rose-300';
+    pill = mobo.origin_label || 'Internacional (ICMS/Importação)';
+  }
+  const note = mobo.origin_note || (origin === 'local' ? 'Loja nacional confirmada.' : 'Verifique na página do vendedor se há ICMS/imposto de importação.');
+  const storeTxt = mobo.store_name ? `<span class="text-slate-300 font-semibold">${mobo.store_name}</span>` : '';
+  const linkHtml = mobo.offer_url ? `<a href="${mobo.offer_url}" target="_blank" rel="noopener" class="underline text-sky-400 hover:text-sky-300 ml-1">Abrir oferta ↗</a>` : '';
+  return `<div class="rounded-lg border px-2 py-1.5 ${cls}"><span class="font-bold">${pill}</span>${storeTxt ? ` · ${storeTxt}` : ''}${linkHtml}<div class="text-[10px] text-slate-300 mt-0.5">${note}</div></div>`;
+}
+
+function refreshMoboSelectDOM(scope) {
+  const db = window.DB || DB;
+  const f = (window._moboFilterState && window._moboFilterState[scope]) || {};
+  const list = filterMotherboardsList(db.motherboards || [], f);
+  const curSlug = scope === 'cfg' ? (STATE.refPC?.mobo?.slug || '') : (STATE.build?.mobo?.slug || '');
+  const selId = scope === 'cfg' ? 'cfg-ref-mobo-select' : 'builder-mobo-select';
+  const cntId = scope === 'cfg' ? 'cfg-mobo-count' : 'builder-mobo-count';
+  const boxId = scope === 'cfg' ? 'cfg-mobo-origin-box' : 'builder-mobo-origin-box';
+  const sel = document.getElementById(selId);
+  if (sel) sel.innerHTML = renderMoboOptionList(list, curSlug);
+  const cnt = document.getElementById(cntId);
+  if (cnt) cnt.textContent = `${list.length} placa${list.length === 1 ? '' : 's'}`;
+  const box = document.getElementById(boxId);
+  if (box) {
+    const active = (db.motherboards || []).find(x => x.slug === curSlug) || null;
+    box.innerHTML = renderMoboOriginInfoHtml(active);
+  }
+}
+
+function onMoboFilterChange(scope, field, value) {
+  if (!window._moboFilterState[scope]) window._moboFilterState[scope] = { query: '', socket: '', memory: '', origin: '' };
+  window._moboFilterState[scope][field] = value;
+  refreshMoboSelectDOM(scope);
+}
+window.onMoboFilterChange = onMoboFilterChange;
+
 function getFilteredMoboAndRamOptions(selectedCpuSlug, currentMoboSlug, currentRamSlug) {
   const db = window.DB || DB;
   const cpus = db.cpus || [];
@@ -4993,9 +5079,12 @@ function renderPCBuilder() {
     `<option value="${c.slug}" ${curCpu.slug === c.slug ? 'selected' : ''}>${c.name} (${c.socket}) — ${fmtBRL(c.price_brl)} [${c.tdp_w}W]</option>`
   ).join('');
 
-  const moboOptions = `<option value="" ${!curMobo.slug ? 'selected' : ''}>-- (Nenhum / Sem Placa-Mãe) --</option>` + filteredMobos.map(m =>
-    `<option value="${m.slug}" ${curMobo.slug === m.slug ? 'selected' : ''}>${m.name} (${m.socket}/${m.memory_type}) — ${fmtBRL(m.price_brl)}</option>`
-  ).join('');
+  const bFilter = (window._moboFilterState && window._moboFilterState.builder) || { query: '', socket: '', memory: '', origin: '' };
+  const hasBuilderMoboFilter = !!(bFilter.query || bFilter.socket || bFilter.memory || bFilter.origin);
+  const moboSourceForBuilder = hasBuilderMoboFilter ? filterMotherboardsList(db.motherboards || [], bFilter) : filteredMobos;
+  const moboOptions = renderMoboOptionList(moboSourceForBuilder, curMobo.slug);
+  const activeBuilderMobo = (db.motherboards || []).find(m => m.slug === curMobo.slug) || null;
+  const builderMoboOriginHtml = renderMoboOriginInfoHtml(activeBuilderMobo);
 
   const ramOptions = `<option value="" ${!curRam.slug ? 'selected' : ''}>-- (Nenhum / Sem Memória RAM) --</option>` + filteredRams.slice(0, 50).map(r =>
     `<option value="${r.slug}" ${curRam.slug === r.slug ? 'selected' : ''}>${r.name} — ${fmtBRL(r.price_brl)}</option>`
@@ -5058,10 +5147,33 @@ function renderPCBuilder() {
     <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
       <div class="md:col-span-2">
         <span class="text-xs font-mono uppercase text-slate-400 font-bold block">Placa-Mãe</span>
-        <span class="text-xs text-slate-300 font-semibold">Chipset / VRM</span>
+        <span id="builder-mobo-count" class="text-[11px] font-mono text-sky-400 font-semibold">${moboSourceForBuilder.length} placas</span>
       </div>
-      <div class="md:col-span-5">
-        <select onchange="onBuilderCatalogPick('mobo', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white mb-1">${moboOptions}</select>
+      <div class="md:col-span-5 space-y-1">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-1 text-[11px]">
+          <input type="text" id="builder-mobo-search" value="${bFilter.query || ''}" placeholder="Buscar (B760, H610...)" oninput="onMoboFilterChange('builder', 'query', this.value)" class="col-span-2 sm:col-span-4 bg-slate-950 border border-slate-700 rounded px-2 py-1 text-xs text-white" />
+          <select id="builder-mobo-socket-filter" onchange="onMoboFilterChange('builder', 'socket', this.value)" class="bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bFilter.socket ? 'selected' : ''}>Socket</option>
+            <option value="LGA1700" ${bFilter.socket === 'LGA1700' ? 'selected' : ''}>LGA1700</option>
+            <option value="AM4" ${bFilter.socket === 'AM4' ? 'selected' : ''}>AM4</option>
+            <option value="AM5" ${bFilter.socket === 'AM5' ? 'selected' : ''}>AM5</option>
+            <option value="LGA1851" ${bFilter.socket === 'LGA1851' ? 'selected' : ''}>LGA1851</option>
+            <option value="LGA2011-3" ${bFilter.socket === 'LGA2011-3' ? 'selected' : ''}>LGA2011-3</option>
+          </select>
+          <select id="builder-mobo-mem-filter" onchange="onMoboFilterChange('builder', 'memory', this.value)" class="bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bFilter.memory ? 'selected' : ''}>RAM</option>
+            <option value="DDR4" ${bFilter.memory === 'DDR4' ? 'selected' : ''}>DDR4</option>
+            <option value="DDR5" ${bFilter.memory === 'DDR5' ? 'selected' : ''}>DDR5</option>
+          </select>
+          <select id="builder-mobo-origin-filter" onchange="onMoboFilterChange('builder', 'origin', this.value)" class="col-span-2 bg-slate-950 border border-slate-700 rounded px-1 py-1 text-slate-200">
+            <option value="" ${!bFilter.origin ? 'selected' : ''}>Origem: Todas</option>
+            <option value="local" ${bFilter.origin === 'local' ? 'selected' : ''}>Local (BR)</option>
+            <option value="uncertain" ${bFilter.origin === 'uncertain' ? 'selected' : ''}>Origem incerta</option>
+            <option value="international" ${bFilter.origin === 'international' ? 'selected' : ''}>Internacional (ICMS)</option>
+          </select>
+        </div>
+        <select id="builder-mobo-select" onchange="onBuilderCatalogPick('mobo', this.value)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white">${moboOptions}</select>
+        <div id="builder-mobo-origin-box" class="text-[11px] leading-snug">${builderMoboOriginHtml}</div>
         <input type="text" value="${curMobo.name || ''}" oninput="updateBuildField('mobo', 'name', this.value)" class="w-full bg-slate-950/60 border border-slate-800 rounded px-2 py-1 text-xs text-slate-300" />
       </div>
       <div class="md:col-span-2">
@@ -6249,13 +6361,28 @@ function renderConfigTab() {
     if (gpuTdpInput) gpuTdpInput.value = curGpu.tdp || '';
   }
 
-  // 3. Populate Mobo options (filtered to CPU socket!)
+  // 3. Populate Mobo options (supports search, socket, DDR4/DDR5, and origin/ICMS filters!)
+  const cfgMoboFilter = (window._moboFilterState && window._moboFilterState.cfg) || { query: '', socket: '', memory: '', origin: '' };
+  const hasCfgMoboFilter = !!(cfgMoboFilter.query || cfgMoboFilter.socket || cfgMoboFilter.memory || cfgMoboFilter.origin);
+  const cfgMoboList = hasCfgMoboFilter ? filterMotherboardsList(db.motherboards || [], cfgMoboFilter) : filteredMobos;
   const moboSel = document.getElementById('cfg-ref-mobo-select');
   if (moboSel) {
-    moboSel.innerHTML = `
-      <option value="" ${!curMobo.slug ? 'selected' : ''}>-- (Nenhum / Sem Placa-Mãe) --</option>
-      ${filteredMobos.map(m => `<option value="${m.slug}" ${curMobo.slug === m.slug ? 'selected' : ''}>${m.name} (${m.socket}/${m.memory_type}) — ${fmtBRL(m.price_brl)}</option>`).join('')}
-    `;
+    moboSel.innerHTML = renderMoboOptionList(cfgMoboList, curMobo.slug);
+    const moboCnt = document.getElementById('cfg-mobo-count');
+    if (moboCnt) moboCnt.textContent = `${cfgMoboList.length} placa${cfgMoboList.length === 1 ? '' : 's'}`;
+    const moboSearchEl = document.getElementById('cfg-mobo-search');
+    const moboSockEl = document.getElementById('cfg-mobo-socket-filter');
+    const moboMemEl = document.getElementById('cfg-mobo-mem-filter');
+    const moboOrigEl = document.getElementById('cfg-mobo-origin-filter');
+    if (moboSearchEl && document.activeElement !== moboSearchEl) moboSearchEl.value = cfgMoboFilter.query || '';
+    if (moboSockEl) moboSockEl.value = cfgMoboFilter.socket || '';
+    if (moboMemEl) moboMemEl.value = cfgMoboFilter.memory || '';
+    if (moboOrigEl) moboOrigEl.value = cfgMoboFilter.origin || '';
+    const moboOriginBox = document.getElementById('cfg-mobo-origin-box');
+    if (moboOriginBox) {
+      const activeMoboObj = (db.motherboards || []).find(m => m.slug === curMobo.slug) || null;
+      moboOriginBox.innerHTML = renderMoboOriginInfoHtml(activeMoboObj);
+    }
     const moboNameInput = document.getElementById('cfg-ref-mobo-name');
     const moboSocketInput = document.getElementById('cfg-ref-mobo-socket');
     if (moboNameInput) moboNameInput.value = curMobo.name || '';
