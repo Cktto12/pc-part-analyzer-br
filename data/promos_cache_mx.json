@@ -1,8 +1,8 @@
 {
   "ok": true,
   "region_id": "mx",
-  "scanned_at": "21:06:05",
-  "last_sitewise_test_at": "2026-12-28 21:06:05",
+  "scanned_at": "01:13:42",
+  "last_sitewise_test_at": "2026-12-29 01:13:46",
   "channels_scanned": [
     "promodescuentos_gpus",
     "promodescuentos_pc",
@@ -28,7 +28,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1221706",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 15.6,
+      "age_hours": 19.7,
       "matched_kind": "laptop",
       "matched_slug": "notebook-acer-aspire-go-ag15-71p-747n-intel-core-i7-13620h-15-6-16gb-ssd-512-gb-linux",
       "matched_name": "Notebook Acer Aspire GO 15 Intel Core i7-13620H 15,6\" 16GB SSD 512GB Linux AG15-71P-747N",
@@ -125,12 +125,13 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1221814",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 0.8,
+      "age_hours": 5.0,
       "requires_coupon": false,
       "promo_price_brl": 39999,
-      "deal_status": "untested",
+      "deal_status": "expired",
       "stock_verified": false,
-      "is_expired": false
+      "is_expired": true,
+      "deal_status_reason": "Oferta antiga (5.0h) sem confirmação de estoque ativo"
     },
     {
       "post_id": "pdmx/1221785",
@@ -150,13 +151,13 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1221785",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 3.9,
+      "age_hours": 8.0,
       "requires_coupon": false,
       "promo_price_brl": 18399,
       "deal_status": "expired",
       "stock_verified": false,
       "is_expired": true,
-      "deal_status_reason": "Oferta antiga (3.9h) sem confirmação de estoque ativo"
+      "deal_status_reason": "Oferta antiga (8.0h) sem confirmação de estoque ativo"
     },
     {
       "post_id": "pdmx/1221706",
@@ -176,7 +177,7 @@
       "buy_url": "https://www.promodescuentos.com/share-deal/1221706",
       "coupon_url": null,
       "region_id": "mx",
-      "age_hours": 15.6,
+      "age_hours": 19.7,
       "matched_kind": "laptop",
       "matched_slug": "notebook-acer-aspire-go-ag15-71p-747n-intel-core-i7-13620h-15-6-16gb-ssd-512-gb-linux",
       "matched_name": "Notebook Acer Aspire GO 15 Intel Core i7-13620H 15,6\" 16GB SSD 512GB Linux AG15-71P-747N",
@@ -413,8 +414,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206600%20XT",
-        "tested_ts": 1798478825.1547832,
-        "updated_at": "2026-12-28 17:27:05"
+        "tested_ts": 1798506824.8182154,
+        "updated_at": "2026-12-29 01:13:44"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT": {
         "status": "untested",
@@ -425,8 +426,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=RX%206700%20XT",
-        "tested_ts": 1798478826.1186736,
-        "updated_at": "2026-12-28 17:27:06"
+        "tested_ts": 1798506825.7785962,
+        "updated_at": "2026-12-29 01:13:45"
       },
       "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D": {
         "status": "untested",
@@ -437,8 +438,8 @@
         "coupon_status": "none",
         "store_name": "Loja",
         "final_url": "https://www.cyberpuerta.mx/index.php?cl=search&searchparam=Ryzen%209%207950X3D",
-        "tested_ts": 1798478826.207704,
-        "updated_at": "2026-12-28 17:27:06"
+        "tested_ts": 1798506826.8236747,
+        "updated_at": "2026-12-29 01:13:46"
       },
       "pdmx/1214501": {
         "status": "expired",
@@ -753,7 +754,7 @@
         "updated_at": "2026-12-28 10:17:13"
       }
     },
-    "updated_at": "2026-12-28 17:27:06",
+    "updated_at": "2026-12-29 01:13:46",
     "group_coupons": {}
   }
 }
