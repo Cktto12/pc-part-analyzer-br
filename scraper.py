@@ -813,6 +813,11 @@ def build_database(output_path):
         "misc_catalog": misc_catalog,
         "misc_config": misc_cfg
     }
+    try:
+        from parts_origin_updater import enrich_parts_origin_and_trust
+        enrich_parts_origin_and_trust(db)
+    except Exception as e:
+        print(f"Warning enriching store trust directory: {e}")
 
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     with open(output_path, 'w', encoding='utf-8') as f:

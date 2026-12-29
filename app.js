@@ -276,10 +276,26 @@ function renderMoboOriginInfoHtml(mobo) {
     cls = 'bg-rose-500/15 border-rose-500/40 text-rose-300';
     pill = mobo.origin_label || 'Internacional (ICMS/Importação)';
   }
+  const tScore = Number(mobo.store_trust_score || 0);
+  const tTier = String(mobo.store_trust_tier || '');
+  let trustPillHtml = '';
+  if (tScore > 0 || mobo.store_trust_label) {
+    let tCls = 'bg-slate-800 border-slate-600 text-slate-200';
+    let icon = '•';
+    if (tScore >= 5) { tCls = 'bg-emerald-500/20 border-emerald-500/50 text-emerald-300'; icon = '★'; }
+    else if (tScore === 4) { tCls = 'bg-sky-500/20 border-sky-500/40 text-sky-300'; icon = '★'; }
+    else if (tScore === 3) { tCls = 'bg-amber-500/25 border-amber-400/60 text-amber-200'; icon = '⚠'; }
+    else if (tScore <= 2) { tCls = 'bg-rose-500/20 border-rose-500/40 text-rose-300'; icon = '⚠'; }
+    const tLabel = mobo.store_trust_label || `Confiança ${tScore}/5`;
+    trustPillHtml = `<span class="inline-block ml-1 px-1.5 py-0.5 rounded border text-[10px] font-bold ${tCls}">${icon} ${tLabel}</span>`;
+  }
   const note = mobo.origin_note || (origin === 'local' ? 'Loja nacional confirmada.' : 'Verifique na página do vendedor se há ICMS/imposto de importação.');
+  const extraTrustNote = (mobo.store_trust_note && ['caution', 'tier1_local_rs', 'tier1_trusted'].includes(tTier))
+    ? `<div class="text-[10px] text-slate-200 mt-0.5">${mobo.store_trust_note}</div>`
+    : '';
   const storeTxt = mobo.store_name ? `<span class="text-slate-300 font-semibold">${mobo.store_name}</span>` : '';
   const linkHtml = mobo.offer_url ? `<a href="${mobo.offer_url}" target="_blank" rel="noopener" class="underline text-sky-400 hover:text-sky-300 ml-1">Abrir oferta ↗</a>` : '';
-  return `<div class="rounded-lg border px-2 py-1.5 ${cls}"><span class="font-bold">${pill}</span>${storeTxt ? ` · ${storeTxt}` : ''}${linkHtml}<div class="text-[10px] text-slate-300 mt-0.5">${note}</div></div>`;
+  return `<div class="rounded-lg border px-2 py-1.5 ${cls}"><span class="font-bold">${pill}</span>${trustPillHtml}${storeTxt ? ` · ${storeTxt}` : ''}${linkHtml}<div class="text-[10px] text-slate-300 mt-0.5">${note}</div>${extraTrustNote}</div>`;
 }
 
 function refreshMoboSelectDOM(scope) {

@@ -66,11 +66,110 @@ KNOWN_LOCAL_BR_STORES_RE = re.compile(
     r"guerra[- ]?digital|waz|oficina[- ]?dos[- ]?bits|inpower|gigantec|"
     r"venturi|magazine[- ]?luiza|magalu|casas[- ]?bahia|fast[- ]?shop|"
     r"kalunga|carrefour|alligator[- ]?shop|itx[- ]?gamer|shopinfo|miranda|"
-    r"fgtec|ciapc|lojadomercado|performance[- ]?solutions|microgem|"
+    r"fgtec|ciapc|cia\s*pc|chipart|hardstore|netshop(?:\s*inform[aá]tica)?|"
+    r"lojadomercado|performance[- ]?solutions|microgem|"
     r"atual|referencia|refer[êe]ncia"
     r")\b",
     re.IGNORECASE,
 )
+
+# Vetted Brazilian hardware store trust directory (saved into hardware_db.json["store_trust_directory"])
+STORE_TRUST_DIRECTORY = [
+    {
+        "id": "kabum", "name": "KaBuM!", "domain": "kabum.com.br",
+        "tier": "tier1_major", "trust_score": 5, "region": "BR", "origin": "local",
+        "note": "Big 3 nacional (venda direta KaBuM!). Verificar vendedor quando for marketplace.",
+    },
+    {
+        "id": "pichau", "name": "Pichau", "domain": "pichau.com.br",
+        "tier": "tier1_major", "trust_score": 5, "region": "BR", "origin": "local",
+        "note": "Big 3 nacional com estoque próprio e garantia BR.",
+    },
+    {
+        "id": "terabyte", "name": "TerabyteShop", "domain": "terabyteshop.com.br",
+        "tier": "tier1_major", "trust_score": 5, "region": "BR", "origin": "local",
+        "note": "Big 3 nacional com estoque próprio e garantia BR.",
+    },
+    {
+        "id": "guerra-digital", "name": "Guerra Digital", "domain": "guerradigital.com.br",
+        "tier": "tier1_trusted", "trust_score": 5, "region": "BR", "origin": "local",
+        "note": "Loja entusiasta consolidada desde os anos 2000; reputação limpa, boa embalagem e estoque real sem drop-shipping.",
+    },
+    {
+        "id": "gigantec", "name": "Gigantec", "domain": "gigantec.com.br",
+        "tier": "tier1_trusted", "trust_score": 5, "region": "BR", "origin": "local",
+        "note": "Varejista de porte médio muito confiável (também seller verificado no KaBuM!); forte em CPUs, placas-mãe e fontes.",
+    },
+    {
+        "id": "patoloco", "name": "Patoloco", "domain": "patoloco.com.br",
+        "tier": "tier1_trusted", "trust_score": 5, "region": "BR", "origin": "local",
+        "note": "Loja gamer/hardware consolidada com entrega consistente e bons preços em GPUs, CPUs e placas-mãe.",
+    },
+    {
+        "id": "waz", "name": "WAZ", "domain": "waz.com.br",
+        "tier": "tier1_trusted", "trust_score": 5, "region": "BR (MG)", "origin": "local",
+        "note": "Loja física + online tradicional (20+ anos em BH); ótimo RMA e estoque de SKUs nicho/workstation (ex: Z690/Z790).",
+    },
+    {
+        "id": "inpower", "name": "Inpower", "domain": "inpower.com.br",
+        "tier": "tier1_trusted", "trust_score": 5, "region": "BR", "origin": "local",
+        "note": "Varejista tradicional com loja física e estoque local real (sem mercado cinza).",
+    },
+    {
+        "id": "oficina-dos-bits", "name": "Oficina dos Bits", "domain": "oficinadosbits.com.br",
+        "tier": "tier1_trusted", "trust_score": 5, "region": "BR (MG)", "origin": "local",
+        "note": "Loja física + e-commerce tradicional com estoque local real e garantia nacional.",
+    },
+    {
+        "id": "hardstore", "name": "Hardstore Informática", "domain": "hardstore.com.br",
+        "tier": "tier1_local_rs", "trust_score": 5, "region": "RS (Porto Alegre / Caxias do Sul)", "origin": "local",
+        "note": "Loja entusiasta gaúcha tradicional (Av. Goethe POA / Caxias do Sul); retirada local ou entrega rápida no RS.",
+    },
+    {
+        "id": "ciapc", "name": "CiaPC", "domain": "ciapc.com.br",
+        "tier": "tier1_local_rs", "trust_score": 5, "region": "RS", "origin": "local",
+        "note": "Operação de hardware do Rio Grande do Sul com bom histórico na comunidade.",
+    },
+    {
+        "id": "chipart", "name": "Chipart", "domain": "chipart.com.br",
+        "tier": "tier1_local_rs", "trust_score": 5, "region": "RS", "origin": "local",
+        "note": "Operação de hardware gaúcha tradicional com forte histórico na comunidade.",
+    },
+    {
+        "id": "netshop", "name": "Netshop Informática", "domain": "netshopinformatica.com.br",
+        "tier": "caution", "trust_score": 3, "region": "BR (DF)", "origin": "local",
+        "note": "CNPJ nacional legítimo (10+ anos, Brasília, sem imposto de importação), porém status não verificado no Reclame Aqui e relatos de estoque dessincronizado/suporte lento. Confirme estoque físico via WhatsApp/telefone antes do Pix (e pergunte sobre atualização de BIOS).",
+    },
+    {
+        "id": "gkinfostore", "name": "GK InfoStore", "domain": "gkinfostore.com.br",
+        "tier": "caution", "trust_score": 3, "region": "BR", "origin": "local",
+        "note": "Loja real com preços agressivos no Pix, mas equipe pequena com relatos de atraso no envio (4–11 dias) e RMA/suporte lento em 2025–2026. Use apenas se o desconto for muito alto e não tiver pressa.",
+    },
+]
+
+_STORE_TRUST_MATCHERS = [
+    ("guerra-digital", r"guerra[- ]?digital|guerradigital\.com\.br"),
+    ("gigantec", r"\bgigantec\b|gigantec\.com\.br"),
+    ("patoloco", r"pato[- ]?loco|patoloco\.com\.br"),
+    ("waz", r"\bwaz\b|waz\.com\.br"),
+    ("inpower", r"\binpower\b|inpower\.com\.br"),
+    ("oficina-dos-bits", r"oficina[- ]?dos[- ]?bits|oficinadosbits\.com\.br"),
+    ("hardstore", r"\bhardstore\b|hardstore\.com\.br"),
+    ("ciapc", r"cia[- ]?pc|ciapc\.com\.br"),
+    ("chipart", r"\bchipart\b|chipart\.com\.br"),
+    ("netshop", r"\bnetshop\b|netshopinformatica\.com\.br"),
+    ("gkinfostore", r"gk[- ]?info(?:store)?|gkinfostore\.com\.br"),
+    ("pichau", r"\bpichau\b|pichau\.com\.br"),
+    ("terabyte", r"terabyte(?:shop)?|terabyteshop\.com\.br"),
+    ("kabum", r"\bkabum!?\b|kabum\.com\.br"),
+]
+_STORE_TRUST_BY_ID = {s["id"]: s for s in STORE_TRUST_DIRECTORY}
+_TIER_LABELS = {
+    "tier1_major": "Confiável 5/5 (Big 3 BR)",
+    "tier1_trusted": "Confiável 5/5 (Loja Verificada)",
+    "tier1_local_rs": "Confiável 5/5 (Local RS)",
+    "caution": "Cautela 3/5 (Verificar estoque/prazo)",
+}
 
 # Confirmed international marketplaces / import phrasing
 INTL_MARKER_RE = re.compile(
@@ -180,6 +279,49 @@ def classify_mobo_origin(name, store_name="", offer_url="", is_international=Fal
 classify_part_origin = classify_mobo_origin
 
 
+def classify_store_trust(store_name="", offer_url="", origin="uncertain"):
+    """Return (tier, score_1_to_5, label, note) from the vetted BR store trust directory."""
+    st_low = str(store_name or "").lower().strip()
+    url_low = str(offer_url or "").lower().strip()
+    # For KaBuM! marketplace like "GIGANTEC (KaBuM!)", prefer matching the actual seller name first
+    seller_part = re.sub(r"\s*\(kabum!?\)\s*$", "", st_low, flags=re.I).strip()
+    is_kb_marketplace = bool(re.search(r"\(kabum!?\)\s*$", st_low)) and seller_part not in ("kabum", "kabum!", "")
+
+    # 1. Check seller name against vetted directory
+    for sid, pat in _STORE_TRUST_MATCHERS:
+        if sid == "kabum" and is_kb_marketplace:
+            continue
+        if re.search(pat, seller_part, re.I):
+            entry = _STORE_TRUST_BY_ID[sid]
+            return entry["tier"], entry["trust_score"], _TIER_LABELS[entry["tier"]], entry["note"]
+
+    # 2. If not a KaBuM! third-party marketplace seller, also check offer_url domain
+    if not is_kb_marketplace:
+        for sid, pat in _STORE_TRUST_MATCHERS:
+            if re.search(pat, url_low, re.I):
+                entry = _STORE_TRUST_BY_ID[sid]
+                return entry["tier"], entry["trust_score"], _TIER_LABELS[entry["tier"]], entry["note"]
+
+    # 3. Fallback by origin classification
+    if origin == "international":
+        return (
+            "international", 1,
+            "Internacional 1/5 (ICMS/Importação)",
+            "Compra internacional: sujeito a ICMS e Imposto de Importação.",
+        )
+    if origin == "local":
+        return (
+            "tier2_br", 4,
+            "Confiável 4/5 (Varejo BR)",
+            "Loja nacional confirmada sem imposto de importação.",
+        )
+    return (
+        "marketplace", 2,
+        "Incerto 2/5 (Marketplace/Agregador)",
+        "Vendedor ou agregador sem confirmação de reputação/envio nacional — conferir antes de comprar.",
+    )
+
+
 def _clean_mobo_title(raw_name):
     txt = html.unescape(str(raw_name or "")).strip()
     txt = re.sub(r"^(?:\s*(?:[➡➡️🆘⭐⭐️🔥📣🇧🇷📍✅⚠️🚨💎🟣🎮📺🔴🟢⚡🎁]+|#\w+\s*[-–—:]\s*))+\s*", "", txt)
@@ -284,6 +426,7 @@ def _extract_mobo_record(name, price_brl, store_name, offer_url, source, brand_h
     origin, origin_label, origin_note = classify_mobo_origin(
         clean_name, store_name=store_name, offer_url=offer_url, is_international=is_international
     )
+    t_tier, t_score, t_label, t_note = classify_store_trust(store_name=store_name, offer_url=offer_url, origin=origin)
 
     slug_parts = [p for p in [brand, chipset or chip_base, mem_type.replace("/", "").replace("?", ""), socket] if p]
     if not slug_parts:
@@ -303,6 +446,10 @@ def _extract_mobo_record(name, price_brl, store_name, offer_url, source, brand_h
         "origin": origin,
         "origin_label": origin_label,
         "origin_note": origin_note,
+        "store_trust_tier": t_tier,
+        "store_trust_score": t_score,
+        "store_trust_label": t_label,
+        "store_trust_note": t_note,
         "offer_url": offer_url or "",
         "source": source,
     }
@@ -527,6 +674,10 @@ def build_motherboards_catalog(existing_mobos=None):
         "origin": "local",
         "origin_label": "Local (BR)",
         "origin_note": "Placa de referência local já possuída.",
+        "store_trust_tier": "tier2_br",
+        "store_trust_score": 4,
+        "store_trust_label": "Confiável 4/5 (Varejo BR)",
+        "store_trust_note": "Referência local da sua build atual.",
         "offer_url": "https://www.hardwarebarato.com/produtos/placas-mae",
         "source": "reference",
     }

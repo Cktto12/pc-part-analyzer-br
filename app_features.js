@@ -13209,6 +13209,9 @@ function _exportExtractCategorySpecs(item, catKey) {
         origin: item.origin || 'uncertain',
         origin_label: item.origin_label || '',
         origin_note: item.origin_note || '',
+        store_trust_score: item.store_trust_score ?? '',
+        store_trust_tier: item.store_trust_tier || '',
+        store_trust_label: item.store_trust_label || '',
         offer_title: item.offer_title || ''
       };
     case 'cpu': {
@@ -13233,7 +13236,10 @@ function _exportExtractCategorySpecs(item, catKey) {
         store_name: item.store_name || '',
         origin: item.origin || 'uncertain',
         origin_label: item.origin_label || '',
-        origin_note: item.origin_note || ''
+        origin_note: item.origin_note || '',
+        store_trust_score: item.store_trust_score ?? '',
+        store_trust_tier: item.store_trust_tier || '',
+        store_trust_label: item.store_trust_label || ''
       };
     }
     case 'ram': {
@@ -13248,7 +13254,10 @@ function _exportExtractCategorySpecs(item, catKey) {
         store_name: item.store_name || '',
         origin: item.origin || 'uncertain',
         origin_label: item.origin_label || '',
-        origin_note: item.origin_note || ''
+        origin_note: item.origin_note || '',
+        store_trust_score: item.store_trust_score ?? '',
+        store_trust_tier: item.store_trust_tier || '',
+        store_trust_label: item.store_trust_label || ''
       };
     }
     case 'mobo':
@@ -13260,6 +13269,9 @@ function _exportExtractCategorySpecs(item, catKey) {
         origin: item.origin || 'uncertain',
         origin_label: item.origin_label || '',
         origin_note: item.origin_note || '',
+        store_trust_score: item.store_trust_score ?? '',
+        store_trust_tier: item.store_trust_tier || '',
+        store_trust_label: item.store_trust_label || '',
         tdp_w: item.tdp_w ?? ''
       };
     case 'psu': {

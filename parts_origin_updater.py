@@ -17,7 +17,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime
 
-from mobo_scraper import SCRAPER_HEADERS, classify_part_origin
+from mobo_scraper import SCRAPER_HEADERS, STORE_TRUST_DIRECTORY, classify_part_origin, classify_store_trust
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(BASE_DIR, "data", "hardware_db.json")
@@ -151,7 +151,7 @@ def _parse_ram_specs(title):
 
 
 def enrich_gpus_and_cpus_origin(db):
-    """Attach origin / origin_label / origin_note to all GPUs and CPUs in place without touching specs/histories."""
+    """Attach origin / origin_label / origin_note and store_trust_* to all GPUs and CPUs in place."""
     for key in ("gpus", "cpus"):
         for item in (db.get(key) or []):
             if not isinstance(item, dict):
@@ -165,9 +165,44 @@ def enrich_gpus_and_cpus_origin(db):
                 store_name=store,
                 offer_url=item.get("offer_url") or "",
             )
+            t_tier, t_score, t_label, t_note = classify_store_trust(
+                store_name=store, offer_url=item.get("offer_url") or "", origin=orig
+            )
             item["origin"] = orig
             item["origin_label"] = label
             item["origin_note"] = note
+            item["store_trust_tier"] = t_tier
+            item["store_trust_score"] = t_score
+            item["store_trust_label"] = t_label
+            item["store_trust_note"] = t_note
+
+
+def enrich_parts_origin_and_trust(db):
+    """Attach origin and vetted store trust fields to GPUs, CPUs, RAMs, and Motherboards, and save directory."""
+    for key in ("gpus", "cpus", "rams", "motherboards"):
+        for item in (db.get(key) or []):
+            if not isinstance(item, dict):
+                continue
+            store = str(item.get("store_name") or "").strip()
+            if not store:
+                store = "HardwareBarato"
+                item["store_name"] = store
+            orig, label, note = classify_part_origin(
+                item.get("offer_title") or item.get("name") or "",
+                store_name=store,
+                offer_url=item.get("offer_url") or "",
+            )
+            t_tier, t_score, t_label, t_note = classify_store_trust(
+                store_name=store, offer_url=item.get("offer_url") or "", origin=orig
+            )
+            item["origin"] = orig
+            item["origin_label"] = label
+            item["origin_note"] = note
+            item["store_trust_tier"] = t_tier
+            item["store_trust_score"] = t_score
+            item["store_trust_label"] = t_label
+            item["store_trust_note"] = t_note
+    db["store_trust_directory"] = STORE_TRUST_DIRECTORY
 
 
 def _extract_ram_record(name, price_brl, store_name, offer_url, source, brand_hint="", is_international=False):
@@ -191,6 +226,9 @@ def _extract_ram_record(name, price_brl, store_name, offer_url, source, brand_hi
     orig, label, note = classify_part_origin(
         clean_name, store_name=store_name, offer_url=offer_url, is_international=is_international
     )
+    t_tier, t_score, t_label, t_note = classify_store_trust(
+        store_name=store_name, offer_url=offer_url, origin=orig
+    )
     slug = _slugify(f"{mem_type} {cap}gb {speed} {brand}") or _slugify(clean_name)
     return {
         "slug": slug,
@@ -205,6 +243,10 @@ def _extract_ram_record(name, price_brl, store_name, offer_url, source, brand_hi
         "origin": orig,
         "origin_label": label,
         "origin_note": note,
+        "store_trust_tier": t_tier,
+        "store_trust_score": t_score,
+        "store_trust_label": t_label,
+        "store_trust_note": t_note,
         "offer_url": offer_url or "",
         "source": source,
     }
@@ -340,9 +382,16 @@ def build_rams_catalog(existing_rams=None):
         orig, label, note = classify_part_origin(
             item.get("name") or "", store_name=store, offer_url=item.get("offer_url") or ""
         )
+        t_tier, t_score, t_label, t_note = classify_store_trust(
+            store_name=store, offer_url=item.get("offer_url") or "", origin=orig
+        )
         item["origin"] = orig
         item["origin_label"] = label
         item["origin_note"] = note
+        item["store_trust_tier"] = t_tier
+        item["store_trust_score"] = t_score
+        item["store_trust_label"] = t_label
+        item["store_trust_note"] = t_note
         if not item.get("source"):
             item["source"] = "hardwarebarato"
         enriched_existing.append(item)
@@ -394,11 +443,10 @@ if __name__ == "__main__":
     if os.path.exists(DB_PATH):
         with open(DB_PATH, "r", encoding="utf-8") as f:
             db = json.load(f) or {}
-    enrich_gpus_and_cpus_origin(db)
-    db["rams"] = build_rams_catalog(existing_rams=db.get("rams") or [])
+    enrich_parts_origin_and_trust(db)
     db["updated_at"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     tmp_path = f"{DB_PATH}.tmp"
     with open(tmp_path, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
     os.replace(tmp_path, DB_PATH)
-    print(f"Updated GPUs ({len(db.get('gpus', []))}), CPUs ({len(db.get('cpus', []))}), RAMs ({len(db.get('rams', []))}) in {DB_PATH}")
+    print(f"Updated trust ratings on GPUs ({len(db.get('gpus', []))}), CPUs ({len(db.get('cpus', []))}), RAMs ({len(db.get('rams', []))}), Mobos ({len(db.get('motherboards', []))}) + {len(db.get('store_trust_directory', []))} stores in {DB_PATH}")
