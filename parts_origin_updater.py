@@ -63,6 +63,57 @@ ALI_EXCLUDE_RE = re.compile(
     re.IGNORECASE,
 )
 
+ALI_DIRECT_EXCLUDE_RE = re.compile(
+    r"\b(?:dell\s+vostro|hp\s+z\d|optiplex|thinkcentre|inspiron|lenovo\s+think|"
+    r"acer\s+veriton|workstation|servidor|server\s+board|kit\b|combo\b|"
+    r"libretx|cpu\s+processor|processador\s+cpu|"
+    r"usad[oa]|seminov[oa]|recondicionad[oa]|para\s+pe[çc]as|defeito|sucata|"
+    r"overseas\s+warehouse|yottamaster|bay\s+disco)\b",
+    re.IGNORECASE,
+)
+
+_ALI_MULTI_CPU_RE = re.compile(
+    r"\b\d{4}[a-z0-9]{0,3}\s*(?:/|\|)\s*\d{4}[a-z0-9]{0,3}\b",
+    re.IGNORECASE,
+)
+
+_ALI_MULTI_GPU_RE = re.compile(
+    r"\b(?:rtx|gtx|rx)\s*\d{3,4}[a-z]{0,2}\s*(?:/|\|)\s*(?:rtx|gtx|rx)?\s*\d{3,4}",
+    re.IGNORECASE,
+)
+
+ALI_DIRECT_SHELVES = {
+    "motherboards": [
+        "placa-mae-lga-1700-ddr4",
+        "placa-mae-b760-ddr4",
+        "placa-mae-b550",
+        "placa-mae-am5",
+    ],
+    "cpus": [
+        "ryzen-5-5600",
+        "ryzen-7-5700x",
+        "ryzen-5-7500f",
+        "intel-i5-12400f",
+        "intel-i5-14600k",
+    ],
+    "gpus": [
+        "placa-de-video-rtx-4060",
+        "placa-de-video-rx-6600",
+        "placa-de-video-rx-580",
+    ],
+    "rams": [
+        "memoria-ram-ddr4-16gb",
+        "memoria-ram-ddr5-32gb",
+    ],
+}
+
+ALI_DIRECT_CAPS = {
+    "motherboards": 25,
+    "rams": 20,
+    "cpus": 15,
+    "gpus": 10,
+}
+
 KABUM_RAM_SHELVES = [
     "/hardware/memoria-ram?page_number=1&page_size=60",
     "/busca/memoria-ram-ddr4?page_number=1&page_size=40",
@@ -633,10 +684,410 @@ def _collect_ali_posts():
     return posts
 
 
+def _extract_ali_item_list(body):
+    marker = '"itemList":{"content":['
+    idx = body.find(marker)
+    if idx == -1:
+        return []
+    start = idx + len('"itemList":{"content":')
+    depth = 0
+    in_str = False
+    esc = False
+    end = None
+    for i in range(start, len(body)):
+        ch = body[i]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                in_str = False
+        else:
+            if ch == '"':
+                in_str = True
+            elif ch == "[":
+                depth += 1
+            elif ch == "]":
+                depth -= 1
+                if depth == 0:
+                    end = i + 1
+                    break
+    if not end:
+        return []
+    try:
+        data = json.loads(body[start:end])
+        return data if isinstance(data, list) else []
+    except (json.JSONDecodeError, ValueError):
+        return []
+
+
+def fetch_aliexpress_direct_search(slug_query, ship_from_br=False):
+    """Fetch AliExpress BR wholesale SSR catalog cards via plain HTTP (no anti-bot bypass)."""
+    url = f"https://pt.aliexpress.com/w/wholesale-{slug_query}.html"
+    if ship_from_br:
+        url += "?shipFromCountry=BR"
+    headers = dict(SCRAPER_HEADERS)
+    headers.setdefault("Accept-Language", "pt-BR,pt;q=0.9,en-US;q=0.8")
+    body = ""
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=12) as resp:
+                if getattr(resp, "status", 200) != 200:
+                    return []
+                body = resp.read().decode("utf-8", errors="ignore")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt == 0:
+                time.sleep(1.0)
+                continue
+            return []
+        except Exception:
+            if attempt == 0:
+                time.sleep(1.0)
+                continue
+            return []
+    if not body:
+        return []
+    if "_____tmd_____/punish" in body or "x5secdata" in body:
+        # Anti-bot challenge detected: stop immediately without retrying or bypassing
+        return None
+
+    raw_items = _extract_ali_item_list(body)
+    out = []
+    for it in raw_items:
+        if not isinstance(it, dict):
+            continue
+        pid = str(it.get("productId") or "").strip()
+        title = html.unescape(str((it.get("title") or {}).get("displayTitle") or "")).strip()
+        sale = (it.get("prices") or {}).get("salePrice") or {}
+        if str(sale.get("currencyCode") or "").upper() != "BRL":
+            continue
+        price = round(_safe_price(sale.get("minPrice")), 2)
+        if not pid or not title or price <= 0:
+            continue
+        has_local_flag = any(
+            isinstance(sp, dict) and sp.get("sellingPointTagId") == "local_flag"
+            for sp in (it.get("sellingPoints") or [])
+        )
+        out.append({
+            "product_id": pid,
+            "title": re.sub(r"\s+", " ", title)[:160],
+            "price": price,
+            "url": f"https://pt.aliexpress.com/item/{pid}.html",
+            "ship_from_br": bool(ship_from_br or has_local_flag),
+            "has_local_flag": has_local_flag,
+        })
+    return out
+
+
+def _is_ambiguous_multi_ram_title(title):
+    low = title.lower()
+    # Ignore kit notation like "32GB (2x16GB)" when counting distinct advertised capacities
+    stripped = re.sub(r"\(\s*\d\s*x\s*\d{1,2}\s*gb\s*\)", " ", low)
+    caps = set(re.findall(r"\b(4|8|16|24|32|48|64|96|128)\s*gb\b", stripped))
+    if len(caps) >= 2:
+        return True
+    # Reject titles that list multiple DDR generations (e.g. "DDR4 / DDR5")
+    gens = set(re.findall(r"\bddr([345])\b", low))
+    if len(gens) >= 2:
+        return True
+    return False
+
+
+_CPU_MODEL_TOKEN_RE = re.compile(
+    r"\b((?:1[0-4]|2[0-9]|3[0-9]|4[0-9]|5[0-9]|6[0-9]|7[0-9]|8[0-9]|9[0-9])\d{2}(?:x3d|xt|gt|kf|ks|ge|f|g|k|x|t)?)\b",
+    re.IGNORECASE,
+)
+_CPU_NON_MODEL_NUMS = {
+    "1150", "1151", "1155", "1200", "1700", "1851", "2011", "2066",
+    "1333", "1600", "1866", "2133", "2400", "2666", "2933", "3000", "3200",
+    "3600", "4000", "4800", "5200", "5600", "6000", "6200", "6400",
+}
+
+
+def _is_ambiguous_multi_cpu_title(title):
+    low = title.lower()
+    # Strip memory speed / TDP / socket contexts before scanning model tokens
+    cleaned = re.sub(r"\b(?:ddr[345]|lga|socket|soquete|pcie|mhz|mt/s|gb|tb|w)\s*\d+\b", " ", low)
+    cleaned = re.sub(r"\b\d+\s*(?:mhz|mt/s|gb|tb|w|nm|mb)\b", " ", cleaned)
+    tokens = set()
+    for m in _CPU_MODEL_TOKEN_RE.findall(cleaned):
+        tok = m.lower()
+        if tok in _CPU_NON_MODEL_NUMS and re.search(rf"\b(?:ddr|lga|mhz|pcie)\b", low) and not re.search(rf"\b(?:r[3579]|ryzen|i[3579]|core)\s*{re.escape(tok)}\b", low):
+            continue
+        # Only treat plausible desktop CPU model families (e.g. 5300g, 5500, 5600, 5600gt, 12400f, 14600k)
+        if re.match(r"^(?:1[0-4]\d{3}|[2-9]\d{3})(?:x3d|xt|gt|kf|ks|ge|f|g|k|x|t)?$", tok):
+            if tok == "2024" or tok == "2025" or tok == "2026":
+                continue
+            tokens.add(tok)
+    return len(tokens) >= 2
+
+
+def _direct_ali_origin_and_trust(is_br, offer_url):
+    if is_br:
+        orig = "local"
+        o_lbl = "Local (BR · AliExpress Estoque BR)"
+        o_note = "Envio do Brasil confirmado pelo filtro AliExpress BR — sem imposto de importação / ICMS extra."
+        st_name = "AliExpress (Estoque BR)"
+        t_tier, t_score, t_label, t_note = classify_store_trust(
+            store_name=st_name, offer_url=offer_url, origin=orig
+        )
+        t_label = "Cautela 3/5 (AliExpress Estoque BR)"
+    else:
+        orig = "international"
+        o_lbl = "Internacional (ICMS/Importação)"
+        o_note = "Compra internacional direta (AliExpress): sujeito a ICMS + Imposto de Importação (Remessa Conforme) no checkout."
+        st_name = "AliExpress"
+        t_tier, t_score, t_label, t_note = classify_store_trust(
+            store_name=st_name, offer_url=offer_url, origin=orig
+        )
+        t_label = "Internacional 1/5 (Remessa Conforme)"
+    return orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note
+
+
+def fetch_aliexpress_direct_parts(db, base_cpus=None, base_gpus=None):
+    """Fetch direct AliExpress BR catalog listings (BR warehouse vs international) across GPU/CPU/RAM/Mobo."""
+    if base_cpus is None:
+        base_cpus = [x for x in (db.get("cpus") or []) if not str(x.get("slug", "")).startswith("ali-")]
+    if base_gpus is None:
+        base_gpus = [x for x in (db.get("gpus") or []) if not str(x.get("slug", "")).startswith("ali-")]
+
+    tasks = []
+    for cat, queries in ALI_DIRECT_SHELVES.items():
+        for q in queries:
+            tasks.append((cat, q, True))
+            tasks.append((cat, q, False))
+
+    raw_by_cat = {k: {} for k in ALI_DIRECT_SHELVES}
+    br_hits_total = 0
+    intl_hits_total = 0
+    challenged = False
+    for idx, (cat, q, is_br) in enumerate(tasks):
+        if idx > 0:
+            time.sleep(0.8)
+        items = fetch_aliexpress_direct_search(q, ship_from_br=is_br)
+        if items is None:
+            print(f"AliExpress anti-bot challenge detected on '{q}' (BR={is_br}); stopping direct fetch cleanly.")
+            challenged = True
+            break
+        if is_br:
+            br_hits_total += len(items)
+        else:
+            intl_hits_total += len(items)
+        bucket = raw_by_cat[cat]
+        for it in items:
+            pid = it["product_id"]
+            prev = bucket.get(pid)
+            if not prev:
+                bucket[pid] = it
+            elif it["ship_from_br"] and not prev["ship_from_br"]:
+                bucket[pid] = it
+            elif it["ship_from_br"] == prev["ship_from_br"] and it["price"] < prev["price"]:
+                bucket[pid] = it
+
+    print(
+        f"AliExpress direct SSR raw hits: BR={br_hits_total}, Intl={intl_hits_total}, "
+        f"challenged={challenged}, unique_pids={ {k: len(v) for k, v in raw_by_cat.items()} }"
+    )
+
+    direct_by_key = {k: {} for k in ALI_DIRECT_SHELVES}
+    origin_rank = {"local": 0, "international": 1}
+
+    def _put_candidate(cat, rec):
+        sl = rec["slug"]
+        prev = direct_by_key[cat].get(sl)
+        if not prev:
+            direct_by_key[cat][sl] = rec
+            return
+        r_or = origin_rank.get(rec.get("origin"), 1)
+        p_or = origin_rank.get(prev.get("origin"), 1)
+        if r_or < p_or:
+            direct_by_key[cat][sl] = rec
+        elif r_or == p_or and rec["price_brl"] < prev["price_brl"]:
+            direct_by_key[cat][sl] = rec
+
+    # 1. Motherboards
+    for it in raw_by_cat["motherboards"].values():
+        title = it["title"]
+        pr = it["price"]
+        low = title.lower()
+        if pr < 200 or pr > 8000:
+            continue
+        if ALI_EXCLUDE_RE.search(title) or ALI_DIRECT_EXCLUDE_RE.search(title):
+            continue
+        if _ALI_MULTI_CPU_RE.search(title):
+            continue
+        if _NON_MOBO_TITLE_RE.search(low):
+            continue
+        if re.search(r"\b(?:machinist|huananzhi|mougol|qlc|x99|x79|lga\s*2011)\b", low) and re.search(r"\bxeon\b", low):
+            continue
+        orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
+            it["ship_from_br"], it["url"]
+        )
+        rec = _extract_mobo_record(title, pr, st_name, it["url"], "aliexpress_direct")
+        if not rec:
+            continue
+        if "jginyue" in low:
+            rec["brand"] = "Jginyue"
+            rec["slug"] = "jginyue-" + re.sub(r"^msi-", "", rec["slug"])
+        rec["slug"] = f"ali-{rec['slug'][:64]}"
+        rec["origin"] = orig
+        rec["origin_label"] = o_lbl
+        rec["origin_note"] = o_note
+        rec["store_trust_tier"] = t_tier
+        rec["store_trust_score"] = t_score
+        rec["store_trust_label"] = t_label
+        rec["store_trust_note"] = t_note
+        rec["product_id"] = it["product_id"]
+        _put_candidate("motherboards", rec)
+
+    # 2. RAM
+    for it in raw_by_cat["rams"].values():
+        title = it["title"]
+        pr = it["price"]
+        low = title.lower()
+        if pr < 90 or pr > 6000:
+            continue
+        if ALI_EXCLUDE_RE.search(title) or ALI_DIRECT_EXCLUDE_RE.search(title):
+            continue
+        if _is_ambiguous_multi_ram_title(title):
+            continue
+        if not re.search(r"\b(?:mem[óo]ria|ram)\b", low) or not re.search(r"\bddr[345]\b", low):
+            continue
+        orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
+            it["ship_from_br"], it["url"]
+        )
+        rec = _extract_ram_record(title, pr, st_name, it["url"], "aliexpress_direct")
+        if not rec:
+            continue
+        rec["slug"] = f"ali-{rec['slug'][:64]}"
+        rec["origin"] = orig
+        rec["origin_label"] = o_lbl
+        rec["origin_note"] = o_note
+        rec["store_trust_tier"] = t_tier
+        rec["store_trust_score"] = t_score
+        rec["store_trust_label"] = t_label
+        rec["store_trust_note"] = t_note
+        rec["product_id"] = it["product_id"]
+        _put_candidate("rams", rec)
+
+    # 3. CPUs
+    for it in raw_by_cat["cpus"].values():
+        title = it["title"]
+        pr = it["price"]
+        if pr < 150 or pr > 6500:
+            continue
+        if ALI_EXCLUDE_RE.search(title) or ALI_DIRECT_EXCLUDE_RE.search(title):
+            continue
+        if _ALI_MULTI_CPU_RE.search(title) or _is_ambiguous_multi_cpu_title(title):
+            continue
+        if re.search(r"placa[\s-]*m[ãa]e|motherboard", title.lower()):
+            continue
+        cpu_m = _match_existing_cpu(title, base_cpus)
+        if not cpu_m:
+            continue
+        if pr < float(cpu_m.get("price_brl") or 0) * 0.32:
+            continue
+        orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
+            it["ship_from_br"], it["url"]
+        )
+        sl = f"ali-{cpu_m['slug'][:64]}"
+        rec = dict(cpu_m)
+        rec["slug"] = sl
+        rec["name"] = f"{cpu_m['name']} [AliExpress]"
+        rec["price_brl"] = pr
+        rec["regular_price_brl"] = pr
+        rec["coupon_price_brl"] = None
+        rec["coupon"] = None
+        rec["coupon_label"] = None
+        rec["store_name"] = st_name
+        rec["offer_url"] = it["url"]
+        rec["offer_title"] = title
+        rec["source"] = "aliexpress_direct"
+        rec["history"] = []
+        rec["origin"] = orig
+        rec["origin_label"] = o_lbl
+        rec["origin_note"] = o_note
+        rec["store_trust_tier"] = t_tier
+        rec["store_trust_score"] = t_score
+        rec["store_trust_label"] = t_label
+        rec["store_trust_note"] = t_note
+        rec["product_id"] = it["product_id"]
+        _put_candidate("cpus", rec)
+
+    # 4. GPUs
+    for it in raw_by_cat["gpus"].values():
+        title = it["title"]
+        pr = it["price"]
+        if pr < 350 or pr > 18000:
+            continue
+        if ALI_EXCLUDE_RE.search(title) or ALI_DIRECT_EXCLUDE_RE.search(title):
+            continue
+        if _ALI_MULTI_GPU_RE.search(title):
+            continue
+        gpu_m = _match_existing_gpu(title, base_gpus)
+        if not gpu_m:
+            continue
+        if pr < float(gpu_m.get("price_brl") or 0) * 0.35:
+            continue
+        orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
+            it["ship_from_br"], it["url"]
+        )
+        sl = f"ali-{gpu_m['slug'][:64]}"
+        rec = dict(gpu_m)
+        rec["slug"] = sl
+        rec["name"] = f"{gpu_m['name']} [AliExpress]"
+        rec["price_brl"] = pr
+        rec["regular_price_brl"] = pr
+        rec["coupon_price_brl"] = None
+        rec["coupon"] = None
+        rec["coupon_label"] = None
+        rec["store_name"] = st_name
+        rec["offer_url"] = it["url"]
+        rec["offer_title"] = title
+        rec["source"] = "aliexpress_direct"
+        rec["history"] = []
+        rec["origin"] = orig
+        rec["origin_label"] = o_lbl
+        rec["origin_note"] = o_note
+        rec["store_trust_tier"] = t_tier
+        rec["store_trust_score"] = t_score
+        rec["store_trust_label"] = t_label
+        rec["store_trust_note"] = t_note
+        rec["product_id"] = it["product_id"]
+        _put_candidate("gpus", rec)
+
+    capped = {}
+    for cat, cap in ALI_DIRECT_CAPS.items():
+        vals = list(direct_by_key[cat].values())
+        br_vals = sorted([x for x in vals if x.get("origin") == "local"], key=lambda x: x["price_brl"])
+        intl_vals = sorted([x for x in vals if x.get("origin") != "local"], key=lambda x: x["price_brl"])
+        # Prioritize BR warehouse listings first, then fill remaining quota with lowest-priced international hits
+        chosen = (br_vals + intl_vals)[:cap]
+        capped[cat] = chosen
+        print(
+            f"  Direct AliExpress {cat}: {len(chosen)} kept "
+            f"(BR={sum(1 for x in chosen if x.get('origin') == 'local')}, "
+            f"Intl={sum(1 for x in chosen if x.get('origin') != 'local')}, "
+            f"pool={len(vals)})"
+        )
+    return capped
+
+
 def fetch_aliexpress_parts_from_promos_and_tg(db):
-    """Ingest standalone AliExpress CPU/GPU/RAM/Mobo deals from promos_cache + public BR Telegram channels."""
+    """Ingest AliExpress CPU/GPU/RAM/Mobo deals from promos_cache, public BR Telegram channels, and direct SSR search."""
     posts = _collect_ali_posts()
     print(f"Collected {len(posts)} raw AliExpress promo/Telegram posts (<=180d).")
+
+    # Snapshot previously saved aliexpress_direct items so a rate-limited/blocked run never wipes them
+    prev_direct_by_key = {
+        key: [
+            dict(x) for x in (db.get(key) or [])
+            if str(x.get("slug", "")).startswith("ali-") and x.get("source") == "aliexpress_direct"
+        ]
+        for key in ("gpus", "cpus", "rams", "motherboards")
+    }
 
     # Remove previous ali-* entries before refreshing so stale promos don't accumulate
     for key in ("gpus", "cpus", "rams", "motherboards"):
@@ -759,10 +1210,42 @@ def fetch_aliexpress_parts_from_promos_and_tg(db):
             if not prev or pr < prev["price_brl"]:
                 added_by_key["gpus"][sl] = rec
 
+    direct_by_key = fetch_aliexpress_direct_parts(db, base_cpus=base_cpus, base_gpus=base_gpus)
     for key in ("gpus", "cpus", "rams", "motherboards"):
+        tg_count = len(added_by_key[key])
+        d_added = 0
+        d_upgraded = 0
+        candidates = direct_by_key.get(key) or []
+        preserved = False
+        if not candidates and prev_direct_by_key.get(key):
+            candidates = prev_direct_by_key[key]
+            preserved = True
+        for rec in candidates:
+            sl = rec["slug"]
+            prev = added_by_key[key].get(sl)
+            if not prev:
+                added_by_key[key][sl] = rec
+                d_added += 1
+                continue
+            # Prefer BR warehouse (local) over international; otherwise keep promo/TG if it carries Remessa Conforme tag or lower price
+            prev_is_local = prev.get("origin") == "local"
+            rec_is_local = rec.get("origin") == "local"
+            prev_has_remessa = "inclusos" in str(prev.get("origin_label") or "").lower() or "inclusos" in str(prev.get("origin_note") or "").lower()
+            if rec_is_local and not prev_is_local:
+                added_by_key[key][sl] = rec
+                d_upgraded += 1
+            elif rec_is_local == prev_is_local and not prev_has_remessa and rec["price_brl"] < prev["price_brl"]:
+                added_by_key[key][sl] = rec
+                d_upgraded += 1
         items = sorted(added_by_key[key].values(), key=lambda x: x["price_brl"])
         db[key] = list(db.get(key) or []) + items
-        print(f"  Added {len(items)} AliExpress {key}")
+        print(
+            f"  Merged AliExpress {key}: {len(items)} total "
+            f"(tg_promo={tg_count}, direct_added={d_added}, direct_upgraded={d_upgraded}, "
+            f"preserved_prev_direct={preserved}, "
+            f"local={sum(1 for x in items if x.get('origin') == 'local')}, "
+            f"intl={sum(1 for x in items if x.get('origin') != 'local')})"
+        )
 
 
 if __name__ == "__main__":
