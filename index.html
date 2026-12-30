@@ -225,6 +225,12 @@
             <button type="button" id="btn-ctx-cpu" onclick="setMainContext('cpu')" class="ui-segmented-btn" title="Processadores (CPUs)">
               <span>CPU</span>
             </button>
+            <button type="button" id="btn-ctx-mobo" onclick="setMainContext('mobo')" class="ui-segmented-btn" title="Placas-Mãe (LGA1700, AM4, AM5, LGA1851, DDR4/DDR5)">
+              <span>MOBO</span>
+            </button>
+            <button type="button" id="btn-ctx-storage" onclick="setMainContext('storage')" class="ui-segmented-btn" title="SSDs NVMe / SATA &amp; Armazenamento">
+              <span>SSD</span>
+            </button>
             <button type="button" id="btn-ctx-laptop" onclick="setMainContext('laptop')" class="ui-segmented-btn" title="Notebooks Completos">
               <span>Notebook</span>
             </button>
@@ -281,6 +287,9 @@
       <!-- TAB 0: INÍCIO (FASE 2 — KPIs, TOP OFERTAS, TOP CB E ATALHOS)        -->
       <!-- =================================================================== -->
       <section id="tab-home" class="space-y-6">
+        <div id="home-mobo-view" class="hidden space-y-5"></div>
+        <div id="home-storage-view" class="hidden space-y-5"></div>
+        <div id="home-default-view" class="space-y-6">
         <!-- 1. KPIs grandes no topo -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <button type="button" onclick="switchTab('bf-promos')" class="ui-kpi ui-card--interactive text-left">
@@ -414,6 +423,7 @@
             </button>
           </div>
         </div>
+        </div> <!-- /home-default-view -->
       </section>
 
     <!-- ===================================================================== -->
@@ -1419,6 +1429,10 @@
       </div>
     </div> <!-- /versus-monitor-view -->
 
+    <!-- VERSUS MOBO & STORAGE VIEWS -->
+    <div id="versus-mobo-view" class="hidden space-y-5"></div>
+    <div id="versus-storage-view" class="hidden space-y-5"></div>
+
     <!-- ===================================================================== -->
     <!-- VERSUS PERIPHERALS VIEW                                               -->
     <!-- ===================================================================== -->
@@ -2084,6 +2098,10 @@
           </div>
         </div>
       </div> <!-- /cb-monitor-view -->
+
+      <!-- CUSTO-BENEFÍCIO MOBO & STORAGE VIEWS -->
+      <div id="cb-mobo-view" class="hidden space-y-5"></div>
+      <div id="cb-storage-view" class="hidden space-y-5"></div>
 
       <!-- ===================================================================== -->
       <!-- CUSTO-BENEFÍCIO PERIPHERALS VIEW                                      -->
@@ -5246,6 +5264,7 @@
   <script src="laptop_mode.js?v=20261216-1"></script>
   <script src="smartphone_mode.js?v=20261216-1"></script>
   <script src="monitor_mode.js?v=20261216-6"></script>
+  <script src="mobo_storage_mode.js?v=20261230-1"></script>
   <script src="peripherals_mode.js?v=20261216-1"></script>
   <script src="misc_mode.js?v=20261216-1"></script>
   <script src="styles/combo.js?v=20261216-1"></script>

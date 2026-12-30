@@ -23,10 +23,13 @@ from mobo_scraper import (
     SCRAPER_HEADERS,
     STORE_TRUST_DIRECTORY,
     _extract_mobo_record,
+    classify_marketplace_seller_trust,
     classify_part_origin,
     classify_store_trust,
+    estimate_remessa_conforme_brl,
 )
 from promo_radar import _NON_MOBO_TITLE_RE
+from sources import aliexpress_api
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(BASE_DIR, "data", "hardware_db.json")
@@ -268,8 +271,8 @@ def enrich_gpus_and_cpus_origin(db):
 
 
 def enrich_parts_origin_and_trust(db):
-    """Attach origin and vetted store trust fields to GPUs, CPUs, RAMs, and Motherboards, and save directory."""
-    for key in ("gpus", "cpus", "rams", "motherboards"):
+    """Attach origin, vetted store trust, and Remessa Conforme landed-price fields across PC parts, and save directory."""
+    for key in ("gpus", "cpus", "rams", "motherboards", "storages", "coolers", "cases"):
         for item in (db.get(key) or []):
             if not isinstance(item, dict):
                 continue
@@ -282,8 +285,12 @@ def enrich_parts_origin_and_trust(db):
                 store_name=store,
                 offer_url=item.get("offer_url") or "",
             )
-            t_tier, t_score, t_label, t_note = classify_store_trust(
-                store_name=store, offer_url=item.get("offer_url") or "", origin=orig
+            t_tier, t_score, t_label, t_note = classify_marketplace_seller_trust(
+                store_name=store,
+                seller_name=item.get("seller_name") or "",
+                offer_url=item.get("offer_url") or "",
+                origin=orig,
+                api_metrics=item.get("seller_api_metrics"),
             )
             item["origin"] = orig
             item["origin_label"] = label
@@ -292,6 +299,18 @@ def enrich_parts_origin_and_trust(db):
             item["store_trust_score"] = t_score
             item["store_trust_label"] = t_label
             item["store_trust_note"] = t_note
+            landed, tax, tax_note = estimate_remessa_conforme_brl(
+                item.get("price_brl") or 0,
+                origin=orig,
+                origin_label=label,
+                origin_note=note,
+            )
+            item["estimated_landed_brl"] = landed
+            item["estimated_tax_brl"] = tax
+            if tax_note:
+                item["estimated_tax_note"] = tax_note
+            elif "estimated_tax_note" in item:
+                item.pop("estimated_tax_note", None)
     db["store_trust_directory"] = STORE_TRUST_DIRECTORY
 
 
@@ -824,25 +843,43 @@ def _is_ambiguous_multi_cpu_title(title):
     return len(tokens) >= 2
 
 
-def _direct_ali_origin_and_trust(is_br, offer_url):
+def _direct_ali_origin_and_trust(is_br, offer_url, seller_name="", api_metrics=None):
     if is_br:
         orig = "local"
         o_lbl = "Local (BR · AliExpress Estoque BR)"
         o_note = "Envio do Brasil confirmado pelo filtro AliExpress BR — sem imposto de importação / ICMS extra."
         st_name = "AliExpress (Estoque BR)"
-        t_tier, t_score, t_label, t_note = classify_store_trust(
-            store_name=st_name, offer_url=offer_url, origin=orig
-        )
-        t_label = "Cautela 3/5 (AliExpress Estoque BR)"
+        if isinstance(api_metrics, dict) and api_metrics:
+            t_tier, t_score, t_label, t_note = classify_marketplace_seller_trust(
+                store_name=st_name,
+                seller_name=seller_name,
+                offer_url=offer_url,
+                origin=orig,
+                api_metrics=api_metrics,
+            )
+        else:
+            t_tier, t_score, t_label, t_note = classify_store_trust(
+                store_name=st_name, offer_url=offer_url, origin=orig
+            )
+            t_label = "Cautela 3/5 (AliExpress Estoque BR)"
     else:
         orig = "international"
         o_lbl = "Internacional (ICMS/Importação)"
         o_note = "Compra internacional direta (AliExpress): sujeito a ICMS + Imposto de Importação (Remessa Conforme) no checkout."
         st_name = "AliExpress"
-        t_tier, t_score, t_label, t_note = classify_store_trust(
-            store_name=st_name, offer_url=offer_url, origin=orig
-        )
-        t_label = "Internacional 1/5 (Remessa Conforme)"
+        if isinstance(api_metrics, dict) and api_metrics:
+            t_tier, t_score, t_label, t_note = classify_marketplace_seller_trust(
+                store_name=st_name,
+                seller_name=seller_name,
+                offer_url=offer_url,
+                origin=orig,
+                api_metrics=api_metrics,
+            )
+        else:
+            t_tier, t_score, t_label, t_note = classify_store_trust(
+                store_name=st_name, offer_url=offer_url, origin=orig
+            )
+            t_label = "Internacional 1/5 (Remessa Conforme)"
     return orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note
 
 
@@ -859,18 +896,25 @@ def fetch_aliexpress_direct_parts(db, base_cpus=None, base_gpus=None):
             tasks.append((cat, q, True))
             tasks.append((cat, q, False))
 
+    use_api = aliexpress_api.is_configured()
     raw_by_cat = {k: {} for k in ALI_DIRECT_SHELVES}
     br_hits_total = 0
     intl_hits_total = 0
     challenged = False
     for idx, (cat, q, is_br) in enumerate(tasks):
         if idx > 0:
-            time.sleep(0.8)
-        items = fetch_aliexpress_direct_search(q, ship_from_br=is_br)
-        if items is None:
-            print(f"AliExpress anti-bot challenge detected on '{q}' (BR={is_br}); stopping direct fetch cleanly.")
-            challenged = True
-            break
+            time.sleep(0.25 if use_api else 0.8)
+        if use_api:
+            items = aliexpress_api.search_products(q, ship_from_br=is_br)
+            if items is None:
+                print(f"AliExpress API call failed on '{q}' (BR={is_br}); continuing.")
+                continue
+        else:
+            items = fetch_aliexpress_direct_search(q, ship_from_br=is_br)
+            if items is None:
+                print(f"AliExpress anti-bot challenge detected on '{q}' (BR={is_br}); stopping direct fetch cleanly.")
+                challenged = True
+                break
         if is_br:
             br_hits_total += len(items)
         else:
@@ -886,8 +930,9 @@ def fetch_aliexpress_direct_parts(db, base_cpus=None, base_gpus=None):
             elif it["ship_from_br"] == prev["ship_from_br"] and it["price"] < prev["price"]:
                 bucket[pid] = it
 
+    mode_lbl = "Open Platform API" if use_api else "SSR fallback"
     print(
-        f"AliExpress direct SSR raw hits: BR={br_hits_total}, Intl={intl_hits_total}, "
+        f"AliExpress direct ({mode_lbl}) raw hits: BR={br_hits_total}, Intl={intl_hits_total}, "
         f"challenged={challenged}, unique_pids={ {k: len(v) for k, v in raw_by_cat.items()} }"
     )
 
@@ -923,7 +968,7 @@ def fetch_aliexpress_direct_parts(db, base_cpus=None, base_gpus=None):
         if re.search(r"\b(?:machinist|huananzhi|mougol|qlc|x99|x79|lga\s*2011)\b", low) and re.search(r"\bxeon\b", low):
             continue
         orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
-            it["ship_from_br"], it["url"]
+            it["ship_from_br"], it["url"], seller_name=it.get("seller_name", ""), api_metrics=it.get("api_metrics")
         )
         rec = _extract_mobo_record(title, pr, st_name, it["url"], "aliexpress_direct")
         if not rec:
@@ -956,7 +1001,7 @@ def fetch_aliexpress_direct_parts(db, base_cpus=None, base_gpus=None):
         if not re.search(r"\b(?:mem[óo]ria|ram)\b", low) or not re.search(r"\bddr[345]\b", low):
             continue
         orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
-            it["ship_from_br"], it["url"]
+            it["ship_from_br"], it["url"], seller_name=it.get("seller_name", ""), api_metrics=it.get("api_metrics")
         )
         rec = _extract_ram_record(title, pr, st_name, it["url"], "aliexpress_direct")
         if not rec:
@@ -990,7 +1035,7 @@ def fetch_aliexpress_direct_parts(db, base_cpus=None, base_gpus=None):
         if pr < float(cpu_m.get("price_brl") or 0) * 0.32:
             continue
         orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
-            it["ship_from_br"], it["url"]
+            it["ship_from_br"], it["url"], seller_name=it.get("seller_name", ""), api_metrics=it.get("api_metrics")
         )
         sl = f"ali-{cpu_m['slug'][:64]}"
         rec = dict(cpu_m)
@@ -1032,7 +1077,7 @@ def fetch_aliexpress_direct_parts(db, base_cpus=None, base_gpus=None):
         if pr < float(gpu_m.get("price_brl") or 0) * 0.35:
             continue
         orig, o_lbl, o_note, st_name, t_tier, t_score, t_label, t_note = _direct_ali_origin_and_trust(
-            it["ship_from_br"], it["url"]
+            it["ship_from_br"], it["url"], seller_name=it.get("seller_name", ""), api_metrics=it.get("api_metrics")
         )
         sl = f"ali-{gpu_m['slug'][:64]}"
         rec = dict(gpu_m)
