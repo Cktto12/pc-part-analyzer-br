@@ -1856,6 +1856,8 @@ function renderActiveTab() {
       const views = {
         gpu: document.getElementById('versus-gpu-view'),
         cpu: document.getElementById('versus-cpu-view'),
+        mobo: document.getElementById('versus-mobo-view'),
+        storage: document.getElementById('versus-storage-view'),
         laptop: document.getElementById('versus-laptop-view'),
         smartphone: document.getElementById('versus-smartphone-view'),
         monitor: document.getElementById('versus-monitor-view'),
@@ -1865,7 +1867,11 @@ function renderActiveTab() {
       Object.entries(views).forEach(([k, el]) => {
         if (el) el.classList.toggle('hidden', ctx !== k);
       });
-      if (ctx === 'laptop') {
+      if (ctx === 'mobo') {
+        if (typeof renderMoboVersusView === 'function') renderMoboVersusView();
+      } else if (ctx === 'storage') {
+        if (typeof renderStorageVersusView === 'function') renderStorageVersusView();
+      } else if (ctx === 'laptop') {
         if (typeof renderLaptopDuelAnalysis === 'function') renderLaptopDuelAnalysis();
       } else if (ctx === 'smartphone') {
         if (typeof renderSmartphoneDuelAnalysis === 'function') renderSmartphoneDuelAnalysis();
@@ -1885,6 +1891,8 @@ function renderActiveTab() {
       const views = {
         gpu: document.getElementById('cb-gpu-view'),
         cpu: document.getElementById('cb-cpu-view'),
+        mobo: document.getElementById('cb-mobo-view'),
+        storage: document.getElementById('cb-storage-view'),
         laptop: document.getElementById('cb-laptop-view'),
         smartphone: document.getElementById('cb-smartphone-view'),
         monitor: document.getElementById('cb-monitor-view'),
@@ -1894,7 +1902,11 @@ function renderActiveTab() {
       Object.entries(views).forEach(([k, el]) => {
         if (el) el.classList.toggle('hidden', ctx !== k);
       });
-      if (ctx === 'laptop') {
+      if (ctx === 'mobo') {
+        if (typeof renderMoboCBView === 'function') renderMoboCBView();
+      } else if (ctx === 'storage') {
+        if (typeof renderStorageCBView === 'function') renderStorageCBView();
+      } else if (ctx === 'laptop') {
         if (typeof renderLaptopCBTable === 'function') renderLaptopCBTable();
       } else if (ctx === 'smartphone') {
         if (typeof renderSmartphoneCBTable === 'function') renderSmartphoneCBTable();
@@ -2033,6 +2045,20 @@ window.openHomeItemInDuel = openHomeItemInDuel;
 
 function renderHomeTab() {
   const ctx = STATE.context || 'gpu';
+  const defHome = document.getElementById('home-default-view');
+  const moboHome = document.getElementById('home-mobo-view');
+  const storHome = document.getElementById('home-storage-view');
+  if (defHome) defHome.classList.toggle('hidden', ctx === 'mobo' || ctx === 'storage');
+  if (moboHome) moboHome.classList.toggle('hidden', ctx !== 'mobo');
+  if (storHome) storHome.classList.toggle('hidden', ctx !== 'storage');
+  if (ctx === 'mobo') {
+    if (typeof renderMoboHomeView === 'function') renderMoboHomeView();
+    return;
+  }
+  if (ctx === 'storage') {
+    if (typeof renderStorageHomeView === 'function') renderStorageHomeView();
+    return;
+  }
   const ctxLabel = ctx === 'laptop' ? 'Notebooks' : (ctx === 'smartphone' ? 'Smartphones' : (ctx === 'monitor' ? 'Monitores' : (ctx === 'peripherals' ? 'Periféricos' : (ctx === 'misc' ? 'Diversos' : (ctx === 'cpu' ? 'CPUs' : 'GPUs')))));
 
   // 1. KPI: Dias até a Black Friday
@@ -2239,15 +2265,15 @@ function renderHomeTab() {
 }
 window.renderHomeTab = renderHomeTab;
 
-// Global Context Toggle: GPU vs CPU vs Notebook vs Smartphone vs Monitor vs Periféricos vs Diversos
+// Global Context Toggle: GPU vs CPU vs MOBO vs SSD vs Notebook vs Smartphone vs Monitor vs Periféricos vs Diversos
 function setMainContext(ctx, shouldRender = true) {
-  const validContexts = new Set(['gpu', 'cpu', 'laptop', 'smartphone', 'monitor', 'peripherals', 'misc']);
+  const validContexts = new Set(['gpu', 'cpu', 'mobo', 'storage', 'laptop', 'smartphone', 'monitor', 'peripherals', 'misc']);
   STATE.context = validContexts.has(ctx) ? ctx : 'gpu';
   try {
     localStorage.setItem('gca_context', STATE.context);
   } catch (_) {}
 
-  ['gpu', 'cpu', 'laptop', 'smartphone', 'monitor', 'peripherals', 'misc'].forEach(c => {
+  ['gpu', 'cpu', 'mobo', 'storage', 'laptop', 'smartphone', 'monitor', 'peripherals', 'misc'].forEach(c => {
     const btn = document.getElementById(`btn-ctx-${c}`);
     if (btn) {
       btn.className = `ui-segmented-btn${STATE.context === c ? ' is-active' : ''}`;
@@ -2258,6 +2284,8 @@ function setMainContext(ctx, shouldRender = true) {
   const subMap = {
     gpu: 'Placas de Vídeo',
     cpu: 'Processadores & Plataforma',
+    mobo: 'Placas-Mãe (LGA1700/AM4/AM5)',
+    storage: 'SSDs NVMe, SATA & Armazenamento',
     laptop: 'Notebooks Completos',
     smartphone: 'Smartphones & Celulares',
     monitor: 'Monitores & Telas',
@@ -2314,9 +2342,13 @@ function setMainContext(ctx, shouldRender = true) {
             ? `${(DB.peripherals || []).length} Periféricos monitorados`
             : STATE.context === 'misc'
               ? `${miscTotal} Itens Diversos monitorados`
-              : STATE.context === 'cpu'
-                ? `${(DB.cpus || []).length} CPUs monitoradas`
-                : `${(DB.gpus || []).length} GPUs monitoradas`;
+              : STATE.context === 'mobo'
+                ? `${(DB.motherboards || []).length} Placas-Mãe monitoradas`
+                : STATE.context === 'storage'
+                  ? `${(DB.storages || []).length} SSDs/Drives monitorados`
+                  : STATE.context === 'cpu'
+                    ? `${(DB.cpus || []).length} CPUs monitoradas`
+                    : `${(DB.gpus || []).length} GPUs monitoradas`;
     statusEl.textContent = `Mercado: ${regName} (${sym}) • Sincronizado às ${DB.updated_at || 'hoje'} • ${countStr}`;
   }
 
