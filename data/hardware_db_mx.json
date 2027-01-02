@@ -540502,15 +540502,54 @@
   "live_promos": {
     "ok": true,
     "region_id": "mx",
-    "scanned_at": "01:04:45",
-    "last_sitewise_test_at": "2027-01-02 01:04:48",
+    "scanned_at": "03:45:44",
+    "last_sitewise_test_at": "2027-01-02 03:45:44",
     "channels_scanned": [
       "promodescuentos_gpus",
       "promodescuentos_pc",
       "cyberpuerta_ofertas"
     ],
-    "matched_count": 1,
+    "matched_count": 2,
     "matched_deals": [
+      {
+        "post_id": "pdmx/1222689",
+        "channel_id": "promodescuentos_pc",
+        "channel_name": "Promodescuentos PC",
+        "store_name": "AliExpress",
+        "post_url": "https://www.promodescuentos.com/share-deal/1222689",
+        "timestamp": "2027-01-02T03:28:30+00:00",
+        "title": "Aliexpress: Procesador AMD Ryzen 7 5700X",
+        "head_text": "Aliexpress: Procesador AMD Ryzen 7 5700X $1,994 MXN",
+        "raw_text": "Aliexpress: Procesador AMD Ryzen 7 5700X - AliExpress - $1,994 MXN",
+        "price_brl": 1994,
+        "raw_price_brl": 1994,
+        "discount_applied": 0,
+        "coupon_code": "MXCD4",
+        "coupon_info": "Cupón MX: MXCD4",
+        "buy_url": "https://www.promodescuentos.com/share-deal/1222689",
+        "coupon_url": null,
+        "region_id": "mx",
+        "age_hours": 0.3,
+        "matched_kind": "cpu",
+        "matched_slug": "ryzen-7-5700x",
+        "matched_name": "Ryzen 7 5700X",
+        "hb_price_brl": 3825.0,
+        "savings_vs_hb_brl": 1831.0,
+        "item_specs": {
+          "brand": "AMD",
+          "socket": "AM4",
+          "ddr": "DDR4"
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": true,
+        "promo_price_brl": 1994,
+        "is_expired": false,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "is_coupon_expired": false,
+        "coupon_status": "unverified",
+        "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+      },
       {
         "post_id": "pdmx/1222543",
         "channel_id": "promodescuentos_pc",
@@ -540529,7 +540568,7 @@
         "buy_url": "https://www.promodescuentos.com/share-deal/1222543",
         "coupon_url": null,
         "region_id": "mx",
-        "age_hours": 16.2,
+        "age_hours": 18.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -540609,6 +540648,45 @@
     ],
     "recent_feed": [
       {
+        "post_id": "pdmx/1222689",
+        "channel_id": "promodescuentos_pc",
+        "channel_name": "Promodescuentos PC",
+        "store_name": "AliExpress",
+        "post_url": "https://www.promodescuentos.com/share-deal/1222689",
+        "timestamp": "2027-01-02T03:28:30+00:00",
+        "title": "Aliexpress: Procesador AMD Ryzen 7 5700X",
+        "head_text": "Aliexpress: Procesador AMD Ryzen 7 5700X $1,994 MXN",
+        "raw_text": "Aliexpress: Procesador AMD Ryzen 7 5700X - AliExpress - $1,994 MXN",
+        "price_brl": 1994,
+        "raw_price_brl": 1994,
+        "discount_applied": 0,
+        "coupon_code": "MXCD4",
+        "coupon_info": "Cupón MX: MXCD4",
+        "buy_url": "https://www.promodescuentos.com/share-deal/1222689",
+        "coupon_url": null,
+        "region_id": "mx",
+        "age_hours": 0.3,
+        "matched_kind": "cpu",
+        "matched_slug": "ryzen-7-5700x",
+        "matched_name": "Ryzen 7 5700X",
+        "hb_price_brl": 3825.0,
+        "savings_vs_hb_brl": 1831.0,
+        "item_specs": {
+          "brand": "AMD",
+          "socket": "AM4",
+          "ddr": "DDR4"
+        },
+        "is_conditional_voucher": false,
+        "requires_coupon": true,
+        "promo_price_brl": 1994,
+        "is_expired": false,
+        "deal_status": "untested",
+        "stock_verified": false,
+        "is_coupon_expired": false,
+        "coupon_status": "unverified",
+        "deal_status_reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente"
+      },
+      {
         "post_id": "pdmx/1222543",
         "channel_id": "promodescuentos_pc",
         "channel_name": "Promodescuentos PC",
@@ -540626,7 +540704,7 @@
         "buy_url": "https://www.promodescuentos.com/share-deal/1222543",
         "coupon_url": null,
         "region_id": "mx",
-        "age_hours": 16.2,
+        "age_hours": 18.8,
         "matched_kind": "cpu",
         "matched_slug": "ryzen-7-7800x3d",
         "matched_name": "Ryzen 7 7800X3D",
@@ -540646,58 +540724,6 @@
         "is_coupon_expired": false,
         "coupon_status": "unverified",
         "deal_status_reason": "Oferta antiga (3.3h) sem confirmação de estoque ativo na AliExpress"
-      },
-      {
-        "post_id": "pdmx/1222517",
-        "channel_id": "promodescuentos_pc",
-        "channel_name": "Promodescuentos PC",
-        "store_name": "Amazon",
-        "post_url": "https://www.promodescuentos.com/share-deal/1222517",
-        "timestamp": "2027-01-01T03:35:22+00:00",
-        "title": "Amazon: Procesador Intel Ultra 5 225F",
-        "head_text": "Amazon: Procesador Intel Ultra 5 225F $2,308 MXN",
-        "raw_text": "Amazon: Procesador Intel Ultra 5 225F - Amazon - $2,308 MXN",
-        "price_brl": 2308,
-        "raw_price_brl": 2308,
-        "discount_applied": 0,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.promodescuentos.com/share-deal/1222517",
-        "coupon_url": null,
-        "region_id": "mx",
-        "age_hours": 21.5,
-        "requires_coupon": false,
-        "promo_price_brl": 2308,
-        "deal_status": "expired",
-        "stock_verified": false,
-        "is_expired": true,
-        "deal_status_reason": "Oferta antiga (21.5h) sem confirmação de estoque ativo"
-      },
-      {
-        "post_id": "pdmx/1222477",
-        "channel_id": "promodescuentos_pc",
-        "channel_name": "Promodescuentos PC",
-        "store_name": "CyberPuerta",
-        "post_url": "https://www.promodescuentos.com/share-deal/1222477",
-        "timestamp": "2026-12-31T22:22:15+00:00",
-        "title": "CyberPuerta: Pantalla Samsung Smart TV OLED QN55S85HAE 55\"",
-        "head_text": "CyberPuerta: Pantalla Samsung Smart TV OLED QN55S85HAE 55\" $13,119 MXN",
-        "raw_text": "CyberPuerta: Pantalla Samsung Smart TV OLED QN55S85HAE 55\" - CyberPuerta - $13,119 MXN",
-        "price_brl": 13119,
-        "raw_price_brl": 13119,
-        "discount_applied": 0,
-        "coupon_code": null,
-        "coupon_info": null,
-        "buy_url": "https://www.promodescuentos.com/share-deal/1222477",
-        "coupon_url": null,
-        "region_id": "mx",
-        "age_hours": 26.7,
-        "requires_coupon": false,
-        "promo_price_brl": 13119,
-        "deal_status": "expired",
-        "stock_verified": false,
-        "is_expired": true,
-        "deal_status_reason": "Oferta antiga (26.7h) sem confirmação de estoque ativo"
       }
     ],
     "coupon_status": {
@@ -541301,9 +541327,33 @@
           "final_url": "https://www.promodescuentos.com/ofertas/aliexpress-ryzen-7-7800x3d-42ghz-am5-1222543",
           "tested_ts": 1798805716.1596904,
           "updated_at": "2027-01-01 12:15:16"
+        },
+        "pdmx/1222689": {
+          "status": "untested",
+          "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "unverified",
+          "store_name": "AliExpress",
+          "final_url": "https://www.promodescuentos.com/ofertas/procesador-amd-ryzen-7-5700x-1222689",
+          "tested_ts": 1798861544.1646152,
+          "updated_at": "2027-01-02 03:45:44"
+        },
+        "https://www.promodescuentos.com/share-deal/1222689": {
+          "status": "untested",
+          "reason": "Estoque/preço na AliExpress não pôde ser confirmado automaticamente",
+          "source": "live_test",
+          "live_price": null,
+          "stock_verified": false,
+          "coupon_status": "unverified",
+          "store_name": "AliExpress",
+          "final_url": "https://www.promodescuentos.com/ofertas/procesador-amd-ryzen-7-5700x-1222689",
+          "tested_ts": 1798861544.1646152,
+          "updated_at": "2027-01-02 03:45:44"
         }
       },
-      "updated_at": "2027-01-02 01:04:48",
+      "updated_at": "2027-01-02 03:45:44",
       "group_coupons": {
         "MXCD7": {
           "store_key": null,
@@ -541311,11 +541361,23 @@
           "channels": [
             "promodescuentos_pc"
           ],
-          "seen_count": 6,
+          "seen_count": 7,
           "first_seen_ts": 1798793704.0,
           "last_seen_ts": 1798793704.0,
           "sample_info": "Cupón MX: MXCD7",
-          "updated_at": "2027-01-02 01:04:45"
+          "updated_at": "2027-01-02 03:45:42"
+        },
+        "MXCD4": {
+          "store_key": null,
+          "store_name": "AliExpress",
+          "channels": [
+            "promodescuentos_pc"
+          ],
+          "seen_count": 1,
+          "first_seen_ts": 1798860510.0,
+          "last_seen_ts": 1798860510.0,
+          "sample_info": "Cupón MX: MXCD4",
+          "updated_at": "2027-01-02 03:45:42"
         }
       }
     }
